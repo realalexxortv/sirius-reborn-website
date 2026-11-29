@@ -50,9 +50,10 @@ It's a mod, but if we want to add things or make it look and play better, we nee
 - Nicolas Cage, lots of female hair (lol) $42
 - Bunch of Clothes, New Outpost Design, New Surfaces, More Male and Female Faces, Better Rain $330
 - Surface Designs for Kurile and Manhattan $200
+- Better Asteroids and Town Maps $80
 
 
-**So far: $2,337**
+**So far: $2,417**
 
 # What we Still Need
 

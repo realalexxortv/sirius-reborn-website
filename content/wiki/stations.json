@@ -1,6 +1,35 @@
 {
   "entries": [
     {
+      "id": "alcatraz-depot",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Alcatraz Depot",
+      "subtitle": "California",
+      "stats": [
+        {
+          "label": "System",
+          "value": "California",
+          "og": true
+        },
+        {
+          "label": "Faction",
+          "value": "Liberty Rogues",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "CLASS: Leviathan\nGRAVITY: Complete\nDOCKING: Yes\nAMENITIES: Limited\nPOPULATION: Unknown",
+      "images": [
+        "images/wiki/stations/alcatraz-depot-wide.webp",
+        "images/wiki/stations/alcatraz-depot-wide_opposite.webp"
+      ],
+      "source": "fa67bb04dffb",
+      "added": "2026-12-02",
+      "updated": "2026-12-02"
+    },
+    {
       "id": "atka-research-station",
       "summary": "",
       "body": "",
@@ -25,9 +54,9 @@
         "images/wiki/stations/atka-research-station-wide.webp",
         "images/wiki/stations/atka-research-station-wide_opposite.webp"
       ],
-      "source": "8ac50edbd8f5",
+      "source": "25564caff650",
       "added": "2026-11-12",
-      "updated": "2026-11-20"
+      "updated": "2026-12-02"
     },
     {
       "id": "baltimore-shipyard",
@@ -54,9 +83,38 @@
         "images/wiki/stations/baltimore-shipyard-wide.webp",
         "images/wiki/stations/baltimore-shipyard-wide_opposite.webp"
       ],
-      "source": "d667489df883",
+      "source": "bf5d69aeda22",
       "added": "2026-10-26",
-      "updated": "2026-11-25"
+      "updated": "2026-12-02"
+    },
+    {
+      "id": "barrow-base",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Barrow Base",
+      "subtitle": "Hudson",
+      "stats": [
+        {
+          "label": "System",
+          "value": "Hudson",
+          "og": true
+        },
+        {
+          "label": "Faction",
+          "value": "Xenos",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "CLASS: Unknown\nGRAVITY: Complete\nDOCKING: Yes\nAMENITIES: Limited\nPOPULATION: Unknown",
+      "images": [
+        "images/wiki/stations/barrow-base-wide.webp",
+        "images/wiki/stations/barrow-base-wide_opposite.webp"
+      ],
+      "source": "146f5afcee61",
+      "added": "2026-12-02",
+      "updated": "2026-12-02"
     },
     {
       "id": "battleship-missouri",
@@ -83,9 +141,9 @@
         "images/wiki/stations/battleship-missouri-wide.webp",
         "images/wiki/stations/battleship-missouri-wide_opposite.webp"
       ],
-      "source": "4388ee592d27",
+      "source": "c61ba8066827",
       "added": "2026-11-12",
-      "updated": "2026-11-20"
+      "updated": "2026-12-02"
     },
     {
       "id": "buffalo-base",
@@ -112,9 +170,67 @@
         "images/wiki/stations/buffalo-base-wide.webp",
         "images/wiki/stations/buffalo-base-wide_opposite.webp"
       ],
-      "source": "42361ffd09ee",
+      "source": "fa67bb04dffb",
       "added": "2026-10-26",
-      "updated": "2026-11-20"
+      "updated": "2026-12-02"
+    },
+    {
+      "id": "dawson-base",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Dawson Base",
+      "subtitle": "Hudson",
+      "stats": [
+        {
+          "label": "System",
+          "value": "Hudson",
+          "og": true
+        },
+        {
+          "label": "Faction",
+          "value": "Liberty Rogues",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "CLASS: Unknown\nGRAVITY: Complete\nDOCKING: Yes\nAMENITIES: Limited\nPOPULATION: Unknown",
+      "images": [
+        "images/wiki/stations/dawson-base-wide.webp",
+        "images/wiki/stations/dawson-base-wide_opposite.webp"
+      ],
+      "source": "10978820b0dc",
+      "added": "2026-12-02",
+      "updated": "2026-12-02"
+    },
+    {
+      "id": "detroit-munitions",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Detroit Munitions",
+      "subtitle": "New York",
+      "stats": [
+        {
+          "label": "System",
+          "value": "New York",
+          "og": true
+        },
+        {
+          "label": "Faction",
+          "value": "Ageira Technologies",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "CLASS: Ford\nGRAVITY: Partial\nDOCKING: Yes\nAMENITIES: No\nPOPULATION: 1K",
+      "images": [
+        "images/wiki/stations/detroit-munitions-wide.webp",
+        "images/wiki/stations/detroit-munitions-wide_opposite.webp"
+      ],
+      "source": "1ffebafcd1bf",
+      "added": "2026-12-02",
+      "updated": "2026-12-02"
     },
     {
       "id": "freeport-2",
@@ -141,9 +257,9 @@
         "images/wiki/stations/freeport-2-wide.webp",
         "images/wiki/stations/freeport-2-wide_opposite.webp"
       ],
-      "source": "88786eddcc41",
+      "source": "5a0c9050914e",
       "added": "2026-11-25",
-      "updated": "2026-11-25"
+      "updated": "2026-12-02"
     },
     {
       "id": "freeport-4",
@@ -170,9 +286,9 @@
         "images/wiki/stations/freeport-4-wide.webp",
         "images/wiki/stations/freeport-4-wide_opposite.webp"
       ],
-      "source": "8626814c28d0",
+      "source": "f5531d011fda",
       "added": "2026-11-25",
-      "updated": "2026-11-25"
+      "updated": "2026-12-02"
     },
     {
       "id": "gas-miner",
@@ -199,9 +315,9 @@
         "images/wiki/stations/gas-miner-wide.webp",
         "images/wiki/stations/gas-miner-wide_opposite.webp"
       ],
-      "source": "dc3f6bbe0351",
+      "source": "ebdf72bb4181",
       "added": "2026-11-25",
-      "updated": "2026-11-25"
+      "updated": "2026-12-02"
     },
     {
       "id": "gas-miner-naha",
@@ -228,9 +344,38 @@
         "images/wiki/stations/gas-miner-naha-wide.webp",
         "images/wiki/stations/gas-miner-naha-wide_opposite.webp"
       ],
-      "source": "5b4a04d49766",
+      "source": "ac5527fd2282",
       "added": "2026-11-20",
-      "updated": "2026-11-25"
+      "updated": "2026-12-02"
+    },
+    {
+      "id": "mactan-base",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Mactan Base",
+      "subtitle": "Magellan",
+      "stats": [
+        {
+          "label": "System",
+          "value": "Magellan",
+          "og": true
+        },
+        {
+          "label": "Faction",
+          "value": "Lane Hackers",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "CLASS: Unknown\nGRAVITY: Complete\nDOCKING: Yes\nAMENITIES: Yes\nPOPULATION: Unknown",
+      "images": [
+        "images/wiki/stations/mactan-base-wide.webp",
+        "images/wiki/stations/mactan-base-wide_opposite.webp"
+      ],
+      "source": "146f5afcee61",
+      "added": "2026-12-02",
+      "updated": "2026-12-02"
     },
     {
       "id": "newark-station",
@@ -257,9 +402,9 @@
         "images/wiki/stations/newark-station-wide.webp",
         "images/wiki/stations/newark-station-wide_opposite.webp"
       ],
-      "source": "a1138709b3e3",
+      "source": "4aaa5bf2a710",
       "added": "2026-10-20",
-      "updated": "2026-11-20"
+      "updated": "2026-12-02"
     },
     {
       "id": "orbital-station",
@@ -286,9 +431,67 @@
         "images/wiki/stations/orbital-station-wide.webp",
         "images/wiki/stations/orbital-station-wide_opposite.webp"
       ],
-      "source": "dcbe2b2250b2",
+      "source": "a9812c520cda",
       "added": "2026-10-20",
-      "updated": "2026-11-25"
+      "updated": "2026-12-02"
+    },
+    {
+      "id": "ouray-base",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Ouray Base",
+      "subtitle": "Colorado",
+      "stats": [
+        {
+          "label": "System",
+          "value": "Colorado",
+          "og": true
+        },
+        {
+          "label": "Faction",
+          "value": "Xenos",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "CLASS: Unknown\nGRAVITY: Complete\nDOCKING: Yes\nAMENITIES: Unknown\nPOPULATION: Unknown",
+      "images": [
+        "images/wiki/stations/ouray-base-wide.webp",
+        "images/wiki/stations/ouray-base-wide_opposite.webp"
+      ],
+      "source": "146f5afcee61",
+      "added": "2026-12-02",
+      "updated": "2026-12-02"
+    },
+    {
+      "id": "pacifica-base",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Pacifica Base",
+      "subtitle": "Bering",
+      "stats": [
+        {
+          "label": "System",
+          "value": "Bering",
+          "og": true
+        },
+        {
+          "label": "Faction",
+          "value": "Unioners",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "CLASS: Unknown\nGRAVITY: Partial\nDOCKING: Yes\nAMENITIES: Limited\nPOPULATION: Unknown",
+      "images": [
+        "images/wiki/stations/pacifica-base-wide.webp",
+        "images/wiki/stations/pacifica-base-wide_opposite.webp"
+      ],
+      "source": "10978820b0dc",
+      "added": "2026-12-02",
+      "updated": "2026-12-02"
     },
     {
       "id": "skagway-base",
@@ -312,11 +515,12 @@
       "tables": [],
       "description": "CLASS: Leviathan\nGRAVITY: Partial\nDOCKING: Yes\nAMENITIES: Limited\nPOPULATION: Unknown",
       "images": [
+        "images/wiki/stations/skagway-base-wide.webp",
         "images/wiki/stations/skagway-base-wide_opposite.webp"
       ],
-      "source": "cbb1cc0ef17d",
+      "source": "10978820b0dc",
       "added": "2026-11-20",
-      "updated": "2026-11-20"
+      "updated": "2026-12-02"
     },
     {
       "id": "trenton-outpost",
@@ -343,9 +547,9 @@
         "images/wiki/stations/trenton-outpost-wide.webp",
         "images/wiki/stations/trenton-outpost-wide_opposite.webp"
       ],
-      "source": "302fd4b651da",
+      "source": "69e0ab69207a",
       "added": "2026-10-20",
-      "updated": "2026-11-25"
+      "updated": "2026-12-02"
     },
     {
       "id": "west-point-military-academy",
@@ -372,9 +576,9 @@
         "images/wiki/stations/west-point-military-academy-wide.webp",
         "images/wiki/stations/west-point-military-academy-wide_opposite.webp"
       ],
-      "source": "f8e8c68ea847",
+      "source": "088666ce2f95",
       "added": "2026-10-26",
-      "updated": "2026-11-13"
+      "updated": "2026-12-02"
     },
     {
       "id": "willard-research-station",
@@ -401,9 +605,9 @@
         "images/wiki/stations/willard-research-station-wide.webp",
         "images/wiki/stations/willard-research-station-wide_opposite.webp"
       ],
-      "source": "ab979721988f",
+      "source": "035762adb0b4",
       "added": "2026-10-26",
-      "updated": "2026-11-12"
+      "updated": "2026-12-02"
     }
   ]
 }

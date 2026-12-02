@@ -40,9 +40,9 @@
         "images/wiki/systems/alaska-sunward.webp",
         "images/wiki/systems/alaska-planet.webp"
       ],
-      "source": "671013b74b7c",
+      "source": "e575c59737dd",
       "added": "2026-11-20",
-      "updated": "2026-11-25"
+      "updated": "2026-12-02"
     },
     {
       "id": "bering",
@@ -89,9 +89,9 @@
         "images/wiki/systems/bering-sunward.webp",
         "images/wiki/systems/bering-planet.webp"
       ],
-      "source": "87d4d2dac400",
+      "source": "fab630d50ba1",
       "added": "2026-11-25",
-      "updated": "2026-11-25"
+      "updated": "2026-12-02"
     },
     {
       "id": "california",
@@ -143,9 +143,117 @@
         "images/wiki/systems/california-sunward.webp",
         "images/wiki/systems/california-planet.webp"
       ],
-      "source": "c5b521baa5a5",
+      "source": "aa83d156a7ee",
       "added": "2026-10-26",
-      "updated": "2026-11-25"
+      "updated": "2026-12-02"
+    },
+    {
+      "id": "colorado",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Colorado",
+      "subtitle": "Liberty space",
+      "stats": [
+        {
+          "label": "House",
+          "value": "Liberty",
+          "og": true
+        },
+        {
+          "label": "Planets",
+          "value": "Planet Denver, Planet Gunnison, Durango",
+          "og": true
+        },
+        {
+          "label": "Bases",
+          "value": "Planet Denver, Battleship Rio Grande, Ouray Base, Pueblo Station",
+          "og": true
+        },
+        {
+          "label": "Trade lanes",
+          "value": "6",
+          "og": true
+        },
+        {
+          "label": "Jump gates",
+          "value": "3",
+          "og": true
+        },
+        {
+          "label": "Jump holes",
+          "value": "3",
+          "og": true
+        },
+        {
+          "label": "Connects to",
+          "value": "New York, Galileo, Kepler",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "LIBERTY\nSettled Planets\nDenver\nBases\nPueblo Station\nBattleship Rio Grande\nCorporations\nAgeira Technologies\nCryer Pharmaceuticals\nCriminals\nXenos\nLiberty Rogues\nProduces\nPharmaceuticals\nSuperconductors\nSuper Alloys\nTrade Lane Parts\nTerraforming Gases\nToxic Waste",
+      "images": [
+        "images/wiki/systems/colorado-sunward.webp",
+        "images/wiki/systems/colorado-planet.webp"
+      ],
+      "source": "eeeb910a11a4",
+      "added": "2026-12-02",
+      "updated": "2026-12-02"
+    },
+    {
+      "id": "hudson",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Hudson",
+      "subtitle": "Independent space",
+      "stats": [
+        {
+          "label": "House",
+          "value": "Independent",
+          "og": true
+        },
+        {
+          "label": "Planets",
+          "value": "Planet Atka",
+          "og": true
+        },
+        {
+          "label": "Bases",
+          "value": "Barrow Base, Dawson Base",
+          "og": true
+        },
+        {
+          "label": "Trade lanes",
+          "value": "2",
+          "og": true
+        },
+        {
+          "label": "Jump gates",
+          "value": "2",
+          "og": true
+        },
+        {
+          "label": "Jump holes",
+          "value": "2",
+          "og": true
+        },
+        {
+          "label": "Connects to",
+          "value": "Hamburg, Texas, Bering",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "INDEPENDENT\nSettled Planets\nNone\nBases\nNone\nCorporations\nNone\nCriminals\nXenos\nLiberty Rogues\nUnioners\nProduces\nNothing",
+      "images": [
+        "images/wiki/systems/hudson-sunward.webp",
+        "images/wiki/systems/hudson-planet.webp"
+      ],
+      "source": "3798bdd93fee",
+      "added": "2026-12-02",
+      "updated": "2026-12-02"
     },
     {
       "id": "magellan",
@@ -192,9 +300,9 @@
         "images/wiki/systems/magellan-sunward.webp",
         "images/wiki/systems/magellan-planet.webp"
       ],
-      "source": "6d50cb56ee2e",
+      "source": "619784287d86",
       "added": "2026-11-25",
-      "updated": "2026-11-25"
+      "updated": "2026-12-02"
     },
     {
       "id": "new-york",
@@ -246,9 +354,9 @@
         "images/wiki/systems/new-york-sunward.webp",
         "images/wiki/systems/new-york-planet.webp"
       ],
-      "source": "c661487c7792",
+      "source": "719c011e5a87",
       "added": "2026-10-20",
-      "updated": "2026-11-25"
+      "updated": "2026-12-02"
     },
     {
       "id": "sigma-13",
@@ -344,9 +452,9 @@
         "images/wiki/systems/sigma-17-sunward.webp",
         "images/wiki/systems/sigma-17-planet.webp"
       ],
-      "source": "e567c405a05a",
+      "source": "9fb588a163a1",
       "added": "2026-11-08",
-      "updated": "2026-11-25"
+      "updated": "2026-12-02"
     },
     {
       "id": "texas",

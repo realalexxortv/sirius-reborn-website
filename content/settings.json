@@ -1,9 +1,9 @@
 {
   "tagline": "The 2003 Classic, Fully Remade in Unreal Engine",
-  "build": "Development Build 0.4.1",
+  "build": "Development Build 0.4.2",
   "engine": "Unreal Engine 5.9",
   "status": {
-    "percent": 68,
+    "percent": 69,
     "phase": "Early Access Phase",
     "target": "Target Release: Early 2027"
   },

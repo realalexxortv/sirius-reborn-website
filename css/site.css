@@ -59,13 +59,13 @@ img { display: block; }
 }
 .char-man {
   --h: clamp(420px, 76vh, 740px);
-  --ar: .576;
+  --ar: .607;
   top: 80px;
   right: min(50% + var(--col) / 2 - 110px, 100% - var(--h) * var(--ar));
 }
 .char-lady {
   --h: clamp(420px, 76vh, 740px);
-  --ar: .615;
+  --ar: .576;
   top: 80px;
   left: min(50% + var(--col) / 2 - 110px, 100% - var(--h) * var(--ar));
 }

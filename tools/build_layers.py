@@ -114,21 +114,19 @@ only = set(sys.argv[1:]) or {"characters", "title", "nebula"}
 if "characters" in only:
     print("Cutting characters from tools/trent.png and tools/juni.jpg")
 
-    # Trent, left (blue side): down to the hips, then fade, framed like Juni.
-    # His render is a dark night shot, so the shadows are lifted and cooled.
-    trent = character(ROOT / "tools" / "trent.png", (640, 0, 1540, 1200), "birefnet-portrait",
-                      lambda a: fade_bottom(a, 920, 1180),
-                      gamma=0.72, gain=1.12, shadow_tint=(0.0, 0.018, 0.06),
-                      rim_color=(0.45, 0.7, 1.0), rim_side=-1, rim_strength=1.6)
+    # Trent, left (blue side): down to the hips/hands, then fade, framed like Juni.
+    trent = character(ROOT / "tools" / "trent.png", (0, 0, 1024, 1240), "birefnet-portrait",
+                      lambda a: fade_bottom(a, 960, 1220),
+                      gamma=0.92, gain=1.06, shadow_tint=(0.0, 0.015, 0.05),
+                      rim_color=(0.45, 0.7, 1.0), rim_side=-1, rim_strength=1.2)
     save(fit_height(trent, 1204), "char-man.webp", quality=90, method=6)
 
-    # Juni, right (orange side): down to the hips, then fade. Her render is lit
-    # by flat daylight, so she's darkened, warmed and given an orange rim.
-    juni = character(ROOT / "tools" / "juni.jpg", (0, 0, 1264, 1290), "birefnet-portrait",
-                     lambda a: fade_bottom(a, 1010, 1270),
-                     gamma=1.12, gain=0.88, shadow_tint=(0.02, 0.006, -0.008),
-                     rim_color=(1.0, 0.55, 0.2), rim_side=1, rim_strength=0.8)
-    save(juni, "char-lady.webp", quality=90, method=6)
+    # Juni, right (orange side): down to the hips/upper thighs, then fade, warmed with an orange rim.
+    juni = character(ROOT / "tools" / "juni.jpg", (0, 0, 1024, 1280), "birefnet-portrait",
+                     lambda a: fade_bottom(a, 1000, 1260),
+                     gamma=0.96, gain=1.04, shadow_tint=(0.02, 0.008, -0.005),
+                     rim_color=(1.0, 0.55, 0.2), rim_side=1, rim_strength=0.9)
+    save(fit_height(juni, 1204), "char-lady.webp", quality=90, method=6)
 
 if "title" in only:
     print("Cutting the title from", SRC.relative_to(ROOT))

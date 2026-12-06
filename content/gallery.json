@@ -1,5 +1,61 @@
 [
   {
+    "image": "images/gallery/bw05-naha.webp",
+    "source": "090260f2062b587f281c8d1ebf6683bf22b91fa8 58b02222b0cf7a11c82f41e4f7426c35c5f579bc"
+  },
+  {
+    "image": "images/gallery/bw06-freeport7-wreck.webp",
+    "source": "9baf491d8988a910e5251098d8ecc219affd4fde 58b02222b0cf7a11c82f41e4f7426c35c5f579bc"
+  },
+  {
+    "image": "images/gallery/iw01-freeport2.webp",
+    "source": "177faea6785bde77dd182e38fdb3bf595654afd2 58b02222b0cf7a11c82f41e4f7426c35c5f579bc"
+  },
+  {
+    "image": "images/gallery/li01-eagle-manhattan.webp",
+    "source": "467bada5e47a8b997b87eadd12853e8b525ba51b 58b02222b0cf7a11c82f41e4f7426c35c5f579bc"
+  },
+  {
+    "image": "images/gallery/li01-manhattan-dusk.webp",
+    "source": "6f2455958ae28f0a338fc4576b8daf548d9d93ff 58b02222b0cf7a11c82f41e4f7426c35c5f579bc"
+  },
+  {
+    "image": "images/gallery/li01-missouri.webp",
+    "source": "e861473b17112ec99a54596874bdf615723145b3 58b02222b0cf7a11c82f41e4f7426c35c5f579bc"
+  },
+  {
+    "image": "images/gallery/li03-ouray.webp",
+    "source": "5d18d3e89d708e845fea19a711fdaa09ca63abb8 58b02222b0cf7a11c82f41e4f7426c35c5f579bc"
+  },
+  {
+    "image": "images/gallery/li04-mississippi-houston.webp",
+    "source": "15acec7aec43e5630fb6a5ec40e63b260c99693d 58b02222b0cf7a11c82f41e4f7426c35c5f579bc"
+  },
+  {
+    "image": "images/gallery/li05-juneau.webp",
+    "source": "32c626e7dc8c28bc38e71d21b242a06e9e8bfac1 58b02222b0cf7a11c82f41e4f7426c35c5f579bc"
+  },
+  {
+    "image": "images/gallery/magellan.webp",
+    "source": "0c0b84df4beebc78afd653eb9d96338a65de2157 58b02222b0cf7a11c82f41e4f7426c35c5f579bc"
+  },
+  {
+    "image": "images/gallery/siriusreborn-2026-12-01-21-38-52.webp",
+    "source": "3e50c90cfc8e64841fd8e3d671b54c6b5d1b8491 58b02222b0cf7a11c82f41e4f7426c35c5f579bc"
+  },
+  {
+    "image": "images/gallery/siriusreborn-2026-12-02-14-34-10.webp",
+    "source": "a9bac473bb525ea4c0b6f3ef7c5ec61eabd2df3d 58b02222b0cf7a11c82f41e4f7426c35c5f579bc"
+  },
+  {
+    "image": "images/gallery/siriusreborn-2026-12-02-14-36-56.webp",
+    "source": "e2e6d6d14c7677c69bb3f0a1f0dc23007dfecad6 58b02222b0cf7a11c82f41e4f7426c35c5f579bc"
+  },
+  {
+    "image": "images/gallery/siriusreborn-2026-12-02-14-37-37.webp",
+    "source": "02ee704a25dcc6a576972e9760b39b16acfb2c54 58b02222b0cf7a11c82f41e4f7426c35c5f579bc"
+  },
+  {
     "image": "images/gallery/ca-los-angeles-dusk.webp",
     "source": "0ce61badc2547091ca94495ee8685a3ee5bb104b 58b02222b0cf7a11c82f41e4f7426c35c5f579bc"
   },
@@ -20,14 +76,6 @@
     "source": "d4fb466dc76aa157993e21be7561d1511437bfbc 58b02222b0cf7a11c82f41e4f7426c35c5f579bc"
   },
   {
-    "image": "images/gallery/ny-manhattan-night.webp",
-    "source": "f9feb577dbf2389e38ed732870b8f006d9a274ee 58b02222b0cf7a11c82f41e4f7426c35c5f579bc"
-  },
-  {
-    "image": "images/gallery/ny-missouri.webp",
-    "source": "5c9ba701f3c9062aaa35251faacbcc71a469efba 58b02222b0cf7a11c82f41e4f7426c35c5f579bc"
-  },
-  {
     "image": "images/gallery/tx-black-hole-above.webp",
     "source": "9f307bcb4f42aebbf64bf592a9ce0aec5243500d 58b02222b0cf7a11c82f41e4f7426c35c5f579bc"
   },
@@ -44,16 +92,8 @@
     "source": "d21cbf2d858ffed34b43afa2179bde1b6dbdefd5 58b02222b0cf7a11c82f41e4f7426c35c5f579bc"
   },
   {
-    "image": "images/gallery/ca-willard-minor.webp",
-    "source": "75427944b4c68eac234640eb57212f4f8bf0347f 58b02222b0cf7a11c82f41e4f7426c35c5f579bc"
-  },
-  {
     "image": "images/gallery/ny-lanes-up-to-newark.webp",
     "source": "538332caed1d00a71422d495c2dfe049b723c57c 58b02222b0cf7a11c82f41e4f7426c35c5f579bc"
-  },
-  {
-    "image": "images/gallery/ny-manhattan-dusk.webp",
-    "source": "f605be3fdcc71831efea81c4644c1909186ac11b 58b02222b0cf7a11c82f41e4f7426c35c5f579bc"
   },
   {
     "image": "images/gallery/ny-newark-manhattan.webp",
@@ -74,10 +114,6 @@
   {
     "image": "images/gallery/s17-atka-far.webp",
     "source": "3d7c94616a88e34c777ae2ac3f8c458a969f5252 58b02222b0cf7a11c82f41e4f7426c35c5f579bc"
-  },
-  {
-    "image": "images/gallery/screenshot-20261031-200713.webp",
-    "source": "7503235eec972ffc4172b93a1191226a16c18b8f 58b02222b0cf7a11c82f41e4f7426c35c5f579bc"
   },
   {
     "image": "images/gallery/screenshot-20261107-213711.webp",

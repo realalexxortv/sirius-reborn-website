@@ -1,6 +1,107 @@
 {
   "entries": [
     {
+      "id": "anubis",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Anubis",
+      "subtitle": "Heavy Fighter · Order",
+      "stats": [
+        {
+          "label": "Class",
+          "value": "Heavy Fighter",
+          "og": true
+        },
+        {
+          "label": "Hull strength",
+          "value": "5,250",
+          "og": true
+        },
+        {
+          "label": "Shield capacity",
+          "value": "3,144",
+          "og": true
+        },
+        {
+          "label": "Top speed",
+          "value": "80 m/s",
+          "og": true
+        },
+        {
+          "label": "Cruise speed",
+          "value": "300 m/s",
+          "og": true
+        },
+        {
+          "label": "Power capacity",
+          "value": "4,000",
+          "og": true
+        },
+        {
+          "label": "Power regeneration",
+          "value": "395 /s",
+          "og": true
+        },
+        {
+          "label": "Thrust capacity",
+          "value": "1,000",
+          "og": true
+        },
+        {
+          "label": "Cargo hold",
+          "value": "70 units",
+          "og": true
+        },
+        {
+          "label": "Nanobots",
+          "value": "29",
+          "og": true
+        },
+        {
+          "label": "Shield batteries",
+          "value": "29",
+          "og": true
+        },
+        {
+          "label": "Mass",
+          "value": "150",
+          "og": true
+        },
+        {
+          "label": "Hull price",
+          "value": "1,000 credits",
+          "og": true
+        },
+        {
+          "label": "Sold at",
+          "value": "Battleship Osiris (Hamburg), Battleship Osiris (Hudson), Battleship Osiris (New York), Battleship Osiris (Omicron Beta), Battleship Osiris (Omicron Minor), Battleship Osiris (Texas), Planet Toledo (Omicron Minor)",
+          "og": true
+        },
+        {
+          "label": "Gun mounts",
+          "value": "4 large, 2 medium",
+          "og": false
+        },
+        {
+          "label": "Turret mounts",
+          "value": "1 medium",
+          "og": false
+        }
+      ],
+      "tables": [],
+      "description": "07A \"Anubis\" The Order Very Heavy Fighter\nBuilt from the ground up by Orillion’s Corps of Engineers, the Anubis is a one-of-a-kind class of ship. It has been completely outfitted for optimal performance in combat, with the best possible balance of power, armor, and weapon extensibility. It is used by The Order to infiltrate, secure, and, if need be, quickly dominate in hostile situations. Though it is not an easy ship to fly, in the hands of a skilled pilot the Anubis is unbeatable.",
+      "images": [
+        "images/wiki/ships/anubis-hero.webp",
+        "images/wiki/ships/anubis-side.webp",
+        "images/wiki/ships/anubis-top.webp",
+        "images/wiki/ships/anubis-rear.webp"
+      ],
+      "source": "08498ba7b9c8",
+      "added": "2026-12-06",
+      "updated": "2026-12-06"
+    },
+    {
       "id": "atlas",
       "summary": "",
       "body": "",
@@ -192,7 +293,7 @@
         },
         {
           "label": "Top speed",
-          "value": "76 m/s",
+          "value": "80 m/s",
           "og": true
         },
         {
@@ -259,9 +360,9 @@
         "images/wiki/ships/barracuda-top.webp",
         "images/wiki/ships/barracuda-rear.webp"
       ],
-      "source": "e1a41ee69cd8",
+      "source": "6ff217f6c4e1",
       "added": "2026-11-06",
-      "updated": "2026-12-02"
+      "updated": "2026-12-06"
     },
     {
       "id": "bison",
@@ -522,9 +623,9 @@
         "images/wiki/ships/bloodhound-top.webp",
         "images/wiki/ships/bloodhound-rear.webp"
       ],
-      "source": "fd34b7221f47",
+      "source": "c4fcc72ce20b",
       "added": "2026-11-06",
-      "updated": "2026-12-02"
+      "updated": "2026-12-06"
     },
     {
       "id": "centurion",
@@ -551,7 +652,7 @@
         },
         {
           "label": "Top speed",
-          "value": "76 m/s",
+          "value": "80 m/s",
           "og": true
         },
         {
@@ -620,7 +721,7 @@
       ],
       "source": "1178a18def30",
       "added": "2026-12-02",
-      "updated": "2026-12-02"
+      "updated": "2026-12-06"
     },
     {
       "id": "clydesdale",
@@ -820,9 +921,9 @@
         "images/wiki/ships/dagger-top.webp",
         "images/wiki/ships/dagger-rear.webp"
       ],
-      "source": "9e1a1c4b52f2",
+      "source": "54f62ef0a582",
       "added": "2026-11-06",
-      "updated": "2026-12-02"
+      "updated": "2026-12-06"
     },
     {
       "id": "defender",
@@ -849,7 +950,7 @@
         },
         {
           "label": "Top speed",
-          "value": "76 m/s",
+          "value": "80 m/s",
           "og": true
         },
         {
@@ -921,9 +1022,9 @@
         "images/wiki/ships/defender-top.webp",
         "images/wiki/ships/defender-rear.webp"
       ],
-      "source": "afc2876bb281",
+      "source": "169413b7fac9",
       "added": "2026-10-20",
-      "updated": "2026-12-02"
+      "updated": "2026-12-06"
     },
     {
       "id": "donnerkeil",
@@ -1088,9 +1189,9 @@
         "images/wiki/ships/dromedary-top.webp",
         "images/wiki/ships/dromedary-rear.webp"
       ],
-      "source": "a151df37a6fe",
+      "source": "8359342a9e73",
       "added": "2026-11-06",
-      "updated": "2026-12-02"
+      "updated": "2026-12-06"
     },
     {
       "id": "drone",
@@ -1189,9 +1290,9 @@
         "images/wiki/ships/drone-top.webp",
         "images/wiki/ships/drone-rear.webp"
       ],
-      "source": "32422ad31110",
+      "source": "3a6bdc0a27ce",
       "added": "2026-11-13",
-      "updated": "2026-12-02"
+      "updated": "2026-12-06"
     },
     {
       "id": "eagle",
@@ -1218,7 +1319,7 @@
         },
         {
           "label": "Top speed",
-          "value": "76 m/s",
+          "value": "80 m/s",
           "og": true
         },
         {
@@ -1290,9 +1391,9 @@
         "images/wiki/ships/eagle-top.webp",
         "images/wiki/ships/eagle-rear.webp"
       ],
-      "source": "dfe3a10fef84",
+      "source": "0c85bc7ecf17",
       "added": "2026-11-25",
-      "updated": "2026-12-02"
+      "updated": "2026-12-06"
     },
     {
       "id": "falcon",
@@ -1319,7 +1420,7 @@
         },
         {
           "label": "Top speed",
-          "value": "76 m/s",
+          "value": "80 m/s",
           "og": true
         },
         {
@@ -1391,9 +1492,110 @@
         "images/wiki/ships/falcon-top.webp",
         "images/wiki/ships/falcon-rear.webp"
       ],
-      "source": "8745cde85765",
+      "source": "1075a8b3f0d2",
       "added": "2026-11-25",
-      "updated": "2026-12-02"
+      "updated": "2026-12-06"
+    },
+    {
+      "id": "hammerhead",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Hammerhead",
+      "subtitle": "Heavy Fighter · Bounty Hunters Guild",
+      "stats": [
+        {
+          "label": "Class",
+          "value": "Heavy Fighter",
+          "og": true
+        },
+        {
+          "label": "Hull strength",
+          "value": "9,875",
+          "og": true
+        },
+        {
+          "label": "Shield capacity",
+          "value": "4,303",
+          "og": true
+        },
+        {
+          "label": "Top speed",
+          "value": "80 m/s",
+          "og": true
+        },
+        {
+          "label": "Cruise speed",
+          "value": "300 m/s",
+          "og": true
+        },
+        {
+          "label": "Power capacity",
+          "value": "7,400",
+          "og": true
+        },
+        {
+          "label": "Power regeneration",
+          "value": "750 /s",
+          "og": true
+        },
+        {
+          "label": "Thrust capacity",
+          "value": "1,000",
+          "og": true
+        },
+        {
+          "label": "Cargo hold",
+          "value": "70 units",
+          "og": true
+        },
+        {
+          "label": "Nanobots",
+          "value": "49",
+          "og": true
+        },
+        {
+          "label": "Shield batteries",
+          "value": "49",
+          "og": true
+        },
+        {
+          "label": "Mass",
+          "value": "150",
+          "og": true
+        },
+        {
+          "label": "Hull price",
+          "value": "298,000 credits",
+          "og": true
+        },
+        {
+          "label": "Sold at",
+          "value": "Freistadt Base (Omega-7)",
+          "og": true
+        },
+        {
+          "label": "Gun mounts",
+          "value": "4 large, 2 medium",
+          "og": false
+        },
+        {
+          "label": "Turret mounts",
+          "value": "1 medium",
+          "og": false
+        }
+      ],
+      "tables": [],
+      "description": "AP-8050 \"Hammerhead\" Bounty Hunter Very Heavy Fighter\nDesperate times call for desperate measures, in this case desperate designs. The Hammerhead is the result of years of work by the Bounty Hunters Guild to improve upon the traditional AP line. Its armor and power ratings have been elevated to peak levels to deliver a greater advantage to Bounty Hunters in the field.",
+      "images": [
+        "images/wiki/ships/hammerhead-hero.webp",
+        "images/wiki/ships/hammerhead-side.webp",
+        "images/wiki/ships/hammerhead-top.webp",
+        "images/wiki/ships/hammerhead-rear.webp"
+      ],
+      "source": "2e8d00acfe01",
+      "added": "2026-12-06",
+      "updated": "2026-12-06"
     },
     {
       "id": "hawk",
@@ -1487,9 +1689,9 @@
         "images/wiki/ships/hawk-top.webp",
         "images/wiki/ships/hawk-rear.webp"
       ],
-      "source": "749145c4e6bf",
+      "source": "996f04399466",
       "added": "2026-11-13",
-      "updated": "2026-12-02"
+      "updated": "2026-12-06"
     },
     {
       "id": "hermit",
@@ -1851,9 +2053,9 @@
         "images/wiki/ships/mule-top.webp",
         "images/wiki/ships/mule-rear.webp"
       ],
-      "source": "ebb8c0610659",
+      "source": "67017fb20c48",
       "added": "2026-11-06",
-      "updated": "2026-12-02"
+      "updated": "2026-12-06"
     },
     {
       "id": "nomad-fighter",
@@ -2013,9 +2215,9 @@
         "images/wiki/ships/patriot-top.webp",
         "images/wiki/ships/patriot-rear.webp"
       ],
-      "source": "c67cc8b4eafc",
+      "source": "cca9451649bc",
       "added": "2026-10-31",
-      "updated": "2026-12-02"
+      "updated": "2026-12-06"
     },
     {
       "id": "percheron",
@@ -2109,9 +2311,9 @@
         "images/wiki/ships/percheron-top.webp",
         "images/wiki/ships/percheron-rear.webp"
       ],
-      "source": "46ddbf2332ba",
+      "source": "2633d68791e8",
       "added": "2026-11-25",
-      "updated": "2026-12-02"
+      "updated": "2026-12-06"
     },
     {
       "id": "piranha",
@@ -2205,9 +2407,9 @@
         "images/wiki/ships/piranha-top.webp",
         "images/wiki/ships/piranha-rear.webp"
       ],
-      "source": "cfe17599ac03",
+      "source": "d33c304fcaa4",
       "added": "2026-11-06",
-      "updated": "2026-12-02"
+      "updated": "2026-12-06"
     },
     {
       "id": "prison-ship",
@@ -2261,9 +2463,9 @@
         "images/wiki/ships/prison-ship-top.webp",
         "images/wiki/ships/prison-ship-rear.webp"
       ],
-      "source": "51599f6263c5",
+      "source": "12b5ab3e5902",
       "added": "2026-11-20",
-      "updated": "2026-12-02"
+      "updated": "2026-12-06"
     },
     {
       "id": "repair-ship",
@@ -2327,9 +2529,9 @@
         "images/wiki/ships/repair-ship-top.webp",
         "images/wiki/ships/repair-ship-rear.webp"
       ],
-      "source": "45de87661fbb",
+      "source": "cfae8ba348fc",
       "added": "2026-11-20",
-      "updated": "2026-12-02"
+      "updated": "2026-12-06"
     },
     {
       "id": "rhino",
@@ -2428,9 +2630,110 @@
         "images/wiki/ships/rhino-top.webp",
         "images/wiki/ships/rhino-rear.webp"
       ],
-      "source": "8d733067a666",
+      "source": "e338d1af09b2",
       "added": "2026-10-20",
-      "updated": "2026-12-02"
+      "updated": "2026-12-06"
+    },
+    {
+      "id": "sabre",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Sabre",
+      "subtitle": "Heavy Fighter · Outcasts",
+      "stats": [
+        {
+          "label": "Class",
+          "value": "Heavy Fighter",
+          "og": true
+        },
+        {
+          "label": "Hull strength",
+          "value": "13,500",
+          "og": true
+        },
+        {
+          "label": "Shield capacity",
+          "value": "4,303",
+          "og": true
+        },
+        {
+          "label": "Top speed",
+          "value": "80 m/s",
+          "og": true
+        },
+        {
+          "label": "Cruise speed",
+          "value": "300 m/s",
+          "og": true
+        },
+        {
+          "label": "Power capacity",
+          "value": "10,400",
+          "og": true
+        },
+        {
+          "label": "Power regeneration",
+          "value": "1,040 /s",
+          "og": true
+        },
+        {
+          "label": "Thrust capacity",
+          "value": "1,000",
+          "og": true
+        },
+        {
+          "label": "Cargo hold",
+          "value": "70 units",
+          "og": true
+        },
+        {
+          "label": "Nanobots",
+          "value": "63",
+          "og": true
+        },
+        {
+          "label": "Shield batteries",
+          "value": "63",
+          "og": true
+        },
+        {
+          "label": "Mass",
+          "value": "75",
+          "og": true
+        },
+        {
+          "label": "Hull price",
+          "value": "505,000 credits",
+          "og": true
+        },
+        {
+          "label": "Sold at",
+          "value": "Planet Malta (Omicron Alpha), Vogtland Base (Dresden)",
+          "og": true
+        },
+        {
+          "label": "Gun mounts",
+          "value": "4 large, 2 medium",
+          "og": false
+        },
+        {
+          "label": "Turret mounts",
+          "value": "1 medium",
+          "og": false
+        }
+      ],
+      "tables": [],
+      "description": "Series Z \"Sabre\" Border Worlds Very Heavy Fighter\nAs commerce and some economic freedoms began to flood the Border Worlds, so did greater access to technology and the need for change. The Sabre is the fruit of the Border Worlds’ ingenuity and pure capitalism coalesced into one lethal embodiment. This ship boasts enormous power capacity as well as extreme defensive capability.",
+      "images": [
+        "images/wiki/ships/sabre-hero.webp",
+        "images/wiki/ships/sabre-side.webp",
+        "images/wiki/ships/sabre-top.webp",
+        "images/wiki/ships/sabre-rear.webp"
+      ],
+      "source": "ee378bc342c7",
+      "added": "2026-12-06",
+      "updated": "2026-12-06"
     },
     {
       "id": "shire",
@@ -2499,9 +2802,9 @@
         "images/wiki/ships/shire-top.webp",
         "images/wiki/ships/shire-rear.webp"
       ],
-      "source": "46ddbf2332ba",
+      "source": "2633d68791e8",
       "added": "2026-11-25",
-      "updated": "2026-12-02"
+      "updated": "2026-12-06"
     },
     {
       "id": "starflier",
@@ -2590,9 +2893,9 @@
         "images/wiki/ships/starflier-top.webp",
         "images/wiki/ships/starflier-rear.webp"
       ],
-      "source": "6e80d8d64d34",
+      "source": "0cb6a672710b",
       "added": "2026-10-20",
-      "updated": "2026-12-02"
+      "updated": "2026-12-06"
     },
     {
       "id": "startracker",
@@ -2686,9 +2989,9 @@
         "images/wiki/ships/startracker-top.webp",
         "images/wiki/ships/startracker-rear.webp"
       ],
-      "source": "7f1b0c91a9b2",
+      "source": "20b1a6710b76",
       "added": "2026-10-31",
-      "updated": "2026-12-02"
+      "updated": "2026-12-06"
     },
     {
       "id": "stiletto",
@@ -2715,7 +3018,7 @@
         },
         {
           "label": "Top speed",
-          "value": "76 m/s",
+          "value": "80 m/s",
           "og": true
         },
         {
@@ -2782,9 +3085,9 @@
         "images/wiki/ships/stiletto-top.webp",
         "images/wiki/ships/stiletto-rear.webp"
       ],
-      "source": "a2d0b9640a7e",
+      "source": "fe7ecea40f93",
       "added": "2026-11-25",
-      "updated": "2026-12-02"
+      "updated": "2026-12-06"
     },
     {
       "id": "valkyrie",
@@ -2811,7 +3114,7 @@
         },
         {
           "label": "Top speed",
-          "value": "76 m/s",
+          "value": "80 m/s",
           "og": true
         },
         {
@@ -2885,7 +3188,7 @@
       ],
       "source": "d02cd58b88be",
       "added": "2026-11-06",
-      "updated": "2026-12-02"
+      "updated": "2026-12-06"
     },
     {
       "id": "wolfhound",
@@ -2912,7 +3215,7 @@
         },
         {
           "label": "Top speed",
-          "value": "76 m/s",
+          "value": "80 m/s",
           "og": true
         },
         {
@@ -2984,9 +3287,9 @@
         "images/wiki/ships/wolfhound-top.webp",
         "images/wiki/ships/wolfhound-rear.webp"
       ],
-      "source": "723b9ceac4c4",
+      "source": "b74586849dcf",
       "added": "2026-11-06",
-      "updated": "2026-12-02"
+      "updated": "2026-12-06"
     }
   ]
 }

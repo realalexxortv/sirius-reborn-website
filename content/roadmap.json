@@ -1,36 +1,12 @@
 {
   "phase": "Early Access",
-  "percent": 69,
-  "release": "Alpha 0.4.2",
-  "date": "2026-12-02",
+  "percent": 82,
+  "release": "Alpha 0.4.3",
+  "date": "2026-12-06",
   "areas": [
     {
       "name": "Combat",
       "items": [
-        {
-          "title": "Special Weapons on 2 Key: Railguns and Lasers",
-          "done": false
-        },
-        {
-          "title": "Combat Rework",
-          "done": false
-        },
-        {
-          "title": "AoE Guns",
-          "done": false
-        },
-        {
-          "title": "Acid Weapons (DOT weapons)",
-          "done": false
-        },
-        {
-          "title": "Jobs: Base attacks",
-          "done": false
-        },
-        {
-          "title": "Pirate missions",
-          "done": false
-        },
         {
           "title": "PvE Missions",
           "done": false
@@ -84,6 +60,10 @@
           "done": true
         },
         {
+          "title": "Combat Rework",
+          "done": true
+        },
+        {
           "title": "Make models and VFX for existing guns (EA)",
           "done": true
         },
@@ -125,10 +105,6 @@
           "done": false
         },
         {
-          "title": "System: Magellan (border)",
-          "done": false
-        },
-        {
           "title": "System: Cortez (border)",
           "done": false
         },
@@ -137,19 +113,23 @@
           "done": false
         },
         {
-          "title": "Old FL models replaced EA",
-          "done": false
-        },
-        {
           "title": "Fort Bush",
           "done": false
         },
         {
-          "title": "Rochester Base (Junkers)",
+          "title": "Junkers bases",
           "done": false
         },
         {
-          "title": "Rock Bases Outlaw (Ice and Rock)",
+          "title": "System: Galileo",
+          "done": false
+        },
+        {
+          "title": "System: Kepler",
+          "done": false
+        },
+        {
+          "title": "System: New York finished",
           "done": false
         },
         {
@@ -173,11 +153,19 @@
           "done": true
         },
         {
+          "title": "System: Magellan (border)",
+          "done": true
+        },
+        {
           "title": "Our station designs and docking for New York's remaining bases",
           "done": true
         },
         {
           "title": "Big Star Wars scale things in space",
+          "done": true
+        },
+        {
+          "title": "Old FL models replaced EA",
           "done": true
         },
         {
@@ -187,24 +175,16 @@
         {
           "title": "Detroit Munitions",
           "done": true
+        },
+        {
+          "title": "Rock Bases Outlaw (Ice and Rock)",
+          "done": true
         }
       ]
     },
     {
       "name": "Ships",
       "items": [
-        {
-          "title": "Sabre",
-          "done": false
-        },
-        {
-          "title": "Hammerhead",
-          "done": false
-        },
-        {
-          "title": "Anubis",
-          "done": false
-        },
         {
           "title": "Heavy Lifter (Atlas)",
           "done": false
@@ -218,7 +198,7 @@
           "done": false
         },
         {
-          "title": "Rheinland Battleship Redone",
+          "title": "Dragon",
           "done": false
         },
         {
@@ -266,7 +246,15 @@
           "done": true
         },
         {
+          "title": "Sabre",
+          "done": true
+        },
+        {
           "title": "Centurion",
+          "done": true
+        },
+        {
+          "title": "Hammerhead",
           "done": true
         },
         {
@@ -275,6 +263,18 @@
         },
         {
           "title": "Clydesdale",
+          "done": true
+        },
+        {
+          "title": "Anubis",
+          "done": true
+        },
+        {
+          "title": "Rheinland Battleship Redone",
+          "done": true
+        },
+        {
+          "title": "Luxury Liner NPC Ship",
           "done": true
         }
       ]
@@ -312,15 +312,11 @@
       "name": "Launch",
       "items": [
         {
-          "title": "Anti-cheat: logs, statistics, AI case summaries, admin tools, ban waves",
-          "done": false
-        },
-        {
-          "title": "Game master tools: run events and the war by hand",
-          "done": false
-        },
-        {
           "title": "Feedback / Issue system ingame",
+          "done": true
+        },
+        {
+          "title": "Admin tools: account ban/mute and CLI for alerts & reports",
           "done": true
         },
         {
@@ -366,22 +362,6 @@
       "name": "Progression and loot",
       "items": [
         {
-          "title": "Updated Trading system",
-          "done": false
-        },
-        {
-          "title": "Old savegame singleplayer",
-          "done": false
-        },
-        {
-          "title": "Licences earned by trial missions",
-          "done": false
-        },
-        {
-          "title": "Knowledge for early access: bar rumours, patrol paths seen, the codex",
-          "done": false
-        },
-        {
           "title": "Fast travel",
           "done": true
         },
@@ -416,6 +396,10 @@
           "name": "Combat",
           "items": [
             {
+              "title": "Special Weapons on 2 Key: Railguns and Lasers",
+              "done": false
+            },
+            {
               "title": "Counters: armour per hull, turret tracking, sensor signature",
               "done": false
             },
@@ -433,6 +417,18 @@
             },
             {
               "title": "Faction weapon identities for NPC loadouts",
+              "done": false
+            },
+            {
+              "title": "AoE Guns",
+              "done": false
+            },
+            {
+              "title": "Acid Weapons (DOT weapons)",
+              "done": false
+            },
+            {
+              "title": "Jobs: Base attacks",
               "done": false
             }
           ]
@@ -462,12 +458,12 @@
               "done": false
             },
             {
-              "title": "Liberty hangar, NPC ships fly in",
+              "title": "Cloud station gas giant",
               "done": false
             },
             {
-              "title": "Cloud station gas giant",
-              "done": false
+              "title": "Liberty hangar, NPC ships fly in",
+              "done": true
             }
           ]
         },
@@ -515,6 +511,10 @@
               "done": false
             },
             {
+              "title": "Pirate missions",
+              "done": false
+            },
+            {
               "title": "NPC destructible bases",
               "done": false
             },
@@ -542,12 +542,32 @@
             {
               "title": "Companies (player guilds)",
               "done": false
+            },
+            {
+              "title": "Game master tools: run events and the war by hand",
+              "done": false
             }
           ]
         },
         {
           "name": "Progression and loot",
           "items": [
+            {
+              "title": "Updated Trading system",
+              "done": false
+            },
+            {
+              "title": "Old savegame singleplayer",
+              "done": false
+            },
+            {
+              "title": "Licences earned by trial missions",
+              "done": false
+            },
+            {
+              "title": "Knowledge for early access: bar rumours, patrol paths seen, the codex",
+              "done": false
+            },
             {
               "title": "Knowledge later: scans, hazards charted, sharing and selling charts",
               "done": false
@@ -600,6 +620,10 @@
             },
             {
               "title": "Subtitles",
+              "done": false
+            },
+            {
+              "title": "NPCs walking around on stations",
               "done": false
             }
           ]
@@ -661,6 +685,10 @@
             },
             {
               "title": "Idea: your own mining and trading empire (hired NPCs)",
+              "done": false
+            },
+            {
+              "title": "Homebase",
               "done": false
             }
           ]

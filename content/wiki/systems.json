@@ -143,9 +143,9 @@
         "images/wiki/systems/california-sunward.webp",
         "images/wiki/systems/california-planet.webp"
       ],
-      "source": "aa83d156a7ee",
+      "source": "ba80534475ea",
       "added": "2026-10-26",
-      "updated": "2026-12-02"
+      "updated": "2026-12-06"
     },
     {
       "id": "colorado",
@@ -197,9 +197,63 @@
         "images/wiki/systems/colorado-sunward.webp",
         "images/wiki/systems/colorado-planet.webp"
       ],
-      "source": "eeeb910a11a4",
+      "source": "86a55a480d3a",
       "added": "2026-12-02",
-      "updated": "2026-12-02"
+      "updated": "2026-12-06"
+    },
+    {
+      "id": "cortez",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Cortez",
+      "subtitle": "Independent space",
+      "stats": [
+        {
+          "label": "House",
+          "value": "Independent",
+          "og": true
+        },
+        {
+          "label": "Planets",
+          "value": "Planet Curacao",
+          "og": true
+        },
+        {
+          "label": "Bases",
+          "value": "Planet Curacao, Montezuma Base",
+          "og": true
+        },
+        {
+          "label": "Trade lanes",
+          "value": "2",
+          "og": true
+        },
+        {
+          "label": "Jump gates",
+          "value": "2",
+          "og": true
+        },
+        {
+          "label": "Jump holes",
+          "value": "2",
+          "og": true
+        },
+        {
+          "label": "Connects to",
+          "value": "Manchester, California, Magellan",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "INDEPENDENT\nSettled Planets\nCuracao\nBases\nNone\nCorporations\nOrbital Spa and Cruise Lines\nCriminals\nLiberty Rogues\nOutcasts\nLane Hackers\nProduces\nWater\nOxygen",
+      "images": [
+        "images/wiki/systems/cortez-sunward.webp",
+        "images/wiki/systems/cortez-planet.webp"
+      ],
+      "source": "c4146e980739",
+      "added": "2026-12-06",
+      "updated": "2026-12-06"
     },
     {
       "id": "hudson",
@@ -254,6 +308,55 @@
       "source": "3798bdd93fee",
       "added": "2026-12-02",
       "updated": "2026-12-02"
+    },
+    {
+      "id": "kepler",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Kepler",
+      "subtitle": "Independent space",
+      "stats": [
+        {
+          "label": "House",
+          "value": "Independent",
+          "og": true
+        },
+        {
+          "label": "Bases",
+          "value": "Ames Research Station, Nome Base",
+          "og": true
+        },
+        {
+          "label": "Trade lanes",
+          "value": "2",
+          "og": true
+        },
+        {
+          "label": "Jump gates",
+          "value": "2",
+          "og": true
+        },
+        {
+          "label": "Jump holes",
+          "value": "2",
+          "og": true
+        },
+        {
+          "label": "Connects to",
+          "value": "Shikoku, Colorado, Galileo",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "INDEPENDENT\nSettled Planets\nNone\nBases\nAmes Research Station\nCorporations\nDeep Space Engineering\nCriminals\nXenos\nLane Hackers\nProduces\nNothing",
+      "images": [
+        "images/wiki/systems/kepler-sunward.webp",
+        "images/wiki/systems/kepler-planet.webp"
+      ],
+      "source": "7be4344b3573",
+      "added": "2026-12-06",
+      "updated": "2026-12-06"
     },
     {
       "id": "magellan",
@@ -354,9 +457,9 @@
         "images/wiki/systems/new-york-sunward.webp",
         "images/wiki/systems/new-york-planet.webp"
       ],
-      "source": "719c011e5a87",
+      "source": "36e0a61469ff",
       "added": "2026-10-20",
-      "updated": "2026-12-02"
+      "updated": "2026-12-06"
     },
     {
       "id": "sigma-13",
@@ -403,9 +506,9 @@
         "images/wiki/systems/sigma-13-sunward.webp",
         "images/wiki/systems/sigma-13-planet.webp"
       ],
-      "source": "26e2f014f879",
+      "source": "034652f3d8bc",
       "added": "2026-11-20",
-      "updated": "2026-11-25"
+      "updated": "2026-12-06"
     },
     {
       "id": "sigma-17",
@@ -506,9 +609,9 @@
         "images/wiki/systems/texas-sunward.webp",
         "images/wiki/systems/texas-planet.webp"
       ],
-      "source": "917f8e688325",
+      "source": "3a553b359a63",
       "added": "2026-11-12",
-      "updated": "2026-11-12"
+      "updated": "2026-12-06"
     }
   ]
 }

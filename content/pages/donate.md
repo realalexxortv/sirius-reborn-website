@@ -51,9 +51,10 @@ It's a mod, but if we want to add things or make it look and play better, we nee
 - Bunch of Clothes, New Outpost Design, New Surfaces, More Male and Female Faces, Better Rain $330
 - Surface Designs for Kurile and Manhattan $200
 - Better Asteroids and Town Maps $80
+- More Faces and Clothes... all these NPCs man! $50
 
 
-**So far: $2,417**
+**So far: $2,467**
 
 # What we Still Need
 

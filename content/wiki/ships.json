@@ -825,6 +825,107 @@
       "updated": "2026-12-08"
     },
     {
+      "id": "conduit",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Conduit",
+      "subtitle": "Heavy Fighter · Lane Hackers",
+      "stats": [
+        {
+          "label": "Class",
+          "value": "Heavy Fighter",
+          "og": true
+        },
+        {
+          "label": "Hull strength",
+          "value": "4,375",
+          "og": true
+        },
+        {
+          "label": "Shield capacity",
+          "value": "1,678",
+          "og": true
+        },
+        {
+          "label": "Top speed",
+          "value": "80 m/s",
+          "og": true
+        },
+        {
+          "label": "Cruise speed",
+          "value": "300 m/s",
+          "og": true
+        },
+        {
+          "label": "Power capacity",
+          "value": "3,400",
+          "og": true
+        },
+        {
+          "label": "Power regeneration",
+          "value": "345 /s",
+          "og": true
+        },
+        {
+          "label": "Thrust capacity",
+          "value": "1,000",
+          "og": true
+        },
+        {
+          "label": "Cargo hold",
+          "value": "45 units",
+          "og": true
+        },
+        {
+          "label": "Nanobots",
+          "value": "25",
+          "og": true
+        },
+        {
+          "label": "Shield batteries",
+          "value": "25",
+          "og": true
+        },
+        {
+          "label": "Mass",
+          "value": "150",
+          "og": true
+        },
+        {
+          "label": "Hull price",
+          "value": "50,000 credits",
+          "og": true
+        },
+        {
+          "label": "Sold at",
+          "value": "Leiden Base (Galileo), Mactan Base (Magellan)",
+          "og": true
+        },
+        {
+          "label": "Gun mounts",
+          "value": "2 large, 2 medium",
+          "og": false
+        },
+        {
+          "label": "Turret mounts",
+          "value": "1 medium",
+          "og": false
+        }
+      ],
+      "tables": [],
+      "description": "Z-3005 \"Wolfhound\" Pirate Heavy Fighter\n“A wolf in the night,” this ship has enough expanded features to ensure that it has the advantage in equal-armed conflict. The Wolfhound has enough armor and a generously amplified power output to easily wear down combatants, while also harboring enough cargo space to easily strip them down and carry off the spoils.",
+      "images": [
+        "images/wiki/ships/conduit-hero.webp",
+        "images/wiki/ships/conduit-side.webp",
+        "images/wiki/ships/conduit-top.webp",
+        "images/wiki/ships/conduit-rear.webp"
+      ],
+      "source": "5853428a8571",
+      "added": "2026-12-08",
+      "updated": "2026-12-08"
+    },
+    {
       "id": "dagger",
       "summary": "",
       "body": "",
@@ -1497,6 +1598,72 @@
       "updated": "2026-12-08"
     },
     {
+      "id": "g-tterd-mmerung",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Götterdämmerung",
+      "subtitle": "Capital Ship · Rheinland Military",
+      "stats": [
+        {
+          "label": "Class",
+          "value": "Capital Ship",
+          "og": true
+        },
+        {
+          "label": "Hull strength",
+          "value": "69,300",
+          "og": true
+        },
+        {
+          "label": "Top speed",
+          "value": "30 m/s",
+          "og": true
+        },
+        {
+          "label": "Cruise speed",
+          "value": "300 m/s",
+          "og": true
+        },
+        {
+          "label": "Power capacity",
+          "value": "50,000",
+          "og": true
+        },
+        {
+          "label": "Power regeneration",
+          "value": "50,000 /s",
+          "og": true
+        },
+        {
+          "label": "Thrust capacity",
+          "value": "1,000",
+          "og": true
+        },
+        {
+          "label": "Cargo hold",
+          "value": "1,000,000 units",
+          "og": true
+        },
+        {
+          "label": "Mass",
+          "value": "100,000",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "",
+      "images": [
+        "images/wiki/ships/g-tterd-mmerung-hero.webp",
+        "images/wiki/ships/g-tterd-mmerung-side.webp",
+        "images/wiki/ships/g-tterd-mmerung-top.webp",
+        "images/wiki/ships/g-tterd-mmerung-rear.webp"
+      ],
+      "source": "ca6c7312e643",
+      "added": "2026-12-08",
+      "updated": "2026-12-08"
+    },
+    {
       "id": "hammerhead",
       "summary": "",
       "body": "",
@@ -1694,6 +1861,72 @@
       "updated": "2026-12-08"
     },
     {
+      "id": "hercules",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Hercules",
+      "subtitle": "Fighter · Civilian",
+      "stats": [
+        {
+          "label": "Class",
+          "value": "Fighter",
+          "og": true
+        },
+        {
+          "label": "Hull strength",
+          "value": "1,600",
+          "og": true
+        },
+        {
+          "label": "Top speed",
+          "value": "40 m/s",
+          "og": true
+        },
+        {
+          "label": "Cruise speed",
+          "value": "300 m/s",
+          "og": true
+        },
+        {
+          "label": "Power capacity",
+          "value": "50,000",
+          "og": true
+        },
+        {
+          "label": "Power regeneration",
+          "value": "50,000 /s",
+          "og": true
+        },
+        {
+          "label": "Thrust capacity",
+          "value": "1,000",
+          "og": true
+        },
+        {
+          "label": "Cargo hold",
+          "value": "100 units",
+          "og": true
+        },
+        {
+          "label": "Mass",
+          "value": "1,000",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "",
+      "images": [
+        "images/wiki/ships/hercules-hero.webp",
+        "images/wiki/ships/hercules-side.webp",
+        "images/wiki/ships/hercules-top.webp",
+        "images/wiki/ships/hercules-rear.webp"
+      ],
+      "source": "4e4c65a8a820",
+      "added": "2026-12-08",
+      "updated": "2026-12-08"
+    },
+    {
       "id": "hermit",
       "summary": "",
       "body": "",
@@ -1859,6 +2092,62 @@
       "source": "a4f7876ada78",
       "added": "2026-11-12",
       "updated": "2026-12-02"
+    },
+    {
+      "id": "luxury-liner",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Luxury Liner",
+      "subtitle": "Capital Ship · Civilian",
+      "stats": [
+        {
+          "label": "Class",
+          "value": "Capital Ship",
+          "og": true
+        },
+        {
+          "label": "Hull strength",
+          "value": "69,300",
+          "og": true
+        },
+        {
+          "label": "Power capacity",
+          "value": "50,000",
+          "og": true
+        },
+        {
+          "label": "Power regeneration",
+          "value": "50,000 /s",
+          "og": true
+        },
+        {
+          "label": "Thrust capacity",
+          "value": "1,000",
+          "og": true
+        },
+        {
+          "label": "Cargo hold",
+          "value": "1,000,000 units",
+          "og": true
+        },
+        {
+          "label": "Mass",
+          "value": "5,000",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "",
+      "images": [
+        "images/wiki/ships/luxury-liner-hero.webp",
+        "images/wiki/ships/luxury-liner-side.webp",
+        "images/wiki/ships/luxury-liner-top.webp",
+        "images/wiki/ships/luxury-liner-rear.webp"
+      ],
+      "source": "14cdc0373b54",
+      "added": "2026-12-08",
+      "updated": "2026-12-08"
     },
     {
       "id": "mammoth",

@@ -332,7 +332,12 @@
       setHead(e.name, e.subtitle || k.one, e.name + ' | Wiki');
       var imgs = e.images || [];
       var stats = e.stats || [];
+      var tables = e.tables || [];
       var desc = String(e.description || '').split(/\n+/).filter(Boolean);
+      var descOg = e.descriptionOg !== false;
+      var hasOg = stats.some(function (r) { return r.og; }) ||
+        tables.some(function (t) { return t.og; }) ||
+        (desc.length > 0 && descOg);
       view.innerHTML = '<article class="wiki-entry">' +
         '<a class="more back" href="#/wiki/' + k.key + '">' + esc(k.title) + '</a>' +
         (imgs.length ? '<figure class="wiki-hero"><a href="' + esc(imgs[0]) + '" target="_blank" rel="noopener">' +
@@ -346,10 +351,11 @@
         (stats.length ? '<table class="wiki-stats"><tbody>' + stats.map(function (r) {
           return '<tr><th>' + esc(r.label) + '</th><td>' + ogValue(r) + '</td></tr>';
         }).join('') + '</tbody></table>' : '') +
-        (e.tables || []).map(wikiTableHtml).join('') +
-        (desc.length ? '<section class="wiki-og-text"><h3>From the original game ' + SR.ogIcon() + '</h3>' +
+        tables.map(wikiTableHtml).join('') +
+        (desc.length ? '<section class="wiki-og-text"><h3>' +
+          (descOg ? 'From the original game ' + SR.ogIcon() : 'Description') + '</h3>' +
           desc.map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('') + '</section>' : '') +
-        ogLegendHtml() +
+        (hasOg ? ogLegendHtml() : '') +
         '<p class="wiki-meta">Added ' + esc(SR.formatDate(e.added)) +
           (e.updated && e.updated !== e.added ? ' · Updated ' + esc(SR.formatDate(e.updated)) : '') + '</p>' +
       '</article>';

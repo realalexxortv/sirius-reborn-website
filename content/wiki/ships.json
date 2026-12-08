@@ -91,6 +91,7 @@
       ],
       "tables": [],
       "description": "07A \"Anubis\" The Order Very Heavy Fighter\nBuilt from the ground up by Orillion’s Corps of Engineers, the Anubis is a one-of-a-kind class of ship. It has been completely outfitted for optimal performance in combat, with the best possible balance of power, armor, and weapon extensibility. It is used by The Order to infiltrate, secure, and, if need be, quickly dominate in hostile situations. Though it is not an easy ship to fly, in the hands of a skilled pilot the Anubis is unbeatable.",
+      "descriptionOg": true,
       "images": [
         "images/wiki/ships/anubis-hero.webp",
         "images/wiki/ships/anubis-side.webp",
@@ -162,6 +163,7 @@
       ],
       "tables": [],
       "description": "",
+      "descriptionOg": false,
       "images": [
         "images/wiki/ships/atlas-hero.webp",
         "images/wiki/ships/atlas-side.webp",
@@ -258,6 +260,7 @@
       ],
       "tables": [],
       "description": "72-ARKM-G3 \"Banshee\" Rheinland Fighter\nAs a steed is bred for its strength as well as its grace, this majestic fighter carries on the long and distinguished tradition of Rheinland military craft. The Banshee is simply the finest ship of its kind. Its craftsmanship, its unwavering precision and reliability, and its substantial offerings for an accessible price all demonstrate Rheinland’s commitment to excellence.",
+      "descriptionOg": true,
       "images": [
         "images/wiki/ships/banshee-hero.webp",
         "images/wiki/ships/banshee-side.webp",
@@ -354,6 +357,7 @@
       ],
       "tables": [],
       "description": "AP-7031 \"Barracuda\" Bounty Hunter Heavy Fighter\nWhen the fire is thick and flack and fallout rip the competition apart, the Barracuda still fights. Because of its strength and survivability in open combat as well as its stealthy, maneuverable handling, this ship distinguishes itself as the best friend of the modern Bounty Hunter. This, coupled with the tricked-out power array, makes it an easy choice.",
+      "descriptionOg": true,
       "images": [
         "images/wiki/ships/barracuda-hero.webp",
         "images/wiki/ships/barracuda-side.webp",
@@ -375,72 +379,72 @@
         {
           "label": "Class",
           "value": "Freighter",
-          "og": true
+          "og": false
         },
         {
           "label": "Hull strength",
           "value": "5,000",
-          "og": true
+          "og": false
         },
         {
           "label": "Shield capacity",
           "value": "2,687",
-          "og": true
+          "og": false
         },
         {
           "label": "Top speed",
           "value": "80 m/s",
-          "og": true
+          "og": false
         },
         {
           "label": "Cruise speed",
           "value": "300 m/s",
-          "og": true
+          "og": false
         },
         {
           "label": "Power capacity",
           "value": "4,700",
-          "og": true
+          "og": false
         },
         {
           "label": "Power regeneration",
           "value": "465 /s",
-          "og": true
+          "og": false
         },
         {
           "label": "Thrust capacity",
           "value": "1,000",
-          "og": true
+          "og": false
         },
         {
           "label": "Cargo hold",
           "value": "500 units",
-          "og": true
+          "og": false
         },
         {
           "label": "Nanobots",
           "value": "30",
-          "og": true
+          "og": false
         },
         {
           "label": "Shield batteries",
           "value": "30",
-          "og": true
+          "og": false
         },
         {
           "label": "Mass",
           "value": "900",
-          "og": true
+          "og": false
         },
         {
           "label": "Hull price",
           "value": "300,000 credits",
-          "og": true
+          "og": false
         },
         {
           "label": "Sold at",
           "value": "Baltimore Shipyard (New York)",
-          "og": true
+          "og": false
         },
         {
           "label": "Turret mounts",
@@ -450,6 +454,7 @@
       ],
       "tables": [],
       "description": "",
+      "descriptionOg": false,
       "images": [
         "images/wiki/ships/bison-hero.webp",
         "images/wiki/ships/bison-side.webp",
@@ -516,6 +521,7 @@
       ],
       "tables": [],
       "description": "",
+      "descriptionOg": false,
       "images": [
         "images/wiki/ships/blitzkrieg-hero.webp",
         "images/wiki/ships/blitzkrieg-side.webp",
@@ -524,7 +530,7 @@
       ],
       "source": "c2eeaff55d11",
       "added": "2026-11-25",
-      "updated": "2026-12-02"
+      "updated": "2026-12-08"
     },
     {
       "id": "bloodhound",
@@ -617,6 +623,7 @@
       ],
       "tables": [],
       "description": "Z-2010 \"Bloodhound\" Pirate Light Fighter\nWith its increased power capacity, the Bloodhound represents a significant threat to police forces and shipping targets in Sirius. Heavily modified from its original chassis design, this fighter is fast and can deliver a lethal payload and array of offensive weaponry. These factors make this ship of great value to alternative fighting forces everywhere.",
+      "descriptionOg": true,
       "images": [
         "images/wiki/ships/bloodhound-hero.webp",
         "images/wiki/ships/bloodhound-side.webp",
@@ -713,6 +720,7 @@
       ],
       "tables": [],
       "description": "M7 Class \"Centurion\" Corsair Heavy Fighter\nOften called the “Hand of Mephisto,” the original M6 Centurion distinguished itself in combat repeatedly. Despite these victories, the Corsairs continued to refine its basic design until the result was the M7 class, which honorably bears the same moniker. The new Centurion, therefore, has not been so much manufactured as bred to be a mighty ship in every way.",
+      "descriptionOg": true,
       "images": [
         "images/wiki/ships/centurion-hero.webp",
         "images/wiki/ships/centurion-side.webp",
@@ -814,6 +822,7 @@
       ],
       "tables": [],
       "description": "B-27-E \"Clydesdale\" Bretonia Freighter\nOften called “the beast of burden that built Bretonia,” it certainly played a significant role in establishing Bretonia as a vital factor in trade and commerce. The cargo capacity and armor are superior to other models available on the market elsewhere, making this a leading choice for tradesmen in Bretonia and abroad.",
+      "descriptionOg": true,
       "images": [
         "images/wiki/ships/clydesdale-hero.webp",
         "images/wiki/ships/clydesdale-side.webp",
@@ -835,72 +844,72 @@
         {
           "label": "Class",
           "value": "Heavy Fighter",
-          "og": true
+          "og": false
         },
         {
           "label": "Hull strength",
           "value": "4,375",
-          "og": true
+          "og": false
         },
         {
           "label": "Shield capacity",
           "value": "1,678",
-          "og": true
+          "og": false
         },
         {
           "label": "Top speed",
           "value": "80 m/s",
-          "og": true
+          "og": false
         },
         {
           "label": "Cruise speed",
           "value": "300 m/s",
-          "og": true
+          "og": false
         },
         {
           "label": "Power capacity",
           "value": "3,400",
-          "og": true
+          "og": false
         },
         {
           "label": "Power regeneration",
           "value": "345 /s",
-          "og": true
+          "og": false
         },
         {
           "label": "Thrust capacity",
           "value": "1,000",
-          "og": true
+          "og": false
         },
         {
           "label": "Cargo hold",
           "value": "45 units",
-          "og": true
+          "og": false
         },
         {
           "label": "Nanobots",
           "value": "25",
-          "og": true
+          "og": false
         },
         {
           "label": "Shield batteries",
           "value": "25",
-          "og": true
+          "og": false
         },
         {
           "label": "Mass",
           "value": "150",
-          "og": true
+          "og": false
         },
         {
           "label": "Hull price",
           "value": "50,000 credits",
-          "og": true
+          "og": false
         },
         {
           "label": "Sold at",
           "value": "Leiden Base (Galileo), Mactan Base (Magellan)",
-          "og": true
+          "og": false
         },
         {
           "label": "Gun mounts",
@@ -914,7 +923,8 @@
         }
       ],
       "tables": [],
-      "description": "Z-3005 \"Wolfhound\" Pirate Heavy Fighter\n“A wolf in the night,” this ship has enough expanded features to ensure that it has the advantage in equal-armed conflict. The Wolfhound has enough armor and a generously amplified power output to easily wear down combatants, while also harboring enough cargo space to easily strip them down and carry off the spoils.",
+      "description": "Conduit\nThe Lane Hackers' own heavy fighter, built in the hidden workshops of Mactan and Leiden from salvaged trade-lane ring assemblies and twin-nacelle interceptor frames. Four forward weapon mounts and a ventral chin turret give it the punch to crack escorted convoys without sacrificing the agility needed to slip back into the jump holes before house patrols arrive.",
+      "descriptionOg": false,
       "images": [
         "images/wiki/ships/conduit-hero.webp",
         "images/wiki/ships/conduit-side.webp",
@@ -1016,6 +1026,7 @@
       ],
       "tables": [],
       "description": "Series X \"Dagger\" Border Worlds Light Fighter\nIt may be classified as a light fighter, but there is nothing light about this ship. With its expanded power capacity and armor rating the Dagger has all of the muscle required to survive in the harsh frontier of the Border Worlds, while still being moderately priced. An excellent choice for those craving adventure.",
+      "descriptionOg": true,
       "images": [
         "images/wiki/ships/dagger-hero.webp",
         "images/wiki/ships/dagger-side.webp",
@@ -1117,6 +1128,7 @@
       ],
       "tables": [],
       "description": "BDR-337 \"Defender\" Liberty Heavy Fighter\n“The best of the best,” this heavily outfitted rig represents the pinnacle of Liberty’s technological advances and design savoir faire. With its elevated armor and power rating as standard and the additional mount for firepower, it’s no wonder that this ship is the number one choice of the Liberty Armed Forces.",
+      "descriptionOg": true,
       "images": [
         "images/wiki/ships/defender-hero.webp",
         "images/wiki/ships/defender-side.webp",
@@ -1183,6 +1195,7 @@
       ],
       "tables": [],
       "description": "",
+      "descriptionOg": false,
       "images": [
         "images/wiki/ships/donnerkeil-hero.webp",
         "images/wiki/ships/donnerkeil-side.webp",
@@ -1191,7 +1204,7 @@
       ],
       "source": "c06739d8c743",
       "added": "2026-11-25",
-      "updated": "2026-12-02"
+      "updated": "2026-12-08"
     },
     {
       "id": "dromedary",
@@ -1269,7 +1282,7 @@
         {
           "label": "Sold at",
           "value": "Leiden Base (Galileo), Mactan Base (Magellan)",
-          "og": true
+          "og": false
         },
         {
           "label": "Gun mounts",
@@ -1284,6 +1297,7 @@
       ],
       "tables": [],
       "description": "Series YX \"Dromedary\" Border Worlds Freighter\nIn the frontier, the need for individuals to move great amounts of cargo securely is crucial. The Dromedary combines the best attributes of the Series Y and an entirely new reinforced structure and defensive matrix to yield an uncompromising solution for commerce and trade in the most rugged of areas.",
+      "descriptionOg": true,
       "images": [
         "images/wiki/ships/dromedary-hero.webp",
         "images/wiki/ships/dromedary-side.webp",
@@ -1385,6 +1399,7 @@
       ],
       "tables": [],
       "description": "J20P-21F \"Drone\" Kusari Freighter\nOften referred to as “bees of the golden hive,” this freighter class is widely recognized as playing a key role in Kusari’s trade and commercial viability. The vast cargo space and significant offensive and defensive capabilities of the Drone ensure that the individual merchants are empowered to deliver.",
+      "descriptionOg": true,
       "images": [
         "images/wiki/ships/drone-hero.webp",
         "images/wiki/ships/drone-side.webp",
@@ -1486,6 +1501,7 @@
       ],
       "tables": [],
       "description": "CTE-6000 \"Eagle\" Civilian Very Heavy Fighter\nThe Eagle stands vigil over the economic interests and, therefore, the ideological interests of Liberty. With its maxed-out power rating and reinforced armor plating, it is the most sophisticated and advanced vessel in the Civilian class. All in all, it delivers the maximum defensive potential and punishing offensive firepower that credits can buy.",
+      "descriptionOg": true,
       "images": [
         "images/wiki/ships/eagle-hero.webp",
         "images/wiki/ships/eagle-side.webp",
@@ -1562,7 +1578,7 @@
         {
           "label": "Mass",
           "value": "125",
-          "og": true
+          "og": false
         },
         {
           "label": "Hull price",
@@ -1587,6 +1603,7 @@
       ],
       "tables": [],
       "description": "CTE-3000 \"Falcon\" Civilian Heavy Fighter\nAs the name attests, this ship is formidable and is well-deserving of the reputation that it enjoys. With a balanced combination of refined offensive and defensive technologies, the Falcon delivers an astonishing amount of potential firepower to potential adversaries quickly and efficiently.",
+      "descriptionOg": true,
       "images": [
         "images/wiki/ships/falcon-hero.webp",
         "images/wiki/ships/falcon-side.webp",
@@ -1653,6 +1670,7 @@
       ],
       "tables": [],
       "description": "",
+      "descriptionOg": false,
       "images": [
         "images/wiki/ships/g-tterd-mmerung-hero.webp",
         "images/wiki/ships/g-tterd-mmerung-side.webp",
@@ -1754,6 +1772,7 @@
       ],
       "tables": [],
       "description": "AP-8050 \"Hammerhead\" Bounty Hunter Very Heavy Fighter\nDesperate times call for desperate measures, in this case desperate designs. The Hammerhead is the result of years of work by the Bounty Hunters Guild to improve upon the traditional AP line. Its armor and power ratings have been elevated to peak levels to deliver a greater advantage to Bounty Hunters in the field.",
+      "descriptionOg": true,
       "images": [
         "images/wiki/ships/hammerhead-hero.webp",
         "images/wiki/ships/hammerhead-side.webp",
@@ -1850,6 +1869,7 @@
       ],
       "tables": [],
       "description": "CTE-1500 \"Hawk\" Civilian Light Fighter\nLike an enormous bird of prey, the Hawk can sublimely snatch its targets out of the sky with tremendous grace. Its unmistakable shape casts a shadow of fear on its enemies, while the advanced power and armor ratings ensure that it can deliver the harshest of attacks or repel those foolish enough to challenge it.",
+      "descriptionOg": true,
       "images": [
         "images/wiki/ships/hawk-hero.webp",
         "images/wiki/ships/hawk-side.webp",
@@ -1916,6 +1936,7 @@
       ],
       "tables": [],
       "description": "",
+      "descriptionOg": false,
       "images": [
         "images/wiki/ships/hercules-hero.webp",
         "images/wiki/ships/hercules-side.webp",
@@ -1937,72 +1958,72 @@
         {
           "label": "Class",
           "value": "Freighter",
-          "og": true
+          "og": false
         },
         {
           "label": "Hull strength",
           "value": "4,000",
-          "og": true
+          "og": false
         },
         {
           "label": "Shield capacity",
           "value": "1,433",
-          "og": true
+          "og": false
         },
         {
           "label": "Top speed",
           "value": "80 m/s",
-          "og": true
+          "og": false
         },
         {
           "label": "Cruise speed",
           "value": "300 m/s",
-          "og": true
+          "og": false
         },
         {
           "label": "Power capacity",
           "value": "2,900",
-          "og": true
+          "og": false
         },
         {
           "label": "Power regeneration",
           "value": "290 /s",
-          "og": true
+          "og": false
         },
         {
           "label": "Thrust capacity",
           "value": "1,000",
-          "og": true
+          "og": false
         },
         {
           "label": "Cargo hold",
           "value": "120 units",
-          "og": true
+          "og": false
         },
         {
           "label": "Nanobots",
           "value": "25",
-          "og": true
+          "og": false
         },
         {
           "label": "Shield batteries",
           "value": "25",
-          "og": true
+          "og": false
         },
         {
           "label": "Mass",
           "value": "300",
-          "og": true
+          "og": false
         },
         {
           "label": "Hull price",
           "value": "36,000 credits",
-          "og": true
+          "og": false
         },
         {
           "label": "Sold at",
           "value": "Rochester Base (New York), Trafalgar Base (New London)",
-          "og": true
+          "og": false
         },
         {
           "label": "Gun mounts",
@@ -2017,6 +2038,7 @@
       ],
       "tables": [],
       "description": "",
+      "descriptionOg": false,
       "images": [
         "images/wiki/ships/hermit-hero.webp",
         "images/wiki/ships/hermit-side.webp",
@@ -2083,6 +2105,7 @@
       ],
       "tables": [],
       "description": "",
+      "descriptionOg": false,
       "images": [
         "images/wiki/ships/liberty-dreadnought-hero.webp",
         "images/wiki/ships/liberty-dreadnought-side.webp",
@@ -2091,7 +2114,7 @@
       ],
       "source": "a4f7876ada78",
       "added": "2026-11-12",
-      "updated": "2026-12-02"
+      "updated": "2026-12-08"
     },
     {
       "id": "luxury-liner",
@@ -2139,6 +2162,7 @@
       ],
       "tables": [],
       "description": "",
+      "descriptionOg": false,
       "images": [
         "images/wiki/ships/luxury-liner-hero.webp",
         "images/wiki/ships/luxury-liner-side.webp",
@@ -2160,72 +2184,72 @@
         {
           "label": "Class",
           "value": "Freighter",
-          "og": true
+          "og": false
         },
         {
           "label": "Hull strength",
           "value": "7,500",
-          "og": true
+          "og": false
         },
         {
           "label": "Shield capacity",
           "value": "2,687",
-          "og": true
+          "og": false
         },
         {
           "label": "Top speed",
           "value": "80 m/s",
-          "og": true
+          "og": false
         },
         {
           "label": "Cruise speed",
           "value": "300 m/s",
-          "og": true
+          "og": false
         },
         {
           "label": "Power capacity",
           "value": "4,700",
-          "og": true
+          "og": false
         },
         {
           "label": "Power regeneration",
           "value": "465 /s",
-          "og": true
+          "og": false
         },
         {
           "label": "Thrust capacity",
           "value": "1,000",
-          "og": true
+          "og": false
         },
         {
           "label": "Cargo hold",
           "value": "200 units",
-          "og": true
+          "og": false
         },
         {
           "label": "Nanobots",
           "value": "35",
-          "og": true
+          "og": false
         },
         {
           "label": "Shield batteries",
           "value": "35",
-          "og": true
+          "og": false
         },
         {
           "label": "Mass",
           "value": "600",
-          "og": true
+          "og": false
         },
         {
           "label": "Hull price",
           "value": "200,000 credits",
-          "og": true
+          "og": false
         },
         {
           "label": "Sold at",
           "value": "Glasgow Outpost (Leeds), The Ring (New Berlin), Yokohama Shipyard (New Tokyo)",
-          "og": true
+          "og": false
         },
         {
           "label": "Turret mounts",
@@ -2235,6 +2259,7 @@
       ],
       "tables": [],
       "description": "",
+      "descriptionOg": false,
       "images": [
         "images/wiki/ships/mammoth-hero.webp",
         "images/wiki/ships/mammoth-side.webp",
@@ -2261,7 +2286,7 @@
         {
           "label": "Hull strength",
           "value": "3,750",
-          "og": true
+          "og": false
         },
         {
           "label": "Shield capacity",
@@ -2296,17 +2321,17 @@
         {
           "label": "Cargo hold",
           "value": "150 units",
-          "og": true
+          "og": false
         },
         {
           "label": "Nanobots",
           "value": "20",
-          "og": true
+          "og": false
         },
         {
           "label": "Shield batteries",
           "value": "20",
-          "og": true
+          "og": false
         },
         {
           "label": "Mass",
@@ -2321,7 +2346,7 @@
         {
           "label": "Sold at",
           "value": "Alcatraz Depot (California), Rochester Base (New York)",
-          "og": true
+          "og": false
         },
         {
           "label": "Gun mounts",
@@ -2336,6 +2361,7 @@
       ],
       "tables": [],
       "description": "Z-1138 \"Mule\" Pirate Freighter\nThe lifeline of any organization is its ability to monetize opportunity. In the case of more alternative unions, this fundamental truth is even more vital. Fortunately, the Mule is the solution to the problem of moving a significant supply of goods through hazardous opposition in order to maintain these channels of commerce and opportunity.",
+      "descriptionOg": true,
       "images": [
         "images/wiki/ships/mule-hero.webp",
         "images/wiki/ships/mule-side.webp",
@@ -2402,6 +2428,7 @@
       ],
       "tables": [],
       "description": "",
+      "descriptionOg": false,
       "images": [
         "images/wiki/ships/nomad-fighter-hero.webp",
         "images/wiki/ships/nomad-fighter-side.webp",
@@ -2498,6 +2525,7 @@
       ],
       "tables": [],
       "description": "LZF-6364 \"Patriot\" Liberty Light Fighter\nWith comparable models in active government and military service, the Patriot delivers state-of-the-art maneuverability and punishing firepower in one unbeatable package. Impressive extensibility and a generous cargo hold round out the top-notch appointments.",
+      "descriptionOg": true,
       "images": [
         "images/wiki/ships/patriot-hero.webp",
         "images/wiki/ships/patriot-side.webp",
@@ -2519,72 +2547,72 @@
         {
           "label": "Class",
           "value": "Freighter",
-          "og": true
+          "og": false
         },
         {
           "label": "Hull strength",
           "value": "10,000",
-          "og": true
+          "og": false
         },
         {
           "label": "Shield capacity",
           "value": "2,687",
-          "og": true
+          "og": false
         },
         {
           "label": "Top speed",
           "value": "80 m/s",
-          "og": true
+          "og": false
         },
         {
           "label": "Cruise speed",
           "value": "300 m/s",
-          "og": true
+          "og": false
         },
         {
           "label": "Power capacity",
           "value": "4,700",
-          "og": true
+          "og": false
         },
         {
           "label": "Power regeneration",
           "value": "465 /s",
-          "og": true
+          "og": false
         },
         {
           "label": "Thrust capacity",
           "value": "1,000",
-          "og": true
+          "og": false
         },
         {
           "label": "Cargo hold",
           "value": "1,000 units",
-          "og": true
+          "og": false
         },
         {
           "label": "Nanobots",
           "value": "80",
-          "og": true
+          "og": false
         },
         {
           "label": "Shield batteries",
           "value": "80",
-          "og": true
+          "og": false
         },
         {
           "label": "Mass",
           "value": "1,200",
-          "og": true
+          "og": false
         },
         {
           "label": "Hull price",
           "value": "950,000 credits",
-          "og": true
+          "og": false
         },
         {
           "label": "Sold at",
           "value": "The Ring (New Berlin)",
-          "og": true
+          "og": false
         },
         {
           "label": "Turret mounts",
@@ -2594,6 +2622,7 @@
       ],
       "tables": [],
       "description": "",
+      "descriptionOg": false,
       "images": [
         "images/wiki/ships/percheron-hero.webp",
         "images/wiki/ships/percheron-side.webp",
@@ -2690,6 +2719,7 @@
       ],
       "tables": [],
       "description": "AP-6364 \"Piranha\" Bounty Hunter Light Fighter\nWith crime on the rise, there has been a resurgence in the Bounty Hunter trade. To hunt down a criminal one must think like a criminal — and be armed like one too. The Piranha delivers expertly on this note, providing every bit of the firepower and armor needed for the job. The added cargo space for transport and delivery of captured escape pods rounds out its generous appointments.",
+      "descriptionOg": true,
       "images": [
         "images/wiki/ships/piranha-hero.webp",
         "images/wiki/ships/piranha-side.webp",
@@ -2711,32 +2741,32 @@
         {
           "label": "Class",
           "value": "Freighter",
-          "og": true
+          "og": false
         },
         {
           "label": "Hull strength",
           "value": "7,500",
-          "og": true
+          "og": false
         },
         {
           "label": "Cargo hold",
           "value": "200 units",
-          "og": true
+          "og": false
         },
         {
           "label": "Nanobots",
           "value": "35",
-          "og": true
+          "og": false
         },
         {
           "label": "Shield batteries",
           "value": "35",
-          "og": true
+          "og": false
         },
         {
           "label": "Mass",
           "value": "600",
-          "og": true
+          "og": false
         },
         {
           "label": "Turret mounts",
@@ -2745,7 +2775,8 @@
         }
       ],
       "tables": [],
-      "description": "",
+      "description": "Prison Ship\nThe house police's prisoner transport: an armoured hull on the Mammoth's frame, nine turrets, and cells for the convicts of a whole sector. Its convoys bring them to the prisons (Huntsville and Sugarland in Texas, Newgate in Leeds, Vierlande in Hamburg, Fuchu in Shikoku), and they are attacked on the way by those who want their comrades back.",
+      "descriptionOg": false,
       "images": [
         "images/wiki/ships/prison-ship-hero.webp",
         "images/wiki/ships/prison-ship-side.webp",
@@ -2812,6 +2843,7 @@
       ],
       "tables": [],
       "description": "",
+      "descriptionOg": false,
       "images": [
         "images/wiki/ships/repair-ship-hero.webp",
         "images/wiki/ships/repair-ship-side.webp",
@@ -2913,6 +2945,7 @@
       ],
       "tables": [],
       "description": "EL-HiL27 \"Rhino\" Liberty Freighter\nWith the economic foundation of Sirius firmly built on Liberty’s commercial interests, the Rhino certainly lives up to its name. The vast cargo hold is the hallmark of this impressive beast, surrounded by doubly reinforced structure and protective armor hull. This and the advanced weapon system make the Rhino a force to be reckoned with.",
+      "descriptionOg": true,
       "images": [
         "images/wiki/ships/rhino-hero.webp",
         "images/wiki/ships/rhino-side.webp",
@@ -3014,6 +3047,7 @@
       ],
       "tables": [],
       "description": "Series Z \"Sabre\" Border Worlds Very Heavy Fighter\nAs commerce and some economic freedoms began to flood the Border Worlds, so did greater access to technology and the need for change. The Sabre is the fruit of the Border Worlds’ ingenuity and pure capitalism coalesced into one lethal embodiment. This ship boasts enormous power capacity as well as extreme defensive capability.",
+      "descriptionOg": true,
       "images": [
         "images/wiki/ships/sabre-hero.webp",
         "images/wiki/ships/sabre-side.webp",
@@ -3085,6 +3119,7 @@
       ],
       "tables": [],
       "description": "",
+      "descriptionOg": false,
       "images": [
         "images/wiki/ships/shire-hero.webp",
         "images/wiki/ships/shire-side.webp",
@@ -3176,6 +3211,7 @@
       ],
       "tables": [],
       "description": "CTE 750AE Civilian Starflier\nManufactured in the heartland of Liberty, the 750 is the most economical ship of its class. With ample cargo space and improved handling over previous models, this ship distinguishes itself as the veritable “workhorse for the working man.”",
+      "descriptionOg": true,
       "images": [
         "images/wiki/ships/starflier-hero.webp",
         "images/wiki/ships/starflier-side.webp",
@@ -3272,6 +3308,7 @@
       ],
       "tables": [],
       "description": "CTE 1270AV Startracker\nSuperior craftsmanship, excellent handling, a larger cargo bay, and an expanded power rating to support more energy-hungry equipment. These are the characteristics that set the Startracker above other models of comparable price. This fighter is an excellent value in today’s market.",
+      "descriptionOg": true,
       "images": [
         "images/wiki/ships/startracker-hero.webp",
         "images/wiki/ships/startracker-side.webp",
@@ -3368,6 +3405,7 @@
       ],
       "tables": [],
       "description": "Series Y \"Stiletto\" Border Worlds Heavy Fighter\nMen and women of action need a ship that can deliver all of the speed, resilience, and firepower available. The Stiletto answers the call by combining exceptional weapon support, reinforced cargo space and the maximum armor rating in its class. The result is a ship that is the only true option for success and survival in the Border Worlds.",
+      "descriptionOg": true,
       "images": [
         "images/wiki/ships/stiletto-hero.webp",
         "images/wiki/ships/stiletto-side.webp",
@@ -3469,6 +3507,7 @@
       ],
       "tables": [],
       "description": "90-ARKM-N9 \"Valkyrie\" Rheinland Heavy Fighter\nThe might that flows through the arms of the Chancellor is epitomized in the god-like attributes of this fighter class. The Valkyrie is the divine union of precise machination and pure, ever-glowing might; and, therefore, is most recognized as the righteous hammer of justice for the Rheinland peacekeeping forces.",
+      "descriptionOg": true,
       "images": [
         "images/wiki/ships/valkyrie-hero.webp",
         "images/wiki/ships/valkyrie-side.webp",
@@ -3570,6 +3609,7 @@
       ],
       "tables": [],
       "description": "Z-3005 \"Wolfhound\" Pirate Heavy Fighter\n“A wolf in the night,” this ship has enough expanded features to ensure that it has the advantage in equal-armed conflict. The Wolfhound has enough armor and a generously amplified power output to easily wear down combatants, while also harboring enough cargo space to easily strip them down and carry off the spoils.",
+      "descriptionOg": true,
       "images": [
         "images/wiki/ships/wolfhound-hero.webp",
         "images/wiki/ships/wolfhound-side.webp",

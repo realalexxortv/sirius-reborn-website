@@ -8,7 +8,8 @@
   var subEl = document.getElementById('panel-sub');
   var root = document.documentElement;
 
-  var state = { settings: null, posts: null };
+  var state = { settings: null, posts: null, navmap: null };
+  var mapCleanup = null;
 
   // ---------------------------------------------------------------- layout
   // The footer panels are the mockup's 1712px strip scaled to the column
@@ -340,6 +341,7 @@
         (desc.length > 0 && descOg);
       view.innerHTML = '<article class="wiki-entry">' +
         '<a class="more back" href="#/wiki/' + k.key + '">' + esc(k.title) + '</a>' +
+        (k.key === 'systems' ? ' <a class="more" style="margin-left:14px" href="#/map/' + encodeURIComponent(e.id) + '">View on Nav Map</a>' : '') +
         (imgs.length ? '<figure class="wiki-hero"><a href="' + esc(imgs[0]) + '" target="_blank" rel="noopener">' +
           '<img src="' + esc(imgs[0]) + '" alt="' + esc(e.name) + '"></a></figure>' : '') +
         (imgs.length > 1 ? '<div class="wiki-thumbs">' + imgs.map(function (src, i) {
@@ -370,6 +372,28 @@
     });
   }
 
+  // ---------------------------------------------------------------- nav map
+  function loadNavMap() {
+    if (state.navmap) return Promise.resolve(state.navmap);
+    return getJSON('content/wiki/navmap.json').then(function (d) {
+      state.navmap = d;
+      return d;
+    });
+  }
+
+  function renderMap(systemId) {
+    return loadNavMap().then(function (data) {
+      if (systemId) {
+        var sys = (data.systems || []).filter(function (s) { return s.id === systemId; })[0];
+        setHead(sys ? sys.name : 'System Map', sys ? sys.house + ' · Nav Map' : 'Sirius Sector', (sys ? sys.name + ' | ' : '') + 'Nav Map');
+      } else {
+        setHead('Sirius Nav Map', 'The Sirius Sector', 'Nav Map');
+      }
+      view.innerHTML = '<div class="navmap-root"></div>';
+      mapCleanup = SRMap.mount(view.querySelector('.navmap-root'), data, systemId || '');
+    });
+  }
+
   function renderNotFound() {
     setHead('Lost in Space', 'Signal not found', 'Not found');
     view.innerHTML = '<p class="empty">Nothing at these coordinates. <a class="more" href="#/">Back to the timeline</a></p>';
@@ -377,6 +401,7 @@
 
   // --------------------------------------------------------------- router
   function route() {
+    if (mapCleanup) { mapCleanup(); mapCleanup = null; }
     var path = decodeURIComponent((location.hash || '#/').slice(1)).replace(/\/+$/, '') || '/';
     var parts = path.split('/').filter(Boolean);
     if (parts[0] === 'support') parts[0] = 'donate';   // the page's old name, for old links
@@ -385,6 +410,7 @@
     if (!parts.length) job = renderTimeline();
     else if (parts[0] === 'news' && parts[1]) job = renderPost(parts[1]);
     else if (parts[0] === 'roadmap') { navKey = 'roadmap'; job = renderRoadmap(); }
+    else if (parts[0] === 'map') { navKey = 'map'; job = renderMap(parts[1]); }
     else if (parts[0] === 'wiki') { navKey = 'wiki'; job = parts[2] ? renderWikiEntry(parts[1], parts[2]) : renderWiki(parts[1]); }
     else if (SR.PAGES.indexOf(parts[0]) >= 0) { navKey = parts[0]; job = renderPage(parts[0]); }
     else job = Promise.resolve(renderNotFound());

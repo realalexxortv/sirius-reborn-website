@@ -97,9 +97,9 @@
         "images/wiki/ships/anubis-top.webp",
         "images/wiki/ships/anubis-rear.webp"
       ],
-      "source": "08498ba7b9c8",
+      "source": "89e35e958c4f",
       "added": "2026-12-06",
-      "updated": "2026-12-06"
+      "updated": "2026-12-08"
     },
     {
       "id": "atlas",
@@ -168,9 +168,9 @@
         "images/wiki/ships/atlas-top.webp",
         "images/wiki/ships/atlas-rear.webp"
       ],
-      "source": "1de5d5bb6ae4",
+      "source": "90bfa958d399",
       "added": "2026-11-20",
-      "updated": "2026-12-02"
+      "updated": "2026-12-08"
     },
     {
       "id": "banshee",
@@ -264,9 +264,9 @@
         "images/wiki/ships/banshee-top.webp",
         "images/wiki/ships/banshee-rear.webp"
       ],
-      "source": "b140bd384918",
+      "source": "11c2804b82f1",
       "added": "2026-11-13",
-      "updated": "2026-12-02"
+      "updated": "2026-12-08"
     },
     {
       "id": "barracuda",
@@ -360,9 +360,9 @@
         "images/wiki/ships/barracuda-top.webp",
         "images/wiki/ships/barracuda-rear.webp"
       ],
-      "source": "6ff217f6c4e1",
+      "source": "cf250ce363db",
       "added": "2026-11-06",
-      "updated": "2026-12-06"
+      "updated": "2026-12-08"
     },
     {
       "id": "bison",
@@ -456,9 +456,9 @@
         "images/wiki/ships/bison-top.webp",
         "images/wiki/ships/bison-rear.webp"
       ],
-      "source": "1de5d5bb6ae4",
+      "source": "90bfa958d399",
       "added": "2026-11-20",
-      "updated": "2026-12-02"
+      "updated": "2026-12-08"
     },
     {
       "id": "blitzkrieg",
@@ -623,9 +623,9 @@
         "images/wiki/ships/bloodhound-top.webp",
         "images/wiki/ships/bloodhound-rear.webp"
       ],
-      "source": "c4fcc72ce20b",
+      "source": "a35fc7e8dfd6",
       "added": "2026-11-06",
-      "updated": "2026-12-06"
+      "updated": "2026-12-08"
     },
     {
       "id": "centurion",
@@ -719,9 +719,9 @@
         "images/wiki/ships/centurion-top.webp",
         "images/wiki/ships/centurion-rear.webp"
       ],
-      "source": "1178a18def30",
+      "source": "297bb3e23220",
       "added": "2026-12-02",
-      "updated": "2026-12-06"
+      "updated": "2026-12-08"
     },
     {
       "id": "clydesdale",
@@ -820,9 +820,9 @@
         "images/wiki/ships/clydesdale-top.webp",
         "images/wiki/ships/clydesdale-rear.webp"
       ],
-      "source": "acdd3023c269",
+      "source": "2e2d81c827d2",
       "added": "2026-12-02",
-      "updated": "2026-12-02"
+      "updated": "2026-12-08"
     },
     {
       "id": "dagger",
@@ -830,7 +830,7 @@
       "body": "",
       "hidden": false,
       "name": "Dagger",
-      "subtitle": "Light Fighter · Lane Hackers",
+      "subtitle": "Light Fighter · Outcasts",
       "stats": [
         {
           "label": "Class",
@@ -921,9 +921,9 @@
         "images/wiki/ships/dagger-top.webp",
         "images/wiki/ships/dagger-rear.webp"
       ],
-      "source": "54f62ef0a582",
+      "source": "15e6e62658e4",
       "added": "2026-11-06",
-      "updated": "2026-12-06"
+      "updated": "2026-12-08"
     },
     {
       "id": "defender",
@@ -1022,9 +1022,9 @@
         "images/wiki/ships/defender-top.webp",
         "images/wiki/ships/defender-rear.webp"
       ],
-      "source": "169413b7fac9",
+      "source": "145c5b4dfcc6",
       "added": "2026-10-20",
-      "updated": "2026-12-06"
+      "updated": "2026-12-08"
     },
     {
       "id": "donnerkeil",
@@ -1167,7 +1167,7 @@
         },
         {
           "label": "Sold at",
-          "value": "Mactan Base (Magellan)",
+          "value": "Leiden Base (Galileo), Mactan Base (Magellan)",
           "og": true
         },
         {
@@ -1189,9 +1189,9 @@
         "images/wiki/ships/dromedary-top.webp",
         "images/wiki/ships/dromedary-rear.webp"
       ],
-      "source": "8359342a9e73",
+      "source": "ddf2cb307ea6",
       "added": "2026-11-06",
-      "updated": "2026-12-06"
+      "updated": "2026-12-08"
     },
     {
       "id": "drone",
@@ -1290,9 +1290,9 @@
         "images/wiki/ships/drone-top.webp",
         "images/wiki/ships/drone-rear.webp"
       ],
-      "source": "3a6bdc0a27ce",
+      "source": "98236bc7004c",
       "added": "2026-11-13",
-      "updated": "2026-12-06"
+      "updated": "2026-12-08"
     },
     {
       "id": "eagle",
@@ -1391,9 +1391,9 @@
         "images/wiki/ships/eagle-top.webp",
         "images/wiki/ships/eagle-rear.webp"
       ],
-      "source": "0c85bc7ecf17",
+      "source": "7cdb9e49cb09",
       "added": "2026-11-25",
-      "updated": "2026-12-06"
+      "updated": "2026-12-08"
     },
     {
       "id": "falcon",
@@ -1492,9 +1492,9 @@
         "images/wiki/ships/falcon-top.webp",
         "images/wiki/ships/falcon-rear.webp"
       ],
-      "source": "1075a8b3f0d2",
+      "source": "e767c7803777",
       "added": "2026-11-25",
-      "updated": "2026-12-06"
+      "updated": "2026-12-08"
     },
     {
       "id": "hammerhead",
@@ -1593,9 +1593,9 @@
         "images/wiki/ships/hammerhead-top.webp",
         "images/wiki/ships/hammerhead-rear.webp"
       ],
-      "source": "2e8d00acfe01",
+      "source": "297e3d3d6e1d",
       "added": "2026-12-06",
-      "updated": "2026-12-06"
+      "updated": "2026-12-08"
     },
     {
       "id": "hawk",
@@ -1689,9 +1689,9 @@
         "images/wiki/ships/hawk-top.webp",
         "images/wiki/ships/hawk-rear.webp"
       ],
-      "source": "996f04399466",
+      "source": "be473c1d7286",
       "added": "2026-11-13",
-      "updated": "2026-12-06"
+      "updated": "2026-12-08"
     },
     {
       "id": "hermit",
@@ -1790,9 +1790,9 @@
         "images/wiki/ships/hermit-top.webp",
         "images/wiki/ships/hermit-rear.webp"
       ],
-      "source": "4087e3f27964",
+      "source": "a4665a797473",
       "added": "2026-11-20",
-      "updated": "2026-12-02"
+      "updated": "2026-12-08"
     },
     {
       "id": "liberty-dreadnought",
@@ -1952,9 +1952,9 @@
         "images/wiki/ships/mammoth-top.webp",
         "images/wiki/ships/mammoth-rear.webp"
       ],
-      "source": "7d7feef0adb4",
+      "source": "ec9ee21a4e0e",
       "added": "2026-11-20",
-      "updated": "2026-12-02"
+      "updated": "2026-12-08"
     },
     {
       "id": "mule",
@@ -2053,9 +2053,9 @@
         "images/wiki/ships/mule-top.webp",
         "images/wiki/ships/mule-rear.webp"
       ],
-      "source": "67017fb20c48",
+      "source": "8f7ea551046b",
       "added": "2026-11-06",
-      "updated": "2026-12-06"
+      "updated": "2026-12-08"
     },
     {
       "id": "nomad-fighter",
@@ -2119,9 +2119,9 @@
         "images/wiki/ships/nomad-fighter-top.webp",
         "images/wiki/ships/nomad-fighter-rear.webp"
       ],
-      "source": "39aaebc369f3",
+      "source": "67f75fbb3d61",
       "added": "2026-11-13",
-      "updated": "2026-12-02"
+      "updated": "2026-12-08"
     },
     {
       "id": "patriot",
@@ -2215,9 +2215,9 @@
         "images/wiki/ships/patriot-top.webp",
         "images/wiki/ships/patriot-rear.webp"
       ],
-      "source": "cca9451649bc",
+      "source": "2ceb8e8ed268",
       "added": "2026-10-31",
-      "updated": "2026-12-06"
+      "updated": "2026-12-08"
     },
     {
       "id": "percheron",
@@ -2311,9 +2311,9 @@
         "images/wiki/ships/percheron-top.webp",
         "images/wiki/ships/percheron-rear.webp"
       ],
-      "source": "2633d68791e8",
+      "source": "62b838fba9a8",
       "added": "2026-11-25",
-      "updated": "2026-12-06"
+      "updated": "2026-12-08"
     },
     {
       "id": "piranha",
@@ -2407,9 +2407,9 @@
         "images/wiki/ships/piranha-top.webp",
         "images/wiki/ships/piranha-rear.webp"
       ],
-      "source": "d33c304fcaa4",
+      "source": "0859b5c52dce",
       "added": "2026-11-06",
-      "updated": "2026-12-06"
+      "updated": "2026-12-08"
     },
     {
       "id": "prison-ship",
@@ -2463,9 +2463,9 @@
         "images/wiki/ships/prison-ship-top.webp",
         "images/wiki/ships/prison-ship-rear.webp"
       ],
-      "source": "12b5ab3e5902",
+      "source": "268a637e34aa",
       "added": "2026-11-20",
-      "updated": "2026-12-06"
+      "updated": "2026-12-08"
     },
     {
       "id": "repair-ship",
@@ -2529,9 +2529,9 @@
         "images/wiki/ships/repair-ship-top.webp",
         "images/wiki/ships/repair-ship-rear.webp"
       ],
-      "source": "cfae8ba348fc",
+      "source": "0617a6c84441",
       "added": "2026-11-20",
-      "updated": "2026-12-06"
+      "updated": "2026-12-08"
     },
     {
       "id": "rhino",
@@ -2630,9 +2630,9 @@
         "images/wiki/ships/rhino-top.webp",
         "images/wiki/ships/rhino-rear.webp"
       ],
-      "source": "e338d1af09b2",
+      "source": "9f147f131f66",
       "added": "2026-10-20",
-      "updated": "2026-12-06"
+      "updated": "2026-12-08"
     },
     {
       "id": "sabre",
@@ -2731,9 +2731,9 @@
         "images/wiki/ships/sabre-top.webp",
         "images/wiki/ships/sabre-rear.webp"
       ],
-      "source": "ee378bc342c7",
+      "source": "efd60db0beab",
       "added": "2026-12-06",
-      "updated": "2026-12-06"
+      "updated": "2026-12-08"
     },
     {
       "id": "shire",
@@ -2802,9 +2802,9 @@
         "images/wiki/ships/shire-top.webp",
         "images/wiki/ships/shire-rear.webp"
       ],
-      "source": "2633d68791e8",
+      "source": "62b838fba9a8",
       "added": "2026-11-25",
-      "updated": "2026-12-06"
+      "updated": "2026-12-08"
     },
     {
       "id": "starflier",
@@ -2893,9 +2893,9 @@
         "images/wiki/ships/starflier-top.webp",
         "images/wiki/ships/starflier-rear.webp"
       ],
-      "source": "0cb6a672710b",
+      "source": "51fdd403d39e",
       "added": "2026-10-20",
-      "updated": "2026-12-06"
+      "updated": "2026-12-08"
     },
     {
       "id": "startracker",
@@ -2989,9 +2989,9 @@
         "images/wiki/ships/startracker-top.webp",
         "images/wiki/ships/startracker-rear.webp"
       ],
-      "source": "20b1a6710b76",
+      "source": "27bacd15272c",
       "added": "2026-10-31",
-      "updated": "2026-12-06"
+      "updated": "2026-12-08"
     },
     {
       "id": "stiletto",
@@ -3085,9 +3085,9 @@
         "images/wiki/ships/stiletto-top.webp",
         "images/wiki/ships/stiletto-rear.webp"
       ],
-      "source": "fe7ecea40f93",
+      "source": "181008a35467",
       "added": "2026-11-25",
-      "updated": "2026-12-06"
+      "updated": "2026-12-08"
     },
     {
       "id": "valkyrie",
@@ -3186,9 +3186,9 @@
         "images/wiki/ships/valkyrie-top.webp",
         "images/wiki/ships/valkyrie-rear.webp"
       ],
-      "source": "d02cd58b88be",
+      "source": "408fc79e22f7",
       "added": "2026-11-06",
-      "updated": "2026-12-06"
+      "updated": "2026-12-08"
     },
     {
       "id": "wolfhound",
@@ -3287,9 +3287,9 @@
         "images/wiki/ships/wolfhound-top.webp",
         "images/wiki/ships/wolfhound-rear.webp"
       ],
-      "source": "b74586849dcf",
+      "source": "3fb84f757800",
       "added": "2026-11-06",
-      "updated": "2026-12-06"
+      "updated": "2026-12-08"
     }
   ]
 }

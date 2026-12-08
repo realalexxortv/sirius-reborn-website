@@ -1,8 +1,8 @@
 {
   "phase": "Early Access",
-  "percent": 82,
-  "release": "Alpha 0.4.3",
-  "date": "2026-12-06",
+  "percent": 85,
+  "release": "Alpha 0.5.0",
+  "date": "2026-12-08",
   "areas": [
     {
       "name": "Combat",
@@ -93,10 +93,6 @@
           "done": false
         },
         {
-          "title": "System: Alaska",
-          "done": false
-        },
-        {
           "title": "System: Colorado",
           "done": false
         },
@@ -121,14 +117,6 @@
           "done": false
         },
         {
-          "title": "System: Galileo",
-          "done": false
-        },
-        {
-          "title": "System: Kepler",
-          "done": false
-        },
-        {
           "title": "System: New York finished",
           "done": false
         },
@@ -150,6 +138,10 @@
         },
         {
           "title": "System: Hudson",
+          "done": true
+        },
+        {
+          "title": "System: Alaska",
           "done": true
         },
         {
@@ -179,20 +171,20 @@
         {
           "title": "Rock Bases Outlaw (Ice and Rock)",
           "done": true
+        },
+        {
+          "title": "System: Galileo",
+          "done": true
+        },
+        {
+          "title": "System: Kepler",
+          "done": true
         }
       ]
     },
     {
       "name": "Ships",
       "items": [
-        {
-          "title": "Heavy Lifter (Atlas)",
-          "done": false
-        },
-        {
-          "title": "Mining Ship (NPC)",
-          "done": false
-        },
         {
           "title": "Liberty Cruiser Redone",
           "done": false
@@ -267,6 +259,14 @@
         },
         {
           "title": "Anubis",
+          "done": true
+        },
+        {
+          "title": "Hercules Heavy Lifter",
+          "done": true
+        },
+        {
+          "title": "Mining Ship (NPC)",
           "done": true
         },
         {

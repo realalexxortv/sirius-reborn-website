@@ -181,8 +181,32 @@ def make(base, out, text, icon, glow, hue=None, sat=1.0, px=31, label_x=LABEL_X)
     print(f"  assets/ui/{out}  {btn.width}x{btn.height}")
 
 
+def compass(size):
+    """A navigation compass star inside a thin ring with cardinal ticks."""
+    s = size * SS
+    m = Image.new("L", (s, s), 0)
+    d = ImageDraw.Draw(m)
+    c = s / 2
+    ro, ri = s * 0.46, s * 0.37
+    d.ellipse((c - ro, c - ro, c + ro, c + ro), fill=255)
+    d.ellipse((c - ri, c - ri, c + ri, c + ri), fill=0)
+    # 4-point star inside
+    arm, waist = s * 0.36, s * 0.095
+    pts = [
+        (c, c - arm), (c + waist, c - waist),
+        (c + arm, c), (c + waist, c + waist),
+        (c, c + arm), (c - waist, c + waist),
+        (c - arm, c), (c - waist, c - waist),
+    ]
+    d.polygon(pts, fill=255)
+    core = s * 0.055
+    d.ellipse((c - core, c - core, c + core, c + core), fill=0)
+    return m
+
+
 if __name__ == "__main__":
     # a longer label: smaller, and closer to a smaller heart
     make("nav-support.png", "nav-donate.png", "Join the Crew", heart(32), (190, 140, 255), px=22, label_x=110)
     make("nav-home.png", "nav-how.png", "How?", cog(44), (110, 240, 170), hue=145, sat=0.7)
     make("nav-home.png", "nav-roadmap.png", "Roadmap", route(44), (255, 110, 130), hue=350, sat=0.85)
+    make("nav-home.png", "nav-map.png", "Map", compass(44), (90, 225, 255), hue=195, sat=0.9)

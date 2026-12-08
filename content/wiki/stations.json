@@ -54,9 +54,38 @@
         "images/wiki/stations/ames-research-station-wide.webp",
         "images/wiki/stations/ames-research-station-wide_opposite.webp"
       ],
-      "source": "728382e621c0",
+      "source": "4d861ce07a87",
       "added": "2026-12-06",
-      "updated": "2026-12-06"
+      "updated": "2026-12-08"
+    },
+    {
+      "id": "asteroid-miner",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Asteroid Miner",
+      "subtitle": "Magellan",
+      "stats": [
+        {
+          "label": "System",
+          "value": "Magellan",
+          "og": true
+        },
+        {
+          "label": "Faction",
+          "value": "Independent Miners Guild",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "",
+      "images": [
+        "images/wiki/stations/asteroid-miner-wide.webp",
+        "images/wiki/stations/asteroid-miner-wide_opposite.webp"
+      ],
+      "source": "8e6cc373e300",
+      "added": "2026-12-08",
+      "updated": "2026-12-08"
     },
     {
       "id": "atka-research-station",
@@ -141,9 +170,9 @@
         "images/wiki/stations/barrow-base-wide.webp",
         "images/wiki/stations/barrow-base-wide_opposite.webp"
       ],
-      "source": "146f5afcee61",
+      "source": "c0d79a1bcc7a",
       "added": "2026-12-02",
-      "updated": "2026-12-02"
+      "updated": "2026-12-08"
     },
     {
       "id": "battleship-missouri",
@@ -228,9 +257,9 @@
         "images/wiki/stations/dawson-base-wide.webp",
         "images/wiki/stations/dawson-base-wide_opposite.webp"
       ],
-      "source": "79194edd1f27",
+      "source": "6b07927bcf52",
       "added": "2026-12-02",
-      "updated": "2026-12-06"
+      "updated": "2026-12-08"
     },
     {
       "id": "detroit-munitions",
@@ -344,9 +373,9 @@
         "images/wiki/stations/gas-miner-wide.webp",
         "images/wiki/stations/gas-miner-wide_opposite.webp"
       ],
-      "source": "ebdf72bb4181",
+      "source": "51971dfdfd9b",
       "added": "2026-11-25",
-      "updated": "2026-12-02"
+      "updated": "2026-12-08"
     },
     {
       "id": "gas-miner-naha",
@@ -378,6 +407,64 @@
       "updated": "2026-12-02"
     },
     {
+      "id": "gas-miner-ogashawa",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Gas Miner Ogashawa",
+      "subtitle": "Sigma-19",
+      "stats": [
+        {
+          "label": "System",
+          "value": "Sigma-19",
+          "og": true
+        },
+        {
+          "label": "Faction",
+          "value": "Gas Miners Guild",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "CLASS: Nostromo\nAMENITIES: Limited\nCREW: 350",
+      "images": [
+        "images/wiki/stations/gas-miner-ogashawa-wide.webp",
+        "images/wiki/stations/gas-miner-ogashawa-wide_opposite.webp"
+      ],
+      "source": "ac5527fd2282",
+      "added": "2026-12-08",
+      "updated": "2026-12-08"
+    },
+    {
+      "id": "leiden-base",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Leiden Base",
+      "subtitle": "Galileo",
+      "stats": [
+        {
+          "label": "System",
+          "value": "Galileo",
+          "og": true
+        },
+        {
+          "label": "Faction",
+          "value": "Lane Hackers",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "CLASS: Unknown\nGRAVITY: Complete.\nDOCKING: Yes\nAMENITIES: Yes\nPOPULATION: Unknown",
+      "images": [
+        "images/wiki/stations/leiden-base-wide.webp",
+        "images/wiki/stations/leiden-base-wide_opposite.webp"
+      ],
+      "source": "98bee7553c44",
+      "added": "2026-12-08",
+      "updated": "2026-12-08"
+    },
+    {
       "id": "lpi-huntsville",
       "summary": "",
       "body": "",
@@ -407,6 +494,35 @@
       "updated": "2026-12-06"
     },
     {
+      "id": "luxury-liner-hawaii",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Luxury Liner Hawaii",
+      "subtitle": "Sigma-19",
+      "stats": [
+        {
+          "label": "System",
+          "value": "Sigma-19",
+          "og": true
+        },
+        {
+          "label": "Faction",
+          "value": "Orbital Spa and Cruise Lines",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "",
+      "images": [
+        "images/wiki/stations/luxury-liner-hawaii-wide.webp",
+        "images/wiki/stations/luxury-liner-hawaii-wide_opposite.webp"
+      ],
+      "source": "a7f23a92d966",
+      "added": "2026-12-08",
+      "updated": "2026-12-08"
+    },
+    {
       "id": "mactan-base",
       "summary": "",
       "body": "",
@@ -431,9 +547,9 @@
         "images/wiki/stations/mactan-base-wide.webp",
         "images/wiki/stations/mactan-base-wide_opposite.webp"
       ],
-      "source": "146f5afcee61",
+      "source": "c0d79a1bcc7a",
       "added": "2026-12-02",
-      "updated": "2026-12-02"
+      "updated": "2026-12-08"
     },
     {
       "id": "montezuma-base",
@@ -518,9 +634,9 @@
         "images/wiki/stations/nome-base-wide.webp",
         "images/wiki/stations/nome-base-wide_opposite.webp"
       ],
-      "source": "79194edd1f27",
+      "source": "6b07927bcf52",
       "added": "2026-12-06",
-      "updated": "2026-12-06"
+      "updated": "2026-12-08"
     },
     {
       "id": "orbital-station",
@@ -576,9 +692,9 @@
         "images/wiki/stations/ouray-base-wide.webp",
         "images/wiki/stations/ouray-base-wide_opposite.webp"
       ],
-      "source": "146f5afcee61",
+      "source": "c0d79a1bcc7a",
       "added": "2026-12-02",
-      "updated": "2026-12-02"
+      "updated": "2026-12-08"
     },
     {
       "id": "pacifica-base",
@@ -605,9 +721,38 @@
         "images/wiki/stations/pacifica-base-wide.webp",
         "images/wiki/stations/pacifica-base-wide_opposite.webp"
       ],
-      "source": "79194edd1f27",
+      "source": "6b07927bcf52",
       "added": "2026-12-02",
-      "updated": "2026-12-06"
+      "updated": "2026-12-08"
+    },
+    {
+      "id": "padua-base",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Padua Base",
+      "subtitle": "Galileo",
+      "stats": [
+        {
+          "label": "System",
+          "value": "Galileo",
+          "og": true
+        },
+        {
+          "label": "Faction",
+          "value": "Liberty Rogues",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "CLASS: Unknown\nGRAVITY: Complete\nDOCKING: Yes\nAMENITIES: Limited\nPOPULATION: Unknown",
+      "images": [
+        "images/wiki/stations/padua-base-wide.webp",
+        "images/wiki/stations/padua-base-wide_opposite.webp"
+      ],
+      "source": "c0d79a1bcc7a",
+      "added": "2026-12-08",
+      "updated": "2026-12-08"
     },
     {
       "id": "san-diego-border-station",
@@ -634,9 +779,9 @@
         "images/wiki/stations/san-diego-border-station-wide.webp",
         "images/wiki/stations/san-diego-border-station-wide_opposite.webp"
       ],
-      "source": "1488d9655c15",
+      "source": "7e76a5d6c594",
       "added": "2026-12-06",
-      "updated": "2026-12-06"
+      "updated": "2026-12-08"
     },
     {
       "id": "skagway-base",
@@ -663,9 +808,9 @@
         "images/wiki/stations/skagway-base-wide.webp",
         "images/wiki/stations/skagway-base-wide_opposite.webp"
       ],
-      "source": "79194edd1f27",
+      "source": "6b07927bcf52",
       "added": "2026-11-20",
-      "updated": "2026-12-06"
+      "updated": "2026-12-08"
     },
     {
       "id": "trenton-outpost",

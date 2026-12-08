@@ -197,9 +197,9 @@
         "images/wiki/systems/colorado-sunward.webp",
         "images/wiki/systems/colorado-planet.webp"
       ],
-      "source": "86a55a480d3a",
+      "source": "a57b7a19a782",
       "added": "2026-12-02",
-      "updated": "2026-12-06"
+      "updated": "2026-12-08"
     },
     {
       "id": "cortez",
@@ -254,6 +254,55 @@
       "source": "c4146e980739",
       "added": "2026-12-06",
       "updated": "2026-12-06"
+    },
+    {
+      "id": "galileo",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Galileo",
+      "subtitle": "Independent space",
+      "stats": [
+        {
+          "label": "House",
+          "value": "Independent",
+          "og": true
+        },
+        {
+          "label": "Bases",
+          "value": "Leiden Base, Padua Base",
+          "og": true
+        },
+        {
+          "label": "Trade lanes",
+          "value": "3",
+          "og": true
+        },
+        {
+          "label": "Jump gates",
+          "value": "2",
+          "og": true
+        },
+        {
+          "label": "Jump holes",
+          "value": "3",
+          "og": true
+        },
+        {
+          "label": "Connects to",
+          "value": "Shikoku, Colorado, Kepler",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "INDEPENDENT\nSettled Planets\nNone\nBases\nNone\nCorporations\nNone\nCriminals\nLane Hackers\nLiberty Rogues\nProduces\nNothing",
+      "images": [
+        "images/wiki/systems/galileo-sunward.webp",
+        "images/wiki/systems/galileo-planet.webp"
+      ],
+      "source": "58ff4ac95032",
+      "added": "2026-12-08",
+      "updated": "2026-12-08"
     },
     {
       "id": "hudson",
@@ -354,9 +403,9 @@
         "images/wiki/systems/kepler-sunward.webp",
         "images/wiki/systems/kepler-planet.webp"
       ],
-      "source": "7be4344b3573",
+      "source": "ff481722a9f2",
       "added": "2026-12-06",
-      "updated": "2026-12-06"
+      "updated": "2026-12-08"
     },
     {
       "id": "magellan",
@@ -403,9 +452,9 @@
         "images/wiki/systems/magellan-sunward.webp",
         "images/wiki/systems/magellan-planet.webp"
       ],
-      "source": "619784287d86",
+      "source": "83d39075da10",
       "added": "2026-11-25",
-      "updated": "2026-12-02"
+      "updated": "2026-12-08"
     },
     {
       "id": "new-york",
@@ -558,6 +607,60 @@
       "source": "9fb588a163a1",
       "added": "2026-11-08",
       "updated": "2026-12-02"
+    },
+    {
+      "id": "sigma-19",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Sigma-19",
+      "subtitle": "Independent space",
+      "stats": [
+        {
+          "label": "House",
+          "value": "Independent",
+          "og": true
+        },
+        {
+          "label": "Planets",
+          "value": "Planet Hiran, Planet Hades, Planet Cerebus",
+          "og": true
+        },
+        {
+          "label": "Bases",
+          "value": "Luxury Liner Hawaii, Gas Miner Ogashawa",
+          "og": true
+        },
+        {
+          "label": "Trade lanes",
+          "value": "1",
+          "og": true
+        },
+        {
+          "label": "Jump gates",
+          "value": "2",
+          "og": true
+        },
+        {
+          "label": "Jump holes",
+          "value": "4",
+          "og": true
+        },
+        {
+          "label": "Connects to",
+          "value": "Honshu, Sigma-17, Omicron Beta, Sigma-13",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "BORDER WORLDS\nSettled Planets\nNone\nBases\nLuxury Liner Hawaii\nGas Miner Ogashawa\nCorporations\nOrbital Spa and Cruise Lines\nGas Mining Guild\nKishiro Technologies\nCriminals\nOutcasts\nCorsairs\nProduces\nH-Fuel",
+      "images": [
+        "images/wiki/systems/sigma-19-sunward.webp",
+        "images/wiki/systems/sigma-19-planet.webp"
+      ],
+      "source": "a6bbb25f9cc7",
+      "added": "2026-12-08",
+      "updated": "2026-12-08"
     },
     {
       "id": "texas",

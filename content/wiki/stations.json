@@ -21,13 +21,14 @@
       ],
       "tables": [],
       "description": "CLASS: Leviathan\nGRAVITY: Complete\nDOCKING: Yes\nAMENITIES: Limited\nPOPULATION: Unknown",
+      "descriptionOg": true,
       "images": [
         "images/wiki/stations/alcatraz-depot-wide.webp",
         "images/wiki/stations/alcatraz-depot-wide_opposite.webp"
       ],
       "source": "564a1a29c3ba",
       "added": "2026-12-02",
-      "updated": "2026-12-06"
+      "updated": "2026-12-08"
     },
     {
       "id": "ames-research-station",
@@ -50,6 +51,7 @@
       ],
       "tables": [],
       "description": "CLASS: Cochrane\nGRAVITY: Partial\nDOCKING: Restricted\nAMENITIES: Limited\nPOPULATION: 200",
+      "descriptionOg": true,
       "images": [
         "images/wiki/stations/ames-research-station-wide.webp",
         "images/wiki/stations/ames-research-station-wide_opposite.webp"
@@ -79,6 +81,7 @@
       ],
       "tables": [],
       "description": "",
+      "descriptionOg": false,
       "images": [
         "images/wiki/stations/asteroid-miner-wide.webp",
         "images/wiki/stations/asteroid-miner-wide_opposite.webp"
@@ -108,13 +111,14 @@
       ],
       "tables": [],
       "description": "CLASS: Tyrell\nGRAVITY: Complete\nDOCKING: Yes\nAMENITIES: Yes\nPOPULATION: 200",
+      "descriptionOg": true,
       "images": [
         "images/wiki/stations/atka-research-station-wide.webp",
         "images/wiki/stations/atka-research-station-wide_opposite.webp"
       ],
       "source": "25564caff650",
       "added": "2026-11-12",
-      "updated": "2026-12-02"
+      "updated": "2026-12-08"
     },
     {
       "id": "baltimore-shipyard",
@@ -137,13 +141,14 @@
       ],
       "tables": [],
       "description": "",
+      "descriptionOg": false,
       "images": [
         "images/wiki/stations/baltimore-shipyard-wide.webp",
         "images/wiki/stations/baltimore-shipyard-wide_opposite.webp"
       ],
       "source": "bf5d69aeda22",
       "added": "2026-10-26",
-      "updated": "2026-12-02"
+      "updated": "2026-12-08"
     },
     {
       "id": "barrow-base",
@@ -166,6 +171,7 @@
       ],
       "tables": [],
       "description": "CLASS: Unknown\nGRAVITY: Complete\nDOCKING: Yes\nAMENITIES: Limited\nPOPULATION: Unknown",
+      "descriptionOg": true,
       "images": [
         "images/wiki/stations/barrow-base-wide.webp",
         "images/wiki/stations/barrow-base-wide_opposite.webp"
@@ -195,13 +201,14 @@
       ],
       "tables": [],
       "description": "",
+      "descriptionOg": false,
       "images": [
         "images/wiki/stations/battleship-missouri-wide.webp",
         "images/wiki/stations/battleship-missouri-wide_opposite.webp"
       ],
       "source": "59feb37fefc4",
       "added": "2026-11-12",
-      "updated": "2026-12-06"
+      "updated": "2026-12-08"
     },
     {
       "id": "buffalo-base",
@@ -224,13 +231,14 @@
       ],
       "tables": [],
       "description": "CLASS: Leviathan\nGRAVITY: Complete\nDOCKING: Yes\nAMENITIES: Limited\nPOPULATION: Unknown",
+      "descriptionOg": true,
       "images": [
         "images/wiki/stations/buffalo-base-wide.webp",
         "images/wiki/stations/buffalo-base-wide_opposite.webp"
       ],
       "source": "564a1a29c3ba",
       "added": "2026-10-26",
-      "updated": "2026-12-06"
+      "updated": "2026-12-08"
     },
     {
       "id": "dawson-base",
@@ -253,6 +261,7 @@
       ],
       "tables": [],
       "description": "CLASS: Unknown\nGRAVITY: Complete\nDOCKING: Yes\nAMENITIES: Limited\nPOPULATION: Unknown",
+      "descriptionOg": true,
       "images": [
         "images/wiki/stations/dawson-base-wide.webp",
         "images/wiki/stations/dawson-base-wide_opposite.webp"
@@ -282,13 +291,14 @@
       ],
       "tables": [],
       "description": "CLASS: Ford\nGRAVITY: Partial\nDOCKING: Yes\nAMENITIES: No\nPOPULATION: 1K",
+      "descriptionOg": true,
       "images": [
         "images/wiki/stations/detroit-munitions-wide.webp",
         "images/wiki/stations/detroit-munitions-wide_opposite.webp"
       ],
       "source": "1ffebafcd1bf",
       "added": "2026-12-02",
-      "updated": "2026-12-02"
+      "updated": "2026-12-08"
     },
     {
       "id": "freeport-2",
@@ -311,13 +321,14 @@
       ],
       "tables": [],
       "description": "CLASS: Dern\nGRAVITY: Complete\nDOCKING: Yes\nAMENITIES: Yes\nPOPULATION: 850",
+      "descriptionOg": true,
       "images": [
         "images/wiki/stations/freeport-2-wide.webp",
         "images/wiki/stations/freeport-2-wide_opposite.webp"
       ],
       "source": "5a0c9050914e",
       "added": "2026-11-25",
-      "updated": "2026-12-02"
+      "updated": "2026-12-08"
     },
     {
       "id": "freeport-4",
@@ -340,13 +351,14 @@
       ],
       "tables": [],
       "description": "CLASS: Unknown\nGRAVITY: Partial\nDOCKING: Yes\nAMENITIES: Yes\nPOPULATION: 1K",
+      "descriptionOg": true,
       "images": [
         "images/wiki/stations/freeport-4-wide.webp",
         "images/wiki/stations/freeport-4-wide_opposite.webp"
       ],
       "source": "f5531d011fda",
       "added": "2026-11-25",
-      "updated": "2026-12-02"
+      "updated": "2026-12-08"
     },
     {
       "id": "gas-miner",
@@ -369,6 +381,7 @@
       ],
       "tables": [],
       "description": "",
+      "descriptionOg": false,
       "images": [
         "images/wiki/stations/gas-miner-wide.webp",
         "images/wiki/stations/gas-miner-wide_opposite.webp"
@@ -398,13 +411,14 @@
       ],
       "tables": [],
       "description": "CLASS: Nostromo\nAMENITIES: Limited\nCREW: 400",
+      "descriptionOg": true,
       "images": [
         "images/wiki/stations/gas-miner-naha-wide.webp",
         "images/wiki/stations/gas-miner-naha-wide_opposite.webp"
       ],
       "source": "ac5527fd2282",
       "added": "2026-11-20",
-      "updated": "2026-12-02"
+      "updated": "2026-12-08"
     },
     {
       "id": "gas-miner-ogashawa",
@@ -427,6 +441,7 @@
       ],
       "tables": [],
       "description": "CLASS: Nostromo\nAMENITIES: Limited\nCREW: 350",
+      "descriptionOg": true,
       "images": [
         "images/wiki/stations/gas-miner-ogashawa-wide.webp",
         "images/wiki/stations/gas-miner-ogashawa-wide_opposite.webp"
@@ -456,6 +471,7 @@
       ],
       "tables": [],
       "description": "CLASS: Unknown\nGRAVITY: Complete.\nDOCKING: Yes\nAMENITIES: Yes\nPOPULATION: Unknown",
+      "descriptionOg": true,
       "images": [
         "images/wiki/stations/leiden-base-wide.webp",
         "images/wiki/stations/leiden-base-wide_opposite.webp"
@@ -485,13 +501,14 @@
       ],
       "tables": [],
       "description": "",
+      "descriptionOg": false,
       "images": [
         "images/wiki/stations/lpi-huntsville-wide.webp",
         "images/wiki/stations/lpi-huntsville-wide_opposite.webp"
       ],
       "source": "3504eadb4533",
       "added": "2026-12-06",
-      "updated": "2026-12-06"
+      "updated": "2026-12-08"
     },
     {
       "id": "luxury-liner-hawaii",
@@ -514,6 +531,7 @@
       ],
       "tables": [],
       "description": "",
+      "descriptionOg": false,
       "images": [
         "images/wiki/stations/luxury-liner-hawaii-wide.webp",
         "images/wiki/stations/luxury-liner-hawaii-wide_opposite.webp"
@@ -543,6 +561,7 @@
       ],
       "tables": [],
       "description": "CLASS: Unknown\nGRAVITY: Complete\nDOCKING: Yes\nAMENITIES: Yes\nPOPULATION: Unknown",
+      "descriptionOg": true,
       "images": [
         "images/wiki/stations/mactan-base-wide.webp",
         "images/wiki/stations/mactan-base-wide_opposite.webp"
@@ -572,13 +591,14 @@
       ],
       "tables": [],
       "description": "CLASS: Unknown\nGRAVITY: Complete\nDOCKING: Yes\nAMENITIES: Limited\nPOPULATION: Unknown",
+      "descriptionOg": true,
       "images": [
         "images/wiki/stations/montezuma-base-wide.webp",
         "images/wiki/stations/montezuma-base-wide_opposite.webp"
       ],
       "source": "564a1a29c3ba",
       "added": "2026-12-06",
-      "updated": "2026-12-06"
+      "updated": "2026-12-08"
     },
     {
       "id": "newark-station",
@@ -601,13 +621,14 @@
       ],
       "tables": [],
       "description": "CLASS: Chasins\nGRAVITY: Complete\nDOCKING: Yes\nAMENITIES: Yes\nPOPULATION: 5K",
+      "descriptionOg": true,
       "images": [
         "images/wiki/stations/newark-station-wide.webp",
         "images/wiki/stations/newark-station-wide_opposite.webp"
       ],
       "source": "4aaa5bf2a710",
       "added": "2026-10-20",
-      "updated": "2026-12-02"
+      "updated": "2026-12-08"
     },
     {
       "id": "nome-base",
@@ -630,6 +651,7 @@
       ],
       "tables": [],
       "description": "CLASS: Unknown\nGRAVITY: Complete\nDOCKING: Yes\nAMENITIES: Limited\nPOPULATION: Unknown",
+      "descriptionOg": true,
       "images": [
         "images/wiki/stations/nome-base-wide.webp",
         "images/wiki/stations/nome-base-wide_opposite.webp"
@@ -659,13 +681,14 @@
       ],
       "tables": [],
       "description": "",
+      "descriptionOg": false,
       "images": [
         "images/wiki/stations/orbital-station-wide.webp",
         "images/wiki/stations/orbital-station-wide_opposite.webp"
       ],
       "source": "2a78a0cab88b",
       "added": "2026-10-20",
-      "updated": "2026-12-06"
+      "updated": "2026-12-08"
     },
     {
       "id": "ouray-base",
@@ -688,6 +711,7 @@
       ],
       "tables": [],
       "description": "CLASS: Unknown\nGRAVITY: Complete\nDOCKING: Yes\nAMENITIES: Unknown\nPOPULATION: Unknown",
+      "descriptionOg": true,
       "images": [
         "images/wiki/stations/ouray-base-wide.webp",
         "images/wiki/stations/ouray-base-wide_opposite.webp"
@@ -717,6 +741,7 @@
       ],
       "tables": [],
       "description": "CLASS: Unknown\nGRAVITY: Partial\nDOCKING: Yes\nAMENITIES: Limited\nPOPULATION: Unknown",
+      "descriptionOg": true,
       "images": [
         "images/wiki/stations/pacifica-base-wide.webp",
         "images/wiki/stations/pacifica-base-wide_opposite.webp"
@@ -746,6 +771,7 @@
       ],
       "tables": [],
       "description": "CLASS: Unknown\nGRAVITY: Complete\nDOCKING: Yes\nAMENITIES: Limited\nPOPULATION: Unknown",
+      "descriptionOg": true,
       "images": [
         "images/wiki/stations/padua-base-wide.webp",
         "images/wiki/stations/padua-base-wide_opposite.webp"
@@ -775,6 +801,7 @@
       ],
       "tables": [],
       "description": "",
+      "descriptionOg": false,
       "images": [
         "images/wiki/stations/san-diego-border-station-wide.webp",
         "images/wiki/stations/san-diego-border-station-wide_opposite.webp"
@@ -794,16 +821,17 @@
         {
           "label": "System",
           "value": "Alaska",
-          "og": true
+          "og": false
         },
         {
           "label": "Faction",
           "value": "Liberty Rogues",
-          "og": true
+          "og": false
         }
       ],
       "tables": [],
       "description": "CLASS: Leviathan\nGRAVITY: Partial\nDOCKING: Yes\nAMENITIES: Limited\nPOPULATION: Unknown",
+      "descriptionOg": false,
       "images": [
         "images/wiki/stations/skagway-base-wide.webp",
         "images/wiki/stations/skagway-base-wide_opposite.webp"
@@ -833,13 +861,14 @@
       ],
       "tables": [],
       "description": "CLASS: Cochrane\nGRAVITY: Partial\nDOCKING: Yes\nAMENITIES: Yes\nPOPULATION: 1K",
+      "descriptionOg": true,
       "images": [
         "images/wiki/stations/trenton-outpost-wide.webp",
         "images/wiki/stations/trenton-outpost-wide_opposite.webp"
       ],
       "source": "69e0ab69207a",
       "added": "2026-10-20",
-      "updated": "2026-12-02"
+      "updated": "2026-12-08"
     },
     {
       "id": "west-point-military-academy",
@@ -862,13 +891,14 @@
       ],
       "tables": [],
       "description": "CLASS: Military\nGRAVITY: CLASSIFIED\nDOCKING: CLASSIFIED\nAMENITIES: CLASSIFIED\nPOPULATION: CLASSIFIED",
+      "descriptionOg": true,
       "images": [
         "images/wiki/stations/west-point-military-academy-wide.webp",
         "images/wiki/stations/west-point-military-academy-wide_opposite.webp"
       ],
       "source": "088666ce2f95",
       "added": "2026-10-26",
-      "updated": "2026-12-02"
+      "updated": "2026-12-08"
     },
     {
       "id": "willard-research-station",
@@ -891,13 +921,14 @@
       ],
       "tables": [],
       "description": "CLASS: Unknown\nGRAVITY: Complete\nDOCKING: Yes\nAMENITIES: Unknown\nPOPULATION: Unknown",
+      "descriptionOg": true,
       "images": [
         "images/wiki/stations/willard-research-station-wide.webp",
         "images/wiki/stations/willard-research-station-wide_opposite.webp"
       ],
       "source": "035762adb0b4",
       "added": "2026-10-26",
-      "updated": "2026-12-02"
+      "updated": "2026-12-08"
     }
   ]
 }

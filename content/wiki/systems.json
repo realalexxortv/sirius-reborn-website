@@ -36,13 +36,14 @@
       ],
       "tables": [],
       "description": "LIBERTY\nSettled Planets\nCLASSIFIED\nBases\nCLASSIFIED\nCorporations\nCLASSIFIED\nCriminals\nCLASSIFIED\nProduces\nCLASSIFIED",
+      "descriptionOg": true,
       "images": [
         "images/wiki/systems/alaska-sunward.webp",
         "images/wiki/systems/alaska-planet.webp"
       ],
       "source": "e575c59737dd",
       "added": "2026-11-20",
-      "updated": "2026-12-02"
+      "updated": "2026-12-08"
     },
     {
       "id": "bering",
@@ -85,13 +86,14 @@
       ],
       "tables": [],
       "description": "INDEPENDENT\nSettled Planets\nNone\nBases\nFreeport 2\nCorporations\nNone\nCriminals\nUnioners\nXenos\nRogues\nProduces\nFood",
+      "descriptionOg": true,
       "images": [
         "images/wiki/systems/bering-sunward.webp",
         "images/wiki/systems/bering-planet.webp"
       ],
       "source": "fab630d50ba1",
       "added": "2026-11-25",
-      "updated": "2026-12-02"
+      "updated": "2026-12-08"
     },
     {
       "id": "california",
@@ -139,13 +141,14 @@
       ],
       "tables": [],
       "description": "LIBERTY\nSettled Planets\nLos Angeles\nCalifornia Minor\nBases\nBattleship Yukon\nSan Diego Border Station\nCorporations\nSynth Foods\nAgeira Technologies\nPlanetform, Inc.\nCriminals\nLiberty Rogues\nOutcasts\nLane Hackers\nProduces\nFood\nOptical Chips\nOxygen",
+      "descriptionOg": true,
       "images": [
         "images/wiki/systems/california-sunward.webp",
         "images/wiki/systems/california-planet.webp"
       ],
       "source": "ba80534475ea",
       "added": "2026-10-26",
-      "updated": "2026-12-06"
+      "updated": "2026-12-08"
     },
     {
       "id": "colorado",
@@ -193,6 +196,7 @@
       ],
       "tables": [],
       "description": "LIBERTY\nSettled Planets\nDenver\nBases\nPueblo Station\nBattleship Rio Grande\nCorporations\nAgeira Technologies\nCryer Pharmaceuticals\nCriminals\nXenos\nLiberty Rogues\nProduces\nPharmaceuticals\nSuperconductors\nSuper Alloys\nTrade Lane Parts\nTerraforming Gases\nToxic Waste",
+      "descriptionOg": true,
       "images": [
         "images/wiki/systems/colorado-sunward.webp",
         "images/wiki/systems/colorado-planet.webp"
@@ -247,13 +251,14 @@
       ],
       "tables": [],
       "description": "INDEPENDENT\nSettled Planets\nCuracao\nBases\nNone\nCorporations\nOrbital Spa and Cruise Lines\nCriminals\nLiberty Rogues\nOutcasts\nLane Hackers\nProduces\nWater\nOxygen",
+      "descriptionOg": true,
       "images": [
         "images/wiki/systems/cortez-sunward.webp",
         "images/wiki/systems/cortez-planet.webp"
       ],
       "source": "c4146e980739",
       "added": "2026-12-06",
-      "updated": "2026-12-06"
+      "updated": "2026-12-08"
     },
     {
       "id": "galileo",
@@ -296,6 +301,7 @@
       ],
       "tables": [],
       "description": "INDEPENDENT\nSettled Planets\nNone\nBases\nNone\nCorporations\nNone\nCriminals\nLane Hackers\nLiberty Rogues\nProduces\nNothing",
+      "descriptionOg": true,
       "images": [
         "images/wiki/systems/galileo-sunward.webp",
         "images/wiki/systems/galileo-planet.webp"
@@ -350,13 +356,14 @@
       ],
       "tables": [],
       "description": "INDEPENDENT\nSettled Planets\nNone\nBases\nNone\nCorporations\nNone\nCriminals\nXenos\nLiberty Rogues\nUnioners\nProduces\nNothing",
+      "descriptionOg": true,
       "images": [
         "images/wiki/systems/hudson-sunward.webp",
         "images/wiki/systems/hudson-planet.webp"
       ],
       "source": "3798bdd93fee",
       "added": "2026-12-02",
-      "updated": "2026-12-02"
+      "updated": "2026-12-08"
     },
     {
       "id": "kepler",
@@ -399,6 +406,7 @@
       ],
       "tables": [],
       "description": "INDEPENDENT\nSettled Planets\nNone\nBases\nAmes Research Station\nCorporations\nDeep Space Engineering\nCriminals\nXenos\nLane Hackers\nProduces\nNothing",
+      "descriptionOg": true,
       "images": [
         "images/wiki/systems/kepler-sunward.webp",
         "images/wiki/systems/kepler-planet.webp"
@@ -448,6 +456,7 @@
       ],
       "tables": [],
       "description": "INDEPENDENT\nSettled Planets\nNone\nBases\nFreeport 4\nCorporations\nIndependent Mining Guild\nCriminals\nLane Hackers\nLiberty Rogues\nOutcasts\nProduces\nWater\nOxygen",
+      "descriptionOg": true,
       "images": [
         "images/wiki/systems/magellan-sunward.webp",
         "images/wiki/systems/magellan-planet.webp"
@@ -502,13 +511,14 @@
       ],
       "tables": [],
       "description": "LIBERTY\nSettled Planets\nManhattan\nPittsburgh\nBases\nFt. Bush\nNewark Station\nTrenton Outpost\nDetroit Munitions\nWest Point Academy\nNorfolk Shipyard\nBaltimore Shipyard\nBattleship Missouri\nCorporations\nAgeira Technologies\nInterspace Commerce\nUniversal Shipping\nDeep Space Engineering\nLiberty Police, Inc.\nCriminals\nLiberty Rogues\nOutcasts\nXenos\nJunkers\nProduces\nBoron\nSide Arms\nLuxury Consumer Goods\nToxic Waste",
+      "descriptionOg": true,
       "images": [
         "images/wiki/systems/new-york-sunward.webp",
         "images/wiki/systems/new-york-planet.webp"
       ],
       "source": "36e0a61469ff",
       "added": "2026-10-20",
-      "updated": "2026-12-06"
+      "updated": "2026-12-08"
     },
     {
       "id": "sigma-13",
@@ -551,13 +561,14 @@
       ],
       "tables": [],
       "description": "BORDER WORLDS\nSettled Planets\nNone\nBases\nGas Miner Naha\nHelgoland Station\nCorporations\nGas Mining Guild\nALG Waste Disposal\nCriminals\nCorsairs\nOutcasts\nJunkers\nProduces\nH-Fuel\nScrap Metal",
+      "descriptionOg": true,
       "images": [
         "images/wiki/systems/sigma-13-sunward.webp",
         "images/wiki/systems/sigma-13-planet.webp"
       ],
       "source": "034652f3d8bc",
       "added": "2026-11-20",
-      "updated": "2026-12-06"
+      "updated": "2026-12-08"
     },
     {
       "id": "sigma-17",
@@ -600,13 +611,14 @@
       ],
       "tables": [],
       "description": "BORDER WORLDS\nSettled Planets\nKurile\nBases\nAtka Research Center\nCorporations\nSamura Industries\nCryer Pharmaceuticals\nCriminals\nCorsairs\nOutcasts\nProduces\nAlien Organisms",
+      "descriptionOg": true,
       "images": [
         "images/wiki/systems/sigma-17-sunward.webp",
         "images/wiki/systems/sigma-17-planet.webp"
       ],
       "source": "9fb588a163a1",
       "added": "2026-11-08",
-      "updated": "2026-12-02"
+      "updated": "2026-12-08"
     },
     {
       "id": "sigma-19",
@@ -654,6 +666,7 @@
       ],
       "tables": [],
       "description": "BORDER WORLDS\nSettled Planets\nNone\nBases\nLuxury Liner Hawaii\nGas Miner Ogashawa\nCorporations\nOrbital Spa and Cruise Lines\nGas Mining Guild\nKishiro Technologies\nCriminals\nOutcasts\nCorsairs\nProduces\nH-Fuel",
+      "descriptionOg": true,
       "images": [
         "images/wiki/systems/sigma-19-sunward.webp",
         "images/wiki/systems/sigma-19-planet.webp"
@@ -708,13 +721,14 @@
       ],
       "tables": [],
       "description": "LIBERTY\nSettled Planets\nHouston\nBases\nLPI Huntsville\nLPI Sugarland\nBattleship Mississippi\nCorporations\nLiberty Police, Inc.\nBounty Hunters Guild\nDeep Space Engineering\nCriminals\nXenos\nLiberty Rogues\nOutcasts\nJunkers\nProduces\nFertilizers\nConsumer Goods\nBasic Alloys\nToxic Waste",
+      "descriptionOg": true,
       "images": [
         "images/wiki/systems/texas-sunward.webp",
         "images/wiki/systems/texas-planet.webp"
       ],
       "source": "3a553b359a63",
       "added": "2026-11-12",
-      "updated": "2026-12-06"
+      "updated": "2026-12-08"
     }
   ]
 }

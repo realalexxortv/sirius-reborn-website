@@ -323,7 +323,8 @@
       "description": "CLASS: Goliath\nGRAVITY: Complete\nDOCKING: Yes\nAMENITIES: Yes\nPOPULATION: 5K",
       "descriptionOg": true,
       "images": [
-        "images/wiki/stations/fort-bush-wide.webp"
+        "images/wiki/stations/fort-bush-wide.webp",
+        "images/wiki/stations/fort-bush-wide_opposite.webp"
       ],
       "source": "2aaaa0296119",
       "added": "2026-12-11",
@@ -831,7 +832,10 @@
       "tables": [],
       "description": "",
       "descriptionOg": false,
-      "images": [],
+      "images": [
+        "images/wiki/stations/rochester-base-wide.webp",
+        "images/wiki/stations/rochester-base-wide_opposite.webp"
+      ],
       "source": "cebd5e027859",
       "added": "2026-12-11",
       "updated": "2026-12-11"
@@ -1008,7 +1012,10 @@
       "tables": [],
       "description": "",
       "descriptionOg": false,
-      "images": [],
+      "images": [
+        "images/wiki/stations/yanagi-depot-wide.webp",
+        "images/wiki/stations/yanagi-depot-wide_opposite.webp"
+      ],
       "source": "cebd5e027859",
       "added": "2026-12-11",
       "updated": "2026-12-11"

@@ -26,9 +26,9 @@
         "images/wiki/stations/alcatraz-depot-wide.webp",
         "images/wiki/stations/alcatraz-depot-wide_opposite.webp"
       ],
-      "source": "564a1a29c3ba",
+      "source": "ed4ec3fe0d44",
       "added": "2026-12-02",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "ames-research-station",
@@ -86,9 +86,9 @@
         "images/wiki/stations/asteroid-miner-wide.webp",
         "images/wiki/stations/asteroid-miner-wide_opposite.webp"
       ],
-      "source": "8e6cc373e300",
+      "source": "9e53bf895e13",
       "added": "2026-12-08",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "atka-research-station",
@@ -146,9 +146,9 @@
         "images/wiki/stations/baltimore-shipyard-wide.webp",
         "images/wiki/stations/baltimore-shipyard-wide_opposite.webp"
       ],
-      "source": "bf5d69aeda22",
+      "source": "b8865911f1bc",
       "added": "2026-10-26",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "barrow-base",
@@ -176,9 +176,9 @@
         "images/wiki/stations/barrow-base-wide.webp",
         "images/wiki/stations/barrow-base-wide_opposite.webp"
       ],
-      "source": "c0d79a1bcc7a",
+      "source": "5d14c3d76561",
       "added": "2026-12-02",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "battleship-missouri",
@@ -206,9 +206,9 @@
         "images/wiki/stations/battleship-missouri-wide.webp",
         "images/wiki/stations/battleship-missouri-wide_opposite.webp"
       ],
-      "source": "59feb37fefc4",
+      "source": "7e783e5ddcbe",
       "added": "2026-11-12",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "buffalo-base",
@@ -236,9 +236,9 @@
         "images/wiki/stations/buffalo-base-wide.webp",
         "images/wiki/stations/buffalo-base-wide_opposite.webp"
       ],
-      "source": "564a1a29c3ba",
+      "source": "ed4ec3fe0d44",
       "added": "2026-10-26",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "dawson-base",
@@ -266,9 +266,9 @@
         "images/wiki/stations/dawson-base-wide.webp",
         "images/wiki/stations/dawson-base-wide_opposite.webp"
       ],
-      "source": "6b07927bcf52",
+      "source": "882bb751b24e",
       "added": "2026-12-02",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "detroit-munitions",
@@ -299,6 +299,35 @@
       "source": "1ffebafcd1bf",
       "added": "2026-12-02",
       "updated": "2026-12-08"
+    },
+    {
+      "id": "fort-bush",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Fort Bush",
+      "subtitle": "New York",
+      "stats": [
+        {
+          "label": "System",
+          "value": "New York",
+          "og": true
+        },
+        {
+          "label": "Faction",
+          "value": "Liberty Police, Inc.",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "CLASS: Goliath\nGRAVITY: Complete\nDOCKING: Yes\nAMENITIES: Yes\nPOPULATION: 5K",
+      "descriptionOg": true,
+      "images": [
+        "images/wiki/stations/fort-bush-wide.webp"
+      ],
+      "source": "2aaaa0296119",
+      "added": "2026-12-11",
+      "updated": "2026-12-11"
     },
     {
       "id": "freeport-2",
@@ -386,9 +415,9 @@
         "images/wiki/stations/gas-miner-wide.webp",
         "images/wiki/stations/gas-miner-wide_opposite.webp"
       ],
-      "source": "51971dfdfd9b",
+      "source": "6a13dfe525c4",
       "added": "2026-11-25",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "gas-miner-naha",
@@ -506,9 +535,9 @@
         "images/wiki/stations/lpi-huntsville-wide.webp",
         "images/wiki/stations/lpi-huntsville-wide_opposite.webp"
       ],
-      "source": "3504eadb4533",
+      "source": "62039c68d48a",
       "added": "2026-12-06",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "luxury-liner-hawaii",
@@ -536,9 +565,9 @@
         "images/wiki/stations/luxury-liner-hawaii-wide.webp",
         "images/wiki/stations/luxury-liner-hawaii-wide_opposite.webp"
       ],
-      "source": "a7f23a92d966",
+      "source": "64c27c1a29ea",
       "added": "2026-12-08",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "mactan-base",
@@ -566,9 +595,9 @@
         "images/wiki/stations/mactan-base-wide.webp",
         "images/wiki/stations/mactan-base-wide_opposite.webp"
       ],
-      "source": "c0d79a1bcc7a",
+      "source": "5d14c3d76561",
       "added": "2026-12-02",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "montezuma-base",
@@ -596,9 +625,9 @@
         "images/wiki/stations/montezuma-base-wide.webp",
         "images/wiki/stations/montezuma-base-wide_opposite.webp"
       ],
-      "source": "564a1a29c3ba",
+      "source": "ed4ec3fe0d44",
       "added": "2026-12-06",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "newark-station",
@@ -626,9 +655,9 @@
         "images/wiki/stations/newark-station-wide.webp",
         "images/wiki/stations/newark-station-wide_opposite.webp"
       ],
-      "source": "4aaa5bf2a710",
+      "source": "f05bc70ed201",
       "added": "2026-10-20",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "nome-base",
@@ -656,9 +685,9 @@
         "images/wiki/stations/nome-base-wide.webp",
         "images/wiki/stations/nome-base-wide_opposite.webp"
       ],
-      "source": "6b07927bcf52",
+      "source": "882bb751b24e",
       "added": "2026-12-06",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "orbital-station",
@@ -716,9 +745,9 @@
         "images/wiki/stations/ouray-base-wide.webp",
         "images/wiki/stations/ouray-base-wide_opposite.webp"
       ],
-      "source": "c0d79a1bcc7a",
+      "source": "5d14c3d76561",
       "added": "2026-12-02",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "pacifica-base",
@@ -746,9 +775,9 @@
         "images/wiki/stations/pacifica-base-wide.webp",
         "images/wiki/stations/pacifica-base-wide_opposite.webp"
       ],
-      "source": "6b07927bcf52",
+      "source": "882bb751b24e",
       "added": "2026-12-02",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "padua-base",
@@ -776,9 +805,36 @@
         "images/wiki/stations/padua-base-wide.webp",
         "images/wiki/stations/padua-base-wide_opposite.webp"
       ],
-      "source": "c0d79a1bcc7a",
+      "source": "5d14c3d76561",
       "added": "2026-12-08",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "rochester-base",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Rochester Base",
+      "subtitle": "New York",
+      "stats": [
+        {
+          "label": "System",
+          "value": "New York",
+          "og": true
+        },
+        {
+          "label": "Faction",
+          "value": "Junkers",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "",
+      "descriptionOg": false,
+      "images": [],
+      "source": "cebd5e027859",
+      "added": "2026-12-11",
+      "updated": "2026-12-11"
     },
     {
       "id": "san-diego-border-station",
@@ -836,9 +892,9 @@
         "images/wiki/stations/skagway-base-wide.webp",
         "images/wiki/stations/skagway-base-wide_opposite.webp"
       ],
-      "source": "6b07927bcf52",
+      "source": "882bb751b24e",
       "added": "2026-11-20",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "trenton-outpost",
@@ -929,6 +985,33 @@
       "source": "035762adb0b4",
       "added": "2026-10-26",
       "updated": "2026-12-08"
+    },
+    {
+      "id": "yanagi-depot",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Yanagi Depot",
+      "subtitle": "Sigma-13",
+      "stats": [
+        {
+          "label": "System",
+          "value": "Sigma-13",
+          "og": true
+        },
+        {
+          "label": "Faction",
+          "value": "Junkers",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "",
+      "descriptionOg": false,
+      "images": [],
+      "source": "cebd5e027859",
+      "added": "2026-12-11",
+      "updated": "2026-12-11"
     }
   ]
 }

@@ -98,9 +98,9 @@
         "images/wiki/ships/anubis-top.webp",
         "images/wiki/ships/anubis-rear.webp"
       ],
-      "source": "89e35e958c4f",
+      "source": "926468a391af",
       "added": "2026-12-06",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "atlas",
@@ -170,9 +170,9 @@
         "images/wiki/ships/atlas-top.webp",
         "images/wiki/ships/atlas-rear.webp"
       ],
-      "source": "90bfa958d399",
+      "source": "bfc9d3b6ca83",
       "added": "2026-11-20",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "banshee",
@@ -267,9 +267,9 @@
         "images/wiki/ships/banshee-top.webp",
         "images/wiki/ships/banshee-rear.webp"
       ],
-      "source": "11c2804b82f1",
+      "source": "1ad9400767f8",
       "added": "2026-11-13",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "barracuda",
@@ -364,9 +364,9 @@
         "images/wiki/ships/barracuda-top.webp",
         "images/wiki/ships/barracuda-rear.webp"
       ],
-      "source": "cf250ce363db",
+      "source": "8f5debd65751",
       "added": "2026-11-06",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "bison",
@@ -461,9 +461,9 @@
         "images/wiki/ships/bison-top.webp",
         "images/wiki/ships/bison-rear.webp"
       ],
-      "source": "90bfa958d399",
+      "source": "bfc9d3b6ca83",
       "added": "2026-11-20",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "blitzkrieg",
@@ -530,7 +530,7 @@
       ],
       "source": "c2eeaff55d11",
       "added": "2026-11-25",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "bloodhound",
@@ -630,9 +630,9 @@
         "images/wiki/ships/bloodhound-top.webp",
         "images/wiki/ships/bloodhound-rear.webp"
       ],
-      "source": "a35fc7e8dfd6",
+      "source": "cbffc5c1d450",
       "added": "2026-11-06",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "centurion",
@@ -727,9 +727,9 @@
         "images/wiki/ships/centurion-top.webp",
         "images/wiki/ships/centurion-rear.webp"
       ],
-      "source": "297bb3e23220",
+      "source": "085864b9bf54",
       "added": "2026-12-02",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "clydesdale",
@@ -829,9 +829,9 @@
         "images/wiki/ships/clydesdale-top.webp",
         "images/wiki/ships/clydesdale-rear.webp"
       ],
-      "source": "2e2d81c827d2",
+      "source": "a9d5122bc012",
       "added": "2026-12-02",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "conduit",
@@ -931,9 +931,143 @@
         "images/wiki/ships/conduit-top.webp",
         "images/wiki/ships/conduit-rear.webp"
       ],
-      "source": "5853428a8571",
+      "source": "55db3cc7d1be",
       "added": "2026-12-08",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "constellation",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Constellation",
+      "subtitle": "Cruiser · Liberty Navy",
+      "stats": [
+        {
+          "label": "Class",
+          "value": "Cruiser",
+          "og": true
+        },
+        {
+          "label": "Hull strength",
+          "value": "43,300",
+          "og": true
+        },
+        {
+          "label": "Top speed",
+          "value": "30 m/s",
+          "og": true
+        },
+        {
+          "label": "Cruise speed",
+          "value": "300 m/s",
+          "og": true
+        },
+        {
+          "label": "Power capacity",
+          "value": "50,000",
+          "og": true
+        },
+        {
+          "label": "Power regeneration",
+          "value": "50,000 /s",
+          "og": true
+        },
+        {
+          "label": "Thrust capacity",
+          "value": "1,000",
+          "og": true
+        },
+        {
+          "label": "Cargo hold",
+          "value": "1,000,000 units",
+          "og": true
+        },
+        {
+          "label": "Mass",
+          "value": "5,000",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/ships/constellation-hero.webp",
+        "images/wiki/ships/constellation-side.webp",
+        "images/wiki/ships/constellation-top.webp",
+        "images/wiki/ships/constellation-rear.webp"
+      ],
+      "source": "824201419901",
+      "added": "2026-12-11",
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "constitution",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Constitution",
+      "subtitle": "Capital Ship · Liberty Navy",
+      "stats": [
+        {
+          "label": "Class",
+          "value": "Capital Ship",
+          "og": true
+        },
+        {
+          "label": "Hull strength",
+          "value": "69,300",
+          "og": true
+        },
+        {
+          "label": "Top speed",
+          "value": "30 m/s",
+          "og": true
+        },
+        {
+          "label": "Cruise speed",
+          "value": "300 m/s",
+          "og": true
+        },
+        {
+          "label": "Power capacity",
+          "value": "50,000",
+          "og": true
+        },
+        {
+          "label": "Power regeneration",
+          "value": "50,000 /s",
+          "og": true
+        },
+        {
+          "label": "Thrust capacity",
+          "value": "1,000",
+          "og": true
+        },
+        {
+          "label": "Cargo hold",
+          "value": "10,730 units",
+          "og": true
+        },
+        {
+          "label": "Mass",
+          "value": "100,000",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/ships/constitution-hero.webp",
+        "images/wiki/ships/constitution-side.webp",
+        "images/wiki/ships/constitution-top.webp",
+        "images/wiki/ships/constitution-rear.webp"
+      ],
+      "source": "d665e5ddb495",
+      "added": "2026-12-11",
+      "updated": "2026-12-11"
     },
     {
       "id": "dagger",
@@ -1033,9 +1167,9 @@
         "images/wiki/ships/dagger-top.webp",
         "images/wiki/ships/dagger-rear.webp"
       ],
-      "source": "15e6e62658e4",
+      "source": "9dc7b5302e73",
       "added": "2026-11-06",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "defender",
@@ -1135,9 +1269,9 @@
         "images/wiki/ships/defender-top.webp",
         "images/wiki/ships/defender-rear.webp"
       ],
-      "source": "145c5b4dfcc6",
+      "source": "2c0aabca0058",
       "added": "2026-10-20",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "donnerkeil",
@@ -1204,7 +1338,104 @@
       ],
       "source": "c06739d8c743",
       "added": "2026-11-25",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "dragon",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Dragon",
+      "subtitle": "Heavy Fighter · Kusari Naval Forces",
+      "stats": [
+        {
+          "label": "Class",
+          "value": "Heavy Fighter",
+          "og": true
+        },
+        {
+          "label": "Hull strength",
+          "value": "4,500",
+          "og": true
+        },
+        {
+          "label": "Shield capacity",
+          "value": "1,678",
+          "og": true
+        },
+        {
+          "label": "Top speed",
+          "value": "80 m/s",
+          "og": true
+        },
+        {
+          "label": "Cruise speed",
+          "value": "300 m/s",
+          "og": true
+        },
+        {
+          "label": "Power capacity",
+          "value": "3,400",
+          "og": true
+        },
+        {
+          "label": "Power regeneration",
+          "value": "345 /s",
+          "og": true
+        },
+        {
+          "label": "Thrust capacity",
+          "value": "1,000",
+          "og": true
+        },
+        {
+          "label": "Cargo hold",
+          "value": "40 units",
+          "og": true
+        },
+        {
+          "label": "Nanobots",
+          "value": "26",
+          "og": true
+        },
+        {
+          "label": "Shield batteries",
+          "value": "26",
+          "og": true
+        },
+        {
+          "label": "Mass",
+          "value": "150",
+          "og": true
+        },
+        {
+          "label": "Hull price",
+          "value": "63,200 credits",
+          "og": true
+        },
+        {
+          "label": "Sold at",
+          "value": "Battleship Matsumoto (Hokkaido), Battleship Myoko (Shikoku), Battleship Nagumo (Kyushu)",
+          "og": true
+        },
+        {
+          "label": "Gun mounts",
+          "value": "4 large, 2 medium",
+          "og": false
+        }
+      ],
+      "tables": [],
+      "description": "J10P-15P \"Dragon\" Kusari Heavy Fighter\n“The serpent’s tooth,” this ship is the razor sharp maw of Kusari military knowledge and technology. The Dragon is the coalescence of form and function, blending unbeatable offensive and defensive capabilities and significant cargo space. In the hands of an experienced pilot this ship is not so much a weapon as a force of nature.",
+      "descriptionOg": true,
+      "images": [
+        "images/wiki/ships/dragon-hero.webp",
+        "images/wiki/ships/dragon-side.webp",
+        "images/wiki/ships/dragon-top.webp",
+        "images/wiki/ships/dragon-rear.webp"
+      ],
+      "source": "c415c873a19a",
+      "added": "2026-12-11",
+      "updated": "2026-12-11"
     },
     {
       "id": "dromedary",
@@ -1304,9 +1535,9 @@
         "images/wiki/ships/dromedary-top.webp",
         "images/wiki/ships/dromedary-rear.webp"
       ],
-      "source": "ddf2cb307ea6",
+      "source": "e8666ef60e30",
       "added": "2026-11-06",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "drone",
@@ -1406,9 +1637,9 @@
         "images/wiki/ships/drone-top.webp",
         "images/wiki/ships/drone-rear.webp"
       ],
-      "source": "98236bc7004c",
+      "source": "ce6fea54791c",
       "added": "2026-11-13",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "eagle",
@@ -1508,9 +1739,9 @@
         "images/wiki/ships/eagle-top.webp",
         "images/wiki/ships/eagle-rear.webp"
       ],
-      "source": "7cdb9e49cb09",
+      "source": "697f5a2a150f",
       "added": "2026-11-25",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "falcon",
@@ -1610,9 +1841,9 @@
         "images/wiki/ships/falcon-top.webp",
         "images/wiki/ships/falcon-rear.webp"
       ],
-      "source": "e767c7803777",
+      "source": "bcb4a99f174a",
       "added": "2026-11-25",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "g-tterd-mmerung",
@@ -1679,7 +1910,7 @@
       ],
       "source": "ca6c7312e643",
       "added": "2026-12-08",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "hammerhead",
@@ -1779,9 +2010,9 @@
         "images/wiki/ships/hammerhead-top.webp",
         "images/wiki/ships/hammerhead-rear.webp"
       ],
-      "source": "297e3d3d6e1d",
+      "source": "9ee8bb099cd3",
       "added": "2026-12-06",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "hawk",
@@ -1876,9 +2107,9 @@
         "images/wiki/ships/hawk-top.webp",
         "images/wiki/ships/hawk-rear.webp"
       ],
-      "source": "be473c1d7286",
+      "source": "c40a49a29f2f",
       "added": "2026-11-13",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "hercules",
@@ -1943,9 +2174,9 @@
         "images/wiki/ships/hercules-top.webp",
         "images/wiki/ships/hercules-rear.webp"
       ],
-      "source": "4e4c65a8a820",
+      "source": "74182878c165",
       "added": "2026-12-08",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "hermit",
@@ -2045,76 +2276,9 @@
         "images/wiki/ships/hermit-top.webp",
         "images/wiki/ships/hermit-rear.webp"
       ],
-      "source": "a4665a797473",
+      "source": "8365ea12227c",
       "added": "2026-11-20",
-      "updated": "2026-12-08"
-    },
-    {
-      "id": "liberty-dreadnought",
-      "summary": "",
-      "body": "",
-      "hidden": false,
-      "name": "Liberty Dreadnought",
-      "subtitle": "Capital Ship · Liberty Navy",
-      "stats": [
-        {
-          "label": "Class",
-          "value": "Capital Ship",
-          "og": true
-        },
-        {
-          "label": "Hull strength",
-          "value": "69,300",
-          "og": true
-        },
-        {
-          "label": "Top speed",
-          "value": "30 m/s",
-          "og": true
-        },
-        {
-          "label": "Cruise speed",
-          "value": "300 m/s",
-          "og": true
-        },
-        {
-          "label": "Power capacity",
-          "value": "50,000",
-          "og": true
-        },
-        {
-          "label": "Power regeneration",
-          "value": "50,000 /s",
-          "og": true
-        },
-        {
-          "label": "Thrust capacity",
-          "value": "1,000",
-          "og": true
-        },
-        {
-          "label": "Cargo hold",
-          "value": "10,730 units",
-          "og": true
-        },
-        {
-          "label": "Mass",
-          "value": "100,000",
-          "og": true
-        }
-      ],
-      "tables": [],
-      "description": "",
-      "descriptionOg": false,
-      "images": [
-        "images/wiki/ships/liberty-dreadnought-hero.webp",
-        "images/wiki/ships/liberty-dreadnought-side.webp",
-        "images/wiki/ships/liberty-dreadnought-top.webp",
-        "images/wiki/ships/liberty-dreadnought-rear.webp"
-      ],
-      "source": "a4f7876ada78",
-      "added": "2026-11-12",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "luxury-liner",
@@ -2171,7 +2335,7 @@
       ],
       "source": "14cdc0373b54",
       "added": "2026-12-08",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "mammoth",
@@ -2266,9 +2430,9 @@
         "images/wiki/ships/mammoth-top.webp",
         "images/wiki/ships/mammoth-rear.webp"
       ],
-      "source": "ec9ee21a4e0e",
+      "source": "0057f55713f8",
       "added": "2026-11-20",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "mule",
@@ -2368,9 +2532,9 @@
         "images/wiki/ships/mule-top.webp",
         "images/wiki/ships/mule-rear.webp"
       ],
-      "source": "8f7ea551046b",
+      "source": "6c459e979fad",
       "added": "2026-11-06",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "nomad-fighter",
@@ -2435,9 +2599,9 @@
         "images/wiki/ships/nomad-fighter-top.webp",
         "images/wiki/ships/nomad-fighter-rear.webp"
       ],
-      "source": "67f75fbb3d61",
+      "source": "beac78178e52",
       "added": "2026-11-13",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "patriot",
@@ -2532,9 +2696,9 @@
         "images/wiki/ships/patriot-top.webp",
         "images/wiki/ships/patriot-rear.webp"
       ],
-      "source": "2ceb8e8ed268",
+      "source": "8c6273a7d01c",
       "added": "2026-10-31",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "percheron",
@@ -2629,9 +2793,9 @@
         "images/wiki/ships/percheron-top.webp",
         "images/wiki/ships/percheron-rear.webp"
       ],
-      "source": "62b838fba9a8",
+      "source": "e69983389ab4",
       "added": "2026-11-25",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "piranha",
@@ -2726,9 +2890,9 @@
         "images/wiki/ships/piranha-top.webp",
         "images/wiki/ships/piranha-rear.webp"
       ],
-      "source": "0859b5c52dce",
+      "source": "647512a65e9f",
       "added": "2026-11-06",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "prison-ship",
@@ -2783,9 +2947,9 @@
         "images/wiki/ships/prison-ship-top.webp",
         "images/wiki/ships/prison-ship-rear.webp"
       ],
-      "source": "268a637e34aa",
+      "source": "4039980e84c9",
       "added": "2026-11-20",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "repair-ship",
@@ -2850,9 +3014,9 @@
         "images/wiki/ships/repair-ship-top.webp",
         "images/wiki/ships/repair-ship-rear.webp"
       ],
-      "source": "0617a6c84441",
+      "source": "831c1a50ddc2",
       "added": "2026-11-20",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "rhino",
@@ -2952,9 +3116,9 @@
         "images/wiki/ships/rhino-top.webp",
         "images/wiki/ships/rhino-rear.webp"
       ],
-      "source": "9f147f131f66",
+      "source": "11b38f332b13",
       "added": "2026-10-20",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "sabre",
@@ -3054,9 +3218,9 @@
         "images/wiki/ships/sabre-top.webp",
         "images/wiki/ships/sabre-rear.webp"
       ],
-      "source": "efd60db0beab",
+      "source": "2c4dc5087450",
       "added": "2026-12-06",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "shire",
@@ -3126,9 +3290,9 @@
         "images/wiki/ships/shire-top.webp",
         "images/wiki/ships/shire-rear.webp"
       ],
-      "source": "62b838fba9a8",
+      "source": "e69983389ab4",
       "added": "2026-11-25",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "starflier",
@@ -3218,9 +3382,9 @@
         "images/wiki/ships/starflier-top.webp",
         "images/wiki/ships/starflier-rear.webp"
       ],
-      "source": "51fdd403d39e",
+      "source": "58c0d22121f0",
       "added": "2026-10-20",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "startracker",
@@ -3315,9 +3479,9 @@
         "images/wiki/ships/startracker-top.webp",
         "images/wiki/ships/startracker-rear.webp"
       ],
-      "source": "27bacd15272c",
+      "source": "ba7579c829b2",
       "added": "2026-10-31",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "stiletto",
@@ -3412,9 +3576,9 @@
         "images/wiki/ships/stiletto-top.webp",
         "images/wiki/ships/stiletto-rear.webp"
       ],
-      "source": "181008a35467",
+      "source": "3bd65e3f489b",
       "added": "2026-11-25",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "valkyrie",
@@ -3514,9 +3678,9 @@
         "images/wiki/ships/valkyrie-top.webp",
         "images/wiki/ships/valkyrie-rear.webp"
       ],
-      "source": "408fc79e22f7",
+      "source": "ab993c567108",
       "added": "2026-11-06",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "wolfhound",
@@ -3616,9 +3780,9 @@
         "images/wiki/ships/wolfhound-top.webp",
         "images/wiki/ships/wolfhound-rear.webp"
       ],
-      "source": "3fb84f757800",
+      "source": "4e28ef8e6222",
       "added": "2026-11-06",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     }
   ]
 }

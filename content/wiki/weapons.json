@@ -1,6 +1,164 @@
 {
   "entries": [
     {
+      "id": "amaterasu",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Amaterasu",
+      "subtitle": "Photon",
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Photon (gun)",
+          "og": true
+        },
+        {
+          "label": "Refire rate",
+          "value": "5.9 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "600 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "750 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Small",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Amaterasu",
+              "221",
+              "221",
+              "1,299",
+              "53",
+              "54,810 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "Named for the sun goddess, carried by the women who mean to rule Kusari in her name. The Golden Chrysanthemums made the Suncannon's top mark into a weapon that feeds on what it burns: the hull it melts patches the hull of its pilot.\n\nAn Assault gun: a shield gun. It hits a shield in full and a bare hull at 50 %, so it strips shields fast and leaves the hull to a heavier gun. Quick, accurate bolts, cheap on energy: the gun everyone starts with. Full damage out to 75 % of its range, falling to 50 % at the end of it. Made for light fighters and for learning to aim.\n\nA faction's signature gun, the best of its line. No dealer sells it; only these ships' wrecks drop it: Golden Chrysanthemums",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/amaterasu-model.webp"
+      ],
+      "source": "39c363e0c054",
+      "added": "2026-12-11",
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "angelito",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Angelito",
+      "subtitle": "Neutron",
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Neutron (gun)",
+          "og": true
+        },
+        {
+          "label": "Refire rate",
+          "value": "4 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "600 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "600 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Large",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Angelito Mk I",
+              "303",
+              "75.8",
+              "1,212",
+              "36.4",
+              "7,460 cr"
+            ],
+            [
+              "Angelito Mk II",
+              "395",
+              "98.8",
+              "1,581",
+              "47.4",
+              "14,300 cr"
+            ],
+            [
+              "Angelito Mk III",
+              "523",
+              "131",
+              "2,091",
+              "62.7",
+              "24,790 cr"
+            ],
+            [
+              "Angelito Mk IV",
+              "795",
+              "199",
+              "3,180",
+              "95.4",
+              "54,810 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "The Angelito is a Corsair neutron blaster: short in reach, generous in damage, and built on Crete to the Corsairs' own taste, which runs to the loud and the hot.\n\nA Heavy gun: a hull gun. Slow, big bolts that tear a bare hull in full but do only 50 % against a shield that is up, so break the shield first. Full damage only out to 50 % of its range, falling to 50 % at the end of it: get close. Each shot takes 50 % more energy than a lighter gun's. Made for heavy fighters.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/angelito-model.webp"
+      ],
+      "source": "e6c4416d4e9a",
+      "added": "2026-12-11",
+      "updated": "2026-12-11"
+    },
+    {
       "id": "azrael",
       "summary": "",
       "body": "",
@@ -87,9 +245,9 @@
       "images": [
         "images/wiki/weapons/azrael-model.webp"
       ],
-      "source": "5fc529f33e7c",
+      "source": "b6a8edbfaa82",
       "added": "2026-11-06",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "barrager",
@@ -346,6 +504,73 @@
       "updated": "2026-12-08"
     },
     {
+      "id": "disinfector",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Disinfector",
+      "subtitle": "Neutron · Kusari",
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Neutron (gun)",
+          "og": true
+        },
+        {
+          "label": "Refire rate",
+          "value": "4 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "550 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "600 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Large",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Disinfector",
+              "662",
+              "166",
+              "2,650",
+              "79.5",
+              "54,810 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "The Kusari State Police do not chase. A Disinfector pilot waits with the gun cold, and the first shot from a rested coil is a cut that rarely needs a second. In Police reports a sector they have cleared is a disinfected one, and the gun took the word.\n\nA Heavy gun: a hull gun. Slow, big bolts that tear a bare hull in full but do only 50 % against a shield that is up, so break the shield first. Full damage only out to 50 % of its range, falling to 50 % at the end of it: get close. Each shot takes 50 % more energy than a lighter gun's. Made for heavy fighters.\n\nA faction's signature gun, the best of its line. No dealer sells it; only these ships' wrecks drop it: Kusari Naval Forces  ·  Kusari State Police",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/disinfector-model.webp"
+      ],
+      "source": "a13d09f18987",
+      "added": "2026-12-11",
+      "updated": "2026-12-11"
+    },
+    {
       "id": "donner",
       "summary": "",
       "body": "",
@@ -440,6 +665,180 @@
       "source": "261b5afb9ade",
       "added": "2026-11-12",
       "updated": "2026-12-08"
+    },
+    {
+      "id": "dragoon",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Dragoon",
+      "subtitle": "Tachyon",
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Tachyon (gun)",
+          "og": true
+        },
+        {
+          "label": "Refire rate",
+          "value": "3 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "1,050 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "700 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Large",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Dragoon Mk I",
+              "316",
+              "79",
+              "958",
+              "31.6",
+              "3,710 cr"
+            ],
+            [
+              "Dragoon Mk II",
+              "404",
+              "101",
+              "1,224",
+              "40.4",
+              "7,460 cr"
+            ],
+            [
+              "Dragoon Mk III",
+              "527",
+              "132",
+              "1,597",
+              "52.7",
+              "14,300 cr"
+            ],
+            [
+              "Dragoon Mk IV",
+              "1,060",
+              "265",
+              "3,212",
+              "106",
+              "54,810 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "The Dragoon is the Outcasts' rail gun, made on Malta for long shots across Cardamine country. It charges, it fires, and a ship far away loses a piece of its hull.\n\nA Railgun: a hull gun for far away. Its shots tear a bare hull in full and do 50 % against a shield that is up. They fly 50 % farther than other guns' and hit in full all the way. Keep your distance and let someone else break the shield. Made for heavy fighters.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/dragoon-model.webp"
+      ],
+      "source": "3ec27b5f30bf",
+      "added": "2026-12-11",
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "drake",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Drake",
+      "subtitle": "Plasma",
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Plasma (gun)",
+          "og": true
+        },
+        {
+          "label": "Refire rate",
+          "value": "4 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "550 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "550 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Large",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Drake Mk I",
+              "395",
+              "98.8",
+              "1,581",
+              "49.4",
+              "14,300 cr"
+            ],
+            [
+              "Drake Mk II",
+              "523",
+              "131",
+              "2,091",
+              "65.3",
+              "24,790 cr"
+            ],
+            [
+              "Drake Mk III",
+              "795",
+              "199",
+              "3,180",
+              "99.4",
+              "54,810 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "The Drake is a plasma cannon the Hogosha carry for the jobs they call protection. It fires faster than most plasma guns and gives up range for it.\n\nA Heavy gun: a hull gun. Slow, big bolts that tear a bare hull in full but do only 50 % against a shield that is up, so break the shield first. Full damage only out to 50 % of its range, falling to 50 % at the end of it: get close. Each shot takes 50 % more energy than a lighter gun's. Made for heavy fighters.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/drake-model.webp"
+      ],
+      "source": "ddaa0f39944c",
+      "added": "2026-12-11",
+      "updated": "2026-12-11"
     },
     {
       "id": "emp-mine-dropper",
@@ -608,6 +1007,113 @@
       "updated": "2026-12-08"
     },
     {
+      "id": "gunslinger",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Gunslinger",
+      "subtitle": "Laser",
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Laser (gun)",
+          "og": true
+        },
+        {
+          "label": "Refire rate",
+          "value": "8.3 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "650 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "700 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Small",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Gunslinger Mk I",
+              "25.5",
+              "25.5",
+              "212",
+              "7.7",
+              "860 cr"
+            ],
+            [
+              "Gunslinger Mk II",
+              "39.5",
+              "39.5",
+              "329",
+              "11.9",
+              "3,710 cr"
+            ],
+            [
+              "Gunslinger Mk III",
+              "65.9",
+              "65.9",
+              "549",
+              "19.8",
+              "14,300 cr"
+            ],
+            [
+              "Gunslinger Mk IV",
+              "87.1",
+              "87.1",
+              "726",
+              "26.1",
+              "24,790 cr"
+            ],
+            [
+              "Gunslinger Mk V",
+              "132",
+              "132",
+              "1,104",
+              "39.8",
+              "54,810 cr"
+            ],
+            [
+              "Gunslinger Mk VI",
+              "204",
+              "204",
+              "1,698",
+              "61.1",
+              "120,480 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "The LB21 Gunslinger is the Bounty Hunters Guild's laser. Its reach is long and its bolts are light: made for running down a mark and keeping it in the sights.\n\nAn Assault gun: a shield gun. It hits a shield in full and a bare hull at 50 %, so it strips shields fast and leaves the hull to a heavier gun. Quick, accurate bolts, cheap on energy: the gun everyone starts with. Full damage out to 75 % of its range, falling to 50 % at the end of it. Made for light fighters and for learning to aim.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/gunslinger-model.webp"
+      ],
+      "source": "c00dc22a45f0",
+      "added": "2026-12-11",
+      "updated": "2026-12-11"
+    },
+    {
       "id": "hanabi",
       "summary": "",
       "body": "",
@@ -710,6 +1216,247 @@
       "source": "76c272d3ee12",
       "added": "2026-11-12",
       "updated": "2026-12-08"
+    },
+    {
+      "id": "helios",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Helios",
+      "subtitle": "Photon",
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Photon (gun)",
+          "og": true
+        },
+        {
+          "label": "Refire rate",
+          "value": "5.9 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "650 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "700 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Small",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Helios Mk I",
+              "51.9",
+              "51.9",
+              "305",
+              "12.4",
+              "1,830 cr"
+            ],
+            [
+              "Helios Mk II",
+              "65.9",
+              "65.9",
+              "388",
+              "15.8",
+              "3,710 cr"
+            ],
+            [
+              "Helios Mk III",
+              "110",
+              "110",
+              "646",
+              "26.4",
+              "14,300 cr"
+            ],
+            [
+              "Helios Mk IV",
+              "145",
+              "145",
+              "854",
+              "34.8",
+              "24,790 cr"
+            ],
+            [
+              "Helios Mk V",
+              "221",
+              "221",
+              "1,299",
+              "53",
+              "54,810 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "The ZT37 Helios is the Zoners' photon blaster. The Zoners want no fights, and when one comes they want it over at arm's length: the Helios reaches a little farther than most.\n\nAn Assault gun: a shield gun. It hits a shield in full and a bare hull at 50 %, so it strips shields fast and leaves the hull to a heavier gun. Quick, accurate bolts, cheap on energy: the gun everyone starts with. Full damage out to 75 % of its range, falling to 50 % at the end of it. Made for light fighters and for learning to aim.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/helios-model.webp"
+      ],
+      "source": "fa71e69995fb",
+      "added": "2026-12-11",
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "hellflurry",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Hellflurry",
+      "subtitle": "Tachyon",
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Tachyon (gun)",
+          "og": true
+        },
+        {
+          "label": "Refire rate",
+          "value": "4 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "700 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "700 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Medium",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Hellflurry Mk I",
+              "98.8",
+              "98.8",
+              "395",
+              "23.7",
+              "3,710 cr"
+            ],
+            [
+              "Hellflurry Mk II",
+              "126",
+              "126",
+              "505",
+              "30.3",
+              "7,460 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "The A24 Hellflurry is a Lane Hacker coil gun built for the edges of trade lanes, where a ship comes out of the tunnel slow and blind. It fires fast and reaches far.\n\nAn Assault gun: a shield gun. It hits a shield in full and a bare hull at 50 %, so it strips shields fast and leaves the hull to a heavier gun. Quick, accurate bolts, cheap on energy: the gun everyone starts with. Full damage out to 75 % of its range, falling to 50 % at the end of it. Made for light fighters and for learning to aim.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/hellflurry-model.webp"
+      ],
+      "source": "b1e44166f742",
+      "added": "2026-12-11",
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "hellstorm",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Hellstorm",
+      "subtitle": "Tachyon",
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Tachyon (gun)",
+          "og": true
+        },
+        {
+          "label": "Refire rate",
+          "value": "4 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "700 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "700 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Medium",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Hellstorm",
+              "165",
+              "165",
+              "659",
+              "39.5",
+              "14,300 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "The Lane Hackers learned their trade inside the lanes and their gunnery outside them. The Hellstorm is a Hellflurry tuned for the moment a lane goes dark: a trader drifting out of the tunnel, still not shooting back, takes the worst of it.\n\nAn Assault gun: a shield gun. It hits a shield in full and a bare hull at 50 %, so it strips shields fast and leaves the hull to a heavier gun. Quick, accurate bolts, cheap on energy: the gun everyone starts with. Full damage out to 75 % of its range, falling to 50 % at the end of it. Made for light fighters and for learning to aim.\n\nA faction's signature gun, the best of its line. No dealer sells it; only these ships' wrecks drop it: Lane Hackers",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/hellstorm-model.webp"
+      ],
+      "source": "b1e44166f742",
+      "added": "2026-12-11",
+      "updated": "2026-12-11"
     },
     {
       "id": "justice",
@@ -819,6 +1566,73 @@
       "updated": "2026-12-08"
     },
     {
+      "id": "last-stand",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Last Stand",
+      "subtitle": "Neutron",
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Neutron (gun)",
+          "og": true
+        },
+        {
+          "label": "Refire rate",
+          "value": "4 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "550 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "600 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Large",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Last Stand",
+              "662",
+              "166",
+              "2,650",
+              "79.5",
+              "54,810 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "The Unioners lost the shipyards; they kept the tools. Last Stand is a Protector rebuilt by dispossessed shipwrights who know exactly where a freighter's frame is weakest, and it shows on every big hull it touches.\n\nA Heavy gun: a hull gun. Slow, big bolts that tear a bare hull in full but do only 50 % against a shield that is up, so break the shield first. Full damage only out to 50 % of its range, falling to 50 % at the end of it: get close. Each shot takes 50 % more energy than a lighter gun's. Made for heavy fighters.\n\nA faction's signature gun, the best of its line. No dealer sells it; only these ships' wrecks drop it: Unioners",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/last-stand-model.webp"
+      ],
+      "source": "49171a342c1b",
+      "added": "2026-12-11",
+      "updated": "2026-12-11"
+    },
+    {
       "id": "lavablade",
       "summary": "",
       "body": "",
@@ -926,6 +1740,322 @@
       "updated": "2026-12-08"
     },
     {
+      "id": "luger",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Luger",
+      "subtitle": "Tachyon",
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Tachyon (gun)",
+          "og": true
+        },
+        {
+          "label": "Refire rate",
+          "value": "3 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "1,050 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "700 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Large",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Luger Mk I",
+              "527",
+              "132",
+              "1,597",
+              "52.7",
+              "14,300 cr"
+            ],
+            [
+              "Luger Mk II",
+              "697",
+              "174",
+              "2,112",
+              "69.7",
+              "24,790 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "The Luger is the Bundschuh's rail gun: a long coil that charges and fires one heavy shot from farther away than any patrol likes. Its pilots are patient people.\n\nA Railgun: a hull gun for far away. Its shots tear a bare hull in full and do 50 % against a shield that is up. They fly 50 % farther than other guns' and hit in full all the way. Keep your distance and let someone else break the shield. Made for heavy fighters.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/luger-model.webp"
+      ],
+      "source": "ceb12641e5d1",
+      "added": "2026-12-11",
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "matterthief",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Matterthief",
+      "subtitle": "Tachyon",
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Tachyon (gun)",
+          "og": true
+        },
+        {
+          "label": "Refire rate",
+          "value": "4 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "700 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "700 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Medium",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Matterthief Mk I",
+              "62.2",
+              "62.2",
+              "249",
+              "14.9",
+              "1,830 cr"
+            ],
+            [
+              "Matterthief Mk II",
+              "79",
+              "79",
+              "316",
+              "19",
+              "3,710 cr"
+            ],
+            [
+              "Matterthief Mk III",
+              "132",
+              "132",
+              "527",
+              "31.6",
+              "14,300 cr"
+            ],
+            [
+              "Matterthief Mk IV",
+              "174",
+              "174",
+              "697",
+              "41.8",
+              "24,790 cr"
+            ],
+            [
+              "Matterthief Mk V",
+              "265",
+              "265",
+              "1,060",
+              "63.6",
+              "54,810 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "The B7a Matterthief is the Independent Miners Guild's coil gun: efficient, long in its reach, and named by miners who were tired of having their ore stolen.\n\nAn Assault gun: a shield gun. It hits a shield in full and a bare hull at 50 %, so it strips shields fast and leaves the hull to a heavier gun. Quick, accurate bolts, cheap on energy: the gun everyone starts with. Full damage out to 75 % of its range, falling to 50 % at the end of it. Made for light fighters and for learning to aim.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/matterthief-model.webp"
+      ],
+      "source": "76afaa81aad1",
+      "added": "2026-12-11",
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "parabellum",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Parabellum",
+      "subtitle": "Tachyon",
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Tachyon (gun)",
+          "og": true
+        },
+        {
+          "label": "Refire rate",
+          "value": "3 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "1,050 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "700 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Large",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Parabellum",
+              "1,060",
+              "265",
+              "3,212",
+              "106",
+              "54,810 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "Si vis pacem, para bellum. The Bundschuh pilots who carry it like to quote the old saying, and the Luger's top mark lives up to it: a long, heavy shot made for the hulls of the ships that run Rheinland's trade.\n\nA Railgun: a hull gun for far away. Its shots tear a bare hull in full and do 50 % against a shield that is up. They fly 50 % farther than other guns' and hit in full all the way. Keep your distance and let someone else break the shield. Made for heavy fighters.\n\nA faction's signature gun, the best of its line. No dealer sells it; only these ships' wrecks drop it: Bundschuh",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/parabellum-model.webp"
+      ],
+      "source": "ceb12641e5d1",
+      "added": "2026-12-11",
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "protector",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Protector",
+      "subtitle": "Neutron",
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Neutron (gun)",
+          "og": true
+        },
+        {
+          "label": "Refire rate",
+          "value": "4 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "550 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "600 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Large",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Protector Mk I",
+              "198",
+              "49.4",
+              "790",
+              "23.7",
+              "3,710 cr"
+            ],
+            [
+              "Protector Mk II",
+              "330",
+              "82.4",
+              "1,318",
+              "39.5",
+              "14,300 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "The O7a Protector is a neutron cannon the Unioners built to defend their own when the shipyards turned them out. Short-ranged, thrifty with power, hard on a hull.\n\nA Heavy gun: a hull gun. Slow, big bolts that tear a bare hull in full but do only 50 % against a shield that is up, so break the shield first. Full damage only out to 50 % of its range, falling to 50 % at the end of it: get close. Each shot takes 50 % more energy than a lighter gun's. Made for heavy fighters.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/protector-model.webp"
+      ],
+      "source": "49171a342c1b",
+      "added": "2026-12-11",
+      "updated": "2026-12-11"
+    },
+    {
       "id": "proximity-mine-dropper",
       "summary": "",
       "body": "",
@@ -1025,6 +2155,105 @@
       "updated": "2026-12-08"
     },
     {
+      "id": "pyros",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Pyros",
+      "subtitle": "Particle",
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Particle (gun)",
+          "og": true
+        },
+        {
+          "label": "Refire rate",
+          "value": "4 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "600 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "600 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Medium",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Pyros Mk I",
+              "284",
+              "71.1",
+              "1,138",
+              "35.6",
+              "3,710 cr"
+            ],
+            [
+              "Pyros Mk II",
+              "364",
+              "90.9",
+              "1,454",
+              "45.4",
+              "7,460 cr"
+            ],
+            [
+              "Pyros Mk III",
+              "474",
+              "119",
+              "1,897",
+              "59.3",
+              "14,300 cr"
+            ],
+            [
+              "Pyros Mk IV",
+              "954",
+              "238",
+              "3,816",
+              "119",
+              "54,810 cr"
+            ],
+            [
+              "Pyros Mk V",
+              "1,467",
+              "367",
+              "5,868",
+              "183",
+              "120,480 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "The Pyros is the Outcasts' particle gun, a close-range answer to anyone who gets past the Dragoons. It hits hard and burns power to do it.\n\nA Heavy gun: a hull gun. Slow, big bolts that tear a bare hull in full but do only 50 % against a shield that is up, so break the shield first. Full damage only out to 50 % of its range, falling to 50 % at the end of it: get close. Each shot takes 50 % more energy than a lighter gun's. Made for heavy fighters.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/pyros-model.webp"
+      ],
+      "source": "e881c2d19c96",
+      "added": "2026-12-11",
+      "updated": "2026-12-11"
+    },
+    {
       "id": "reaper",
       "summary": "",
       "body": "",
@@ -1108,6 +2337,73 @@
       "updated": "2026-12-08"
     },
     {
+      "id": "salamanca",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Salamanca",
+      "subtitle": "Neutron",
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Neutron (gun)",
+          "og": true
+        },
+        {
+          "label": "Refire rate",
+          "value": "4 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "600 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "600 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Large",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Salamanca",
+              "1,222",
+              "306",
+              "4,890",
+              "147",
+              "120,480 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "Corsair crews sing about the Salamanca, and the songs are mostly true. An Angelito made for boarding fights, it gets faster with every kill, so a Corsair wing that takes the first ship of a convoy rarely stops there.\n\nA Heavy gun: a hull gun. Slow, big bolts that tear a bare hull in full but do only 50 % against a shield that is up, so break the shield first. Full damage only out to 50 % of its range, falling to 50 % at the end of it: get close. Each shot takes 50 % more energy than a lighter gun's. Made for heavy fighters.\n\nA faction's signature gun, the best of its line. No dealer sells it; only these ships' wrecks drop it: Corsairs",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/salamanca-model.webp"
+      ],
+      "source": "e6c4416d4e9a",
+      "added": "2026-12-11",
+      "updated": "2026-12-11"
+    },
+    {
       "id": "scorpion",
       "summary": "",
       "body": "",
@@ -1189,6 +2485,89 @@
       "source": "0f784faaf522",
       "added": "2026-11-06",
       "updated": "2026-12-08"
+    },
+    {
+      "id": "scrambler",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Scrambler",
+      "subtitle": "Neutron · Kusari",
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Neutron (gun)",
+          "og": true
+        },
+        {
+          "label": "Refire rate",
+          "value": "4 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "550 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "600 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Large",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Scrambler Mk I",
+              "252",
+              "63.1",
+              "1,010",
+              "30.3",
+              "7,460 cr"
+            ],
+            [
+              "Scrambler Mk II",
+              "330",
+              "82.4",
+              "1,318",
+              "39.5",
+              "14,300 cr"
+            ],
+            [
+              "Scrambler Mk III",
+              "436",
+              "109",
+              "1,743",
+              "52.3",
+              "24,790 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "The Va-12 Scrambler is a Kusari neutron blaster made for close work: it scrambles a hull at short range and wastes little power doing it. Kusari pilots are taught to close in before they fire.\n\nA Heavy gun: a hull gun. Slow, big bolts that tear a bare hull in full but do only 50 % against a shield that is up, so break the shield first. Full damage only out to 50 % of its range, falling to 50 % at the end of it: get close. Each shot takes 50 % more energy than a lighter gun's. Made for heavy fighters.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/scrambler-model.webp"
+      ],
+      "source": "a13d09f18987",
+      "added": "2026-12-11",
+      "updated": "2026-12-11"
     },
     {
       "id": "scrapstorm",
@@ -1555,6 +2934,172 @@
       "updated": "2026-12-08"
     },
     {
+      "id": "sunblast",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Sunblast",
+      "subtitle": "Photon",
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Photon (gun)",
+          "og": true
+        },
+        {
+          "label": "Refire rate",
+          "value": "8.3 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "600 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "750 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Small",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Sunblast Mk I",
+              "98.9",
+              "98.9",
+              "824",
+              "19.8",
+              "14,300 cr"
+            ],
+            [
+              "Sunblast Mk II",
+              "131",
+              "131",
+              "1,090",
+              "26.1",
+              "24,790 cr"
+            ],
+            [
+              "Sunblast Mk III",
+              "199",
+              "199",
+              "1,656",
+              "39.8",
+              "54,810 cr"
+            ],
+            [
+              "Sunblast Mk IV",
+              "306",
+              "306",
+              "2,547",
+              "61.1",
+              "120,480 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "The Sunblast is the Gas Miners Guild's photon cannon, made to keep pirates off the gas fields. It hits harder than most guns of its kind and reaches a little less far.\n\nAn Assault gun: a shield gun. It hits a shield in full and a bare hull at 50 %, so it strips shields fast and leaves the hull to a heavier gun. Quick, accurate bolts, cheap on energy: the gun everyone starts with. Full damage out to 75 % of its range, falling to 50 % at the end of it. Made for light fighters and for learning to aim.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/sunblast-model.webp"
+      ],
+      "source": "038f5e8034d7",
+      "added": "2026-12-11",
+      "updated": "2026-12-11"
+    },
+    {
+      "id": "suncannon",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Suncannon",
+      "subtitle": "Photon",
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Photon (gun)",
+          "og": true
+        },
+        {
+          "label": "Refire rate",
+          "value": "5.9 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "600 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "750 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Small",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Suncannon Mk I",
+              "65.9",
+              "65.9",
+              "388",
+              "15.8",
+              "3,710 cr"
+            ],
+            [
+              "Suncannon Mk II",
+              "110",
+              "110",
+              "646",
+              "26.4",
+              "14,300 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "The Suncannon is the Golden Chrysanthemums' photon cannon: a fast, bright gun made for their raids on Kusari shipping. It hits a little harder than the Navy's and fires a little slower.\n\nAn Assault gun: a shield gun. It hits a shield in full and a bare hull at 50 %, so it strips shields fast and leaves the hull to a heavier gun. Quick, accurate bolts, cheap on energy: the gun everyone starts with. Full damage out to 75 % of its range, falling to 50 % at the end of it. Made for light fighters and for learning to aim.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/suncannon-model.webp"
+      ],
+      "source": "39c363e0c054",
+      "added": "2026-12-11",
+      "updated": "2026-12-11"
+    },
+    {
       "id": "talon",
       "summary": "",
       "body": "",
@@ -1788,9 +3333,9 @@
       "images": [
         "images/wiki/weapons/vassago-model.webp"
       ],
-      "source": "5fc529f33e7c",
+      "source": "b6a8edbfaa82",
       "added": "2026-11-06",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "vengeance",
@@ -1858,6 +3403,73 @@
       "source": "e406c500f9d0",
       "added": "2026-10-20",
       "updated": "2026-12-08"
+    },
+    {
+      "id": "wyrm",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Wyrm",
+      "subtitle": "Tachyon",
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Tachyon (gun)",
+          "og": true
+        },
+        {
+          "label": "Refire rate",
+          "value": "3 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "1,050 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "700 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Large",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Wyrm",
+              "1,630",
+              "408",
+              "4,939",
+              "163",
+              "120,480 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "The Outcasts of Malta keep the Wyrm for their best pilots and their worst enemies. A Dragoon with its rails lengthened and its coils re-wound, it fires faster after every kill, and a convoy that loses one ship to it seldom keeps the next.\n\nA Railgun: a hull gun for far away. Its shots tear a bare hull in full and do 50 % against a shield that is up. They fly 50 % farther than other guns' and hit in full all the way. Keep your distance and let someone else break the shield. Made for heavy fighters.\n\nA faction's signature gun, the best of its line. No dealer sells it; only these ships' wrecks drop it: Outcasts",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/wyrm-model.webp"
+      ],
+      "source": "3ec27b5f30bf",
+      "added": "2026-12-11",
+      "updated": "2026-12-11"
     }
   ]
 }

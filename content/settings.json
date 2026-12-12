@@ -3,8 +3,8 @@
   "build": "Development Build 0.5.1",
   "engine": "Unreal Engine 5.9",
   "status": {
-    "percent": 0,
-    "phase": "Rheinland Release Phase",
+    "percent": 92,
+    "phase": "Liberty Release",
     "target": "Target Release: Early 2027"
   },
   "links": {

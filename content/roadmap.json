@@ -1,74 +1,430 @@
 {
-  "phase": "Rheinland Release",
-  "percent": 0,
+  "phase": "Liberty Release",
+  "percent": 92,
   "release": "Alpha 0.5.1",
   "date": "2026-12-11",
   "areas": [
     {
-      "name": "Industry and Progression",
+      "name": "Combat",
       "items": [
         {
-          "title": "Nemesis NPCs: pirates and hunters who remember you",
-          "done": false
+          "title": "NPC combat and hostile factions",
+          "done": true
         },
         {
-          "title": "Companies (player guilds)",
-          "done": false
+          "title": "Add all guns to the game from OG",
+          "done": true
+        },
+        {
+          "title": "HUD improvement",
+          "done": true
+        },
+        {
+          "title": "NPCs fight better: group tactics and morale",
+          "done": true
+        },
+        {
+          "title": "Ship classes: tuning per class (light fighters nimble, heavy fighters heavy)",
+          "done": true
+        },
+        {
+          "title": "Mount sizes (small / medium / large) instead of gun classes",
+          "done": true
+        },
+        {
+          "title": "Weapon families and damage types: Assault, Heavy, Railgun, Laser, EMP",
+          "done": true
+        },
+        {
+          "title": "Gun range falloff, energy rework and heat",
+          "done": true
+        },
+        {
+          "title": "Torpedoes: heavy ships only, huge damage on stationary targets, massive visuals",
+          "done": true
+        },
+        {
+          "title": "Mine rework: escape tool, EMP mines, traps",
+          "done": true
+        },
+        {
+          "title": "Two new Liberty Navy guns: a Railgun (West Point) and a Laser (Willard)",
+          "done": true
+        },
+        {
+          "title": "Shields: three types, five marks, one shield for every ship",
+          "done": true
+        },
+        {
+          "title": "Combat Rework",
+          "done": true
+        },
+        {
+          "title": "Make models and VFX for existing guns (EA)",
+          "done": true
+        },
+        {
+          "title": "Loot rarity: Common to Legendary",
+          "done": true
+        },
+        {
+          "title": "Trader missions",
+          "done": true
+        },
+        {
+          "title": "Escort missions",
+          "done": true
+        },
+        {
+          "title": "When you die, your gear loses condition",
+          "done": true
         }
       ]
     },
     {
-      "name": "Online and Social",
+      "name": "Liberty systems",
       "items": [
         {
-          "title": "Pirate Roleplay",
+          "title": "System: California finished",
           "done": false
+        },
+        {
+          "title": "System: Colorado",
+          "done": false
+        },
+        {
+          "title": "System: Texas",
+          "done": false
+        },
+        {
+          "title": "System: Cortez (border)",
+          "done": false
+        },
+        {
+          "title": "Star Systems map",
+          "done": true
+        },
+        {
+          "title": "Seamless landing on planets (and launching)",
+          "done": true
+        },
+        {
+          "title": "Raise Manhattan",
+          "done": true
+        },
+        {
+          "title": "Fights in nebulae and asteroid fields",
+          "done": true
+        },
+        {
+          "title": "System: Hudson",
+          "done": true
+        },
+        {
+          "title": "System: Alaska",
+          "done": true
+        },
+        {
+          "title": "System: Magellan (border)",
+          "done": true
+        },
+        {
+          "title": "Sigma-13",
+          "done": true
+        },
+        {
+          "title": "Our station designs and docking for New York's remaining bases",
+          "done": true
+        },
+        {
+          "title": "Big Star Wars scale things in space",
+          "done": true
+        },
+        {
+          "title": "Old FL models replaced EA",
+          "done": true
+        },
+        {
+          "title": "Sigma-17",
+          "done": true
+        },
+        {
+          "title": "Fort Bush",
+          "done": true
+        },
+        {
+          "title": "Junkers bases",
+          "done": true
+        },
+        {
+          "title": "Detroit Munitions",
+          "done": true
+        },
+        {
+          "title": "Rock Bases Outlaw (Ice and Rock)",
+          "done": true
+        },
+        {
+          "title": "System: Galileo",
+          "done": true
+        },
+        {
+          "title": "System: Kepler",
+          "done": true
+        },
+        {
+          "title": "System: New York finished",
+          "done": true
+        }
+      ]
+    },
+    {
+      "name": "Ships",
+      "items": [
+        {
+          "title": "Idle cinematic cam",
+          "done": true
+        },
+        {
+          "title": "Cargo system",
+          "done": true
+        },
+        {
+          "title": "Your own hangar (multiple ships)",
+          "done": true
+        },
+        {
+          "title": "Liveries set up",
+          "done": true
+        },
+        {
+          "title": "All Liberty and civilian ships flyable, redesigned and classed",
+          "done": true
+        },
+        {
+          "title": "NPC ships in the Liberty systems and Sigma-17",
+          "done": true
+        },
+        {
+          "title": "Decal system on the ships",
+          "done": true
+        },
+        {
+          "title": "Hawk",
+          "done": true
+        },
+        {
+          "title": "Falcon",
+          "done": true
+        },
+        {
+          "title": "Eagle",
+          "done": true
+        },
+        {
+          "title": "Stiletto",
+          "done": true
+        },
+        {
+          "title": "Sabre",
+          "done": true
+        },
+        {
+          "title": "Centurion",
+          "done": true
+        },
+        {
+          "title": "Hammerhead",
+          "done": true
+        },
+        {
+          "title": "Drone",
+          "done": true
+        },
+        {
+          "title": "Clydesdale",
+          "done": true
+        },
+        {
+          "title": "Anubis",
+          "done": true
+        },
+        {
+          "title": "Hercules Heavy Lifter",
+          "done": true
+        },
+        {
+          "title": "Mining Ship (NPC)",
+          "done": true
+        },
+        {
+          "title": "Liberty Cruiser Redone",
+          "done": true
+        },
+        {
+          "title": "Rheinland Battleship Redone",
+          "done": true
+        },
+        {
+          "title": "Luxury Liner NPC Ship",
+          "done": true
+        },
+        {
+          "title": "Dragon",
+          "done": true
+        }
+      ]
+    },
+    {
+      "name": "Missions",
+      "items": [
+        {
+          "title": "Story Mission 1",
+          "done": false
+        },
+        {
+          "title": "Story Mission 2",
+          "done": false
+        },
+        {
+          "title": "Story Mission 3",
+          "done": false
+        },
+        {
+          "title": "Comm window faces: callers, stations, the ship's AI",
+          "done": true
+        },
+        {
+          "title": "Mission system and job board",
+          "done": true
+        },
+        {
+          "title": "Missions and Jobs",
+          "done": true
+        }
+      ]
+    },
+    {
+      "name": "Launch",
+      "items": [
+        {
+          "title": "Feedback / Issue system ingame",
+          "done": true
+        },
+        {
+          "title": "Admin tools: account ban/mute and CLI for alerts & reports",
+          "done": true
+        },
+        {
+          "title": "Keybinds completely configurable",
+          "done": true
+        }
+      ]
+    },
+    {
+      "name": "Online and social",
+      "items": [
+        {
+          "title": "Wings: player groups up to 6",
+          "done": false
+        },
+        {
+          "title": "Character Select and Trent and Juni",
+          "done": true
+        },
+        {
+          "title": "Seeing each other: friends",
+          "done": true
+        },
+        {
+          "title": "Talking: chat channels, comm wheel, player hails, safety",
+          "done": true
+        },
+        {
+          "title": "Multiplayer: cargo scans and formation flying",
+          "done": true
+        },
+        {
+          "title": "Walking around stations and planet bases",
+          "done": true
+        },
+        {
+          "title": "Network optimization",
+          "done": true
+        }
+      ]
+    },
+    {
+      "name": "Progression and loot",
+      "items": [
+        {
+          "title": "Fast travel",
+          "done": true
+        },
+        {
+          "title": "Death animation and VFX",
+          "done": true
+        },
+        {
+          "title": "Leave a mark: discoveries, names in the world, leaderboards",
+          "done": true
+        },
+        {
+          "title": "Pilot record, medals and titles (early-access systems)",
+          "done": true
+        },
+        {
+          "title": "Loot condition",
+          "done": true
+        },
+        {
+          "title": "Pirate start",
+          "done": true
         }
       ]
     }
   ],
   "future": [
     {
-      "name": "After Early Access",
+      "name": "Bretonia Release",
       "areas": [
         {
-          "name": "Game and tech",
+          "name": "Combat",
           "items": [
             {
-              "title": "Add Framegen",
+              "title": "Special Weapons on 2 Key: Railguns and Lasers",
               "done": false
             },
             {
-              "title": "Controller support",
+              "title": "Support ships: shield transfer, repair drones, target painting, jamming",
               "done": false
             },
             {
-              "title": "Mod support",
+              "title": "AoE Guns",
               "done": false
             },
             {
-              "title": "Subtitles",
+              "title": "Acid Weapons (DOT weapons)",
               "done": false
             },
             {
-              "title": "NPCs walking around on stations",
-              "done": false
-            }
-          ]
-        },
-        {
-          "name": "Systems and stations",
-          "items": [
-            {
-              "title": "Fog pulling over the ship in nebulas",
+              "title": "Jobs: Base attacks",
               "done": false
             },
             {
-              "title": "Bretonia and Tau stations needing new designs",
+              "title": "PvE Missions",
               "done": false
             },
             {
-              "title": "Liberty hangar, NPC ships fly in",
+              "title": "Counters: armour per hull, turret tracking, sensor signature",
+              "done": true
+            },
+            {
+              "title": "Drawing fire: the heavy fighter's tank role",
+              "done": true
+            },
+            {
+              "title": "Faction weapon identities for NPC loadouts",
               "done": true
             }
           ]
@@ -115,72 +471,19 @@
           ]
         },
         {
-          "name": "Combat",
+          "name": "Systems and stations",
           "items": [
             {
-              "title": "Special Weapons on 2 Key: Railguns and Lasers",
+              "title": "Fog pulling over the ship in nebulas",
               "done": false
             },
             {
-              "title": "Support ships: shield transfer, repair drones, target painting, jamming",
+              "title": "Bretonia and Tau stations needing new designs",
               "done": false
             },
             {
-              "title": "AoE Guns",
-              "done": false
-            },
-            {
-              "title": "Acid Weapons (DOT weapons)",
-              "done": false
-            },
-            {
-              "title": "Jobs: Base attacks",
-              "done": false
-            },
-            {
-              "title": "PvE Missions",
-              "done": false
-            },
-            {
-              "title": "Counters: armour per hull, turret tracking, sensor signature",
+              "title": "Liberty hangar, NPC ships fly in",
               "done": true
-            },
-            {
-              "title": "Drawing fire: the heavy fighter's tank role",
-              "done": true
-            },
-            {
-              "title": "Faction weapon identities for NPC loadouts",
-              "done": true
-            }
-          ]
-        },
-        {
-          "name": "Progression and loot",
-          "items": [
-            {
-              "title": "Updated Trading system",
-              "done": false
-            },
-            {
-              "title": "Old savegame singleplayer",
-              "done": false
-            },
-            {
-              "title": "Licences earned by trial missions",
-              "done": false
-            },
-            {
-              "title": "Knowledge for early access: bar rumours, patrol paths seen, the codex",
-              "done": false
-            },
-            {
-              "title": "Knowledge later: scans, hazards charted, sharing and selling charts",
-              "done": false
-            },
-            {
-              "title": "Perks that unlock actions: trading, engineering, diplomacy",
-              "done": false
             }
           ]
         },
@@ -222,6 +525,48 @@
           ]
         },
         {
+          "name": "Online and social",
+          "items": [
+            {
+              "title": "Anti-cheat: trade limits and new account limits (against botting)",
+              "done": false
+            },
+            {
+              "title": "Game master tools: run events and the war by hand",
+              "done": false
+            }
+          ]
+        },
+        {
+          "name": "Progression and loot",
+          "items": [
+            {
+              "title": "Updated Trading system",
+              "done": false
+            },
+            {
+              "title": "Old savegame singleplayer",
+              "done": false
+            },
+            {
+              "title": "Licences earned by trial missions",
+              "done": false
+            },
+            {
+              "title": "Knowledge for early access: bar rumours, patrol paths seen, the codex",
+              "done": false
+            },
+            {
+              "title": "Knowledge later: scans, hazards charted, sharing and selling charts",
+              "done": false
+            },
+            {
+              "title": "Perks that unlock actions: trading, engineering, diplomacy",
+              "done": false
+            }
+          ]
+        },
+        {
           "name": "Industry",
           "items": [
             {
@@ -247,23 +592,26 @@
           ]
         },
         {
-          "name": "Online and social",
+          "name": "Game and tech",
           "items": [
             {
-              "title": "Anti-cheat: trade limits and new account limits (against botting)",
+              "title": "Add Framegen",
               "done": false
             },
             {
-              "title": "Game master tools: run events and the war by hand",
+              "title": "Controller support",
               "done": false
-            }
-          ]
-        },
-        {
-          "name": "Industry and Progression",
-          "items": [
+            },
             {
-              "title": "Active defence: telegraphs, dodge (light fighters), parry (heavy fighters)",
+              "title": "Mod support",
+              "done": false
+            },
+            {
+              "title": "Subtitles",
+              "done": false
+            },
+            {
+              "title": "NPCs walking around on stations",
               "done": false
             }
           ]
@@ -271,46 +619,8 @@
       ]
     },
     {
-      "name": "Later",
+      "name": "Kusari Release",
       "areas": [
-        {
-          "name": "Industry",
-          "items": [
-            {
-              "title": "Extraction zones (Arc Raiders style)",
-              "done": false
-            },
-            {
-              "title": "Idea: your own mining and trading empire (hired NPCs)",
-              "done": false
-            },
-            {
-              "title": "Homebase",
-              "done": false
-            }
-          ]
-        },
-        {
-          "name": "Systems and stations",
-          "items": [
-            {
-              "title": "Day and Night setting on planets depending on players local time",
-              "done": false
-            },
-            {
-              "title": "New system types/styles",
-              "done": false
-            },
-            {
-              "title": "The Order: a place to reach in the open world",
-              "done": false
-            },
-            {
-              "title": "Cloud station gas giant base",
-              "done": false
-            }
-          ]
-        },
         {
           "name": "Combat",
           "items": [
@@ -362,6 +672,44 @@
           ]
         },
         {
+          "name": "Systems and stations",
+          "items": [
+            {
+              "title": "Day and Night setting on planets depending on players local time",
+              "done": false
+            },
+            {
+              "title": "New system types/styles",
+              "done": false
+            },
+            {
+              "title": "The Order: a place to reach in the open world",
+              "done": false
+            },
+            {
+              "title": "Cloud station gas giant base",
+              "done": false
+            }
+          ]
+        },
+        {
+          "name": "Industry",
+          "items": [
+            {
+              "title": "Extraction zones (Arc Raiders style)",
+              "done": false
+            },
+            {
+              "title": "Idea: your own mining and trading empire (hired NPCs)",
+              "done": false
+            },
+            {
+              "title": "Homebase",
+              "done": false
+            }
+          ]
+        },
+        {
           "name": "Game and tech",
           "items": [
             {
@@ -377,344 +725,31 @@
       ]
     },
     {
-      "name": "Early Access",
+      "name": "Rheinland Release",
       "areas": [
         {
-          "name": "Ships",
+          "name": "Industry and Progression",
           "items": [
             {
-              "title": "All Liberty and civilian ships flyable, redesigned and classed",
-              "done": true
+              "title": "Nemesis NPCs: pirates and hunters who remember you",
+              "done": false
             },
             {
-              "title": "NPC ships in the Liberty systems and Sigma-17",
-              "done": true
+              "title": "Active defence: telegraphs, dodge (light fighters), parry (heavy fighters)",
+              "done": false
             },
             {
-              "title": "Decal system on the ships",
-              "done": true
-            },
-            {
-              "title": "Hawk",
-              "done": true
-            },
-            {
-              "title": "Falcon",
-              "done": true
-            },
-            {
-              "title": "Eagle",
-              "done": true
-            },
-            {
-              "title": "Stiletto",
-              "done": true
-            },
-            {
-              "title": "Sabre",
-              "done": true
-            },
-            {
-              "title": "Centurion",
-              "done": true
-            },
-            {
-              "title": "Hammerhead",
-              "done": true
-            },
-            {
-              "title": "Drone",
-              "done": true
-            },
-            {
-              "title": "Clydesdale",
-              "done": true
-            },
-            {
-              "title": "Anubis",
-              "done": true
-            },
-            {
-              "title": "Hercules Heavy Lifter",
-              "done": true
-            },
-            {
-              "title": "Mining Ship (NPC)",
-              "done": true
-            },
-            {
-              "title": "Liberty Cruiser Redone",
-              "done": true
-            },
-            {
-              "title": "Rheinland Battleship Redone",
-              "done": true
-            },
-            {
-              "title": "Luxury Liner NPC Ship",
-              "done": true
-            },
-            {
-              "title": "Dragon",
-              "done": true
+              "title": "Companies (player guilds)",
+              "done": false
             }
           ]
         },
         {
-          "name": "Liberty systems",
+          "name": "Online and Social",
           "items": [
             {
-              "title": "System: California finished",
+              "title": "Pirate Roleplay",
               "done": false
-            },
-            {
-              "title": "System: Colorado",
-              "done": false
-            },
-            {
-              "title": "System: Texas",
-              "done": false
-            },
-            {
-              "title": "System: Cortez (border)",
-              "done": false
-            },
-            {
-              "title": "Raise Manhattan",
-              "done": true
-            },
-            {
-              "title": "Fights in nebulae and asteroid fields",
-              "done": true
-            },
-            {
-              "title": "System: Hudson",
-              "done": true
-            },
-            {
-              "title": "System: Alaska",
-              "done": true
-            },
-            {
-              "title": "System: Magellan (border)",
-              "done": true
-            },
-            {
-              "title": "Sigma-13",
-              "done": true
-            },
-            {
-              "title": "Our station designs and docking for New York's remaining bases",
-              "done": true
-            },
-            {
-              "title": "Big Star Wars scale things in space",
-              "done": true
-            },
-            {
-              "title": "Old FL models replaced EA",
-              "done": true
-            },
-            {
-              "title": "Sigma-17",
-              "done": true
-            },
-            {
-              "title": "Fort Bush",
-              "done": true
-            },
-            {
-              "title": "Junkers bases",
-              "done": true
-            },
-            {
-              "title": "Detroit Munitions",
-              "done": true
-            },
-            {
-              "title": "Rock Bases Outlaw (Ice and Rock)",
-              "done": true
-            },
-            {
-              "title": "System: Galileo",
-              "done": true
-            },
-            {
-              "title": "System: Kepler",
-              "done": true
-            },
-            {
-              "title": "System: New York finished",
-              "done": true
-            }
-          ]
-        },
-        {
-          "name": "Progression and loot",
-          "items": [
-            {
-              "title": "Leave a mark: discoveries, names in the world, leaderboards",
-              "done": true
-            },
-            {
-              "title": "Pilot record, medals and titles (early-access systems)",
-              "done": true
-            },
-            {
-              "title": "Loot condition",
-              "done": true
-            },
-            {
-              "title": "Pirate start",
-              "done": true
-            }
-          ]
-        },
-        {
-          "name": "Combat",
-          "items": [
-            {
-              "title": "HUD improvement",
-              "done": true
-            },
-            {
-              "title": "NPCs fight better: group tactics and morale",
-              "done": true
-            },
-            {
-              "title": "Ship classes: tuning per class (light fighters nimble, heavy fighters heavy)",
-              "done": true
-            },
-            {
-              "title": "Mount sizes (small / medium / large) instead of gun classes",
-              "done": true
-            },
-            {
-              "title": "Weapon families and damage types: Assault, Heavy, Railgun, Laser, EMP",
-              "done": true
-            },
-            {
-              "title": "Gun range falloff, energy rework and heat",
-              "done": true
-            },
-            {
-              "title": "Torpedoes: heavy ships only, huge damage on stationary targets, massive visuals",
-              "done": true
-            },
-            {
-              "title": "Mine rework: escape tool, EMP mines, traps",
-              "done": true
-            },
-            {
-              "title": "Two new Liberty Navy guns: a Railgun (West Point) and a Laser (Willard)",
-              "done": true
-            },
-            {
-              "title": "Shields: three types, five marks, one shield for every ship",
-              "done": true
-            },
-            {
-              "title": "Combat Rework",
-              "done": true
-            },
-            {
-              "title": "Make models and VFX for existing guns (EA)",
-              "done": true
-            },
-            {
-              "title": "Loot rarity: Common to Legendary",
-              "done": true
-            },
-            {
-              "title": "Trader missions",
-              "done": true
-            },
-            {
-              "title": "Escort missions",
-              "done": true
-            },
-            {
-              "title": "When you die, your gear loses condition",
-              "done": true
-            }
-          ]
-        },
-        {
-          "name": "Online and social",
-          "items": [
-            {
-              "title": "Wings: player groups up to 6",
-              "done": false
-            },
-            {
-              "title": "Character Select and Trent and Juni",
-              "done": true
-            },
-            {
-              "title": "Seeing each other: friends",
-              "done": true
-            },
-            {
-              "title": "Talking: chat channels, comm wheel, player hails, safety",
-              "done": true
-            },
-            {
-              "title": "Multiplayer: cargo scans and formation flying",
-              "done": true
-            },
-            {
-              "title": "Walking around stations and planet bases",
-              "done": true
-            },
-            {
-              "title": "Network optimization",
-              "done": true
-            }
-          ]
-        },
-        {
-          "name": "Missions",
-          "items": [
-            {
-              "title": "Story Mission 1",
-              "done": false
-            },
-            {
-              "title": "Story Mission 2",
-              "done": false
-            },
-            {
-              "title": "Story Mission 3",
-              "done": false
-            },
-            {
-              "title": "Comm window faces: callers, stations, the ship's AI",
-              "done": true
-            },
-            {
-              "title": "Mission system and job board",
-              "done": true
-            },
-            {
-              "title": "Missions and Jobs",
-              "done": true
-            }
-          ]
-        },
-        {
-          "name": "Launch",
-          "items": [
-            {
-              "title": "Feedback / Issue system ingame",
-              "done": true
-            },
-            {
-              "title": "Admin tools: account ban/mute and CLI for alerts & reports",
-              "done": true
-            },
-            {
-              "title": "Keybinds completely configurable",
-              "done": true
             }
           ]
         }

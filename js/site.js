@@ -308,7 +308,7 @@
       }).join('') + '</nav>';
   }
 
-  function orderWeaponsByLine(list) {
+  function groupWeaponsByLine(list) {
     var byLine = {};
     list.forEach(function (e) {
       var key = e.line || e.id;
@@ -322,9 +322,7 @@
       return { lead: arr[0].name || '', entries: arr };
     });
     groups.sort(function (a, b) { return a.lead.localeCompare(b.lead); });
-    var out = [];
-    groups.forEach(function (g) { g.entries.forEach(function (e) { out.push(e); }); });
-    return out;
+    return groups;
   }
 
   function groupByHouse(list, kindKey) {
@@ -403,8 +401,10 @@
             '<div class="wiki-grid">' + g.entries.map(function (e) { return wikiCardHtml(k.key, e); }).join('') + '</div></div>';
         }).join('');
       } else if (k.key === 'weapons') {
-        var ordered = orderWeaponsByLine(list);
-        body = '<div class="wiki-grid">' + ordered.map(function (e) { return wikiCardHtml(k.key, e); }).join('') + '</div>';
+        var lines = groupWeaponsByLine(list);
+        body = '<div class="wiki-weapon-lines">' + lines.map(function (g) {
+          return '<div class="wiki-weapon-line">' + g.entries.map(function (e) { return wikiCardHtml(k.key, e); }).join('') + '</div>';
+        }).join('') + '</div>';
       } else {
         body = '<div class="wiki-grid">' + list.map(function (e) { return wikiCardHtml(k.key, e); }).join('') + '</div>';
       }

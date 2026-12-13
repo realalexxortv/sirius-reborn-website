@@ -568,6 +568,12 @@ img { display: block; }
 }
 
 .wiki-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 14px; }
+.wiki-weapon-lines { display: flex; flex-direction: column; gap: 16px; }
+.wiki-weapon-line {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 240px)); gap: 14px;
+  padding-bottom: 16px; border-bottom: 1px solid #1b283d;
+}
+.wiki-weapon-line:last-child { padding-bottom: 0; border-bottom: 0; }
 .wiki-card {
   position: relative; display: flex; flex-direction: column;
   border: 1px solid #8c9bb344; border-radius: 6px; overflow: hidden;

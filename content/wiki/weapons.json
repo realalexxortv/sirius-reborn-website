@@ -6,14 +6,14 @@
       "body": "",
       "hidden": false,
       "name": "Amaterasu",
-      "subtitle": "Photon",
+      "subtitle": "Assault",
       "line": "fc_gc_gun01",
       "epic": true,
       "stats": [
         {
           "label": "Type",
-          "value": "Photon (gun)",
-          "og": true
+          "value": "Assault (gun)",
+          "og": false
         },
         {
           "label": "Refire rate",
@@ -80,14 +80,14 @@
       "body": "",
       "hidden": false,
       "name": "Angelito",
-      "subtitle": "Neutron",
+      "subtitle": "Heavy",
       "line": "fc_c_gun01",
       "epic": false,
       "stats": [
         {
           "label": "Type",
-          "value": "Neutron (gun)",
-          "og": true
+          "value": "Heavy (gun)",
+          "og": false
         },
         {
           "label": "Refire rate",
@@ -173,14 +173,14 @@
       "body": "",
       "hidden": false,
       "name": "Aphelion",
-      "subtitle": "Photon",
+      "subtitle": "Assault",
       "line": "gd_z_gun01",
       "epic": true,
       "stats": [
         {
           "label": "Type",
-          "value": "Photon (gun)",
-          "og": true
+          "value": "Assault (gun)",
+          "og": false
         },
         {
           "label": "Refire rate",
@@ -247,14 +247,14 @@
       "body": "",
       "hidden": false,
       "name": "Azrael",
-      "subtitle": "Laser",
+      "subtitle": "Assault",
       "line": "fc_lr_gun01",
       "epic": false,
       "stats": [
         {
           "label": "Type",
-          "value": "Laser (gun)",
-          "og": true
+          "value": "Assault (gun)",
+          "og": false
         },
         {
           "label": "Refire rate",
@@ -340,14 +340,14 @@
       "body": "",
       "hidden": false,
       "name": "Barrager",
-      "subtitle": "Photon",
+      "subtitle": "Assault",
       "line": "fc_j_gun01",
       "epic": false,
       "stats": [
         {
           "label": "Type",
-          "value": "Photon (gun)",
-          "og": true
+          "value": "Assault (gun)",
+          "og": false
         },
         {
           "label": "Refire rate",
@@ -417,14 +417,14 @@
       "body": "",
       "hidden": false,
       "name": "Carillon",
-      "subtitle": "Ballistic",
+      "subtitle": "Ballistic Missile",
       "line": "carillon",
       "epic": false,
       "stats": [
         {
           "label": "Type",
           "value": "Ballistic (missile launcher)",
-          "og": true
+          "og": false
         },
         {
           "label": "Refire rate",
@@ -523,14 +523,14 @@
       "body": "",
       "hidden": false,
       "name": "Cinder",
-      "subtitle": "Plasma · Liberty",
+      "subtitle": "Heavy · Liberty",
       "line": "li_gun02",
       "epic": true,
       "stats": [
         {
           "label": "Type",
-          "value": "Plasma (gun)",
-          "og": true
+          "value": "Heavy (gun)",
+          "og": false
         },
         {
           "label": "Refire rate",
@@ -597,14 +597,14 @@
       "body": "",
       "hidden": false,
       "name": "Death's Hand",
-      "subtitle": "Laser",
+      "subtitle": "Assault",
       "line": "fc_or_gun01",
       "epic": false,
       "stats": [
         {
           "label": "Type",
-          "value": "Laser (gun)",
-          "og": true
+          "value": "Assault (gun)",
+          "og": false
         },
         {
           "label": "Refire rate",
@@ -674,14 +674,14 @@
       "body": "",
       "hidden": false,
       "name": "Deepcore",
-      "subtitle": "Tachyon",
+      "subtitle": "Assault",
       "line": "gd_im_gun01",
       "epic": true,
       "stats": [
         {
           "label": "Type",
-          "value": "Tachyon (gun)",
-          "og": true
+          "value": "Assault (gun)",
+          "og": false
         },
         {
           "label": "Refire rate",
@@ -748,14 +748,14 @@
       "body": "",
       "hidden": false,
       "name": "Disinfector",
-      "subtitle": "Neutron · Kusari",
+      "subtitle": "Heavy · Kusari",
       "line": "ku_gun01",
       "epic": true,
       "stats": [
         {
           "label": "Type",
-          "value": "Neutron (gun)",
-          "og": true
+          "value": "Heavy (gun)",
+          "og": false
         },
         {
           "label": "Refire rate",
@@ -822,14 +822,14 @@
       "body": "",
       "hidden": false,
       "name": "Donner",
-      "subtitle": "EMP",
+      "subtitle": "EMP Missile",
       "line": "donner",
       "epic": false,
       "stats": [
         {
           "label": "Type",
           "value": "EMP (missile launcher)",
-          "og": true
+          "og": false
         },
         {
           "label": "Refire rate",
@@ -920,14 +920,14 @@
       "body": "",
       "hidden": false,
       "name": "Dragoon",
-      "subtitle": "Tachyon",
+      "subtitle": "Railgun",
       "line": "fc_ou_gun01",
       "epic": false,
       "stats": [
         {
           "label": "Type",
-          "value": "Tachyon (gun)",
-          "og": true
+          "value": "Railgun (gun)",
+          "og": false
         },
         {
           "label": "Refire rate",
@@ -1013,14 +1013,14 @@
       "body": "",
       "hidden": false,
       "name": "Drake",
-      "subtitle": "Plasma",
+      "subtitle": "Heavy",
       "line": "fc_h_gun01",
       "epic": false,
       "stats": [
         {
           "label": "Type",
-          "value": "Plasma (gun)",
-          "og": true
+          "value": "Heavy (gun)",
+          "og": false
         },
         {
           "label": "Refire rate",
@@ -1090,14 +1090,14 @@
       "body": "",
       "hidden": false,
       "name": "EMP Mine Dropper",
-      "subtitle": "EMP",
+      "subtitle": "EMP Mine",
       "line": "emp-mine-dropper",
       "epic": false,
       "stats": [
         {
           "label": "Type",
           "value": "EMP (mine dropper)",
-          "og": true
+          "og": false
         },
         {
           "label": "Refire rate",
@@ -1191,14 +1191,14 @@
       "body": "",
       "hidden": false,
       "name": "Exorcist",
-      "subtitle": "Laser",
+      "subtitle": "Assault",
       "line": "fc_or_gun01",
       "epic": true,
       "stats": [
         {
           "label": "Type",
-          "value": "Laser (gun)",
-          "og": true
+          "value": "Assault (gun)",
+          "og": false
         },
         {
           "label": "Refire rate",
@@ -1265,14 +1265,14 @@
       "body": "",
       "hidden": false,
       "name": "Gunslinger",
-      "subtitle": "Laser",
+      "subtitle": "Assault",
       "line": "gd_bh_gun01",
       "epic": false,
       "stats": [
         {
           "label": "Type",
-          "value": "Laser (gun)",
-          "og": true
+          "value": "Assault (gun)",
+          "og": false
         },
         {
           "label": "Refire rate",
@@ -1366,7 +1366,7 @@
       "body": "",
       "hidden": false,
       "name": "Hanabi",
-      "subtitle": "Swarm",
+      "subtitle": "Swarm Missile",
       "line": "hanabi",
       "epic": false,
       "stats": [
@@ -1472,14 +1472,14 @@
       "body": "",
       "hidden": false,
       "name": "Helios",
-      "subtitle": "Photon",
+      "subtitle": "Assault",
       "line": "gd_z_gun01",
       "epic": false,
       "stats": [
         {
           "label": "Type",
-          "value": "Photon (gun)",
-          "og": true
+          "value": "Assault (gun)",
+          "og": false
         },
         {
           "label": "Refire rate",
@@ -1565,14 +1565,14 @@
       "body": "",
       "hidden": false,
       "name": "Hellflurry",
-      "subtitle": "Tachyon",
+      "subtitle": "Assault",
       "line": "fc_lh_gun01",
       "epic": false,
       "stats": [
         {
           "label": "Type",
-          "value": "Tachyon (gun)",
-          "og": true
+          "value": "Assault (gun)",
+          "og": false
         },
         {
           "label": "Refire rate",
@@ -1642,14 +1642,14 @@
       "body": "",
       "hidden": false,
       "name": "Hellstorm",
-      "subtitle": "Tachyon",
+      "subtitle": "Assault",
       "line": "fc_lh_gun01",
       "epic": true,
       "stats": [
         {
           "label": "Type",
-          "value": "Tachyon (gun)",
-          "og": true
+          "value": "Assault (gun)",
+          "og": false
         },
         {
           "label": "Refire rate",
@@ -1716,14 +1716,14 @@
       "body": "",
       "hidden": false,
       "name": "Inquisitor",
-      "subtitle": "Neutron",
+      "subtitle": "Heavy",
       "line": "fc_or_gun02",
       "epic": true,
       "stats": [
         {
           "label": "Type",
-          "value": "Neutron (gun)",
-          "og": true
+          "value": "Heavy (gun)",
+          "og": false
         },
         {
           "label": "Refire rate",
@@ -1790,14 +1790,14 @@
       "body": "",
       "hidden": false,
       "name": "Justice",
-      "subtitle": "Laser · Liberty",
+      "subtitle": "Assault · Liberty",
       "line": "li_gun01",
       "epic": false,
       "stats": [
         {
           "label": "Type",
-          "value": "Laser (gun)",
-          "og": true
+          "value": "Assault (gun)",
+          "og": false
         },
         {
           "label": "Refire rate",
@@ -1899,14 +1899,14 @@
       "body": "",
       "hidden": false,
       "name": "Kurokiba",
-      "subtitle": "Plasma",
+      "subtitle": "Heavy",
       "line": "fc_h_gun01",
       "epic": true,
       "stats": [
         {
           "label": "Type",
-          "value": "Plasma (gun)",
-          "og": true
+          "value": "Heavy (gun)",
+          "og": false
         },
         {
           "label": "Refire rate",
@@ -1973,14 +1973,14 @@
       "body": "",
       "hidden": false,
       "name": "Last Stand",
-      "subtitle": "Neutron",
+      "subtitle": "Heavy",
       "line": "fc_u_gun01",
       "epic": true,
       "stats": [
         {
           "label": "Type",
-          "value": "Neutron (gun)",
-          "og": true
+          "value": "Heavy (gun)",
+          "og": false
         },
         {
           "label": "Refire rate",
@@ -2047,14 +2047,14 @@
       "body": "",
       "hidden": false,
       "name": "Lavablade",
-      "subtitle": "Plasma · Liberty",
+      "subtitle": "Heavy · Liberty",
       "line": "li_gun02",
       "epic": false,
       "stats": [
         {
           "label": "Type",
-          "value": "Plasma (gun)",
-          "og": true
+          "value": "Heavy (gun)",
+          "og": false
         },
         {
           "label": "Refire rate",
@@ -2148,14 +2148,14 @@
       "body": "",
       "hidden": false,
       "name": "Luger",
-      "subtitle": "Tachyon",
+      "subtitle": "Railgun",
       "line": "fc_b_gun01",
       "epic": false,
       "stats": [
         {
           "label": "Type",
-          "value": "Tachyon (gun)",
-          "og": true
+          "value": "Railgun (gun)",
+          "og": false
         },
         {
           "label": "Refire rate",
@@ -2225,14 +2225,14 @@
       "body": "",
       "hidden": false,
       "name": "Maltese Cross",
-      "subtitle": "Particle",
+      "subtitle": "Heavy",
       "line": "fc_ou_gun02",
       "epic": true,
       "stats": [
         {
           "label": "Type",
-          "value": "Particle (gun)",
-          "og": true
+          "value": "Heavy (gun)",
+          "og": false
         },
         {
           "label": "Refire rate",
@@ -2299,14 +2299,14 @@
       "body": "",
       "hidden": false,
       "name": "Matterthief",
-      "subtitle": "Tachyon",
+      "subtitle": "Assault",
       "line": "gd_im_gun01",
       "epic": false,
       "stats": [
         {
           "label": "Type",
-          "value": "Tachyon (gun)",
-          "og": true
+          "value": "Assault (gun)",
+          "og": false
         },
         {
           "label": "Refire rate",
@@ -2392,14 +2392,14 @@
       "body": "",
       "hidden": false,
       "name": "Parabellum",
-      "subtitle": "Tachyon",
+      "subtitle": "Railgun",
       "line": "fc_b_gun01",
       "epic": true,
       "stats": [
         {
           "label": "Type",
-          "value": "Tachyon (gun)",
-          "og": true
+          "value": "Railgun (gun)",
+          "og": false
         },
         {
           "label": "Refire rate",
@@ -2466,14 +2466,14 @@
       "body": "",
       "hidden": false,
       "name": "Peacemaker",
-      "subtitle": "Laser",
+      "subtitle": "Assault",
       "line": "gd_bh_gun01",
       "epic": true,
       "stats": [
         {
           "label": "Type",
-          "value": "Laser (gun)",
-          "og": true
+          "value": "Assault (gun)",
+          "og": false
         },
         {
           "label": "Refire rate",
@@ -2540,14 +2540,14 @@
       "body": "",
       "hidden": false,
       "name": "Protector",
-      "subtitle": "Neutron",
+      "subtitle": "Heavy",
       "line": "fc_u_gun01",
       "epic": false,
       "stats": [
         {
           "label": "Type",
-          "value": "Neutron (gun)",
-          "og": true
+          "value": "Heavy (gun)",
+          "og": false
         },
         {
           "label": "Refire rate",
@@ -2617,14 +2617,14 @@
       "body": "",
       "hidden": false,
       "name": "Proximity Mine Dropper",
-      "subtitle": "Proximity",
+      "subtitle": "Proximity Mine",
       "line": "proximity-mine-dropper",
       "epic": false,
       "stats": [
         {
           "label": "Type",
           "value": "Proximity (mine dropper)",
-          "og": true
+          "og": false
         },
         {
           "label": "Refire rate",
@@ -2718,14 +2718,14 @@
       "body": "",
       "hidden": false,
       "name": "Pyros",
-      "subtitle": "Particle",
+      "subtitle": "Heavy",
       "line": "fc_ou_gun02",
       "epic": false,
       "stats": [
         {
           "label": "Type",
-          "value": "Particle (gun)",
-          "og": true
+          "value": "Heavy (gun)",
+          "og": false
         },
         {
           "label": "Refire rate",
@@ -2811,14 +2811,14 @@
       "body": "",
       "hidden": false,
       "name": "Reaper",
-      "subtitle": "Neutron",
+      "subtitle": "Heavy",
       "line": "fc_or_gun02",
       "epic": false,
       "stats": [
         {
           "label": "Type",
-          "value": "Neutron (gun)",
-          "og": true
+          "value": "Heavy (gun)",
+          "og": false
         },
         {
           "label": "Refire rate",
@@ -2888,14 +2888,14 @@
       "body": "",
       "hidden": false,
       "name": "Salamanca",
-      "subtitle": "Neutron",
+      "subtitle": "Heavy",
       "line": "fc_c_gun01",
       "epic": true,
       "stats": [
         {
           "label": "Type",
-          "value": "Neutron (gun)",
-          "og": true
+          "value": "Heavy (gun)",
+          "og": false
         },
         {
           "label": "Refire rate",
@@ -2962,14 +2962,14 @@
       "body": "",
       "hidden": false,
       "name": "Scorpion",
-      "subtitle": "Particle",
+      "subtitle": "Heavy",
       "line": "fc_x_gun01",
       "epic": false,
       "stats": [
         {
           "label": "Type",
-          "value": "Particle (gun)",
-          "og": true
+          "value": "Heavy (gun)",
+          "og": false
         },
         {
           "label": "Refire rate",
@@ -3047,14 +3047,14 @@
       "body": "",
       "hidden": false,
       "name": "Scrambler",
-      "subtitle": "Neutron · Kusari",
+      "subtitle": "Heavy · Kusari",
       "line": "ku_gun01",
       "epic": false,
       "stats": [
         {
           "label": "Type",
-          "value": "Neutron (gun)",
-          "og": true
+          "value": "Heavy (gun)",
+          "og": false
         },
         {
           "label": "Refire rate",
@@ -3132,14 +3132,14 @@
       "body": "",
       "hidden": false,
       "name": "Scrapstorm",
-      "subtitle": "Photon",
+      "subtitle": "Assault",
       "line": "fc_j_gun01",
       "epic": true,
       "stats": [
         {
           "label": "Type",
-          "value": "Photon (gun)",
-          "og": true
+          "value": "Assault (gun)",
+          "og": false
         },
         {
           "label": "Refire rate",
@@ -3206,7 +3206,7 @@
       "body": "",
       "hidden": false,
       "name": "Singularity Mine Dropper",
-      "subtitle": "Singularity",
+      "subtitle": "Singularity Mine",
       "line": "singularity-mine-dropper",
       "epic": false,
       "stats": [
@@ -3307,14 +3307,14 @@
       "body": "",
       "hidden": false,
       "name": "Solarflare",
-      "subtitle": "Photon",
+      "subtitle": "Assault",
       "line": "gd_gm_gun01",
       "epic": true,
       "stats": [
         {
           "label": "Type",
-          "value": "Photon (gun)",
-          "og": true
+          "value": "Assault (gun)",
+          "og": false
         },
         {
           "label": "Refire rate",
@@ -3381,14 +3381,14 @@
       "body": "",
       "hidden": false,
       "name": "Starbeam",
-      "subtitle": "Laser",
+      "subtitle": "Assault",
       "line": "starbeam",
       "epic": false,
       "stats": [
         {
           "label": "Type",
-          "value": "Laser (gun)",
-          "og": true
+          "value": "Assault (gun)",
+          "og": false
         },
         {
           "label": "Refire rate",
@@ -3490,14 +3490,14 @@
       "body": "",
       "hidden": false,
       "name": "Stunpulse",
-      "subtitle": "Pulse",
+      "subtitle": "EMP",
       "line": "stunpulse",
       "epic": false,
       "stats": [
         {
           "label": "Type",
-          "value": "Pulse (gun)",
-          "og": true
+          "value": "EMP (gun)",
+          "og": false
         },
         {
           "label": "Refire rate",
@@ -3583,14 +3583,14 @@
       "body": "",
       "hidden": false,
       "name": "Sunblast",
-      "subtitle": "Photon",
+      "subtitle": "Assault",
       "line": "gd_gm_gun01",
       "epic": false,
       "stats": [
         {
           "label": "Type",
-          "value": "Photon (gun)",
-          "og": true
+          "value": "Assault (gun)",
+          "og": false
         },
         {
           "label": "Refire rate",
@@ -3668,14 +3668,14 @@
       "body": "",
       "hidden": false,
       "name": "Suncannon",
-      "subtitle": "Photon",
+      "subtitle": "Assault",
       "line": "fc_gc_gun01",
       "epic": false,
       "stats": [
         {
           "label": "Type",
-          "value": "Photon (gun)",
-          "og": true
+          "value": "Assault (gun)",
+          "og": false
         },
         {
           "label": "Refire rate",
@@ -3745,14 +3745,14 @@
       "body": "",
       "hidden": false,
       "name": "Talon",
-      "subtitle": "Homing",
+      "subtitle": "Homing Missile",
       "line": "talon",
       "epic": false,
       "stats": [
         {
           "label": "Type",
           "value": "Homing (missile launcher)",
-          "og": true
+          "og": false
         },
         {
           "label": "Refire rate",
@@ -3851,14 +3851,14 @@
       "body": "",
       "hidden": false,
       "name": "Tarantula",
-      "subtitle": "Particle",
+      "subtitle": "Heavy",
       "line": "fc_x_gun01",
       "epic": true,
       "stats": [
         {
           "label": "Type",
-          "value": "Particle (gun)",
-          "og": true
+          "value": "Heavy (gun)",
+          "og": false
         },
         {
           "label": "Refire rate",
@@ -3925,14 +3925,14 @@
       "body": "",
       "hidden": false,
       "name": "Vassago",
-      "subtitle": "Laser",
+      "subtitle": "Assault",
       "line": "fc_lr_gun01",
       "epic": true,
       "stats": [
         {
           "label": "Type",
-          "value": "Laser (gun)",
-          "og": true
+          "value": "Assault (gun)",
+          "og": false
         },
         {
           "label": "Refire rate",
@@ -3999,14 +3999,14 @@
       "body": "",
       "hidden": false,
       "name": "Vengeance",
-      "subtitle": "Laser · Liberty",
+      "subtitle": "Assault · Liberty",
       "line": "li_gun01",
       "epic": true,
       "stats": [
         {
           "label": "Type",
-          "value": "Laser (gun)",
-          "og": true
+          "value": "Assault (gun)",
+          "og": false
         },
         {
           "label": "Refire rate",
@@ -4073,14 +4073,14 @@
       "body": "",
       "hidden": false,
       "name": "Wyrm",
-      "subtitle": "Tachyon",
+      "subtitle": "Railgun",
       "line": "fc_ou_gun01",
       "epic": true,
       "stats": [
         {
           "label": "Type",
-          "value": "Tachyon (gun)",
-          "og": true
+          "value": "Railgun (gun)",
+          "og": false
         },
         {
           "label": "Refire rate",

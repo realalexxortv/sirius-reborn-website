@@ -7,6 +7,7 @@
       "hidden": false,
       "name": "Alcatraz Depot",
       "subtitle": "California",
+      "house": "Liberty",
       "stats": [
         {
           "label": "System",
@@ -37,6 +38,7 @@
       "hidden": false,
       "name": "Ames Research Station",
       "subtitle": "Kepler",
+      "house": "Independent Worlds",
       "stats": [
         {
           "label": "System",
@@ -67,6 +69,7 @@
       "hidden": false,
       "name": "Asteroid Miner",
       "subtitle": "Magellan",
+      "house": "Independent Worlds",
       "stats": [
         {
           "label": "System",
@@ -97,6 +100,7 @@
       "hidden": false,
       "name": "Atka Research Station",
       "subtitle": "Sigma-17",
+      "house": "Border Worlds",
       "stats": [
         {
           "label": "System",
@@ -127,6 +131,7 @@
       "hidden": false,
       "name": "Baltimore Shipyard",
       "subtitle": "New York",
+      "house": "Liberty",
       "stats": [
         {
           "label": "System",
@@ -157,6 +162,7 @@
       "hidden": false,
       "name": "Barrow Base",
       "subtitle": "Hudson",
+      "house": "Independent Worlds",
       "stats": [
         {
           "label": "System",
@@ -187,6 +193,7 @@
       "hidden": false,
       "name": "Battleship Missouri",
       "subtitle": "New York",
+      "house": "Liberty",
       "stats": [
         {
           "label": "System",
@@ -217,6 +224,7 @@
       "hidden": false,
       "name": "Buffalo Base",
       "subtitle": "New York",
+      "house": "Liberty",
       "stats": [
         {
           "label": "System",
@@ -247,6 +255,7 @@
       "hidden": false,
       "name": "Dawson Base",
       "subtitle": "Hudson",
+      "house": "Independent Worlds",
       "stats": [
         {
           "label": "System",
@@ -277,6 +286,7 @@
       "hidden": false,
       "name": "Detroit Munitions",
       "subtitle": "New York",
+      "house": "Liberty",
       "stats": [
         {
           "label": "System",
@@ -307,6 +317,7 @@
       "hidden": false,
       "name": "Fort Bush",
       "subtitle": "New York",
+      "house": "Liberty",
       "stats": [
         {
           "label": "System",
@@ -337,6 +348,7 @@
       "hidden": false,
       "name": "Freeport 2",
       "subtitle": "Bering",
+      "house": "Independent Worlds",
       "stats": [
         {
           "label": "System",
@@ -367,6 +379,7 @@
       "hidden": false,
       "name": "Freeport 4",
       "subtitle": "Magellan",
+      "house": "Independent Worlds",
       "stats": [
         {
           "label": "System",
@@ -397,6 +410,7 @@
       "hidden": false,
       "name": "Gas Miner",
       "subtitle": "Sigma-13",
+      "house": "Border Worlds",
       "stats": [
         {
           "label": "System",
@@ -427,6 +441,7 @@
       "hidden": false,
       "name": "Gas Miner Naha",
       "subtitle": "Sigma-13",
+      "house": "Border Worlds",
       "stats": [
         {
           "label": "System",
@@ -457,6 +472,7 @@
       "hidden": false,
       "name": "Gas Miner Ogashawa",
       "subtitle": "Sigma-19",
+      "house": "Border Worlds",
       "stats": [
         {
           "label": "System",
@@ -487,6 +503,7 @@
       "hidden": false,
       "name": "Leiden Base",
       "subtitle": "Galileo",
+      "house": "Independent Worlds",
       "stats": [
         {
           "label": "System",
@@ -517,6 +534,7 @@
       "hidden": false,
       "name": "LPI Huntsville",
       "subtitle": "Texas",
+      "house": "Liberty",
       "stats": [
         {
           "label": "System",
@@ -547,6 +565,7 @@
       "hidden": false,
       "name": "Luxury Liner Hawaii",
       "subtitle": "Sigma-19",
+      "house": "Border Worlds",
       "stats": [
         {
           "label": "System",
@@ -577,6 +596,7 @@
       "hidden": false,
       "name": "Mactan Base",
       "subtitle": "Magellan",
+      "house": "Independent Worlds",
       "stats": [
         {
           "label": "System",
@@ -607,6 +627,7 @@
       "hidden": false,
       "name": "Montezuma Base",
       "subtitle": "Cortez",
+      "house": "Independent Worlds",
       "stats": [
         {
           "label": "System",
@@ -637,6 +658,7 @@
       "hidden": false,
       "name": "Newark Station",
       "subtitle": "New York",
+      "house": "Liberty",
       "stats": [
         {
           "label": "System",
@@ -667,6 +689,7 @@
       "hidden": false,
       "name": "Nome Base",
       "subtitle": "Kepler",
+      "house": "Independent Worlds",
       "stats": [
         {
           "label": "System",
@@ -697,6 +720,7 @@
       "hidden": false,
       "name": "Orbital Station",
       "subtitle": "New York",
+      "house": "Liberty",
       "stats": [
         {
           "label": "System",
@@ -727,6 +751,7 @@
       "hidden": false,
       "name": "Ouray Base",
       "subtitle": "Colorado",
+      "house": "Liberty",
       "stats": [
         {
           "label": "System",
@@ -757,6 +782,7 @@
       "hidden": false,
       "name": "Pacifica Base",
       "subtitle": "Bering",
+      "house": "Independent Worlds",
       "stats": [
         {
           "label": "System",
@@ -787,6 +813,7 @@
       "hidden": false,
       "name": "Padua Base",
       "subtitle": "Galileo",
+      "house": "Independent Worlds",
       "stats": [
         {
           "label": "System",
@@ -817,6 +844,7 @@
       "hidden": false,
       "name": "Rochester Base",
       "subtitle": "New York",
+      "house": "Liberty",
       "stats": [
         {
           "label": "System",
@@ -847,6 +875,7 @@
       "hidden": false,
       "name": "San Diego Border Station",
       "subtitle": "California",
+      "house": "Liberty",
       "stats": [
         {
           "label": "System",
@@ -877,6 +906,7 @@
       "hidden": false,
       "name": "Skagway Base",
       "subtitle": "Alaska",
+      "house": "Liberty",
       "stats": [
         {
           "label": "System",
@@ -907,6 +937,7 @@
       "hidden": false,
       "name": "Trenton Outpost",
       "subtitle": "New York",
+      "house": "Liberty",
       "stats": [
         {
           "label": "System",
@@ -937,6 +968,7 @@
       "hidden": false,
       "name": "West Point Military Academy",
       "subtitle": "New York",
+      "house": "Liberty",
       "stats": [
         {
           "label": "System",
@@ -967,6 +999,7 @@
       "hidden": false,
       "name": "Willard Research Station",
       "subtitle": "California",
+      "house": "Liberty",
       "stats": [
         {
           "label": "System",
@@ -997,6 +1030,7 @@
       "hidden": false,
       "name": "Yanagi Depot",
       "subtitle": "Sigma-13",
+      "house": "Border Worlds",
       "stats": [
         {
           "label": "System",

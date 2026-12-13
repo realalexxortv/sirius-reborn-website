@@ -308,7 +308,14 @@
       }).join('') + '</nav>';
   }
 
-  function orderWeaponsByLine(list) {
+  function wikiWeaponSubtabsHtml(active) {
+    return '<nav class="wiki-subtabs" aria-label="Weapons views">' +
+      '<a href="#/wiki/weapons"' + (active === 'list' ? ' aria-current="page"' : '') + '>All Weapons</a>' +
+      '<a class="wiki-subtab-epic" href="#/wiki/weapons/affixes"' + (active === 'affixes' ? ' aria-current="page"' : '') + '>Affixes</a>' +
+    '</nav>';
+  }
+
+  function groupWeaponsByLine(list) {
     var byLine = {};
     list.forEach(function (e) {
       var key = e.line || e.id;
@@ -322,9 +329,7 @@
       return { lead: arr[0].name || '', entries: arr };
     });
     groups.sort(function (a, b) { return a.lead.localeCompare(b.lead); });
-    var out = [];
-    groups.forEach(function (g) { g.entries.forEach(function (e) { out.push(e); }); });
-    return out;
+    return groups;
   }
 
   function groupByHouse(list, kindKey) {
@@ -403,13 +408,16 @@
             '<div class="wiki-grid">' + g.entries.map(function (e) { return wikiCardHtml(k.key, e); }).join('') + '</div></div>';
         }).join('');
       } else if (k.key === 'weapons') {
-        var ordered = orderWeaponsByLine(list);
-        body = '<div class="wiki-grid">' + ordered.map(function (e) { return wikiCardHtml(k.key, e); }).join('') + '</div>';
+        var lines = groupWeaponsByLine(list);
+        body = '<div class="wiki-weapon-lines">' + lines.map(function (g) {
+          return '<div class="wiki-weapon-line">' + g.entries.map(function (e) { return wikiCardHtml(k.key, e); }).join('') + '</div>';
+        }).join('') + '</div>';
       } else {
         body = '<div class="wiki-grid">' + list.map(function (e) { return wikiCardHtml(k.key, e); }).join('') + '</div>';
       }
       view.innerHTML = '<div class="wiki">' +
         wikiSubNavHtml(k.key) +
+        (k.key === 'weapons' ? wikiWeaponSubtabsHtml('list') : '') +
         jump +
         '<section class="wiki-section" id="wiki-section-' + esc(k.key) + '">' + body + '</section></div>';
       view.querySelectorAll('.wiki-jump button').forEach(function (b) {
@@ -418,6 +426,46 @@
           if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
         });
       });
+    });
+  }
+
+  function renderWikiAffixes() {
+    setHead('Weapon Affixes', 'Sirius Wiki · Weapons', 'Weapon Affixes | Wiki');
+    return loadWiki('weapons').then(function (list) {
+      var baseByLine = {};
+      list.forEach(function (e) { if (e.line && !e.epic) baseByLine[e.line] = e; });
+      var byAffix = {};
+      list.forEach(function (e) {
+        var tr = (e.stats || []).filter(function (r) { return r.label === 'Trait'; })[0];
+        if (!tr || !tr.value) return;
+        var idx = tr.value.indexOf(':');
+        var name = idx > 0 ? tr.value.slice(0, idx).trim() : tr.value.trim();
+        var desc = idx > 0 ? tr.value.slice(idx + 1).trim() : '';
+        if (!byAffix[name]) byAffix[name] = { name: name, desc: desc, weapons: [] };
+        byAffix[name].weapons.push(e);
+      });
+      var affixes = Object.keys(byAffix).sort(function (a, b) { return a.localeCompare(b); }).map(function (k) {
+        var g = byAffix[k];
+        g.weapons.sort(function (a, b) { return (a.name || '').localeCompare(b.name || ''); });
+        return g;
+      });
+      var html = affixes.map(function (a) {
+        var chips = a.weapons.map(function (w) {
+          var base = w.line ? baseByLine[w.line] : null;
+          return '<a class="wiki-affix-chip" href="#/wiki/weapons/' + encodeURIComponent(w.id) + '">' +
+            '<b>' + esc(w.name) + '</b>' + (base ? ' <span>(' + esc(base.name) + ')</span>' : '') + '</a>';
+        }).join('');
+        return '<section class="wiki-affix-card">' +
+          '<div class="wiki-affix-head"><h3>' + esc(a.name) + '</h3>' +
+            '<span class="wiki-affix-count">' + a.weapons.length + (a.weapons.length === 1 ? ' weapon' : ' weapons') + '</span></div>' +
+          (a.desc ? '<p class="wiki-affix-desc">' + esc(a.desc) + '</p>' : '') +
+          '<div class="wiki-affix-weapons">' + chips + '</div></section>';
+      }).join('');
+      view.innerHTML = '<div class="wiki">' +
+        wikiSubNavHtml('weapons') +
+        wikiWeaponSubtabsHtml('affixes') +
+        '<p class="wiki-intro">Signature Epic weapon bonuses and every gun that carries them.</p>' +
+        (html ? '<div class="wiki-affixes">' + html + '</div>' : '<p class="empty">No weapon affixes yet.</p>') + '</div>';
     });
   }
 
@@ -547,7 +595,7 @@
     else if (parts[0] === 'news' && parts[1]) job = renderPost(parts[1]);
     else if (parts[0] === 'roadmap') { navKey = 'roadmap'; job = renderRoadmap(); }
     else if (parts[0] === 'map') { navKey = 'map'; job = renderMap(parts[1]); }
-    else if (parts[0] === 'wiki') { navKey = 'wiki'; job = parts[2] ? renderWikiEntry(parts[1], parts[2]) : renderWiki(parts[1]); }
+    else if (parts[0] === 'wiki') { navKey = 'wiki'; job = parts[1] === 'weapons' && parts[2] === 'affixes' ? renderWikiAffixes() : parts[2] ? renderWikiEntry(parts[1], parts[2]) : renderWiki(parts[1]); }
     else if (SR.PAGES.indexOf(parts[0]) >= 0) { navKey = parts[0]; job = renderPage(parts[0]); }
     else job = Promise.resolve(renderNotFound());
 

@@ -523,6 +523,44 @@ img { display: block; }
   box-shadow: 0 0 14px #4fa9ff44;
 }
 
+.wiki-subtabs { display: flex; flex-wrap: wrap; gap: 8px; margin: -6px 0 22px; }
+.wiki-subtabs a {
+  padding: 6px 14px;
+  font-size: 14px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;
+  color: var(--ink-2); text-decoration: none;
+  background: #0c1422; border: 1px solid #8c9bb344; border-radius: 4px;
+  transition: border-color .15s, box-shadow .15s, color .15s;
+}
+.wiki-subtabs a:hover, .wiki-subtabs a:focus-visible { color: #fff; border-color: #4fa9ffaa; outline: none; }
+.wiki-subtabs a[aria-current="page"] { color: #fff; border-color: #4fa9ffcc; background: #142640; }
+.wiki-subtabs a.wiki-subtab-epic { border-color: #a855f766; color: #e9d5ff; }
+.wiki-subtabs a.wiki-subtab-epic:hover,
+.wiki-subtabs a.wiki-subtab-epic[aria-current="page"] {
+  color: #fff; border-color: #c084fc; background: #26143d; box-shadow: 0 0 12px #a855f744;
+}
+
+.wiki-affixes { display: flex; flex-direction: column; gap: 14px; max-width: 860px; }
+.wiki-affix-card {
+  padding: 16px 20px;
+  border: 1px solid #a855f755; border-left: 3px solid #c084fc; border-radius: 6px;
+  background: linear-gradient(180deg, #161024, #0b0914);
+}
+.wiki-affix-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 6px; }
+.wiki-affix-head h3 { margin: 0; font-family: var(--serif); font-size: 19px; font-weight: 600; letter-spacing: .04em; color: #f3e8ff; }
+.wiki-affix-count { font-size: 13px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); }
+.wiki-affix-desc { margin: 0 0 12px; font-size: 16px; line-height: 1.5; color: #d8c8ec; }
+.wiki-affix-weapons { display: flex; flex-wrap: wrap; gap: 8px; }
+.wiki-affix-chip {
+  display: inline-flex; align-items: baseline; gap: 5px;
+  padding: 5px 12px; border-radius: 4px;
+  border: 1px solid #a855f777; background: #221236;
+  text-decoration: none; font-size: 14.5px; color: #f3e8ff;
+  transition: border-color .15s, box-shadow .15s;
+}
+.wiki-affix-chip b { font-weight: 600; }
+.wiki-affix-chip span { font-size: 13px; color: #c4a7e7; }
+.wiki-affix-chip:hover, .wiki-affix-chip:focus-visible { border-color: #d8b4fe; box-shadow: 0 0 12px #a855f755; outline: none; }
+
 .wiki-jump {
   display: flex; flex-wrap: wrap; gap: 10px;
   margin: 0 0 26px;
@@ -568,6 +606,12 @@ img { display: block; }
 }
 
 .wiki-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 14px; }
+.wiki-weapon-lines { display: flex; flex-direction: column; gap: 16px; }
+.wiki-weapon-line {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 240px)); gap: 14px;
+  padding-bottom: 16px; border-bottom: 1px solid #1b283d;
+}
+.wiki-weapon-line:last-child { padding-bottom: 0; border-bottom: 0; }
 .wiki-card {
   position: relative; display: flex; flex-direction: column;
   border: 1px solid #8c9bb344; border-radius: 6px; overflow: hidden;

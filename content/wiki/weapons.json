@@ -168,6 +168,80 @@
       "updated": "2026-12-11"
     },
     {
+      "id": "aphelion",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Aphelion",
+      "subtitle": "Photon",
+      "line": "gd_z_gun01",
+      "epic": true,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Photon (gun)",
+          "og": true
+        },
+        {
+          "label": "Refire rate",
+          "value": "5.9 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "650 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "700 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Small",
+          "og": false
+        },
+        {
+          "label": "Trait",
+          "value": "Built to last: Never loses condition, half the repair cost",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Aphelion",
+              "221",
+              "221",
+              "1,299",
+              "53",
+              "54,810 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "Out past the farthest Freeports there is no shipyard down the lane to fix a burnt coil. The Zoners sealed the Helios's top mark for the long haul: the Aphelion keeps firing through years of border dust without wearing down.\n\nAn Assault gun: a shield gun. It hits a shield in full and a bare hull at 50 %, so it strips shields fast and leaves the hull to a heavier gun. Quick, accurate bolts, cheap on energy: the gun everyone starts with. Full damage out to 75 % of its range, falling to 50 % at the end of it. Made for light fighters and for learning to aim.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/helios-model.webp"
+      ],
+      "source": "fa71e69995fb",
+      "added": "2026-12-13",
+      "updated": "2026-12-13"
+    },
+    {
       "id": "azrael",
       "summary": "",
       "body": "",
@@ -444,6 +518,80 @@
       "updated": "2026-12-08"
     },
     {
+      "id": "cinder",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Cinder",
+      "subtitle": "Plasma · Liberty",
+      "line": "li_gun02",
+      "epic": true,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Plasma (gun)",
+          "og": true
+        },
+        {
+          "label": "Refire rate",
+          "value": "2 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "600 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "500 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Large",
+          "og": false
+        },
+        {
+          "label": "Trait",
+          "value": "Overcharge: +25 % on a ship whose shield is down",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Cinder",
+              "790",
+              "198",
+              "1,581",
+              "98.8",
+              "14,300 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "Liberty Navy heavy wings pair the Justice with the Cinder, a Lavablade over-gassed to melt bare hulls the moment their shields drop.\n\nA Heavy gun: a hull gun. Slow, big bolts that tear a bare hull in full but do only 50 % against a shield that is up, so break the shield first. Full damage only out to 50 % of its range, falling to 50 % at the end of it: get close. Each shot takes 50 % more energy than a lighter gun's. Made for heavy fighters.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/lavablade-model.webp"
+      ],
+      "source": "31445063b9c8",
+      "added": "2026-12-13",
+      "updated": "2026-12-13"
+    },
+    {
       "id": "death-s-hand",
       "summary": "",
       "body": "",
@@ -519,6 +667,80 @@
       "source": "1248062e05dd",
       "added": "2026-10-20",
       "updated": "2026-12-08"
+    },
+    {
+      "id": "deepcore",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Deepcore",
+      "subtitle": "Tachyon",
+      "line": "gd_im_gun01",
+      "epic": true,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Tachyon (gun)",
+          "og": true
+        },
+        {
+          "label": "Refire rate",
+          "value": "4 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "700 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "700 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Medium",
+          "og": false
+        },
+        {
+          "label": "Trait",
+          "value": "Excavator: +20 % on a ship whose shield is down; better salvage and ore yield",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Deepcore",
+              "265",
+              "265",
+              "1,060",
+              "63.6",
+              "54,810 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "The IMG built the Deepcore to crack dense nickel-iron veins without shattering the ore inside. Turned on a ship whose shields are gone, it peels armour plates the same clean way.\n\nAn Assault gun: a shield gun. It hits a shield in full and a bare hull at 50 %, so it strips shields fast and leaves the hull to a heavier gun. Quick, accurate bolts, cheap on energy: the gun everyone starts with. Full damage out to 75 % of its range, falling to 50 % at the end of it. Made for light fighters and for learning to aim.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/matterthief-model.webp"
+      ],
+      "source": "76afaa81aad1",
+      "added": "2026-12-13",
+      "updated": "2026-12-13"
     },
     {
       "id": "disinfector",
@@ -792,7 +1014,7 @@
       "hidden": false,
       "name": "Drake",
       "subtitle": "Plasma",
-      "line": "drake",
+      "line": "fc_h_gun01",
       "epic": false,
       "stats": [
         {
@@ -849,14 +1071,6 @@
               "2,091",
               "65.3",
               "24,790 cr"
-            ],
-            [
-              "Drake Mk III",
-              "795",
-              "199",
-              "3,180",
-              "99.4",
-              "54,810 cr"
             ]
           ]
         }
@@ -1052,7 +1266,7 @@
       "hidden": false,
       "name": "Gunslinger",
       "subtitle": "Laser",
-      "line": "gunslinger",
+      "line": "gd_bh_gun01",
       "epic": false,
       "stats": [
         {
@@ -1133,14 +1347,6 @@
               "1,104",
               "39.8",
               "54,810 cr"
-            ],
-            [
-              "Gunslinger Mk VI",
-              "204",
-              "204",
-              "1,698",
-              "61.1",
-              "120,480 cr"
             ]
           ]
         }
@@ -1267,7 +1473,7 @@
       "hidden": false,
       "name": "Helios",
       "subtitle": "Photon",
-      "line": "helios",
+      "line": "gd_z_gun01",
       "epic": false,
       "stats": [
         {
@@ -1340,14 +1546,6 @@
               "854",
               "34.8",
               "24,790 cr"
-            ],
-            [
-              "Helios Mk V",
-              "221",
-              "221",
-              "1,299",
-              "53",
-              "54,810 cr"
             ]
           ]
         }
@@ -1513,6 +1711,80 @@
       "updated": "2026-12-11"
     },
     {
+      "id": "inquisitor",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Inquisitor",
+      "subtitle": "Neutron",
+      "line": "fc_or_gun02",
+      "epic": true,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Neutron (gun)",
+          "og": true
+        },
+        {
+          "label": "Refire rate",
+          "value": "4 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "550 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "600 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Large",
+          "og": false
+        },
+        {
+          "label": "Trait",
+          "value": "Purge: +30 % on Nomads",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Inquisitor",
+              "436",
+              "109",
+              "1,743",
+              "52.3",
+              "250 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "When Death's Hand opens a Nomad's hull, the Inquisitor ends the fight. Built by Order armourers to finish what the Exorcist starts, its neutron bolts are tuned specifically for Nomad flesh.\n\nA Heavy gun: a hull gun. Slow, big bolts that tear a bare hull in full but do only 50 % against a shield that is up, so break the shield first. Full damage only out to 50 % of its range, falling to 50 % at the end of it: get close. Each shot takes 50 % more energy than a lighter gun's. Made for heavy fighters.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/reaper-model.webp"
+      ],
+      "source": "f6ceb7af1a9d",
+      "added": "2026-12-13",
+      "updated": "2026-12-13"
+    },
+    {
       "id": "justice",
       "summary": "",
       "body": "",
@@ -1622,6 +1894,80 @@
       "updated": "2026-12-08"
     },
     {
+      "id": "kurokiba",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Kurokiba",
+      "subtitle": "Plasma",
+      "line": "fc_h_gun01",
+      "epic": true,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Plasma (gun)",
+          "og": true
+        },
+        {
+          "label": "Refire rate",
+          "value": "4 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "550 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "550 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Large",
+          "og": false
+        },
+        {
+          "label": "Trait",
+          "value": "Extortion: +20 % on hits within 300 m",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Kurokiba",
+              "795",
+              "199",
+              "3,180",
+              "99.4",
+              "54,810 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "The Hogosha prefer to settle debts face to face. Kurokiba, the Black Fang, is a Drake bored out for knife-fight range: the closer you get, the harder it collects.\n\nA Heavy gun: a hull gun. Slow, big bolts that tear a bare hull in full but do only 50 % against a shield that is up, so break the shield first. Full damage only out to 50 % of its range, falling to 50 % at the end of it: get close. Each shot takes 50 % more energy than a lighter gun's. Made for heavy fighters.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/drake-model.webp"
+      ],
+      "source": "ddaa0f39944c",
+      "added": "2026-12-13",
+      "updated": "2026-12-13"
+    },
+    {
       "id": "last-stand",
       "summary": "",
       "body": "",
@@ -1702,7 +2048,7 @@
       "hidden": false,
       "name": "Lavablade",
       "subtitle": "Plasma · Liberty",
-      "line": "lavablade",
+      "line": "li_gun02",
       "epic": false,
       "stats": [
         {
@@ -1783,14 +2129,6 @@
               "1,212",
               "75.8",
               "7,460 cr"
-            ],
-            [
-              "Lavablade Mk VI",
-              "790",
-              "198",
-              "1,581",
-              "98.8",
-              "14,300 cr"
             ]
           ]
         }
@@ -1882,13 +2220,87 @@
       "updated": "2026-12-11"
     },
     {
+      "id": "maltese-cross",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Maltese Cross",
+      "subtitle": "Particle",
+      "line": "fc_ou_gun02",
+      "epic": true,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Particle (gun)",
+          "og": true
+        },
+        {
+          "label": "Refire rate",
+          "value": "4 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "600 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "600 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Medium",
+          "og": false
+        },
+        {
+          "label": "Trait",
+          "value": "Overcharge: +25 % on a ship whose shield is down",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Maltese Cross",
+              "1,467",
+              "367",
+              "5,868",
+              "183",
+              "120,480 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "Forged in the drydocks of Malta for veteran Outcast pilots, the Maltese Cross turns the Pyros's particle blast into a finisher that tears open any ship caught without a shield.\n\nA Heavy gun: a hull gun. Slow, big bolts that tear a bare hull in full but do only 50 % against a shield that is up, so break the shield first. Full damage only out to 50 % of its range, falling to 50 % at the end of it: get close. Each shot takes 50 % more energy than a lighter gun's. Made for heavy fighters.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/pyros-model.webp"
+      ],
+      "source": "e881c2d19c96",
+      "added": "2026-12-13",
+      "updated": "2026-12-13"
+    },
+    {
       "id": "matterthief",
       "summary": "",
       "body": "",
       "hidden": false,
       "name": "Matterthief",
       "subtitle": "Tachyon",
-      "line": "matterthief",
+      "line": "gd_im_gun01",
       "epic": false,
       "stats": [
         {
@@ -1961,14 +2373,6 @@
               "697",
               "41.8",
               "24,790 cr"
-            ],
-            [
-              "Matterthief Mk V",
-              "265",
-              "265",
-              "1,060",
-              "63.6",
-              "54,810 cr"
             ]
           ]
         }
@@ -2055,6 +2459,80 @@
       "source": "ceb12641e5d1",
       "added": "2026-12-11",
       "updated": "2026-12-11"
+    },
+    {
+      "id": "peacemaker",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Peacemaker",
+      "subtitle": "Laser",
+      "line": "gd_bh_gun01",
+      "epic": true,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Laser (gun)",
+          "og": true
+        },
+        {
+          "label": "Refire rate",
+          "value": "8.3 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "650 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "700 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Small",
+          "og": false
+        },
+        {
+          "label": "Trait",
+          "value": "Pursuit: +20 % on targets moving faster than 60 m/s",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Peacemaker",
+              "204",
+              "204",
+              "1,698",
+              "61.1",
+              "120,480 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "Every bounty tries to run once the shields flicker. The Guild's senior hunters carry the Peacemaker, a Gunslinger tuned so its bolts bite hardest into a quarry pushing full thruster.\n\nAn Assault gun: a shield gun. It hits a shield in full and a bare hull at 50 %, so it strips shields fast and leaves the hull to a heavier gun. Quick, accurate bolts, cheap on energy: the gun everyone starts with. Full damage out to 75 % of its range, falling to 50 % at the end of it. Made for light fighters and for learning to aim.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/gunslinger-model.webp"
+      ],
+      "source": "c00dc22a45f0",
+      "added": "2026-12-13",
+      "updated": "2026-12-13"
     },
     {
       "id": "protector",
@@ -2241,7 +2719,7 @@
       "hidden": false,
       "name": "Pyros",
       "subtitle": "Particle",
-      "line": "pyros",
+      "line": "fc_ou_gun02",
       "epic": false,
       "stats": [
         {
@@ -2314,14 +2792,6 @@
               "3,816",
               "119",
               "54,810 cr"
-            ],
-            [
-              "Pyros Mk V",
-              "1,467",
-              "367",
-              "5,868",
-              "183",
-              "120,480 cr"
             ]
           ]
         }
@@ -2342,7 +2812,7 @@
       "hidden": false,
       "name": "Reaper",
       "subtitle": "Neutron",
-      "line": "reaper",
+      "line": "fc_or_gun02",
       "epic": false,
       "stats": [
         {
@@ -2399,14 +2869,6 @@
               "1,318",
               "39.5",
               "140 cr"
-            ],
-            [
-              "Reaper Mk III",
-              "436",
-              "109",
-              "1,743",
-              "52.3",
-              "250 cr"
             ]
           ]
         }
@@ -2840,6 +3302,80 @@
       "updated": "2026-12-08"
     },
     {
+      "id": "solarflare",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Solarflare",
+      "subtitle": "Photon",
+      "line": "gd_gm_gun01",
+      "epic": true,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Photon (gun)",
+          "og": true
+        },
+        {
+          "label": "Refire rate",
+          "value": "8.3 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "600 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "750 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Small",
+          "og": false
+        },
+        {
+          "label": "Trait",
+          "value": "Ignite: +15 % shield damage",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Solarflare",
+              "306",
+              "306",
+              "2,547",
+              "61.1",
+              "120,480 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "Gas Miners Guild patrols in the Sigma clouds want a raider's shields gone before a stray shot cooks a collector. The Solarflare superheats the Sunblast's photon bolt to burn straight through energy barriers.\n\nAn Assault gun: a shield gun. It hits a shield in full and a bare hull at 50 %, so it strips shields fast and leaves the hull to a heavier gun. Quick, accurate bolts, cheap on energy: the gun everyone starts with. Full damage out to 75 % of its range, falling to 50 % at the end of it. Made for light fighters and for learning to aim.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/sunblast-model.webp"
+      ],
+      "source": "038f5e8034d7",
+      "added": "2026-12-13",
+      "updated": "2026-12-13"
+    },
+    {
       "id": "starbeam",
       "summary": "",
       "body": "",
@@ -3048,7 +3584,7 @@
       "hidden": false,
       "name": "Sunblast",
       "subtitle": "Photon",
-      "line": "sunblast",
+      "line": "gd_gm_gun01",
       "epic": false,
       "stats": [
         {
@@ -3113,14 +3649,6 @@
               "1,656",
               "39.8",
               "54,810 cr"
-            ],
-            [
-              "Sunblast Mk IV",
-              "306",
-              "306",
-              "2,547",
-              "61.1",
-              "120,480 cr"
             ]
           ]
         }

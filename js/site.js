@@ -281,6 +281,8 @@
     }, function () { return []; }));
   }
 
+  var SHIP_HOUSES = ['Liberty', 'Bretonia', 'Rheinland', 'Kusari', 'Border Worlds', 'Independents'];
+
   function wikiKind(key) { return SR.WIKI_KINDS.filter(function (k) { return k.key === key; })[0]; }
 
   function wikiCardHtml(kind, e) {
@@ -288,6 +290,36 @@
     return '<a class="wiki-card" href="#/wiki/' + kind + '/' + encodeURIComponent(e.id) + '">' +
       (img ? '<img src="' + esc(img) + '" alt="" loading="lazy">' : '<span class="wiki-noimg"></span>') +
       '<b>' + esc(e.name) + '</b>' + (e.subtitle ? '<small>' + esc(e.subtitle) + '</small>' : '') + '</a>';
+  }
+
+  function groupShips(list) {
+    var byHouse = {};
+    list.forEach(function (e) {
+      var h = e.house || 'Independents';
+      (byHouse[h] || (byHouse[h] = [])).push(e);
+    });
+    var order = SHIP_HOUSES.concat(Object.keys(byHouse).filter(function (h) { return SHIP_HOUSES.indexOf(h) < 0; }));
+    return order.filter(function (h) { return byHouse[h] && byHouse[h].length; }).map(function (h) {
+      return {
+        house: h,
+        id: 'wiki-house-' + SR.slugify(h),
+        entries: byHouse[h].slice().sort(function (a, b) { return (a.name || '').localeCompare(b.name || ''); })
+      };
+    });
+  }
+
+  function wikiJumpHtml(items, label) {
+    if (items.length < 2) return '';
+    return '<nav class="wiki-jump" aria-label="' + esc(label) + '">' + items.map(function (it) {
+      return '<button type="button" data-scroll="' + esc(it.id) + '">' + esc(it.title) +
+        '<span>' + it.count + '</span></button>';
+    }).join('') + '</nav>';
+  }
+
+  function joinRegions(list) {
+    if (!list || !list.length) return '';
+    if (list.length === 1) return list[0];
+    return list.slice(0, -1).join(', ') + ' and ' + list[list.length - 1];
   }
 
   function ogLegendHtml() {
@@ -300,16 +332,41 @@
     if (kindKey) setHead(kinds[0].title, 'Sirius Wiki', kinds[0].title + ' | Wiki');
     else setHead('Sirius Wiki', 'Reimagined, Piece by Piece', 'Wiki');
     return Promise.all(kinds.map(function (k) { return loadWiki(k.key); })).then(function (lists) {
+      var jump = '';
+      if (!kindKey) {
+        var jumpItems = kinds.map(function (k, i) {
+          return { id: 'wiki-section-' + k.key, title: k.title, count: lists[i].length };
+        }).filter(function (it) { return it.count > 0; });
+        jump = wikiJumpHtml(jumpItems, 'Jump to section');
+      } else if (kindKey === 'ships') {
+        var shipGroups = groupShips(lists[0]);
+        jump = wikiJumpHtml(shipGroups.map(function (g) {
+          return { id: g.id, title: g.house, count: g.entries.length };
+        }), 'Jump to faction');
+      }
       var html = kinds.map(function (k, i) {
         if (!lists[i].length) return '';
         var head = kindKey ? '' : '<h2><a href="#/wiki/' + k.key + '">' + esc(k.title) + '</a></h2>';
-        return '<section class="wiki-section">' + head +
-          '<div class="wiki-grid">' + lists[i].map(function (e) { return wikiCardHtml(k.key, e); }).join('') + '</div></section>';
+        var body = k.key === 'ships'
+          ? groupShips(lists[i]).map(function (g) {
+              return '<div class="wiki-group" id="' + esc(g.id) + '">' +
+                '<h3>' + esc(g.house) + ' <span>' + g.entries.length + '</span></h3>' +
+                '<div class="wiki-grid">' + g.entries.map(function (e) { return wikiCardHtml(k.key, e); }).join('') + '</div></div>';
+            }).join('')
+          : '<div class="wiki-grid">' + lists[i].map(function (e) { return wikiCardHtml(k.key, e); }).join('') + '</div>';
+        return '<section class="wiki-section" id="wiki-section-' + esc(k.key) + '">' + head + body + '</section>';
       }).join('');
       view.innerHTML = '<div class="wiki">' +
         (kindKey ? '<a class="more back" href="#/wiki">Wiki</a>'
           : '<p class="wiki-intro">Every ship, system, station and weapon rebuilt for Sirius Reborn so far. New ones show up here as they make it into the game.</p>') +
+        jump +
         (html || '<p class="empty">Nothing here yet. Stay tuned.</p>') + '</div>';
+      view.querySelectorAll('.wiki-jump button').forEach(function (b) {
+        b.addEventListener('click', function () {
+          var target = document.getElementById(b.getAttribute('data-scroll'));
+          if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+      });
     });
   }
 
@@ -332,12 +389,15 @@
       if (!e) return renderNotFound();
       setHead(e.name, e.subtitle || k.one, e.name + ' | Wiki');
       var imgs = e.images || [];
-      var stats = e.stats || [];
+      var stats = (e.stats || []).filter(function (r) { return !(k.key === 'ships' && r.label === 'Sold at'); });
       var tables = e.tables || [];
+      var buyable = k.key === 'ships' && Array.isArray(e.buyableIn) ? e.buyableIn : [];
+      var buyableOg = e.buyableInOg !== false;
       var desc = String(e.description || '').split(/\n+/).filter(Boolean);
       var descOg = e.descriptionOg !== false;
       var hasOg = stats.some(function (r) { return r.og; }) ||
         tables.some(function (t) { return t.og; }) ||
+        (buyable.length > 0 && buyableOg) ||
         (desc.length > 0 && descOg);
       view.innerHTML = '<article class="wiki-entry">' +
         '<a class="more back" href="#/wiki/' + k.key + '">' + esc(k.title) + '</a>' +
@@ -350,6 +410,8 @@
         }).join('') + '</div>' : '') +
         (e.summary ? '<p class="wiki-summary">' + esc(e.summary) + '</p>' : '') +
         (e.body ? '<div class="md">' + SR.renderMarkdown(e.body) + '</div>' : '') +
+        (buyable.length ? '<p class="wiki-buyable">Buyable in ' + esc(joinRegions(buyable)) +
+          (buyableOg ? ' ' + SR.ogIcon() : '') + '</p>' : '') +
         (stats.length ? '<table class="wiki-stats"><tbody>' + stats.map(function (r) {
           return '<tr><th>' + esc(r.label) + '</th><td>' + ogValue(r) + '</td></tr>';
         }).join('') + '</tbody></table>' : '') +

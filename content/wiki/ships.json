@@ -7,6 +7,14 @@
       "hidden": false,
       "name": "Anubis",
       "subtitle": "Heavy Fighter · Order",
+      "house": "Independents",
+      "buyableIn": [
+        "Liberty space",
+        "Rheinland space",
+        "the Edge Worlds",
+        "the Independent Worlds"
+      ],
+      "buyableInOg": true,
       "stats": [
         {
           "label": "Class",
@@ -74,11 +82,6 @@
           "og": true
         },
         {
-          "label": "Sold at",
-          "value": "Battleship Osiris (Hamburg), Battleship Osiris (Hudson), Battleship Osiris (New York), Battleship Osiris (Omicron Beta), Battleship Osiris (Omicron Minor), Battleship Osiris (Texas), Planet Toledo (Omicron Minor)",
-          "og": true
-        },
-        {
           "label": "Gun mounts",
           "value": "4 large, 2 medium",
           "og": false
@@ -109,6 +112,9 @@
       "hidden": false,
       "name": "Atlas",
       "subtitle": "Transport · Civilian",
+      "house": "Independents",
+      "buyableIn": [],
+      "buyableInOg": false,
       "stats": [
         {
           "label": "Class",
@@ -181,6 +187,11 @@
       "hidden": false,
       "name": "Banshee",
       "subtitle": "Light Fighter · Rheinland Police",
+      "house": "Rheinland",
+      "buyableIn": [
+        "Rheinland space"
+      ],
+      "buyableInOg": true,
       "stats": [
         {
           "label": "Class",
@@ -248,11 +259,6 @@
           "og": true
         },
         {
-          "label": "Sold at",
-          "value": "Planet Hamburg (Hamburg), Planet New Berlin (New Berlin), Planet Stuttgart (Stuttgart)",
-          "og": true
-        },
-        {
           "label": "Gun mounts",
           "value": "2 medium, 2 small",
           "og": false
@@ -278,6 +284,12 @@
       "hidden": false,
       "name": "Barracuda",
       "subtitle": "Heavy Fighter · Bounty Hunters Guild",
+      "house": "Independents",
+      "buyableIn": [
+        "Kusari space",
+        "the Independent Worlds"
+      ],
+      "buyableInOg": true,
       "stats": [
         {
           "label": "Class",
@@ -345,11 +357,6 @@
           "og": true
         },
         {
-          "label": "Sold at",
-          "value": "Planet Curacao (Cortez), Planet Honshu (Honshu), Planet Kyushu (Kyushu), Planet New Tokyo (New Tokyo)",
-          "og": true
-        },
-        {
           "label": "Gun mounts",
           "value": "4 large, 2 medium",
           "og": false
@@ -375,6 +382,11 @@
       "hidden": false,
       "name": "Bison",
       "subtitle": "Freighter · Civilian",
+      "house": "Independents",
+      "buyableIn": [
+        "Liberty space"
+      ],
+      "buyableInOg": false,
       "stats": [
         {
           "label": "Class",
@@ -442,11 +454,6 @@
           "og": false
         },
         {
-          "label": "Sold at",
-          "value": "Baltimore Shipyard (New York)",
-          "og": false
-        },
-        {
           "label": "Turret mounts",
           "value": "2 medium, 3 small",
           "og": false
@@ -472,6 +479,9 @@
       "hidden": false,
       "name": "Blitzkrieg",
       "subtitle": "Gunboat · Rheinland Military",
+      "house": "Rheinland",
+      "buyableIn": [],
+      "buyableInOg": false,
       "stats": [
         {
           "label": "Class",
@@ -539,6 +549,11 @@
       "hidden": false,
       "name": "Bloodhound",
       "subtitle": "Light Fighter · Liberty Rogues",
+      "house": "Liberty",
+      "buyableIn": [
+        "Liberty space"
+      ],
+      "buyableInOg": true,
       "stats": [
         {
           "label": "Class",
@@ -606,11 +621,6 @@
           "og": true
         },
         {
-          "label": "Sold at",
-          "value": "Rochester Base (New York)",
-          "og": true
-        },
-        {
           "label": "Gun mounts",
           "value": "2 medium, 1 small",
           "og": false
@@ -641,6 +651,11 @@
       "hidden": false,
       "name": "Centurion",
       "subtitle": "Heavy Fighter · Corsairs",
+      "house": "Border Worlds",
+      "buyableIn": [
+        "the Border Worlds"
+      ],
+      "buyableInOg": true,
       "stats": [
         {
           "label": "Class",
@@ -708,11 +723,6 @@
           "og": true
         },
         {
-          "label": "Sold at",
-          "value": "Cadiz Base (Omega-5)",
-          "og": true
-        },
-        {
           "label": "Gun mounts",
           "value": "4 large, 2 medium",
           "og": false
@@ -738,6 +748,11 @@
       "hidden": false,
       "name": "Clydesdale",
       "subtitle": "Freighter · Border World Exports",
+      "house": "Bretonia",
+      "buyableIn": [
+        "Bretonia space"
+      ],
+      "buyableInOg": true,
       "stats": [
         {
           "label": "Class",
@@ -805,11 +820,6 @@
           "og": true
         },
         {
-          "label": "Sold at",
-          "value": "Planet Cambridge (Cambridge), Planet Leeds (Leeds), Planet New London (New London)",
-          "og": true
-        },
-        {
           "label": "Gun mounts",
           "value": "2 medium, 1 small",
           "og": false
@@ -840,6 +850,11 @@
       "hidden": false,
       "name": "Conduit",
       "subtitle": "Heavy Fighter · Lane Hackers",
+      "house": "Independents",
+      "buyableIn": [
+        "the Independent Worlds"
+      ],
+      "buyableInOg": false,
       "stats": [
         {
           "label": "Class",
@@ -907,11 +922,6 @@
           "og": false
         },
         {
-          "label": "Sold at",
-          "value": "Leiden Base (Galileo), Mactan Base (Magellan)",
-          "og": false
-        },
-        {
           "label": "Gun mounts",
           "value": "2 large, 2 medium",
           "og": false
@@ -942,6 +952,9 @@
       "hidden": false,
       "name": "Constellation",
       "subtitle": "Cruiser · Liberty Navy",
+      "house": "Liberty",
+      "buyableIn": [],
+      "buyableInOg": false,
       "stats": [
         {
           "label": "Class",
@@ -1009,6 +1022,9 @@
       "hidden": false,
       "name": "Constitution",
       "subtitle": "Capital Ship · Liberty Navy",
+      "house": "Liberty",
+      "buyableIn": [],
+      "buyableInOg": false,
       "stats": [
         {
           "label": "Class",
@@ -1076,6 +1092,11 @@
       "hidden": false,
       "name": "Dagger",
       "subtitle": "Light Fighter · Outcasts",
+      "house": "Border Worlds",
+      "buyableIn": [
+        "Liberty space"
+      ],
+      "buyableInOg": true,
       "stats": [
         {
           "label": "Class",
@@ -1143,11 +1164,6 @@
           "og": true
         },
         {
-          "label": "Sold at",
-          "value": "Buffalo Base (New York)",
-          "og": true
-        },
-        {
           "label": "Gun mounts",
           "value": "2 medium, 2 small",
           "og": false
@@ -1178,6 +1194,11 @@
       "hidden": false,
       "name": "Defender",
       "subtitle": "Heavy Fighter · Liberty Navy",
+      "house": "Liberty",
+      "buyableIn": [
+        "Liberty space"
+      ],
+      "buyableInOg": true,
       "stats": [
         {
           "label": "Class",
@@ -1245,11 +1266,6 @@
           "og": true
         },
         {
-          "label": "Sold at",
-          "value": "Battleship Mississippi (Texas), Battleship Missouri (New York), Battleship Rio Grande (Colorado), Battleship Yukon (California)",
-          "og": true
-        },
-        {
           "label": "Gun mounts",
           "value": "2 large, 3 medium",
           "og": false
@@ -1280,6 +1296,9 @@
       "hidden": false,
       "name": "Donnerkeil",
       "subtitle": "Cruiser · Rheinland Military",
+      "house": "Rheinland",
+      "buyableIn": [],
+      "buyableInOg": false,
       "stats": [
         {
           "label": "Class",
@@ -1347,6 +1366,11 @@
       "hidden": false,
       "name": "Dragon",
       "subtitle": "Heavy Fighter · Kusari Naval Forces",
+      "house": "Kusari",
+      "buyableIn": [
+        "Kusari space"
+      ],
+      "buyableInOg": true,
       "stats": [
         {
           "label": "Class",
@@ -1414,11 +1438,6 @@
           "og": true
         },
         {
-          "label": "Sold at",
-          "value": "Battleship Matsumoto (Hokkaido), Battleship Myoko (Shikoku), Battleship Nagumo (Kyushu)",
-          "og": true
-        },
-        {
           "label": "Gun mounts",
           "value": "4 large, 2 medium",
           "og": false
@@ -1444,6 +1463,11 @@
       "hidden": false,
       "name": "Dromedary",
       "subtitle": "Freighter · Zoners",
+      "house": "Border Worlds",
+      "buyableIn": [
+        "the Independent Worlds"
+      ],
+      "buyableInOg": false,
       "stats": [
         {
           "label": "Class",
@@ -1511,11 +1535,6 @@
           "og": true
         },
         {
-          "label": "Sold at",
-          "value": "Leiden Base (Galileo), Mactan Base (Magellan)",
-          "og": false
-        },
-        {
           "label": "Gun mounts",
           "value": "2 medium, 1 small",
           "og": false
@@ -1546,6 +1565,11 @@
       "hidden": false,
       "name": "Drone",
       "subtitle": "Freighter · Kusari",
+      "house": "Kusari",
+      "buyableIn": [
+        "Kusari space"
+      ],
+      "buyableInOg": true,
       "stats": [
         {
           "label": "Class",
@@ -1613,11 +1637,6 @@
           "og": true
         },
         {
-          "label": "Sold at",
-          "value": "Planet Junyo (Shikoku), Planet New Tokyo (New Tokyo)",
-          "og": true
-        },
-        {
           "label": "Gun mounts",
           "value": "1 medium, 1 small",
           "og": false
@@ -1648,6 +1667,11 @@
       "hidden": false,
       "name": "Eagle",
       "subtitle": "Heavy Fighter · Gas Miners Guild",
+      "house": "Independents",
+      "buyableIn": [
+        "the Edge Worlds"
+      ],
+      "buyableInOg": true,
       "stats": [
         {
           "label": "Class",
@@ -1715,11 +1739,6 @@
           "og": true
         },
         {
-          "label": "Sold at",
-          "value": "Freeport 9 (Omicron Theta)",
-          "og": true
-        },
-        {
           "label": "Gun mounts",
           "value": "4 large, 2 medium",
           "og": false
@@ -1750,6 +1769,12 @@
       "hidden": false,
       "name": "Falcon",
       "subtitle": "Heavy Fighter · Civilian",
+      "house": "Independents",
+      "buyableIn": [
+        "Rheinland space",
+        "the Border Worlds"
+      ],
+      "buyableInOg": true,
       "stats": [
         {
           "label": "Class",
@@ -1817,11 +1842,6 @@
           "og": true
         },
         {
-          "label": "Sold at",
-          "value": "Planet Baden-Baden (Stuttgart), Planet Hamburg (Hamburg), Planet Kurile (Sigma-17), Planet New Berlin (New Berlin), Planet Stuttgart (Stuttgart)",
-          "og": true
-        },
-        {
           "label": "Gun mounts",
           "value": "3 large, 2 medium",
           "og": false
@@ -1852,6 +1872,9 @@
       "hidden": false,
       "name": "Götterdämmerung",
       "subtitle": "Capital Ship · Rheinland Military",
+      "house": "Rheinland",
+      "buyableIn": [],
+      "buyableInOg": false,
       "stats": [
         {
           "label": "Class",
@@ -1919,6 +1942,11 @@
       "hidden": false,
       "name": "Hammerhead",
       "subtitle": "Heavy Fighter · Bounty Hunters Guild",
+      "house": "Independents",
+      "buyableIn": [
+        "the Border Worlds"
+      ],
+      "buyableInOg": true,
       "stats": [
         {
           "label": "Class",
@@ -1986,11 +2014,6 @@
           "og": true
         },
         {
-          "label": "Sold at",
-          "value": "Freistadt Base (Omega-7)",
-          "og": true
-        },
-        {
           "label": "Gun mounts",
           "value": "4 large, 2 medium",
           "og": false
@@ -2021,6 +2044,11 @@
       "hidden": false,
       "name": "Hawk",
       "subtitle": "Light Fighter · Civilian",
+      "house": "Independents",
+      "buyableIn": [
+        "Kusari space"
+      ],
+      "buyableInOg": true,
       "stats": [
         {
           "label": "Class",
@@ -2088,11 +2116,6 @@
           "og": true
         },
         {
-          "label": "Sold at",
-          "value": "Kyoto Base (Chugoku), Planet Honshu (Honshu), Planet Kyushu (Kyushu)",
-          "og": true
-        },
-        {
           "label": "Gun mounts",
           "value": "2 medium, 2 small",
           "og": false
@@ -2118,6 +2141,9 @@
       "hidden": false,
       "name": "Hercules",
       "subtitle": "Fighter · Civilian",
+      "house": "Independents",
+      "buyableIn": [],
+      "buyableInOg": false,
       "stats": [
         {
           "label": "Class",
@@ -2185,6 +2211,12 @@
       "hidden": false,
       "name": "Hermit",
       "subtitle": "Freighter · Junkers",
+      "house": "Independents",
+      "buyableIn": [
+        "Liberty space",
+        "Bretonia space"
+      ],
+      "buyableInOg": false,
       "stats": [
         {
           "label": "Class",
@@ -2252,11 +2284,6 @@
           "og": false
         },
         {
-          "label": "Sold at",
-          "value": "Rochester Base (New York), Trafalgar Base (New London)",
-          "og": false
-        },
-        {
           "label": "Gun mounts",
           "value": "2 small",
           "og": false
@@ -2287,6 +2314,9 @@
       "hidden": false,
       "name": "Luxury Liner",
       "subtitle": "Capital Ship · Civilian",
+      "house": "Independents",
+      "buyableIn": [],
+      "buyableInOg": false,
       "stats": [
         {
           "label": "Class",
@@ -2344,6 +2374,13 @@
       "hidden": false,
       "name": "Mammoth",
       "subtitle": "Freighter · Orbital Spa and Cruise Lines",
+      "house": "Independents",
+      "buyableIn": [
+        "Bretonia space",
+        "Rheinland space",
+        "Kusari space"
+      ],
+      "buyableInOg": false,
       "stats": [
         {
           "label": "Class",
@@ -2411,11 +2448,6 @@
           "og": false
         },
         {
-          "label": "Sold at",
-          "value": "Glasgow Outpost (Leeds), The Ring (New Berlin), Yokohama Shipyard (New Tokyo)",
-          "og": false
-        },
-        {
           "label": "Turret mounts",
           "value": "5 medium, 4 small",
           "og": false
@@ -2441,6 +2473,11 @@
       "hidden": false,
       "name": "Mule",
       "subtitle": "Freighter · Liberty Rogues",
+      "house": "Liberty",
+      "buyableIn": [
+        "Liberty space"
+      ],
+      "buyableInOg": false,
       "stats": [
         {
           "label": "Class",
@@ -2508,11 +2545,6 @@
           "og": true
         },
         {
-          "label": "Sold at",
-          "value": "Alcatraz Depot (California), Rochester Base (New York)",
-          "og": false
-        },
-        {
           "label": "Gun mounts",
           "value": "2 medium, 2 small",
           "og": false
@@ -2543,6 +2575,9 @@
       "hidden": false,
       "name": "Nomad Fighter",
       "subtitle": "Fighter · Nomads",
+      "house": "Independents",
+      "buyableIn": [],
+      "buyableInOg": false,
       "stats": [
         {
           "label": "Class",
@@ -2610,6 +2645,11 @@
       "hidden": false,
       "name": "Patriot",
       "subtitle": "Light Fighter · Liberty Police, Inc.",
+      "house": "Liberty",
+      "buyableIn": [
+        "Liberty space"
+      ],
+      "buyableInOg": true,
       "stats": [
         {
           "label": "Class",
@@ -2677,11 +2717,6 @@
           "og": true
         },
         {
-          "label": "Sold at",
-          "value": "California Minor (California), Planet Denver (Colorado), Planet Houston (Texas), Planet Los Angeles (California), Planet Manhattan (New York)",
-          "og": true
-        },
-        {
           "label": "Gun mounts",
           "value": "2 medium, 2 small",
           "og": false
@@ -2707,6 +2742,11 @@
       "hidden": false,
       "name": "Percheron",
       "subtitle": "Freighter · Civilian",
+      "house": "Independents",
+      "buyableIn": [
+        "Rheinland space"
+      ],
+      "buyableInOg": false,
       "stats": [
         {
           "label": "Class",
@@ -2774,11 +2814,6 @@
           "og": false
         },
         {
-          "label": "Sold at",
-          "value": "The Ring (New Berlin)",
-          "og": false
-        },
-        {
           "label": "Turret mounts",
           "value": "2 medium, 4 small",
           "og": false
@@ -2804,6 +2839,11 @@
       "hidden": false,
       "name": "Piranha",
       "subtitle": "Light Fighter · Bounty Hunters Guild",
+      "house": "Independents",
+      "buyableIn": [
+        "Bretonia space"
+      ],
+      "buyableInOg": true,
       "stats": [
         {
           "label": "Class",
@@ -2871,11 +2911,6 @@
           "og": true
         },
         {
-          "label": "Sold at",
-          "value": "Planet Cambridge (Cambridge), Planet Leeds (Leeds), Planet New London (New London), Sheffield Station (Manchester)",
-          "og": true
-        },
-        {
           "label": "Gun mounts",
           "value": "2 medium, 2 small",
           "og": false
@@ -2901,6 +2936,9 @@
       "hidden": false,
       "name": "Prison Ship",
       "subtitle": "Freighter · Liberty Police, Inc.",
+      "house": "Independents",
+      "buyableIn": [],
+      "buyableInOg": false,
       "stats": [
         {
           "label": "Class",
@@ -2958,6 +2996,9 @@
       "hidden": false,
       "name": "Repair Ship",
       "subtitle": "Freighter · Civilian",
+      "house": "Independents",
+      "buyableIn": [],
+      "buyableInOg": false,
       "stats": [
         {
           "label": "Class",
@@ -3025,6 +3066,11 @@
       "hidden": false,
       "name": "Rhino",
       "subtitle": "Freighter · Deep Space Engineering",
+      "house": "Liberty",
+      "buyableIn": [
+        "Liberty space"
+      ],
+      "buyableInOg": true,
       "stats": [
         {
           "label": "Class",
@@ -3092,11 +3138,6 @@
           "og": true
         },
         {
-          "label": "Sold at",
-          "value": "Planet Denver (Colorado), Planet Houston (Texas), Planet Los Angeles (California), Planet Manhattan (New York), Planet Pittsburgh (New York)",
-          "og": true
-        },
-        {
           "label": "Gun mounts",
           "value": "1 medium, 2 small",
           "og": false
@@ -3127,6 +3168,12 @@
       "hidden": false,
       "name": "Sabre",
       "subtitle": "Heavy Fighter · Outcasts",
+      "house": "Border Worlds",
+      "buyableIn": [
+        "Rheinland space",
+        "the Edge Worlds"
+      ],
+      "buyableInOg": true,
       "stats": [
         {
           "label": "Class",
@@ -3194,11 +3241,6 @@
           "og": true
         },
         {
-          "label": "Sold at",
-          "value": "Planet Malta (Omicron Alpha), Vogtland Base (Dresden)",
-          "og": true
-        },
-        {
           "label": "Gun mounts",
           "value": "4 large, 2 medium",
           "og": false
@@ -3229,6 +3271,9 @@
       "hidden": false,
       "name": "Shire",
       "subtitle": "Transport · Civilian",
+      "house": "Independents",
+      "buyableIn": [],
+      "buyableInOg": false,
       "stats": [
         {
           "label": "Class",
@@ -3301,6 +3346,9 @@
       "hidden": false,
       "name": "Starflier",
       "subtitle": "Light Fighter · Civilian",
+      "house": "Independents",
+      "buyableIn": [],
+      "buyableInOg": true,
       "stats": [
         {
           "label": "Class",
@@ -3393,6 +3441,11 @@
       "hidden": false,
       "name": "Startracker",
       "subtitle": "Light Fighter · Civilian",
+      "house": "Independents",
+      "buyableIn": [
+        "Liberty space"
+      ],
+      "buyableInOg": true,
       "stats": [
         {
           "label": "Class",
@@ -3460,11 +3513,6 @@
           "og": true
         },
         {
-          "label": "Sold at",
-          "value": "Planet Denver (Colorado), Planet Houston (Texas), Planet Los Angeles (California), Planet Manhattan (New York)",
-          "og": true
-        },
-        {
           "label": "Gun mounts",
           "value": "1 medium, 2 small",
           "og": false
@@ -3490,6 +3538,11 @@
       "hidden": false,
       "name": "Stiletto",
       "subtitle": "Heavy Fighter · Border Worlds",
+      "house": "Border Worlds",
+      "buyableIn": [
+        "Rheinland space"
+      ],
+      "buyableInOg": true,
       "stats": [
         {
           "label": "Class",
@@ -3557,11 +3610,6 @@
           "og": true
         },
         {
-          "label": "Sold at",
-          "value": "Bruchsal Base (Frankfurt)",
-          "og": true
-        },
-        {
           "label": "Gun mounts",
           "value": "4 large, 2 medium",
           "og": false
@@ -3587,6 +3635,11 @@
       "hidden": false,
       "name": "Valkyrie",
       "subtitle": "Heavy Fighter · Rheinland Military",
+      "house": "Rheinland",
+      "buyableIn": [
+        "Rheinland space"
+      ],
+      "buyableInOg": true,
       "stats": [
         {
           "label": "Class",
@@ -3654,11 +3707,6 @@
           "og": true
         },
         {
-          "label": "Sold at",
-          "value": "Battleship Westfalen (Hamburg)",
-          "og": true
-        },
-        {
           "label": "Gun mounts",
           "value": "3 large, 2 medium",
           "og": false
@@ -3689,6 +3737,12 @@
       "hidden": false,
       "name": "Wolfhound",
       "subtitle": "Heavy Fighter · Liberty Rogues",
+      "house": "Liberty",
+      "buyableIn": [
+        "Bretonia space",
+        "the Independent Worlds"
+      ],
+      "buyableInOg": true,
       "stats": [
         {
           "label": "Class",
@@ -3753,11 +3807,6 @@
         {
           "label": "Hull price",
           "value": "63,200 credits",
-          "og": true
-        },
-        {
-          "label": "Sold at",
-          "value": "Arranmore Base (Dublin), Montezuma Base (Cortez)",
           "og": true
         },
         {

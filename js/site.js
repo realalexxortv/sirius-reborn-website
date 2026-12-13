@@ -283,14 +283,48 @@
 
   var HOUSE_ORDER = ['Liberty', 'Bretonia', 'Rheinland', 'Kusari', 'Border Worlds', 'Edge Worlds', 'Independent Worlds', 'Independents'];
   var GROUPED_KINDS = { ships: 'Independents', stations: 'Independent Worlds' };
+  var WIKI_HUB_META = {
+    ships:    { blurb: 'Fighters, freighters, transports and capital ships by house', cover: 'defender' },
+    systems:  { blurb: 'Rebuilt Sirius star systems', cover: 'new-york' },
+    stations: { blurb: 'Dockable stations, outposts and shipyards by house', cover: 'baltimore-shipyard' },
+    weapons:  { blurb: 'Gun lines, signature Epics, missiles and mines', cover: 'justice' }
+  };
 
   function wikiKind(key) { return SR.WIKI_KINDS.filter(function (k) { return k.key === key; })[0]; }
 
   function wikiCardHtml(kind, e) {
     var img = e.images && e.images[0];
-    return '<a class="wiki-card" href="#/wiki/' + kind + '/' + encodeURIComponent(e.id) + '">' +
+    var epic = kind === 'weapons' && e.epic;
+    return '<a class="wiki-card' + (epic ? ' wiki-card-epic' : '') + '" href="#/wiki/' + kind + '/' + encodeURIComponent(e.id) + '">' +
       (img ? '<img src="' + esc(img) + '" alt="" loading="lazy">' : '<span class="wiki-noimg"></span>') +
+      (epic ? '<span class="wiki-epic-tag">Signature Epic</span>' : '') +
       '<b>' + esc(e.name) + '</b>' + (e.subtitle ? '<small>' + esc(e.subtitle) + '</small>' : '') + '</a>';
+  }
+
+  function wikiSubNavHtml(activeKey) {
+    return '<nav class="wiki-tabs" aria-label="Wiki categories">' +
+      SR.WIKI_KINDS.map(function (k) {
+        return '<a href="#/wiki/' + k.key + '"' + (k.key === activeKey ? ' aria-current="page"' : '') + '>' + esc(k.title) + '</a>';
+      }).join('') + '</nav>';
+  }
+
+  function orderWeaponsByLine(list) {
+    var byLine = {};
+    list.forEach(function (e) {
+      var key = e.line || e.id;
+      (byLine[key] || (byLine[key] = [])).push(e);
+    });
+    var groups = Object.keys(byLine).map(function (key) {
+      var arr = byLine[key].slice().sort(function (a, b) {
+        if (!!a.epic !== !!b.epic) return a.epic ? 1 : -1;
+        return (a.name || '').localeCompare(b.name || '');
+      });
+      return { lead: arr[0].name || '', entries: arr };
+    });
+    groups.sort(function (a, b) { return a.lead.localeCompare(b.lead); });
+    var out = [];
+    groups.forEach(function (g) { g.entries.forEach(function (e) { out.push(e); }); });
+    return out;
   }
 
   function groupByHouse(list, kindKey) {
@@ -329,40 +363,55 @@
   }
 
   function renderWiki(kindKey) {
-    var kinds = kindKey ? [wikiKind(kindKey)] : SR.WIKI_KINDS;
-    if (!kinds[0]) return Promise.resolve(renderNotFound());
-    if (kindKey) setHead(kinds[0].title, 'Sirius Wiki', kinds[0].title + ' | Wiki');
-    else setHead('Sirius Wiki', 'Reimagined, Piece by Piece', 'Wiki');
-    return Promise.all(kinds.map(function (k) { return loadWiki(k.key); })).then(function (lists) {
+    if (!kindKey) {
+      setHead('Sirius Wiki', 'Reimagined, Piece by Piece', 'Wiki');
+      return Promise.all(SR.WIKI_KINDS.map(function (k) { return loadWiki(k.key); })).then(function (lists) {
+        var cards = SR.WIKI_KINDS.map(function (k, i) {
+          var list = lists[i];
+          var meta = WIKI_HUB_META[k.key] || {};
+          var pick = list.filter(function (e) { return e.id === meta.cover && e.images && e.images[0]; })[0] ||
+            list.filter(function (e) { return e.images && e.images[0]; })[0];
+          var img = pick && pick.images && pick.images[0];
+          return '<a class="wiki-hub-card" href="#/wiki/' + k.key + '">' +
+            (img ? '<img src="' + esc(img) + '" alt="" loading="lazy">' : '<span class="wiki-noimg"></span>') +
+            '<div class="wiki-hub-body">' +
+              '<div class="wiki-hub-head"><h2>' + esc(k.title) + '</h2><span>' + list.length + '</span></div>' +
+              (meta.blurb ? '<p>' + esc(meta.blurb) + '</p>' : '') +
+            '</div></a>';
+        }).join('');
+        view.innerHTML = '<div class="wiki">' +
+          '<p class="wiki-intro">Every ship, system, station and weapon rebuilt for Sirius Reborn so far. Pick a category below to browse.</p>' +
+          '<div class="wiki-hub">' + cards + '</div></div>';
+      });
+    }
+    var k = wikiKind(kindKey);
+    if (!k) return Promise.resolve(renderNotFound());
+    setHead(k.title, 'Sirius Wiki', k.title + ' | Wiki');
+    return loadWiki(k.key).then(function (list) {
       var jump = '';
-      if (!kindKey) {
-        var jumpItems = kinds.map(function (k, i) {
-          return { id: 'wiki-section-' + k.key, title: k.title, count: lists[i].length };
-        }).filter(function (it) { return it.count > 0; });
-        jump = wikiJumpHtml(jumpItems, 'Jump to section');
-      } else if (GROUPED_KINDS[kindKey]) {
-        var groups = groupByHouse(lists[0], kindKey);
+      var body = '';
+      if (!list.length) {
+        body = '<p class="empty">Nothing here yet. Stay tuned.</p>';
+      } else if (GROUPED_KINDS[k.key]) {
+        var groups = groupByHouse(list, k.key);
         jump = wikiJumpHtml(groups.map(function (g) {
           return { id: g.id, title: g.house, count: g.entries.length };
         }), 'Jump to faction');
+        body = groups.map(function (g) {
+          return '<div class="wiki-group" id="' + esc(g.id) + '">' +
+            '<h3>' + esc(g.house) + ' <span>' + g.entries.length + '</span></h3>' +
+            '<div class="wiki-grid">' + g.entries.map(function (e) { return wikiCardHtml(k.key, e); }).join('') + '</div></div>';
+        }).join('');
+      } else if (k.key === 'weapons') {
+        var ordered = orderWeaponsByLine(list);
+        body = '<div class="wiki-grid">' + ordered.map(function (e) { return wikiCardHtml(k.key, e); }).join('') + '</div>';
+      } else {
+        body = '<div class="wiki-grid">' + list.map(function (e) { return wikiCardHtml(k.key, e); }).join('') + '</div>';
       }
-      var html = kinds.map(function (k, i) {
-        if (!lists[i].length) return '';
-        var head = kindKey ? '' : '<h2><a href="#/wiki/' + k.key + '">' + esc(k.title) + '</a></h2>';
-        var body = GROUPED_KINDS[k.key]
-          ? groupByHouse(lists[i], k.key).map(function (g) {
-              return '<div class="wiki-group" id="' + esc(g.id) + '">' +
-                '<h3>' + esc(g.house) + ' <span>' + g.entries.length + '</span></h3>' +
-                '<div class="wiki-grid">' + g.entries.map(function (e) { return wikiCardHtml(k.key, e); }).join('') + '</div></div>';
-            }).join('')
-          : '<div class="wiki-grid">' + lists[i].map(function (e) { return wikiCardHtml(k.key, e); }).join('') + '</div>';
-        return '<section class="wiki-section" id="wiki-section-' + esc(k.key) + '">' + head + body + '</section>';
-      }).join('');
       view.innerHTML = '<div class="wiki">' +
-        (kindKey ? '<a class="more back" href="#/wiki">Wiki</a>'
-          : '<p class="wiki-intro">Every ship, system, station and weapon rebuilt for Sirius Reborn so far. New ones show up here as they make it into the game.</p>') +
+        wikiSubNavHtml(k.key) +
         jump +
-        (html || '<p class="empty">Nothing here yet. Stay tuned.</p>') + '</div>';
+        '<section class="wiki-section" id="wiki-section-' + esc(k.key) + '">' + body + '</section></div>';
       view.querySelectorAll('.wiki-jump button').forEach(function (b) {
         b.addEventListener('click', function () {
           var target = document.getElementById(b.getAttribute('data-scroll'));
@@ -401,7 +450,28 @@
         tables.some(function (t) { return t.og; }) ||
         (buyable.length > 0 && buyableOg) ||
         (desc.length > 0 && descOg);
-      view.innerHTML = '<article class="wiki-entry">' +
+      var siblings = k.key === 'weapons' && e.line
+        ? list.filter(function (x) { return x.line === e.line && x.id !== e.id; })
+        : [];
+      var lineLinkHtml = '';
+      if (siblings.length) {
+        if (e.epic) {
+          var base = siblings[0];
+          lineLinkHtml = '<p class="wiki-line-link">Signature Epic of the <a href="#/wiki/weapons/' +
+            encodeURIComponent(base.id) + '">' + esc(base.name) + '</a> line</p>';
+        } else {
+          var epicSib = siblings.filter(function (x) { return x.epic; })[0];
+          if (epicSib) {
+            var epicTrait = (epicSib.stats || []).filter(function (r) { return r.label === 'Trait'; })[0];
+            lineLinkHtml = '<a class="wiki-epic-callout" href="#/wiki/weapons/' + encodeURIComponent(epicSib.id) + '">' +
+              '<span class="wiki-epic-tag">Signature Epic</span>' +
+              '<b>' + esc(epicSib.name) + '</b>' +
+              (epicTrait ? '<small>' + esc(epicTrait.value) + '</small>' : '') +
+            '</a>';
+          }
+        }
+      }
+      view.innerHTML = '<article class="wiki-entry' + (k.key === 'weapons' && e.epic ? ' wiki-entry-epic' : '') + '">' +
         '<a class="more back" href="#/wiki/' + k.key + '">' + esc(k.title) + '</a>' +
         (k.key === 'systems' ? ' <a class="more" style="margin-left:14px" href="#/map/' + encodeURIComponent(e.id) + '">View on Nav Map</a>' : '') +
         (imgs.length ? '<figure class="wiki-hero"><a href="' + esc(imgs[0]) + '" target="_blank" rel="noopener">' +
@@ -412,12 +482,14 @@
         }).join('') + '</div>' : '') +
         (e.summary ? '<p class="wiki-summary">' + esc(e.summary) + '</p>' : '') +
         (e.body ? '<div class="md">' + SR.renderMarkdown(e.body) + '</div>' : '') +
+        (e.epic ? lineLinkHtml : '') +
         (buyable.length ? '<p class="wiki-buyable">Buyable in ' + esc(joinRegions(buyable)) +
           (buyableOg ? ' ' + SR.ogIcon() : '') + '</p>' : '') +
         (stats.length ? '<table class="wiki-stats"><tbody>' + stats.map(function (r) {
           return '<tr><th>' + esc(r.label) + '</th><td>' + ogValue(r) + '</td></tr>';
         }).join('') + '</tbody></table>' : '') +
         tables.map(wikiTableHtml).join('') +
+        (!e.epic ? lineLinkHtml : '') +
         (desc.length ? '<section class="wiki-og-text"><h3>' +
           (descOg ? 'From the original game ' + SR.ogIcon() : 'Description') + '</h3>' +
           desc.map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('') + '</section>' : '') +

@@ -281,7 +281,8 @@
     }, function () { return []; }));
   }
 
-  var SHIP_HOUSES = ['Liberty', 'Bretonia', 'Rheinland', 'Kusari', 'Border Worlds', 'Independents'];
+  var HOUSE_ORDER = ['Liberty', 'Bretonia', 'Rheinland', 'Kusari', 'Border Worlds', 'Edge Worlds', 'Independent Worlds', 'Independents'];
+  var GROUPED_KINDS = { ships: 'Independents', stations: 'Independent Worlds' };
 
   function wikiKind(key) { return SR.WIKI_KINDS.filter(function (k) { return k.key === key; })[0]; }
 
@@ -292,17 +293,18 @@
       '<b>' + esc(e.name) + '</b>' + (e.subtitle ? '<small>' + esc(e.subtitle) + '</small>' : '') + '</a>';
   }
 
-  function groupShips(list) {
+  function groupByHouse(list, kindKey) {
+    var fallback = GROUPED_KINDS[kindKey] || 'Independents';
     var byHouse = {};
     list.forEach(function (e) {
-      var h = e.house || 'Independents';
+      var h = e.house || fallback;
       (byHouse[h] || (byHouse[h] = [])).push(e);
     });
-    var order = SHIP_HOUSES.concat(Object.keys(byHouse).filter(function (h) { return SHIP_HOUSES.indexOf(h) < 0; }));
+    var order = HOUSE_ORDER.concat(Object.keys(byHouse).filter(function (h) { return HOUSE_ORDER.indexOf(h) < 0; }));
     return order.filter(function (h) { return byHouse[h] && byHouse[h].length; }).map(function (h) {
       return {
         house: h,
-        id: 'wiki-house-' + SR.slugify(h),
+        id: 'wiki-group-' + kindKey + '-' + SR.slugify(h),
         entries: byHouse[h].slice().sort(function (a, b) { return (a.name || '').localeCompare(b.name || ''); })
       };
     });
@@ -338,17 +340,17 @@
           return { id: 'wiki-section-' + k.key, title: k.title, count: lists[i].length };
         }).filter(function (it) { return it.count > 0; });
         jump = wikiJumpHtml(jumpItems, 'Jump to section');
-      } else if (kindKey === 'ships') {
-        var shipGroups = groupShips(lists[0]);
-        jump = wikiJumpHtml(shipGroups.map(function (g) {
+      } else if (GROUPED_KINDS[kindKey]) {
+        var groups = groupByHouse(lists[0], kindKey);
+        jump = wikiJumpHtml(groups.map(function (g) {
           return { id: g.id, title: g.house, count: g.entries.length };
         }), 'Jump to faction');
       }
       var html = kinds.map(function (k, i) {
         if (!lists[i].length) return '';
         var head = kindKey ? '' : '<h2><a href="#/wiki/' + k.key + '">' + esc(k.title) + '</a></h2>';
-        var body = k.key === 'ships'
-          ? groupShips(lists[i]).map(function (g) {
+        var body = GROUPED_KINDS[k.key]
+          ? groupByHouse(lists[i], k.key).map(function (g) {
               return '<div class="wiki-group" id="' + esc(g.id) + '">' +
                 '<h3>' + esc(g.house) + ' <span>' + g.entries.length + '</span></h3>' +
                 '<div class="wiki-grid">' + g.entries.map(function (e) { return wikiCardHtml(k.key, e); }).join('') + '</div></div>';

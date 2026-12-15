@@ -41,9 +41,9 @@
         "images/wiki/systems/alaska-sunward.webp",
         "images/wiki/systems/alaska-planet.webp"
       ],
-      "source": "e575c59737dd",
+      "source": "4d4db828c748",
       "added": "2026-11-20",
-      "updated": "2026-12-08"
+      "updated": "2026-12-15"
     },
     {
       "id": "bering",
@@ -516,9 +516,9 @@
         "images/wiki/systems/new-york-sunward.webp",
         "images/wiki/systems/new-york-planet.webp"
       ],
-      "source": "9565ee0167ee",
+      "source": "771b0bf2c14d",
       "added": "2026-10-20",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
     },
     {
       "id": "sigma-13",
@@ -671,9 +671,9 @@
         "images/wiki/systems/sigma-19-sunward.webp",
         "images/wiki/systems/sigma-19-planet.webp"
       ],
-      "source": "ec8f884e620d",
+      "source": "0ab14ad42357",
       "added": "2026-12-08",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
     },
     {
       "id": "texas",

@@ -83,15 +83,15 @@
         }
       ],
       "tables": [],
-      "description": "",
-      "descriptionOg": false,
+      "description": "Asteroid miners are manned or automated ships that extract valuable mineral deposits from asteroid fields.",
+      "descriptionOg": true,
       "images": [
         "images/wiki/stations/asteroid-miner-wide.webp",
         "images/wiki/stations/asteroid-miner-wide_opposite.webp"
       ],
       "source": "9e53bf895e13",
       "added": "2026-12-08",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
     },
     {
       "id": "atka-research-station",
@@ -145,15 +145,15 @@
         }
       ],
       "tables": [],
-      "description": "",
-      "descriptionOg": false,
+      "description": "CLASS: Delaware\nGRAVITY: Partial\nDOCKING: Yes\nAMENITIES: Yes\nPOPULATION: 9K",
+      "descriptionOg": true,
       "images": [
         "images/wiki/stations/baltimore-shipyard-wide.webp",
         "images/wiki/stations/baltimore-shipyard-wide_opposite.webp"
       ],
       "source": "b8865911f1bc",
       "added": "2026-10-26",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
     },
     {
       "id": "barrow-base",
@@ -187,6 +187,37 @@
       "updated": "2026-12-11"
     },
     {
+      "id": "battleship-mississippi",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Battleship Mississippi",
+      "subtitle": "Texas",
+      "house": "Liberty",
+      "stats": [
+        {
+          "label": "System",
+          "value": "Texas",
+          "og": true
+        },
+        {
+          "label": "Faction",
+          "value": "Liberty Navy",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "CLASS: Eagle\nCREW: CLASSIFIED\nARMAMENT: CLASSIFIED",
+      "descriptionOg": true,
+      "images": [
+        "images/wiki/stations/battleship-mississippi-wide.webp",
+        "images/wiki/stations/battleship-mississippi-wide_opposite.webp"
+      ],
+      "source": "7e783e5ddcbe",
+      "added": "2026-12-15",
+      "updated": "2026-12-15"
+    },
+    {
       "id": "battleship-missouri",
       "summary": "",
       "body": "",
@@ -207,15 +238,108 @@
         }
       ],
       "tables": [],
-      "description": "",
-      "descriptionOg": false,
+      "description": "CLASS: Overlord\nCREW: CLASSIFIED\nARMAMENT: CLASSIFIED",
+      "descriptionOg": true,
       "images": [
         "images/wiki/stations/battleship-missouri-wide.webp",
         "images/wiki/stations/battleship-missouri-wide_opposite.webp"
       ],
       "source": "7e783e5ddcbe",
       "added": "2026-11-12",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
+    },
+    {
+      "id": "battleship-rio-grande",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Battleship Rio Grande",
+      "subtitle": "Colorado",
+      "house": "Liberty",
+      "stats": [
+        {
+          "label": "System",
+          "value": "Colorado",
+          "og": true
+        },
+        {
+          "label": "Faction",
+          "value": "Liberty Navy",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "CLASS: Monument\nCREW: CLASSIFIED\nARMAMENT: CLASSIFIED",
+      "descriptionOg": true,
+      "images": [
+        "images/wiki/stations/battleship-rio-grande-wide.webp",
+        "images/wiki/stations/battleship-rio-grande-wide_opposite.webp"
+      ],
+      "source": "7e783e5ddcbe",
+      "added": "2026-12-15",
+      "updated": "2026-12-15"
+    },
+    {
+      "id": "battleship-yukon",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Battleship Yukon",
+      "subtitle": "California",
+      "house": "Liberty",
+      "stats": [
+        {
+          "label": "System",
+          "value": "California",
+          "og": true
+        },
+        {
+          "label": "Faction",
+          "value": "Liberty Navy",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "CLASS: Overlord\nCREW: CLASSIFIED\nARMAMENT: CLASSIFIED",
+      "descriptionOg": true,
+      "images": [
+        "images/wiki/stations/battleship-yukon-wide.webp",
+        "images/wiki/stations/battleship-yukon-wide_opposite.webp"
+      ],
+      "source": "7e783e5ddcbe",
+      "added": "2026-12-15",
+      "updated": "2026-12-15"
+    },
+    {
+      "id": "beaumont-base",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Beaumont Base",
+      "subtitle": "Texas",
+      "house": "Liberty",
+      "stats": [
+        {
+          "label": "System",
+          "value": "Texas",
+          "og": true
+        },
+        {
+          "label": "Faction",
+          "value": "Junkers",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "CLASS: Unknown\nGRAVITY: Unknown\nDOCKING: Unknown\nAMENITIES: Unknown\nPOPULATION: Unknown",
+      "descriptionOg": true,
+      "images": [
+        "images/wiki/stations/beaumont-base-wide.webp",
+        "images/wiki/stations/beaumont-base-wide_opposite.webp"
+      ],
+      "source": "cebd5e027859",
+      "added": "2026-12-15",
+      "updated": "2026-12-15"
     },
     {
       "id": "buffalo-base",
@@ -424,15 +548,15 @@
         }
       ],
       "tables": [],
-      "description": "",
-      "descriptionOg": false,
+      "description": "A gas miner is a station with limited mobility capable of extracting valuable resources from the gases found in nebulae.",
+      "descriptionOg": true,
       "images": [
         "images/wiki/stations/gas-miner-wide.webp",
         "images/wiki/stations/gas-miner-wide_opposite.webp"
       ],
       "source": "6a13dfe525c4",
       "added": "2026-11-25",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
     },
     {
       "id": "gas-miner-naha",
@@ -497,6 +621,37 @@
       "updated": "2026-12-08"
     },
     {
+      "id": "helgoland-station",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Helgoland Station",
+      "subtitle": "Sigma-13",
+      "house": "Border Worlds",
+      "stats": [
+        {
+          "label": "System",
+          "value": "Sigma-13",
+          "og": true
+        },
+        {
+          "label": "Faction",
+          "value": "ALG Waste Disposal",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "CLASS: Abbey\nGRAVITY: Partial\nDOCKING: Yes\nAMENITIES: Yes\nPOPULATION: 200",
+      "descriptionOg": true,
+      "images": [
+        "images/wiki/stations/helgoland-station-wide.webp",
+        "images/wiki/stations/helgoland-station-wide_opposite.webp"
+      ],
+      "source": "295322cbcff0",
+      "added": "2026-12-15",
+      "updated": "2026-12-15"
+    },
+    {
       "id": "leiden-base",
       "summary": "",
       "body": "",
@@ -548,15 +703,46 @@
         }
       ],
       "tables": [],
-      "description": "",
-      "descriptionOg": false,
+      "description": "CLASS: Tantalus\nGRAVITY: Complete\nDOCKING: Restricted\nAMENITIES: Limited\nPOPULATION: 8K",
+      "descriptionOg": true,
       "images": [
         "images/wiki/stations/lpi-huntsville-wide.webp",
         "images/wiki/stations/lpi-huntsville-wide_opposite.webp"
       ],
       "source": "62039c68d48a",
       "added": "2026-12-06",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
+    },
+    {
+      "id": "lpi-sugarland",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "LPI Sugarland",
+      "subtitle": "Texas",
+      "house": "Liberty",
+      "stats": [
+        {
+          "label": "System",
+          "value": "Texas",
+          "og": true
+        },
+        {
+          "label": "Faction",
+          "value": "Liberty Police, Inc.",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "CLASS: Tantalus\nGRAVITY: Complete\nDOCKING: Restricted\nAMENITIES: Limited\nPOPULATION: 6K",
+      "descriptionOg": true,
+      "images": [
+        "images/wiki/stations/lpi-sugarland-wide.webp",
+        "images/wiki/stations/lpi-sugarland-wide_opposite.webp"
+      ],
+      "source": "62039c68d48a",
+      "added": "2026-12-15",
+      "updated": "2026-12-15"
     },
     {
       "id": "luxury-liner-hawaii",
@@ -579,15 +765,15 @@
         }
       ],
       "tables": [],
-      "description": "",
-      "descriptionOg": false,
+      "description": "CLASS: Wilde\nAMENITIES: Yes\nPASSENGERS: 500",
+      "descriptionOg": true,
       "images": [
         "images/wiki/stations/luxury-liner-hawaii-wide.webp",
         "images/wiki/stations/luxury-liner-hawaii-wide_opposite.webp"
       ],
       "source": "64c27c1a29ea",
       "added": "2026-12-08",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
     },
     {
       "id": "mactan-base",
@@ -714,11 +900,11 @@
       "updated": "2026-12-11"
     },
     {
-      "id": "orbital-station",
+      "id": "norfolk-shipyard",
       "summary": "",
       "body": "",
       "hidden": false,
-      "name": "Orbital Station",
+      "name": "Norfolk Shipyard",
       "subtitle": "New York",
       "house": "Liberty",
       "stats": [
@@ -729,20 +915,51 @@
         },
         {
           "label": "Faction",
-          "value": "Liberty Police, Inc.",
+          "value": "Liberty Navy",
           "og": true
         }
       ],
       "tables": [],
-      "description": "",
-      "descriptionOg": false,
+      "description": "CLASS: Alabama\nGRAVITY: Partial\nDOCKING: Yes\nAMENITIES: Yes\nPOPULATION: 9K",
+      "descriptionOg": true,
+      "images": [
+        "images/wiki/stations/norfolk-shipyard-wide.webp",
+        "images/wiki/stations/norfolk-shipyard-wide_opposite.webp"
+      ],
+      "source": "b8865911f1bc",
+      "added": "2026-12-15",
+      "updated": "2026-12-15"
+    },
+    {
+      "id": "orbital-station",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Orbital Station",
+      "subtitle": "Cortez",
+      "house": "Independent Worlds",
+      "stats": [
+        {
+          "label": "System",
+          "value": "Cortez",
+          "og": true
+        },
+        {
+          "label": "Faction",
+          "value": "Orbital Spa and Cruise Lines",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "A mooring fixture is a temporary resting area for idle ships within the active shipping zone near planets.",
+      "descriptionOg": true,
       "images": [
         "images/wiki/stations/orbital-station-wide.webp",
         "images/wiki/stations/orbital-station-wide_opposite.webp"
       ],
       "source": "2a78a0cab88b",
       "added": "2026-10-20",
-      "updated": "2026-12-08"
+      "updated": "2026-12-15"
     },
     {
       "id": "ouray-base",
@@ -838,6 +1055,68 @@
       "updated": "2026-12-11"
     },
     {
+      "id": "prison-station-mitchell",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Prison Station Mitchell",
+      "subtitle": "Alaska",
+      "house": "Liberty",
+      "stats": [
+        {
+          "label": "System",
+          "value": "Alaska",
+          "og": true
+        },
+        {
+          "label": "Faction",
+          "value": "Liberty Navy",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "CLASS: Tantalus\nGRAVITY: Complete\nDOCKING: Restricted\nAMENITIES: Limited\nPOPULATION: Unknown",
+      "descriptionOg": true,
+      "images": [
+        "images/wiki/stations/prison-station-mitchell-wide.webp",
+        "images/wiki/stations/prison-station-mitchell-wide_opposite.webp"
+      ],
+      "source": "62039c68d48a",
+      "added": "2026-12-15",
+      "updated": "2026-12-15"
+    },
+    {
+      "id": "pueblo-station",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Pueblo Station",
+      "subtitle": "Colorado",
+      "house": "Liberty",
+      "stats": [
+        {
+          "label": "System",
+          "value": "Colorado",
+          "og": true
+        },
+        {
+          "label": "Faction",
+          "value": "Ageira Technologies",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "CLASS: CLASSIFIED\nGRAVITY: CLASSIFIED\nDOCKING: CLASSIFIED\nAMENITIES: CLASSIFIED\nPOPULATION: CLASSIFIED\n>>>HIGH SECURITY<<<",
+      "descriptionOg": true,
+      "images": [
+        "images/wiki/stations/pueblo-station-wide.webp",
+        "images/wiki/stations/pueblo-station-wide_opposite.webp"
+      ],
+      "source": "b8865911f1bc",
+      "added": "2026-12-15",
+      "updated": "2026-12-15"
+    },
+    {
       "id": "rochester-base",
       "summary": "",
       "body": "",
@@ -858,15 +1137,15 @@
         }
       ],
       "tables": [],
-      "description": "",
-      "descriptionOg": false,
+      "description": "CLASS: Unknown\nGRAVITY: Unknown\nDOCKING: Unknown\nAMENITIES: Unknown\nPOPULATION: Unknown",
+      "descriptionOg": true,
       "images": [
         "images/wiki/stations/rochester-base-wide.webp",
         "images/wiki/stations/rochester-base-wide_opposite.webp"
       ],
       "source": "cebd5e027859",
       "added": "2026-12-11",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
     },
     {
       "id": "san-diego-border-station",
@@ -889,15 +1168,15 @@
         }
       ],
       "tables": [],
-      "description": "",
-      "descriptionOg": false,
+      "description": "CLASS: Tyrell\nGRAVITY: Complete\nDOCKING: Yes\nAMENITIES: Yes\nPOPULATION: 150",
+      "descriptionOg": true,
       "images": [
         "images/wiki/stations/san-diego-border-station-wide.webp",
         "images/wiki/stations/san-diego-border-station-wide_opposite.webp"
       ],
       "source": "7e76a5d6c594",
       "added": "2026-12-06",
-      "updated": "2026-12-08"
+      "updated": "2026-12-15"
     },
     {
       "id": "skagway-base",
@@ -1044,15 +1323,15 @@
         }
       ],
       "tables": [],
-      "description": "",
-      "descriptionOg": false,
+      "description": "CLASS: Unknown\nGRAVITY: Partial\nDOCKING: Yes\nAMENITIES: Limited\nPOPULATION: Unknown",
+      "descriptionOg": true,
       "images": [
         "images/wiki/stations/yanagi-depot-wide.webp",
         "images/wiki/stations/yanagi-depot-wide_opposite.webp"
       ],
       "source": "cebd5e027859",
       "added": "2026-12-11",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
     }
   ]
 }

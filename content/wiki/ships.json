@@ -11,10 +11,39 @@
       "buyableIn": [
         "Liberty space",
         "Rheinland space",
-        "the Edge Worlds",
         "the Independent Worlds"
       ],
       "buyableInOg": true,
+      "soldAt": [
+        {
+          "base": "Battleship Osiris",
+          "system": "Hamburg"
+        },
+        {
+          "base": "Battleship Osiris",
+          "system": "Hudson"
+        },
+        {
+          "base": "Battleship Osiris",
+          "system": "New York"
+        },
+        {
+          "base": "Battleship Osiris",
+          "system": "Omicron Beta"
+        },
+        {
+          "base": "Battleship Osiris",
+          "system": "Omicron Minor"
+        },
+        {
+          "base": "Planet Toledo",
+          "system": "Omicron Minor"
+        },
+        {
+          "base": "Battleship Osiris",
+          "system": "Texas"
+        }
+      ],
       "stats": [
         {
           "label": "Class",
@@ -103,7 +132,7 @@
       ],
       "source": "926468a391af",
       "added": "2026-12-06",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
     },
     {
       "id": "atlas",
@@ -114,7 +143,8 @@
       "subtitle": "Transport · Civilian",
       "house": "Independents",
       "buyableIn": [],
-      "buyableInOg": false,
+      "buyableInOg": true,
+      "soldAt": [],
       "stats": [
         {
           "label": "Class",
@@ -178,7 +208,7 @@
       ],
       "source": "bfc9d3b6ca83",
       "added": "2026-11-20",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
     },
     {
       "id": "banshee",
@@ -192,6 +222,20 @@
         "Rheinland space"
       ],
       "buyableInOg": true,
+      "soldAt": [
+        {
+          "base": "Planet Hamburg",
+          "system": "Hamburg"
+        },
+        {
+          "base": "Planet New Berlin",
+          "system": "New Berlin"
+        },
+        {
+          "base": "Planet Stuttgart",
+          "system": "Stuttgart"
+        }
+      ],
       "stats": [
         {
           "label": "Class",
@@ -275,7 +319,7 @@
       ],
       "source": "1ad9400767f8",
       "added": "2026-11-13",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
     },
     {
       "id": "barracuda",
@@ -290,6 +334,24 @@
         "the Independent Worlds"
       ],
       "buyableInOg": true,
+      "soldAt": [
+        {
+          "base": "Planet Curacao",
+          "system": "Cortez"
+        },
+        {
+          "base": "Planet Honshu",
+          "system": "Honshu"
+        },
+        {
+          "base": "Planet Kyushu",
+          "system": "Kyushu"
+        },
+        {
+          "base": "Planet New Tokyo",
+          "system": "New Tokyo"
+        }
+      ],
       "stats": [
         {
           "label": "Class",
@@ -373,7 +435,7 @@
       ],
       "source": "8f5debd65751",
       "added": "2026-11-06",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
     },
     {
       "id": "bison",
@@ -387,6 +449,13 @@
         "Liberty space"
       ],
       "buyableInOg": false,
+      "soldAt": [
+        {
+          "base": "Baltimore Shipyard",
+          "system": "New York",
+          "stationId": "baltimore-shipyard"
+        }
+      ],
       "stats": [
         {
           "label": "Class",
@@ -470,7 +539,7 @@
       ],
       "source": "bfc9d3b6ca83",
       "added": "2026-11-20",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
     },
     {
       "id": "blitzkrieg",
@@ -481,7 +550,8 @@
       "subtitle": "Gunboat · Rheinland Military",
       "house": "Rheinland",
       "buyableIn": [],
-      "buyableInOg": false,
+      "buyableInOg": true,
+      "soldAt": [],
       "stats": [
         {
           "label": "Class",
@@ -540,7 +610,7 @@
       ],
       "source": "c2eeaff55d11",
       "added": "2026-11-25",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
     },
     {
       "id": "bloodhound",
@@ -554,6 +624,13 @@
         "Liberty space"
       ],
       "buyableInOg": true,
+      "soldAt": [
+        {
+          "base": "Rochester Base",
+          "system": "New York",
+          "stationId": "rochester-base"
+        }
+      ],
       "stats": [
         {
           "label": "Class",
@@ -642,7 +719,7 @@
       ],
       "source": "cbffc5c1d450",
       "added": "2026-11-06",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
     },
     {
       "id": "centurion",
@@ -656,6 +733,12 @@
         "the Border Worlds"
       ],
       "buyableInOg": true,
+      "soldAt": [
+        {
+          "base": "Cadiz Base",
+          "system": "Omega-5"
+        }
+      ],
       "stats": [
         {
           "label": "Class",
@@ -739,7 +822,7 @@
       ],
       "source": "085864b9bf54",
       "added": "2026-12-02",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
     },
     {
       "id": "clydesdale",
@@ -753,6 +836,20 @@
         "Bretonia space"
       ],
       "buyableInOg": true,
+      "soldAt": [
+        {
+          "base": "Planet Cambridge",
+          "system": "Cambridge"
+        },
+        {
+          "base": "Planet Leeds",
+          "system": "Leeds"
+        },
+        {
+          "base": "Planet New London",
+          "system": "New London"
+        }
+      ],
       "stats": [
         {
           "label": "Class",
@@ -841,7 +938,7 @@
       ],
       "source": "a9d5122bc012",
       "added": "2026-12-02",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
     },
     {
       "id": "conduit",
@@ -855,6 +952,18 @@
         "the Independent Worlds"
       ],
       "buyableInOg": false,
+      "soldAt": [
+        {
+          "base": "Leiden Base",
+          "system": "Galileo",
+          "stationId": "leiden-base"
+        },
+        {
+          "base": "Mactan Base",
+          "system": "Magellan",
+          "stationId": "mactan-base"
+        }
+      ],
       "stats": [
         {
           "label": "Class",
@@ -943,7 +1052,7 @@
       ],
       "source": "55db3cc7d1be",
       "added": "2026-12-08",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
     },
     {
       "id": "constellation",
@@ -954,7 +1063,8 @@
       "subtitle": "Cruiser · Liberty Navy",
       "house": "Liberty",
       "buyableIn": [],
-      "buyableInOg": false,
+      "buyableInOg": true,
+      "soldAt": [],
       "stats": [
         {
           "label": "Class",
@@ -1013,7 +1123,7 @@
       ],
       "source": "824201419901",
       "added": "2026-12-11",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
     },
     {
       "id": "constitution",
@@ -1024,7 +1134,8 @@
       "subtitle": "Capital Ship · Liberty Navy",
       "house": "Liberty",
       "buyableIn": [],
-      "buyableInOg": false,
+      "buyableInOg": true,
+      "soldAt": [],
       "stats": [
         {
           "label": "Class",
@@ -1083,7 +1194,7 @@
       ],
       "source": "d665e5ddb495",
       "added": "2026-12-11",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
     },
     {
       "id": "dagger",
@@ -1097,6 +1208,13 @@
         "Liberty space"
       ],
       "buyableInOg": true,
+      "soldAt": [
+        {
+          "base": "Buffalo Base",
+          "system": "New York",
+          "stationId": "buffalo-base"
+        }
+      ],
       "stats": [
         {
           "label": "Class",
@@ -1185,7 +1303,7 @@
       ],
       "source": "9dc7b5302e73",
       "added": "2026-11-06",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
     },
     {
       "id": "defender",
@@ -1199,6 +1317,28 @@
         "Liberty space"
       ],
       "buyableInOg": true,
+      "soldAt": [
+        {
+          "base": "Battleship Yukon",
+          "system": "California",
+          "stationId": "battleship-yukon"
+        },
+        {
+          "base": "Battleship Rio Grande",
+          "system": "Colorado",
+          "stationId": "battleship-rio-grande"
+        },
+        {
+          "base": "Battleship Missouri",
+          "system": "New York",
+          "stationId": "battleship-missouri"
+        },
+        {
+          "base": "Battleship Mississippi",
+          "system": "Texas",
+          "stationId": "battleship-mississippi"
+        }
+      ],
       "stats": [
         {
           "label": "Class",
@@ -1287,7 +1427,7 @@
       ],
       "source": "2c0aabca0058",
       "added": "2026-10-20",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
     },
     {
       "id": "donnerkeil",
@@ -1298,7 +1438,8 @@
       "subtitle": "Cruiser · Rheinland Military",
       "house": "Rheinland",
       "buyableIn": [],
-      "buyableInOg": false,
+      "buyableInOg": true,
+      "soldAt": [],
       "stats": [
         {
           "label": "Class",
@@ -1357,7 +1498,7 @@
       ],
       "source": "c06739d8c743",
       "added": "2026-11-25",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
     },
     {
       "id": "dragon",
@@ -1371,6 +1512,20 @@
         "Kusari space"
       ],
       "buyableInOg": true,
+      "soldAt": [
+        {
+          "base": "Battleship Matsumoto",
+          "system": "Hokkaido"
+        },
+        {
+          "base": "Battleship Nagumo",
+          "system": "Kyushu"
+        },
+        {
+          "base": "Battleship Myoko",
+          "system": "Shikoku"
+        }
+      ],
       "stats": [
         {
           "label": "Class",
@@ -1454,7 +1609,7 @@
       ],
       "source": "c415c873a19a",
       "added": "2026-12-11",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
     },
     {
       "id": "dromedary",
@@ -1468,6 +1623,18 @@
         "the Independent Worlds"
       ],
       "buyableInOg": false,
+      "soldAt": [
+        {
+          "base": "Leiden Base",
+          "system": "Galileo",
+          "stationId": "leiden-base"
+        },
+        {
+          "base": "Mactan Base",
+          "system": "Magellan",
+          "stationId": "mactan-base"
+        }
+      ],
       "stats": [
         {
           "label": "Class",
@@ -1556,7 +1723,7 @@
       ],
       "source": "e8666ef60e30",
       "added": "2026-11-06",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
     },
     {
       "id": "drone",
@@ -1570,6 +1737,16 @@
         "Kusari space"
       ],
       "buyableInOg": true,
+      "soldAt": [
+        {
+          "base": "Planet New Tokyo",
+          "system": "New Tokyo"
+        },
+        {
+          "base": "Planet Junyo",
+          "system": "Shikoku"
+        }
+      ],
       "stats": [
         {
           "label": "Class",
@@ -1658,7 +1835,7 @@
       ],
       "source": "ce6fea54791c",
       "added": "2026-11-13",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
     },
     {
       "id": "eagle",
@@ -1672,6 +1849,12 @@
         "the Edge Worlds"
       ],
       "buyableInOg": true,
+      "soldAt": [
+        {
+          "base": "Freeport 9",
+          "system": "Omicron Theta"
+        }
+      ],
       "stats": [
         {
           "label": "Class",
@@ -1760,7 +1943,7 @@
       ],
       "source": "697f5a2a150f",
       "added": "2026-11-25",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
     },
     {
       "id": "falcon",
@@ -1775,6 +1958,28 @@
         "the Border Worlds"
       ],
       "buyableInOg": true,
+      "soldAt": [
+        {
+          "base": "Planet Hamburg",
+          "system": "Hamburg"
+        },
+        {
+          "base": "Planet New Berlin",
+          "system": "New Berlin"
+        },
+        {
+          "base": "Planet Kurile",
+          "system": "Sigma-17"
+        },
+        {
+          "base": "Planet Baden-Baden",
+          "system": "Stuttgart"
+        },
+        {
+          "base": "Planet Stuttgart",
+          "system": "Stuttgart"
+        }
+      ],
       "stats": [
         {
           "label": "Class",
@@ -1863,7 +2068,7 @@
       ],
       "source": "bcb4a99f174a",
       "added": "2026-11-25",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
     },
     {
       "id": "g-tterd-mmerung",
@@ -1874,7 +2079,8 @@
       "subtitle": "Capital Ship · Rheinland Military",
       "house": "Rheinland",
       "buyableIn": [],
-      "buyableInOg": false,
+      "buyableInOg": true,
+      "soldAt": [],
       "stats": [
         {
           "label": "Class",
@@ -1933,7 +2139,7 @@
       ],
       "source": "ca6c7312e643",
       "added": "2026-12-08",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
     },
     {
       "id": "hammerhead",
@@ -1947,6 +2153,12 @@
         "the Border Worlds"
       ],
       "buyableInOg": true,
+      "soldAt": [
+        {
+          "base": "Freistadt Base",
+          "system": "Omega-7"
+        }
+      ],
       "stats": [
         {
           "label": "Class",
@@ -2035,7 +2247,7 @@
       ],
       "source": "9ee8bb099cd3",
       "added": "2026-12-06",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
     },
     {
       "id": "hawk",
@@ -2049,6 +2261,20 @@
         "Kusari space"
       ],
       "buyableInOg": true,
+      "soldAt": [
+        {
+          "base": "Kyoto Base",
+          "system": "Chugoku"
+        },
+        {
+          "base": "Planet Honshu",
+          "system": "Honshu"
+        },
+        {
+          "base": "Planet Kyushu",
+          "system": "Kyushu"
+        }
+      ],
       "stats": [
         {
           "label": "Class",
@@ -2132,7 +2358,7 @@
       ],
       "source": "c40a49a29f2f",
       "added": "2026-11-13",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
     },
     {
       "id": "hercules",
@@ -2143,7 +2369,8 @@
       "subtitle": "Fighter · Civilian",
       "house": "Independents",
       "buyableIn": [],
-      "buyableInOg": false,
+      "buyableInOg": true,
+      "soldAt": [],
       "stats": [
         {
           "label": "Class",
@@ -2202,7 +2429,7 @@
       ],
       "source": "74182878c165",
       "added": "2026-12-08",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
     },
     {
       "id": "hermit",
@@ -2217,6 +2444,17 @@
         "Bretonia space"
       ],
       "buyableInOg": false,
+      "soldAt": [
+        {
+          "base": "Trafalgar Base",
+          "system": "New London"
+        },
+        {
+          "base": "Rochester Base",
+          "system": "New York",
+          "stationId": "rochester-base"
+        }
+      ],
       "stats": [
         {
           "label": "Class",
@@ -2305,7 +2543,7 @@
       ],
       "source": "8365ea12227c",
       "added": "2026-11-20",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
     },
     {
       "id": "luxury-liner",
@@ -2316,7 +2554,8 @@
       "subtitle": "Capital Ship · Civilian",
       "house": "Independents",
       "buyableIn": [],
-      "buyableInOg": false,
+      "buyableInOg": true,
+      "soldAt": [],
       "stats": [
         {
           "label": "Class",
@@ -2365,7 +2604,7 @@
       ],
       "source": "14cdc0373b54",
       "added": "2026-12-08",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
     },
     {
       "id": "mammoth",
@@ -2381,6 +2620,20 @@
         "Kusari space"
       ],
       "buyableInOg": false,
+      "soldAt": [
+        {
+          "base": "Glasgow Outpost",
+          "system": "Leeds"
+        },
+        {
+          "base": "The Ring",
+          "system": "New Berlin"
+        },
+        {
+          "base": "Yokohama Shipyard",
+          "system": "New Tokyo"
+        }
+      ],
       "stats": [
         {
           "label": "Class",
@@ -2464,7 +2717,7 @@
       ],
       "source": "0057f55713f8",
       "added": "2026-11-20",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
     },
     {
       "id": "mule",
@@ -2478,6 +2731,18 @@
         "Liberty space"
       ],
       "buyableInOg": false,
+      "soldAt": [
+        {
+          "base": "Alcatraz Depot",
+          "system": "California",
+          "stationId": "alcatraz-depot"
+        },
+        {
+          "base": "Rochester Base",
+          "system": "New York",
+          "stationId": "rochester-base"
+        }
+      ],
       "stats": [
         {
           "label": "Class",
@@ -2566,7 +2831,7 @@
       ],
       "source": "6c459e979fad",
       "added": "2026-11-06",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
     },
     {
       "id": "nomad-fighter",
@@ -2577,7 +2842,8 @@
       "subtitle": "Fighter · Nomads",
       "house": "Independents",
       "buyableIn": [],
-      "buyableInOg": false,
+      "buyableInOg": true,
+      "soldAt": [],
       "stats": [
         {
           "label": "Class",
@@ -2636,7 +2902,7 @@
       ],
       "source": "beac78178e52",
       "added": "2026-11-13",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
     },
     {
       "id": "patriot",
@@ -2650,6 +2916,28 @@
         "Liberty space"
       ],
       "buyableInOg": true,
+      "soldAt": [
+        {
+          "base": "California Minor",
+          "system": "California"
+        },
+        {
+          "base": "Planet Los Angeles",
+          "system": "California"
+        },
+        {
+          "base": "Planet Denver",
+          "system": "Colorado"
+        },
+        {
+          "base": "Planet Manhattan",
+          "system": "New York"
+        },
+        {
+          "base": "Planet Houston",
+          "system": "Texas"
+        }
+      ],
       "stats": [
         {
           "label": "Class",
@@ -2733,7 +3021,7 @@
       ],
       "source": "8c6273a7d01c",
       "added": "2026-10-31",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
     },
     {
       "id": "percheron",
@@ -2747,6 +3035,12 @@
         "Rheinland space"
       ],
       "buyableInOg": false,
+      "soldAt": [
+        {
+          "base": "The Ring",
+          "system": "New Berlin"
+        }
+      ],
       "stats": [
         {
           "label": "Class",
@@ -2830,7 +3124,7 @@
       ],
       "source": "e69983389ab4",
       "added": "2026-11-25",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
     },
     {
       "id": "piranha",
@@ -2844,6 +3138,24 @@
         "Bretonia space"
       ],
       "buyableInOg": true,
+      "soldAt": [
+        {
+          "base": "Planet Cambridge",
+          "system": "Cambridge"
+        },
+        {
+          "base": "Planet Leeds",
+          "system": "Leeds"
+        },
+        {
+          "base": "Sheffield Station",
+          "system": "Manchester"
+        },
+        {
+          "base": "Planet New London",
+          "system": "New London"
+        }
+      ],
       "stats": [
         {
           "label": "Class",
@@ -2927,7 +3239,7 @@
       ],
       "source": "647512a65e9f",
       "added": "2026-11-06",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
     },
     {
       "id": "prison-ship",
@@ -2939,6 +3251,7 @@
       "house": "Independents",
       "buyableIn": [],
       "buyableInOg": false,
+      "soldAt": [],
       "stats": [
         {
           "label": "Class",
@@ -2987,7 +3300,7 @@
       ],
       "source": "4039980e84c9",
       "added": "2026-11-20",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
     },
     {
       "id": "repair-ship",
@@ -2998,7 +3311,8 @@
       "subtitle": "Freighter · Civilian",
       "house": "Independents",
       "buyableIn": [],
-      "buyableInOg": false,
+      "buyableInOg": true,
+      "soldAt": [],
       "stats": [
         {
           "label": "Class",
@@ -3057,7 +3371,7 @@
       ],
       "source": "831c1a50ddc2",
       "added": "2026-11-20",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
     },
     {
       "id": "rhino",
@@ -3071,6 +3385,28 @@
         "Liberty space"
       ],
       "buyableInOg": true,
+      "soldAt": [
+        {
+          "base": "Planet Los Angeles",
+          "system": "California"
+        },
+        {
+          "base": "Planet Denver",
+          "system": "Colorado"
+        },
+        {
+          "base": "Planet Manhattan",
+          "system": "New York"
+        },
+        {
+          "base": "Planet Pittsburgh",
+          "system": "New York"
+        },
+        {
+          "base": "Planet Houston",
+          "system": "Texas"
+        }
+      ],
       "stats": [
         {
           "label": "Class",
@@ -3159,7 +3495,7 @@
       ],
       "source": "11b38f332b13",
       "added": "2026-10-20",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
     },
     {
       "id": "sabre",
@@ -3174,6 +3510,16 @@
         "the Edge Worlds"
       ],
       "buyableInOg": true,
+      "soldAt": [
+        {
+          "base": "Vogtland Base",
+          "system": "Dresden"
+        },
+        {
+          "base": "Planet Malta",
+          "system": "Omicron Alpha"
+        }
+      ],
       "stats": [
         {
           "label": "Class",
@@ -3262,7 +3608,7 @@
       ],
       "source": "2c4dc5087450",
       "added": "2026-12-06",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
     },
     {
       "id": "shire",
@@ -3273,7 +3619,8 @@
       "subtitle": "Transport · Civilian",
       "house": "Independents",
       "buyableIn": [],
-      "buyableInOg": false,
+      "buyableInOg": true,
+      "soldAt": [],
       "stats": [
         {
           "label": "Class",
@@ -3337,7 +3684,7 @@
       ],
       "source": "e69983389ab4",
       "added": "2026-11-25",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
     },
     {
       "id": "starflier",
@@ -3349,6 +3696,7 @@
       "house": "Independents",
       "buyableIn": [],
       "buyableInOg": true,
+      "soldAt": [],
       "stats": [
         {
           "label": "Class",
@@ -3432,7 +3780,7 @@
       ],
       "source": "58c0d22121f0",
       "added": "2026-10-20",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
     },
     {
       "id": "startracker",
@@ -3446,6 +3794,24 @@
         "Liberty space"
       ],
       "buyableInOg": true,
+      "soldAt": [
+        {
+          "base": "Planet Los Angeles",
+          "system": "California"
+        },
+        {
+          "base": "Planet Denver",
+          "system": "Colorado"
+        },
+        {
+          "base": "Planet Manhattan",
+          "system": "New York"
+        },
+        {
+          "base": "Planet Houston",
+          "system": "Texas"
+        }
+      ],
       "stats": [
         {
           "label": "Class",
@@ -3529,7 +3895,7 @@
       ],
       "source": "ba7579c829b2",
       "added": "2026-10-31",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
     },
     {
       "id": "stiletto",
@@ -3543,6 +3909,12 @@
         "Rheinland space"
       ],
       "buyableInOg": true,
+      "soldAt": [
+        {
+          "base": "Bruchsal Base",
+          "system": "Frankfurt"
+        }
+      ],
       "stats": [
         {
           "label": "Class",
@@ -3626,7 +3998,7 @@
       ],
       "source": "3bd65e3f489b",
       "added": "2026-11-25",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
     },
     {
       "id": "valkyrie",
@@ -3640,6 +4012,12 @@
         "Rheinland space"
       ],
       "buyableInOg": true,
+      "soldAt": [
+        {
+          "base": "Battleship Westfalen",
+          "system": "Hamburg"
+        }
+      ],
       "stats": [
         {
           "label": "Class",
@@ -3728,7 +4106,7 @@
       ],
       "source": "ab993c567108",
       "added": "2026-11-06",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
     },
     {
       "id": "wolfhound",
@@ -3743,6 +4121,17 @@
         "the Independent Worlds"
       ],
       "buyableInOg": true,
+      "soldAt": [
+        {
+          "base": "Montezuma Base",
+          "system": "Cortez",
+          "stationId": "montezuma-base"
+        },
+        {
+          "base": "Arranmore Base",
+          "system": "Dublin"
+        }
+      ],
       "stats": [
         {
           "label": "Class",
@@ -3831,7 +4220,116 @@
       ],
       "source": "4e28ef8e6222",
       "added": "2026-11-06",
-      "updated": "2026-12-11"
+      "updated": "2026-12-15"
+    },
+    {
+      "id": "wraith",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Wraith",
+      "subtitle": "Heavy Fighter · Liberty Security Force",
+      "house": "Liberty",
+      "buyableIn": [
+        "Liberty space"
+      ],
+      "buyableInOg": false,
+      "soldAt": [
+        {
+          "base": "Willard Research Station",
+          "system": "California",
+          "stationId": "willard-research-station"
+        },
+        {
+          "base": "Norfolk Shipyard",
+          "system": "New York",
+          "stationId": "norfolk-shipyard"
+        }
+      ],
+      "stats": [
+        {
+          "label": "Class",
+          "value": "Heavy Fighter",
+          "og": false
+        },
+        {
+          "label": "Hull strength",
+          "value": "5,750",
+          "og": false
+        },
+        {
+          "label": "Shield capacity",
+          "value": "2,297",
+          "og": false
+        },
+        {
+          "label": "Top speed",
+          "value": "80 m/s",
+          "og": false
+        },
+        {
+          "label": "Cruise speed",
+          "value": "300 m/s",
+          "og": false
+        },
+        {
+          "label": "Power capacity",
+          "value": "4,700",
+          "og": false
+        },
+        {
+          "label": "Power regeneration",
+          "value": "465 /s",
+          "og": false
+        },
+        {
+          "label": "Thrust capacity",
+          "value": "1,000",
+          "og": false
+        },
+        {
+          "label": "Cargo hold",
+          "value": "45 units",
+          "og": false
+        },
+        {
+          "label": "Nanobots",
+          "value": "30",
+          "og": false
+        },
+        {
+          "label": "Shield batteries",
+          "value": "30",
+          "og": false
+        },
+        {
+          "label": "Mass",
+          "value": "125",
+          "og": false
+        },
+        {
+          "label": "Hull price",
+          "value": "130,000 credits",
+          "og": false
+        },
+        {
+          "label": "Gun mounts",
+          "value": "3 large, 2 medium",
+          "og": false
+        }
+      ],
+      "tables": [],
+      "description": "Wraith\nA classified covert-operations heavy interceptor developed for the Liberty Security Force at Willard Research Station and built in limited runs at Norfolk Shipyard. Its elongated stealth airframe, twin-boom rear arch, and six-nozzle main drive give it agility far beyond the standard Defender, while five forward weapon mounts and a cruise disruptor let LSF strike teams intercept high-value targets across outer Liberty and the Border Worlds.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/ships/wraith-hero.webp",
+        "images/wiki/ships/wraith-side.webp",
+        "images/wiki/ships/wraith-top.webp",
+        "images/wiki/ships/wraith-rear.webp"
+      ],
+      "source": "2eb68a9281c9",
+      "added": "2026-12-15",
+      "updated": "2026-12-15"
     }
   ]
 }

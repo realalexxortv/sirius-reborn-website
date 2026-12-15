@@ -491,12 +491,13 @@
       var stats = (e.stats || []).filter(function (r) { return !(k.key === 'ships' && r.label === 'Sold at'); });
       var tables = e.tables || [];
       var buyable = k.key === 'ships' && Array.isArray(e.buyableIn) ? e.buyableIn : [];
+      var soldAt = k.key === 'ships' && Array.isArray(e.soldAt) ? e.soldAt : [];
       var buyableOg = e.buyableInOg !== false;
       var desc = String(e.description || '').split(/\n+/).filter(Boolean);
       var descOg = e.descriptionOg !== false;
       var hasOg = stats.some(function (r) { return r.og; }) ||
         tables.some(function (t) { return t.og; }) ||
-        (buyable.length > 0 && buyableOg) ||
+        ((buyable.length > 0 || soldAt.length > 0) && buyableOg) ||
         (desc.length > 0 && descOg);
       var siblings = k.key === 'weapons' && e.line
         ? list.filter(function (x) { return x.line === e.line && x.id !== e.id; })
@@ -519,6 +520,24 @@
           }
         }
       }
+      var buyableHtml = '';
+      if (buyable.length || soldAt.length) {
+        var saleChips = soldAt.map(function (s) {
+          var sysPart = s.system ? ' <small>(' + esc(s.system) + ')</small>' : '';
+          if (s.stationId) {
+            return '<a class="wiki-sale-chip wiki-sale-link" href="#/wiki/stations/' + encodeURIComponent(s.stationId) + '">' +
+              esc(s.base) + sysPart + '</a>';
+          }
+          return '<span class="wiki-sale-chip">' + esc(s.base) + sysPart + '</span>';
+        }).join('');
+        buyableHtml = '<div class="wiki-buyable">' +
+          '<p class="wiki-buyable-head">' +
+            (buyable.length ? 'Buyable in ' + esc(joinRegions(buyable)) : 'Where to buy') +
+            (buyableOg ? ' ' + SR.ogIcon() : '') +
+          '</p>' +
+          (saleChips ? '<div class="wiki-sale-list">' + saleChips + '</div>' : '') +
+        '</div>';
+      }
       view.innerHTML = '<article class="wiki-entry' + (k.key === 'weapons' && e.epic ? ' wiki-entry-epic' : '') + '">' +
         '<a class="more back" href="#/wiki/' + k.key + '">' + esc(k.title) + '</a>' +
         (k.key === 'systems' ? ' <a class="more" style="margin-left:14px" href="#/map/' + encodeURIComponent(e.id) + '">View on Nav Map</a>' : '') +
@@ -531,8 +550,7 @@
         (e.summary ? '<p class="wiki-summary">' + esc(e.summary) + '</p>' : '') +
         (e.body ? '<div class="md">' + SR.renderMarkdown(e.body) + '</div>' : '') +
         (e.epic ? lineLinkHtml : '') +
-        (buyable.length ? '<p class="wiki-buyable">Buyable in ' + esc(joinRegions(buyable)) +
-          (buyableOg ? ' ' + SR.ogIcon() : '') + '</p>' : '') +
+        buyableHtml +
         (stats.length ? '<table class="wiki-stats"><tbody>' + stats.map(function (r) {
           return '<tr><th>' + esc(r.label) + '</th><td>' + ogValue(r) + '</td></tr>';
         }).join('') + '</tbody></table>' : '') +

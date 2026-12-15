@@ -608,7 +608,7 @@
       if (o.type === 'station' && o.icon) loadImage('images/map/icons/' + o.icon + '.webp', schedule);
     });
 
-    var counts = { planet: 0, station: 0, gate: 0 };
+    var counts = { planet: 0, station: 0, gate: 0, wreck: 0 };
     objs.forEach(function (o) { if (counts[o.type] != null) counts[o.type]++; });
 
     container.innerHTML =
@@ -623,6 +623,7 @@
             '<label class="navmap-chk"><input type="checkbox" data-layer="zones" checked>Zones</label>' +
             '<label class="navmap-chk"><input type="checkbox" data-layer="lanes" checked>Lanes</label>' +
             '<label class="navmap-chk"><input type="checkbox" data-layer="labels" checked>Labels</label>' +
+            (counts.wreck ? '<label class="navmap-chk"><input type="checkbox" data-layer="wrecks">Show wrecks</label>' : '') +
             '<button type="button" class="navmap-btn" data-act="in" title="Zoom in">+</button>' +
             '<button type="button" class="navmap-btn" data-act="out" title="Zoom out">&minus;</button>' +
             '<button type="button" class="navmap-btn" data-act="reset" title="Reset view">Reset</button>' +
@@ -640,12 +641,17 @@
     var canvas = container.querySelector('.navmap-canvas');
     var coordEl = container.querySelector('.navmap-coord');
     var infoEl = container.querySelector('.navmap-info');
-    var layers = { grid: true, zones: true, lanes: true, labels: true };
+    var layers = { grid: true, zones: true, lanes: true, labels: true, wrecks: false };
     var hovered = null, selected = null;
 
     container.querySelectorAll('.navmap-chk input').forEach(function (cb) {
       cb.addEventListener('change', function () {
-        layers[cb.getAttribute('data-layer')] = cb.checked;
+        var layer = cb.getAttribute('data-layer');
+        layers[layer] = cb.checked;
+        if (layer === 'wrecks' && !cb.checked) {
+          if (selected && selected.type === 'wreck') { selected = null; renderInfo(null); }
+          if (hovered && hovered.type === 'wreck') hovered = null;
+        }
         schedule();
       });
     });
@@ -661,6 +667,7 @@
             '<div><dt>Stations</dt><dd>' + counts.station + '</dd></div>' +
             '<div><dt>Jump gates</dt><dd>' + counts.gate + '</dd></div>' +
             '<div><dt>Trade lanes</dt><dd>' + lanes.length + '</dd></div>' +
+            (counts.wreck ? '<div><dt>Wrecks</dt><dd>' + counts.wreck + '</dd></div>' : '') +
           '</dl>' +
           '<p class="navmap-hint">Click any planet, station, sun, or jump gate on the map to inspect it.</p>' +
           '<a class="navmap-cta" href="#/wiki/systems/' + encodeURIComponent(sys.id) + '">Open System Wiki &rarr;</a>';
@@ -703,6 +710,7 @@
       var best = null, bestD = 24;
       for (var i = 0; i < objs.length; i++) {
         var o = objs[i];
+        if (o.type === 'wreck' && !layers.wrecks) continue;
         var p = vp.worldToScreen(o.x, o.y);
         var d = Math.hypot(p[0] - sx, p[1] - sy);
         var r = o.type === 'planet' ? 20 : (o.type === 'sun' ? 22 : 18);
@@ -884,11 +892,12 @@
         if (objs[s0].type === 'sun') { sunPos = objs[s0]; break; }
       }
 
-      var order = { sun: 0, planet: 1, gate: 2, station: 3 };
+      var order = { sun: 0, planet: 1, gate: 2, station: 3, wreck: 4 };
       var sortedObjs = objs.slice().sort(function (a, b) { return (order[a.type] || 9) - (order[b.type] || 9); });
 
       for (var oi = 0; oi < sortedObjs.length; oi++) {
         var o = sortedObjs[oi];
+        if (o.type === 'wreck' && !layers.wrecks) continue;
         var p = vp.worldToScreen(o.x, o.y);
         var isSel = selected === o;
         var isHov = hovered === o;
@@ -961,6 +970,25 @@
           }
           if (layers.labels) {
             labels.push({ x: p[0], y: p[1] + stSize * 0.5 + 9, text: o.name, align: 'center', font: '500 11.5px Barlow, sans-serif', size: 12, color: '#dcecff', prio: isSel || isHov ? 100 : 55, force: isSel || isHov });
+          }
+        } else if (o.type === 'wreck') {
+          var wr = 6.5;
+          ctx.save();
+          ctx.translate(p[0], p[1]);
+          ctx.beginPath();
+          ctx.arc(0, 0, wr + 3.5, 0, Math.PI * 2);
+          ctx.fillStyle = 'rgba(255, 72, 72, 0.16)';
+          ctx.fill();
+          ctx.strokeStyle = isSel || isHov ? '#ff8a8a' : '#ff5252';
+          ctx.lineWidth = isSel || isHov ? 2.4 : 2.0;
+          ctx.lineCap = 'round';
+          ctx.beginPath();
+          ctx.moveTo(-wr, -wr); ctx.lineTo(wr, wr);
+          ctx.moveTo(wr, -wr); ctx.lineTo(-wr, wr);
+          ctx.stroke();
+          ctx.restore();
+          if (layers.labels) {
+            labels.push({ x: p[0], y: p[1] + wr + 11, text: o.name, align: 'center', font: '600 11.5px Barlow, sans-serif', size: 12, color: '#ff9e9e', prio: isSel || isHov ? 100 : 45, force: isSel || isHov });
           }
         }
 

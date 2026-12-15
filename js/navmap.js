@@ -691,6 +691,14 @@
         action = '<a class="navmap-cta" href="#/wiki/stations/' + encodeURIComponent(obj.wikiId) + '">Open Station Wiki &rarr;</a>';
       }
       var desc = obj.description ? '<p class="navmap-desc">' + esc(obj.description.split(/\n+/)[0]) + '</p>' : '';
+      var lootHtml = '';
+      if (obj.type === 'wreck' && Array.isArray(obj.loot) && obj.loot.length) {
+        lootHtml = '<div class="navmap-loot"><h4>Loot</h4><ul>' + obj.loot.map(function (it) {
+          var rCls = 'rarity-' + String(it.rarity || 'common').toLowerCase();
+          var qty = it.count > 1 ? '<span class="navmap-loot-qty">' + it.count + '&times;</span> ' : '';
+          return '<li class="' + esc(rCls) + '">' + qty + esc(it.name) + '</li>';
+        }).join('') + '</ul></div>';
+      }
       infoEl.innerHTML =
         '<button type="button" class="navmap-close" aria-label="System overview">&times;</button>' +
         media +
@@ -698,6 +706,7 @@
         '<p class="navmap-sub">' + esc(obj.subtype || obj.type) + ' &middot; Sector ' + esc(sec) + '</p>' +
         (obj.faction ? '<p class="navmap-faction"><b>Faction:</b> ' + esc(obj.faction) + '</p>' : '') +
         desc +
+        lootHtml +
         action;
       infoEl.querySelector('.navmap-close').addEventListener('click', function () {
         selected = null;

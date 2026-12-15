@@ -831,6 +831,18 @@ img { display: block; }
 .navmap-faction { margin: 0; font-size: 14px; color: #cfe0f4; }
 .navmap-faction b { color: #8cb2db; font-weight: 500; }
 .navmap-desc { margin: 2px 0 0; font-size: 14.5px; line-height: 1.5; color: #c7d5e8; }
+.navmap-loot { margin: 8px 0 0; padding-top: 8px; border-top: 1px solid rgba(90, 160, 230, 0.16); }
+.navmap-loot h4 { margin: 0 0 6px; font-size: 11.5px; letter-spacing: .09em; text-transform: uppercase; color: #8da5c4; }
+.navmap-loot ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px; }
+.navmap-loot li {
+  font-size: 13.5px; line-height: 1.35; padding: 4px 8px; border-radius: 3px;
+  background: rgba(14, 30, 54, 0.55); border-left: 2px solid #8da5c4; color: #dce8f6;
+}
+.navmap-loot-qty { color: #8da5c4; font-weight: 600; }
+.navmap-loot li.rarity-uncommon { border-left-color: #5ce0a8; color: #9af2cb; }
+.navmap-loot li.rarity-rare { border-left-color: #60b8ff; color: #9fd4ff; }
+.navmap-loot li.rarity-epic { border-left-color: #c77dff; color: #dfb3ff; }
+.navmap-loot li.rarity-legendary { border-left-color: #ffbe4f; color: #ffd98e; }
 .navmap-hint { margin: 4px 0 0; font-size: 13.5px; line-height: 1.45; color: #8fa4be; }
 .navmap-dim-note { margin: 6px 0 0; font-size: 13.5px; color: #8a9cb4; font-style: italic; }
 .navmap-cta {

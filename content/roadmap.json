@@ -1,8 +1,8 @@
 {
   "phase": "Liberty Release",
-  "percent": 92,
-  "release": "Alpha 0.5.1",
-  "date": "2026-12-11",
+  "percent": 91,
+  "release": "ALpha 0.5.2",
+  "date": "2026-12-15",
   "areas": [
     {
       "name": "Combat",
@@ -511,10 +511,6 @@
               "done": false
             },
             {
-              "title": "Wanted heat: police and hunters come looking for pirates",
-              "done": false
-            },
-            {
               "title": "Campaign Co-Op",
               "done": false
             },
@@ -534,6 +530,10 @@
             {
               "title": "Game master tools: run events and the war by hand",
               "done": false
+            },
+            {
+              "title": "Shareable Liveries",
+              "done": false
             }
           ]
         },
@@ -549,20 +549,16 @@
               "done": false
             },
             {
-              "title": "Licences earned by trial missions",
-              "done": false
-            },
-            {
               "title": "Knowledge for early access: bar rumours, patrol paths seen, the codex",
               "done": false
             },
             {
-              "title": "Knowledge later: scans, hazards charted, sharing and selling charts",
+              "title": "Perks rework: Skill Tree",
               "done": false
             },
             {
-              "title": "Perks that unlock actions: trading, engineering, diplomacy",
-              "done": false
+              "title": "Licences earned by trial missions",
+              "done": true
             }
           ]
         },
@@ -704,6 +700,10 @@
               "done": false
             },
             {
+              "title": "Knowledge later: scans, hazards charted, sharing and selling charts",
+              "done": false
+            },
+            {
               "title": "Homebase",
               "done": false
             }
@@ -718,6 +718,10 @@
             },
             {
               "title": "Implement spotify or a music player in game",
+              "done": false
+            },
+            {
+              "title": "Wanted heat: police and hunters come looking for pirates",
               "done": false
             }
           ]
@@ -740,6 +744,10 @@
             },
             {
               "title": "Companies (player guilds)",
+              "done": false
+            },
+            {
+              "title": "Lategame (Unstable Systems, Endless Endgame etc)",
               "done": false
             }
           ]

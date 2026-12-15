@@ -232,14 +232,14 @@
           ]
         }
       ],
-      "description": "Out past the farthest Freeports there is no shipyard down the lane to fix a burnt coil. The Zoners sealed the Helios's top mark for the long haul: the Aphelion keeps firing through years of border dust without wearing down.\n\nAn Assault gun: a shield gun. It hits a shield in full and a bare hull at 50 %, so it strips shields fast and leaves the hull to a heavier gun. Quick, accurate bolts, cheap on energy: the gun everyone starts with. Full damage out to 75 % of its range, falling to 50 % at the end of it. Made for light fighters and for learning to aim.",
+      "description": "Out past the farthest Freeports there is no shipyard down the lane to fix a burnt coil. The Zoners sealed the Helios's top mark for the long haul: the Aphelion keeps firing through years of border dust without wearing down.\n\nAn Assault gun: a shield gun. It hits a shield in full and a bare hull at 50 %, so it strips shields fast and leaves the hull to a heavier gun. Quick, accurate bolts, cheap on energy: the gun everyone starts with. Full damage out to 75 % of its range, falling to 50 % at the end of it. Made for light fighters and for learning to aim.\n\nA faction's signature gun, the best of its line. No dealer sells it; only these ships' wrecks drop it: Zoners",
       "descriptionOg": false,
       "images": [
         "images/wiki/weapons/helios-model.webp"
       ],
       "source": "fa71e69995fb",
       "added": "2026-12-13",
-      "updated": "2026-12-13"
+      "updated": "2026-12-15"
     },
     {
       "id": "azrael",
@@ -418,7 +418,7 @@
       "hidden": false,
       "name": "Carillon",
       "subtitle": "Ballistic Missile",
-      "line": "carillon",
+      "line": "missile01",
       "epic": false,
       "stats": [
         {
@@ -515,7 +515,7 @@
       ],
       "source": "0995aec4b613",
       "added": "2026-11-12",
-      "updated": "2026-12-08"
+      "updated": "2026-12-15"
     },
     {
       "id": "cinder",
@@ -582,14 +582,14 @@
           ]
         }
       ],
-      "description": "Liberty Navy heavy wings pair the Justice with the Cinder, a Lavablade over-gassed to melt bare hulls the moment their shields drop.\n\nA Heavy gun: a hull gun. Slow, big bolts that tear a bare hull in full but do only 50 % against a shield that is up, so break the shield first. Full damage only out to 50 % of its range, falling to 50 % at the end of it: get close. Each shot takes 50 % more energy than a lighter gun's. Made for heavy fighters.",
+      "description": "Liberty Navy heavy wings pair the Justice with the Cinder, a Lavablade over-gassed to melt bare hulls the moment their shields drop.\n\nA Heavy gun: a hull gun. Slow, big bolts that tear a bare hull in full but do only 50 % against a shield that is up, so break the shield first. Full damage only out to 50 % of its range, falling to 50 % at the end of it: get close. Each shot takes 50 % more energy than a lighter gun's. Made for heavy fighters.\n\nA faction's signature gun, the best of its line. No dealer sells it; only these ships' wrecks drop it: Liberty Navy  ·  Liberty Security Force  ·  Liberty Police, Inc.",
       "descriptionOg": false,
       "images": [
         "images/wiki/weapons/lavablade-model.webp"
       ],
       "source": "31445063b9c8",
       "added": "2026-12-13",
-      "updated": "2026-12-13"
+      "updated": "2026-12-15"
     },
     {
       "id": "death-s-hand",
@@ -733,14 +733,14 @@
           ]
         }
       ],
-      "description": "The IMG built the Deepcore to crack dense nickel-iron veins without shattering the ore inside. Turned on a ship whose shields are gone, it peels armour plates the same clean way.\n\nAn Assault gun: a shield gun. It hits a shield in full and a bare hull at 50 %, so it strips shields fast and leaves the hull to a heavier gun. Quick, accurate bolts, cheap on energy: the gun everyone starts with. Full damage out to 75 % of its range, falling to 50 % at the end of it. Made for light fighters and for learning to aim.",
+      "description": "The IMG built the Deepcore to crack dense nickel-iron veins without shattering the ore inside. Turned on a ship whose shields are gone, it peels armour plates the same clean way.\n\nAn Assault gun: a shield gun. It hits a shield in full and a bare hull at 50 %, so it strips shields fast and leaves the hull to a heavier gun. Quick, accurate bolts, cheap on energy: the gun everyone starts with. Full damage out to 75 % of its range, falling to 50 % at the end of it. Made for light fighters and for learning to aim.\n\nA faction's signature gun, the best of its line. No dealer sells it; only these ships' wrecks drop it: Independent Miners Guild",
       "descriptionOg": false,
       "images": [
         "images/wiki/weapons/matterthief-model.webp"
       ],
       "source": "76afaa81aad1",
       "added": "2026-12-13",
-      "updated": "2026-12-13"
+      "updated": "2026-12-15"
     },
     {
       "id": "disinfector",
@@ -823,7 +823,7 @@
       "hidden": false,
       "name": "Donner",
       "subtitle": "EMP Missile",
-      "line": "donner",
+      "line": "missile03",
       "epic": false,
       "stats": [
         {
@@ -912,7 +912,7 @@
       ],
       "source": "261b5afb9ade",
       "added": "2026-11-12",
-      "updated": "2026-12-08"
+      "updated": "2026-12-15"
     },
     {
       "id": "dragoon",
@@ -1091,7 +1091,7 @@
       "hidden": false,
       "name": "EMP Mine Dropper",
       "subtitle": "EMP Mine",
-      "line": "emp-mine-dropper",
+      "line": "mine02",
       "epic": false,
       "stats": [
         {
@@ -1183,7 +1183,7 @@
       ],
       "source": "e3ed7f9c3305",
       "added": "2026-11-12",
-      "updated": "2026-12-08"
+      "updated": "2026-12-15"
     },
     {
       "id": "exorcist",
@@ -1367,7 +1367,7 @@
       "hidden": false,
       "name": "Hanabi",
       "subtitle": "Swarm Missile",
-      "line": "hanabi",
+      "line": "missile04",
       "epic": false,
       "stats": [
         {
@@ -1464,7 +1464,7 @@
       ],
       "source": "76c272d3ee12",
       "added": "2026-11-12",
-      "updated": "2026-12-08"
+      "updated": "2026-12-15"
     },
     {
       "id": "helios",
@@ -1775,14 +1775,14 @@
           ]
         }
       ],
-      "description": "When Death's Hand opens a Nomad's hull, the Inquisitor ends the fight. Built by Order armourers to finish what the Exorcist starts, its neutron bolts are tuned specifically for Nomad flesh.\n\nA Heavy gun: a hull gun. Slow, big bolts that tear a bare hull in full but do only 50 % against a shield that is up, so break the shield first. Full damage only out to 50 % of its range, falling to 50 % at the end of it: get close. Each shot takes 50 % more energy than a lighter gun's. Made for heavy fighters.",
+      "description": "When Death's Hand opens a Nomad's hull, the Inquisitor ends the fight. Built by Order armourers to finish what the Exorcist starts, its neutron bolts are tuned specifically for Nomad flesh.\n\nA Heavy gun: a hull gun. Slow, big bolts that tear a bare hull in full but do only 50 % against a shield that is up, so break the shield first. Full damage only out to 50 % of its range, falling to 50 % at the end of it: get close. Each shot takes 50 % more energy than a lighter gun's. Made for heavy fighters.\n\nA faction's signature gun, the best of its line. No dealer sells it; only these ships' wrecks drop it: The Order",
       "descriptionOg": false,
       "images": [
         "images/wiki/weapons/reaper-model.webp"
       ],
       "source": "f6ceb7af1a9d",
       "added": "2026-12-13",
-      "updated": "2026-12-13"
+      "updated": "2026-12-15"
     },
     {
       "id": "justice",
@@ -1958,14 +1958,14 @@
           ]
         }
       ],
-      "description": "The Hogosha prefer to settle debts face to face. Kurokiba, the Black Fang, is a Drake bored out for knife-fight range: the closer you get, the harder it collects.\n\nA Heavy gun: a hull gun. Slow, big bolts that tear a bare hull in full but do only 50 % against a shield that is up, so break the shield first. Full damage only out to 50 % of its range, falling to 50 % at the end of it: get close. Each shot takes 50 % more energy than a lighter gun's. Made for heavy fighters.",
+      "description": "The Hogosha prefer to settle debts face to face. Kurokiba, the Black Fang, is a Drake bored out for knife-fight range: the closer you get, the harder it collects.\n\nA Heavy gun: a hull gun. Slow, big bolts that tear a bare hull in full but do only 50 % against a shield that is up, so break the shield first. Full damage only out to 50 % of its range, falling to 50 % at the end of it: get close. Each shot takes 50 % more energy than a lighter gun's. Made for heavy fighters.\n\nA faction's signature gun, the best of its line. No dealer sells it; only these ships' wrecks drop it: Hogosha",
       "descriptionOg": false,
       "images": [
         "images/wiki/weapons/drake-model.webp"
       ],
       "source": "ddaa0f39944c",
       "added": "2026-12-13",
-      "updated": "2026-12-13"
+      "updated": "2026-12-15"
     },
     {
       "id": "last-stand",
@@ -2241,12 +2241,12 @@
         },
         {
           "label": "Range",
-          "value": "600 m",
+          "value": "700 m",
           "og": true
         },
         {
           "label": "Muzzle velocity",
-          "value": "600 m/s",
+          "value": "700 m/s",
           "og": true
         },
         {
@@ -2284,14 +2284,14 @@
           ]
         }
       ],
-      "description": "Forged in the drydocks of Malta for veteran Outcast pilots, the Maltese Cross turns the Pyros's particle blast into a finisher that tears open any ship caught without a shield.\n\nA Heavy gun: a hull gun. Slow, big bolts that tear a bare hull in full but do only 50 % against a shield that is up, so break the shield first. Full damage only out to 50 % of its range, falling to 50 % at the end of it: get close. Each shot takes 50 % more energy than a lighter gun's. Made for heavy fighters.",
+      "description": "Forged in the drydocks of Malta for veteran Outcast pilots, the Maltese Cross turns the Pyros's particle blast into a finisher that tears open any ship caught without a shield.\n\nA Heavy gun: a hull gun. Slow, big bolts that tear a bare hull in full but do only 50 % against a shield that is up, so break the shield first. Full damage only out to 50 % of its range, falling to 50 % at the end of it: get close. Each shot takes 50 % more energy than a lighter gun's. Made for heavy fighters.\n\nA faction's signature gun, the best of its line. No dealer sells it; only these ships' wrecks drop it: Outcasts",
       "descriptionOg": false,
       "images": [
         "images/wiki/weapons/pyros-model.webp"
       ],
       "source": "e881c2d19c96",
       "added": "2026-12-13",
-      "updated": "2026-12-13"
+      "updated": "2026-12-15"
     },
     {
       "id": "matterthief",
@@ -2525,14 +2525,14 @@
           ]
         }
       ],
-      "description": "Every bounty tries to run once the shields flicker. The Guild's senior hunters carry the Peacemaker, a Gunslinger tuned so its bolts bite hardest into a quarry pushing full thruster.\n\nAn Assault gun: a shield gun. It hits a shield in full and a bare hull at 50 %, so it strips shields fast and leaves the hull to a heavier gun. Quick, accurate bolts, cheap on energy: the gun everyone starts with. Full damage out to 75 % of its range, falling to 50 % at the end of it. Made for light fighters and for learning to aim.",
+      "description": "Every bounty tries to run once the shields flicker. The Guild's senior hunters carry the Peacemaker, a Gunslinger tuned so its bolts bite hardest into a quarry pushing full thruster.\n\nAn Assault gun: a shield gun. It hits a shield in full and a bare hull at 50 %, so it strips shields fast and leaves the hull to a heavier gun. Quick, accurate bolts, cheap on energy: the gun everyone starts with. Full damage out to 75 % of its range, falling to 50 % at the end of it. Made for light fighters and for learning to aim.\n\nA faction's signature gun, the best of its line. No dealer sells it; only these ships' wrecks drop it: Bounty Hunters Guild",
       "descriptionOg": false,
       "images": [
         "images/wiki/weapons/gunslinger-model.webp"
       ],
       "source": "c00dc22a45f0",
       "added": "2026-12-13",
-      "updated": "2026-12-13"
+      "updated": "2026-12-15"
     },
     {
       "id": "protector",
@@ -2618,7 +2618,7 @@
       "hidden": false,
       "name": "Proximity Mine Dropper",
       "subtitle": "Proximity Mine",
-      "line": "proximity-mine-dropper",
+      "line": "mine01",
       "epic": false,
       "stats": [
         {
@@ -2710,7 +2710,7 @@
       ],
       "source": "e3ed7f9c3305",
       "added": "2026-11-12",
-      "updated": "2026-12-08"
+      "updated": "2026-12-15"
     },
     {
       "id": "pyros",
@@ -3207,7 +3207,7 @@
       "hidden": false,
       "name": "Singularity Mine Dropper",
       "subtitle": "Singularity Mine",
-      "line": "singularity-mine-dropper",
+      "line": "mine03",
       "epic": false,
       "stats": [
         {
@@ -3299,7 +3299,7 @@
       ],
       "source": "e3ed7f9c3305",
       "added": "2026-11-12",
-      "updated": "2026-12-08"
+      "updated": "2026-12-15"
     },
     {
       "id": "solarflare",
@@ -3366,14 +3366,14 @@
           ]
         }
       ],
-      "description": "Gas Miners Guild patrols in the Sigma clouds want a raider's shields gone before a stray shot cooks a collector. The Solarflare superheats the Sunblast's photon bolt to burn straight through energy barriers.\n\nAn Assault gun: a shield gun. It hits a shield in full and a bare hull at 50 %, so it strips shields fast and leaves the hull to a heavier gun. Quick, accurate bolts, cheap on energy: the gun everyone starts with. Full damage out to 75 % of its range, falling to 50 % at the end of it. Made for light fighters and for learning to aim.",
+      "description": "Gas Miners Guild patrols in the Sigma clouds want a raider's shields gone before a stray shot cooks a collector. The Solarflare superheats the Sunblast's photon bolt to burn straight through energy barriers.\n\nAn Assault gun: a shield gun. It hits a shield in full and a bare hull at 50 %, so it strips shields fast and leaves the hull to a heavier gun. Quick, accurate bolts, cheap on energy: the gun everyone starts with. Full damage out to 75 % of its range, falling to 50 % at the end of it. Made for light fighters and for learning to aim.\n\nA faction's signature gun, the best of its line. No dealer sells it; only these ships' wrecks drop it: Gas Miners Guild",
       "descriptionOg": false,
       "images": [
         "images/wiki/weapons/sunblast-model.webp"
       ],
       "source": "038f5e8034d7",
       "added": "2026-12-13",
-      "updated": "2026-12-13"
+      "updated": "2026-12-15"
     },
     {
       "id": "starbeam",
@@ -3382,7 +3382,7 @@
       "hidden": false,
       "name": "Starbeam",
       "subtitle": "Assault",
-      "line": "starbeam",
+      "line": "co_gun01",
       "epic": false,
       "stats": [
         {
@@ -3482,7 +3482,7 @@
       ],
       "source": "316b69bff371",
       "added": "2026-11-06",
-      "updated": "2026-12-08"
+      "updated": "2026-12-15"
     },
     {
       "id": "stunpulse",
@@ -3491,7 +3491,7 @@
       "hidden": false,
       "name": "Stunpulse",
       "subtitle": "EMP",
-      "line": "stunpulse",
+      "line": "co_gun02",
       "epic": false,
       "stats": [
         {
@@ -3575,7 +3575,7 @@
       ],
       "source": "ce53d65865e6",
       "added": "2026-11-06",
-      "updated": "2026-12-08"
+      "updated": "2026-12-15"
     },
     {
       "id": "sunblast",
@@ -3746,7 +3746,7 @@
       "hidden": false,
       "name": "Talon",
       "subtitle": "Homing Missile",
-      "line": "talon",
+      "line": "missile02",
       "epic": false,
       "stats": [
         {
@@ -3843,7 +3843,7 @@
       ],
       "source": "db76105c716e",
       "added": "2026-11-12",
-      "updated": "2026-12-08"
+      "updated": "2026-12-15"
     },
     {
       "id": "tarantula",

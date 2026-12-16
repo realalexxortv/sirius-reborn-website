@@ -84,7 +84,7 @@ img { display: block; }
   padding: 10px 0 6px;
 }
 .title-link { display: block; border-radius: 12px; }
-.title { width: 536px; height: auto; filter: drop-shadow(0 4px 14px #000c); }
+.title { width: 600px; height: auto; filter: drop-shadow(0 4px 14px #000c); }
 .title-link:hover .title { filter: drop-shadow(0 4px 14px #000c) drop-shadow(0 0 18px #4fa9ff55); }
 
 .badge {
@@ -963,7 +963,7 @@ img { display: block; }
 .compact .site { width: auto; padding: 0 8px 20px; }
 
 .compact .masthead { padding: 16px 8px 4px; }
-.compact .title { width: min(100%, 420px); }
+.compact .title { width: min(100%, 480px); }
 .compact .tagline { margin: 6px 0 0; font-size: 12.5px; line-height: 18px; letter-spacing: .12em; }
 .compact .badge {
   position: static; width: auto; height: auto; margin-top: 8px;

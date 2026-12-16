@@ -35,9 +35,9 @@ def main():
     img.alpha_composite(dark)
 
     title = Image.open(ROOT / "assets" / "ui" / "title.webp").convert("RGBA")
-    tw = 620
+    tw = 860
     title = title.resize((tw, round(title.height * tw / title.width)), Image.LANCZOS)
-    tx, ty = (W - tw) // 2, H - title.height - 92
+    tx, ty = (W - tw) // 2, H - title.height - 96
     glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     glow.alpha_composite(title, (tx, ty))
     shadow = Image.new("RGBA", (W, H), (0, 0, 0, 0))

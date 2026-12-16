@@ -1,17 +1,16 @@
 #!/usr/bin/env python3
-"""Build the free-floating layers: character cutouts, title, and the nebula.
+"""Build the free-floating layers: character cutouts and the nebula.
 
 The characters (Trent and Juni, from the renders in tools/trent.png and
-tools/juni.jpg) and the title (from the mockup) are cut out of their
-backgrounds with segmentation models (rembg); the characters are then
-colour graded to sit on the nebula. The page background is
+tools/juni.jpg) are cut out of their backgrounds with segmentation models
+(rembg) and colour graded to sit on the nebula. The page background is
 NASA/ESA/CSA/STScI's Webb "Cosmic Cliffs" image (public domain), rotated a
 quarter turn so its blue side sits behind Trent and the orange side behind
 Juni, as in the mockup.
 
     pip install numpy pillow opencv-python-headless "rembg[cpu]"
     python3 tools/build_layers.py                # everything
-    python3 tools/build_layers.py characters     # or any of: characters title nebula
+    python3 tools/build_layers.py characters     # or any of: characters nebula
 
 The first run downloads the models (~180 MB and ~900 MB) and the nebula.
 """
@@ -109,7 +108,7 @@ def fit_height(im, h):
     return im.resize((round(im.width * h / im.height), h), Image.LANCZOS)
 
 
-only = set(sys.argv[1:]) or {"characters", "title", "nebula"}
+only = set(sys.argv[1:]) or {"characters", "nebula"}
 
 if "characters" in only:
     print("Cutting characters from tools/trent.png and tools/juni.jpg")
@@ -127,10 +126,6 @@ if "characters" in only:
                      gamma=0.96, gain=1.04, shadow_tint=(0.02, 0.008, -0.005),
                      rim_color=(1.0, 0.55, 0.2), rim_side=1, rim_strength=0.9)
     save(fit_height(juni, 1204), "char-lady.webp", quality=90, method=6)
-
-if "title" in only:
-    print("Cutting the title from", SRC.relative_to(ROOT))
-    save(cutout((585, 80, 1140, 258), "isnet-general-use"), "title.webp", quality=92, method=6)
 
 # --------------------------------------------------------------- nebula
 if "nebula" not in only:

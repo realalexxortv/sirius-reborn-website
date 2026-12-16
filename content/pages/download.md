@@ -15,9 +15,10 @@ There will be early playable demos though!
 
 ## System requirements (preliminary)
 
-| | Minimum | Recommended |
-|---|---|---|
-| OS | Windows 10 64-bit / Linux | Windows 11 / Linux |
-| GPU | GTX 1070 / RX 5600 | RTX 3070 / RX 6800 |
-| RAM | 16 GB | 32 GB |
-| Storage | SSD required | NVMe SSD |
+| | Minimum | Recommended | Epic |
+|---|---|---|---|
+| Target | 1080p, Low / Medium | 1440p, High | 4K (w/ upscaling), Epic |
+| OS | Windows 10 64-bit / Linux | Windows 11 / Linux | Windows 11 / Linux |
+| GPU | RTX 3060 / RX 6600 (8 GB) | RTX 4070 / RX 7800 XT (12–16 GB) | RTX 4080 / 5080 / 5090 (16–24+ GB) |
+| RAM | 16 GB | 32 GB | 32 GB |
+| Storage | SSD required | NVMe SSD | NVMe SSD |

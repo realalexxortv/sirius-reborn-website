@@ -1,0 +1,872 @@
+{
+  "entries": [
+    {
+      "id": "abilene",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Abilene",
+      "subtitle": "Texas",
+      "house": "Liberty",
+      "systemId": "texas",
+      "stats": [
+        {
+          "label": "System",
+          "value": "Texas",
+          "og": true,
+          "links": [
+            {
+              "label": "Texas",
+              "href": "#/wiki/systems/texas"
+            }
+          ]
+        },
+        {
+          "label": "Landable",
+          "value": "No",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "DIAMETER: 9,291 km\nMASS: 3.81 x 10²⁴ kg\nTERRAIN: Barren\nTEMPERATURE: -46°C to 43°C\nESCAPE VELOCITY: 8.03 km/s\nA bleak moon with no atmosphere to protect it from the meteor strikes that have gouged ragged holes in its crust.",
+      "descriptionOg": true,
+      "images": [
+        "images/wiki/planets/abilene-orbit.webp"
+      ],
+      "source": "3a553b359a63",
+      "added": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "california-minor",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "California Minor",
+      "subtitle": "California · Landable",
+      "house": "Liberty",
+      "systemId": "california",
+      "stats": [
+        {
+          "label": "System",
+          "value": "California",
+          "og": true,
+          "links": [
+            {
+              "label": "California",
+              "href": "#/wiki/systems/california"
+            }
+          ]
+        },
+        {
+          "label": "Landable",
+          "value": "Yes",
+          "og": true
+        },
+        {
+          "label": "Faction",
+          "value": "Planetform, Inc.",
+          "og": true
+        },
+        {
+          "label": "Ships sold here",
+          "value": "Patriot",
+          "og": true,
+          "links": [
+            {
+              "label": "Patriot",
+              "href": "#/wiki/ships/patriot"
+            }
+          ]
+        }
+      ],
+      "tables": [],
+      "description": "DIAMETER: 3,101 km\nMASS: 2.77 x 10²⁴ kg\nTERRAIN: Ice\nTEMPERATURE: -110°C to -12°C\nESCAPE VELOCITY: 6.7 km/s",
+      "descriptionOg": true,
+      "images": [
+        "images/wiki/planets/california-minor-orbit.webp"
+      ],
+      "source": "ba80534475ea",
+      "added": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "durango",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Durango",
+      "subtitle": "Colorado",
+      "house": "Liberty",
+      "systemId": "colorado",
+      "stats": [
+        {
+          "label": "System",
+          "value": "Colorado",
+          "og": true,
+          "links": [
+            {
+              "label": "Colorado",
+              "href": "#/wiki/systems/colorado"
+            }
+          ]
+        },
+        {
+          "label": "Landable",
+          "value": "No",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "DIAMETER: 1,800 km\nMASS: 0.98 x 10²⁴ kg\nTERRAIN: Volcanic\nTEMPERATURE: -23°C to 78°C\nESCAPE VELOCITY: 1.34 km/s\nA tiny, volcanically active moon incapable of supporting life. Cinder cones will occasionally explode, spewing great plumes of sulfur hundreds of kilometers above the surface.",
+      "descriptionOg": true,
+      "images": [
+        "images/wiki/planets/durango-orbit.webp"
+      ],
+      "source": "ba7a60cfe911",
+      "added": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "maine",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Maine",
+      "subtitle": "New York",
+      "house": "Liberty",
+      "systemId": "new-york",
+      "stats": [
+        {
+          "label": "System",
+          "value": "New York",
+          "og": true,
+          "links": [
+            {
+              "label": "New York",
+              "href": "#/wiki/systems/new-york"
+            }
+          ]
+        },
+        {
+          "label": "Landable",
+          "value": "No",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "DIAMETER: 5,228 km\nMASS: 2.77 x 10²⁴ kg\nTERRAIN: Ice\nTEMPERATURE: -88°C to -46°C\nESCAPE VELOCITY: 4.11 km/s\nAn icy moon with no atmosphere and no resources worth developing. Deep Space Engineering — headquartered on Pittsburgh — will sometimes conduct field tests of new equipment on the planet.",
+      "descriptionOg": true,
+      "images": [
+        "images/wiki/planets/maine-orbit.webp"
+      ],
+      "source": "771b0bf2c14d",
+      "added": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "planet-atka",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Planet Atka",
+      "subtitle": "Hudson",
+      "house": "Independent Worlds",
+      "systemId": "hudson",
+      "stats": [
+        {
+          "label": "System",
+          "value": "Hudson",
+          "og": true,
+          "links": [
+            {
+              "label": "Hudson",
+              "href": "#/wiki/systems/hudson"
+            }
+          ]
+        },
+        {
+          "label": "Landable",
+          "value": "No",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "DIAMETER: 13,100 km\nMASS: 6.72 x 10²⁴ kg\nTERRAIN: Ice\nTEMPERATURE: -50°C to -10°C\nESCAPE VELOCITY: 10.02 km/s\nThe frozen planet of Atka was once targeted to be terraformed by the Liberty government in an attempt to relocate manufacturing and economic undesirables to the Independent Worlds. That plan is currently on hold until the system can be made more secure for commerce.",
+      "descriptionOg": true,
+      "images": [
+        "images/wiki/planets/planet-atka-orbit.webp"
+      ],
+      "source": "3798bdd93fee",
+      "added": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "planet-brazos",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Planet Brazos",
+      "subtitle": "Texas",
+      "house": "Liberty",
+      "systemId": "texas",
+      "stats": [
+        {
+          "label": "System",
+          "value": "Texas",
+          "og": true,
+          "links": [
+            {
+              "label": "Texas",
+              "href": "#/wiki/systems/texas"
+            }
+          ]
+        },
+        {
+          "label": "Landable",
+          "value": "No",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "DIAMETER: 11,282 km\nMASS: 3.72 x 10²⁴ kg\nTERRAIN: N/A\nTEMPERATURE: N/A\nESCAPE VELOCITY: 9.67 km/s\nA relatively small gas planet with no useful resources. The LPI Sugarland prison ship and recycling operation orbits nearby, dumping much of its toxic waste into Brazos’ gravity well.",
+      "descriptionOg": true,
+      "images": [
+        "images/wiki/planets/planet-brazos-orbit.webp"
+      ],
+      "source": "3a553b359a63",
+      "added": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "planet-cerebus",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Planet Cerebus",
+      "subtitle": "Sigma-19",
+      "house": "Border Worlds",
+      "systemId": "sigma-19",
+      "stats": [
+        {
+          "label": "System",
+          "value": "Sigma-19",
+          "og": true,
+          "links": [
+            {
+              "label": "Sigma-19",
+              "href": "#/wiki/systems/sigma-19"
+            }
+          ]
+        },
+        {
+          "label": "Landable",
+          "value": "No",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "DIAMETER: 11,321 km\nMASS: 5.11 x 10²⁴ kg\nTERRAIN: Barren\nTEMPERATURE: -88°C to -46°C\nESCAPE VELOCITY: 12.81 km/s\nA medium-sized world of swirling methane clouds locked in a gravitational embrace with its twin, Hades. Scientists have been unable to determine how two similar planets reached their present configuration.",
+      "descriptionOg": true,
+      "images": [
+        "images/wiki/planets/planet-cerebus-orbit.webp"
+      ],
+      "source": "0ab14ad42357",
+      "added": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "planet-chisos",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Planet Chisos",
+      "subtitle": "Texas",
+      "house": "Liberty",
+      "systemId": "texas",
+      "stats": [
+        {
+          "label": "System",
+          "value": "Texas",
+          "og": true,
+          "links": [
+            {
+              "label": "Texas",
+              "href": "#/wiki/systems/texas"
+            }
+          ]
+        },
+        {
+          "label": "Landable",
+          "value": "No",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "DIAMETER: 14,891 km\nMASS: 6.22 x 10²⁴ kg\nTERRAIN: Barren\nTEMPERATURE: -69°C to 72°C\nESCAPE VELOCITY: 13.66 km/s\nA hellish world of freezing nights and burning days, devoid of any life. Terraforming is impossible and settlement infeasible.",
+      "descriptionOg": true,
+      "images": [
+        "images/wiki/planets/planet-chisos-orbit.webp"
+      ],
+      "source": "3a553b359a63",
+      "added": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "planet-curacao",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Planet Curacao",
+      "subtitle": "Cortez · Landable",
+      "house": "Independent Worlds",
+      "systemId": "cortez",
+      "stats": [
+        {
+          "label": "System",
+          "value": "Cortez",
+          "og": true,
+          "links": [
+            {
+              "label": "Cortez",
+              "href": "#/wiki/systems/cortez"
+            }
+          ]
+        },
+        {
+          "label": "Landable",
+          "value": "Yes",
+          "og": true
+        },
+        {
+          "label": "Faction",
+          "value": "Orbital Spa and Cruise Lines",
+          "og": true
+        },
+        {
+          "label": "Ships sold here",
+          "value": "Barracuda",
+          "og": true,
+          "links": [
+            {
+              "label": "Barracuda",
+              "href": "#/wiki/ships/barracuda"
+            }
+          ]
+        }
+      ],
+      "tables": [],
+      "description": "DIAMETER: 19,443 km\nMASS: 6.98 x 10²⁵ kg\nTERRAIN: Terrestrial\nTEMPERATURE: -56°C to 53°C\nESCAPE VELOCITY: 13.27 km/s",
+      "descriptionOg": true,
+      "images": [
+        "images/wiki/planets/planet-curacao-surface.webp",
+        "images/wiki/planets/planet-curacao-orbit.webp"
+      ],
+      "source": "90c20e03ab99",
+      "added": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "planet-denver",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Planet Denver",
+      "subtitle": "Colorado · Landable",
+      "house": "Liberty",
+      "systemId": "colorado",
+      "stats": [
+        {
+          "label": "System",
+          "value": "Colorado",
+          "og": true,
+          "links": [
+            {
+              "label": "Colorado",
+              "href": "#/wiki/systems/colorado"
+            }
+          ]
+        },
+        {
+          "label": "Landable",
+          "value": "Yes",
+          "og": true
+        },
+        {
+          "label": "Faction",
+          "value": "Liberty Police, Inc.",
+          "og": true
+        },
+        {
+          "label": "Ships sold here",
+          "value": "Patriot, Rhino, Startracker",
+          "og": true,
+          "links": [
+            {
+              "label": "Patriot",
+              "href": "#/wiki/ships/patriot"
+            },
+            {
+              "label": "Rhino",
+              "href": "#/wiki/ships/rhino"
+            },
+            {
+              "label": "Startracker",
+              "href": "#/wiki/ships/startracker"
+            }
+          ]
+        }
+      ],
+      "tables": [],
+      "description": "DIAMETER: 12,211 km\nMASS: 5.54 x 10²⁴ kg\nTERRAIN: Terrestrial\nTEMPERATURE: -88°C to 59.1°C\nESCAPE VELOCITY: 10.02 km/s",
+      "descriptionOg": true,
+      "images": [
+        "images/wiki/planets/planet-denver-orbit.webp"
+      ],
+      "source": "ba7a60cfe911",
+      "added": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "planet-gunnison",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Planet Gunnison",
+      "subtitle": "Colorado",
+      "house": "Liberty",
+      "systemId": "colorado",
+      "stats": [
+        {
+          "label": "System",
+          "value": "Colorado",
+          "og": true,
+          "links": [
+            {
+              "label": "Colorado",
+              "href": "#/wiki/systems/colorado"
+            }
+          ]
+        },
+        {
+          "label": "Landable",
+          "value": "No",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "DIAMETER: 10,102 km\nMASS: 4.25 x 10²⁴ kg\nTERRAIN: Barren\nTEMPERATURE: -68°C to 43°C\nESCAPE VELOCITY: 6.88 km/s\nA desolate, airless planet, pockmarked by craters from stray asteroids.",
+      "descriptionOg": true,
+      "images": [
+        "images/wiki/planets/planet-gunnison-orbit.webp"
+      ],
+      "source": "ba7a60cfe911",
+      "added": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "planet-hades",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Planet Hades",
+      "subtitle": "Sigma-19",
+      "house": "Border Worlds",
+      "systemId": "sigma-19",
+      "stats": [
+        {
+          "label": "System",
+          "value": "Sigma-19",
+          "og": true,
+          "links": [
+            {
+              "label": "Sigma-19",
+              "href": "#/wiki/systems/sigma-19"
+            }
+          ]
+        },
+        {
+          "label": "Landable",
+          "value": "No",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "DIAMETER: 12,190 km\nMASS: 5.12 x 10²⁴ kg\nTERRAIN: Barren\nTEMPERATURE: -86°C to -42°C\nESCAPE VELOCITY: 12.83 km/s\nA medium-sized world of swirling methane clouds locked in a gravitational embrace with its twin, Cerebus. Scientists have been unable to determine how two planets so similar to each other reached their present configuration.",
+      "descriptionOg": true,
+      "images": [
+        "images/wiki/planets/planet-hades-orbit.webp"
+      ],
+      "source": "0ab14ad42357",
+      "added": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "planet-hiran",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Planet Hiran",
+      "subtitle": "Sigma-19",
+      "house": "Border Worlds",
+      "systemId": "sigma-19",
+      "stats": [
+        {
+          "label": "System",
+          "value": "Sigma-19",
+          "og": true,
+          "links": [
+            {
+              "label": "Sigma-19",
+              "href": "#/wiki/systems/sigma-19"
+            }
+          ]
+        },
+        {
+          "label": "Landable",
+          "value": "No",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "DIAMETER: 18,816 km\nMASS: 6.78 x 10²⁴ kg\nTERRAIN: N/A\nTEMPERATURE: N/A\nESCAPE VELOCITY: 15.21 km/s\nA gas giant with few resources worth the climb out of its steep gravity well, Hiran’s unique composition provides a colorful, vibrant attraction for tourists aboard the nearby Luxury Liner Hawaii.",
+      "descriptionOg": true,
+      "images": [
+        "images/wiki/planets/planet-hiran-orbit.webp"
+      ],
+      "source": "0ab14ad42357",
+      "added": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "planet-houston",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Planet Houston",
+      "subtitle": "Texas · Landable",
+      "house": "Liberty",
+      "systemId": "texas",
+      "stats": [
+        {
+          "label": "System",
+          "value": "Texas",
+          "og": true,
+          "links": [
+            {
+              "label": "Texas",
+              "href": "#/wiki/systems/texas"
+            }
+          ]
+        },
+        {
+          "label": "Landable",
+          "value": "Yes",
+          "og": true
+        },
+        {
+          "label": "Faction",
+          "value": "Liberty Police, Inc.",
+          "og": true
+        },
+        {
+          "label": "Ships sold here",
+          "value": "Patriot, Rhino, Startracker",
+          "og": true,
+          "links": [
+            {
+              "label": "Patriot",
+              "href": "#/wiki/ships/patriot"
+            },
+            {
+              "label": "Rhino",
+              "href": "#/wiki/ships/rhino"
+            },
+            {
+              "label": "Startracker",
+              "href": "#/wiki/ships/startracker"
+            }
+          ]
+        }
+      ],
+      "tables": [],
+      "description": "DIAMETER: 8,201 km\nMASS: 3.38 x 10²⁴ kg\nTERRAIN: Desert\nTEMPERATURE: -88°C to 100°C\nESCAPE VELOCITY: 9.02 km/s",
+      "descriptionOg": true,
+      "images": [
+        "images/wiki/planets/planet-houston-orbit.webp"
+      ],
+      "source": "3a553b359a63",
+      "added": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "planet-kurile",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Planet Kurile",
+      "subtitle": "Sigma-17 · Landable",
+      "house": "Border Worlds",
+      "systemId": "sigma-17",
+      "stats": [
+        {
+          "label": "System",
+          "value": "Sigma-17",
+          "og": true,
+          "links": [
+            {
+              "label": "Sigma-17",
+              "href": "#/wiki/systems/sigma-17"
+            }
+          ]
+        },
+        {
+          "label": "Landable",
+          "value": "Yes",
+          "og": true
+        },
+        {
+          "label": "Faction",
+          "value": "Samura Industries",
+          "og": true
+        },
+        {
+          "label": "Ships sold here",
+          "value": "Falcon",
+          "og": true,
+          "links": [
+            {
+              "label": "Falcon",
+              "href": "#/wiki/ships/falcon"
+            }
+          ]
+        }
+      ],
+      "tables": [],
+      "description": "DIAMETER: 12,802 km\nMASS: 5.88 x 10²⁴ kg\nTERRAIN: Water\nTEMPERATURE: 2°C to 38°C\nESCAPE VELOCITY: 11.83 km/s",
+      "descriptionOg": true,
+      "images": [
+        "images/wiki/planets/planet-kurile-surface.webp",
+        "images/wiki/planets/planet-kurile-orbit.webp"
+      ],
+      "source": "6f12b97445fc",
+      "added": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "planet-los-angeles",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Planet Los Angeles",
+      "subtitle": "California · Landable",
+      "house": "Liberty",
+      "systemId": "california",
+      "stats": [
+        {
+          "label": "System",
+          "value": "California",
+          "og": true,
+          "links": [
+            {
+              "label": "California",
+              "href": "#/wiki/systems/california"
+            }
+          ]
+        },
+        {
+          "label": "Landable",
+          "value": "Yes",
+          "og": true
+        },
+        {
+          "label": "Faction",
+          "value": "Liberty Police, Inc.",
+          "og": true
+        },
+        {
+          "label": "Ships sold here",
+          "value": "Patriot, Rhino, Startracker",
+          "og": true,
+          "links": [
+            {
+              "label": "Patriot",
+              "href": "#/wiki/ships/patriot"
+            },
+            {
+              "label": "Rhino",
+              "href": "#/wiki/ships/rhino"
+            },
+            {
+              "label": "Startracker",
+              "href": "#/wiki/ships/startracker"
+            }
+          ]
+        }
+      ],
+      "tables": [],
+      "description": "DIAMETER: 8,351 km\nMASS: 3.22 x 10²⁴ kg\nTERRAIN: Terrestrial\nTEMPERATURE: -40°C to 45°C\nESCAPE VELOCITY: 8.98 km/s",
+      "descriptionOg": true,
+      "images": [
+        "images/wiki/planets/planet-los-angeles-surface.webp",
+        "images/wiki/planets/planet-los-angeles-orbit.webp"
+      ],
+      "source": "3cf028f11cde",
+      "added": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "planet-manhattan",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Planet Manhattan",
+      "subtitle": "New York · Landable",
+      "house": "Liberty",
+      "systemId": "new-york",
+      "stats": [
+        {
+          "label": "System",
+          "value": "New York",
+          "og": true,
+          "links": [
+            {
+              "label": "New York",
+              "href": "#/wiki/systems/new-york"
+            }
+          ]
+        },
+        {
+          "label": "Landable",
+          "value": "Yes",
+          "og": true
+        },
+        {
+          "label": "Faction",
+          "value": "Liberty Police, Inc.",
+          "og": true
+        },
+        {
+          "label": "Ships sold here",
+          "value": "Patriot, Rhino, Startracker",
+          "og": true,
+          "links": [
+            {
+              "label": "Patriot",
+              "href": "#/wiki/ships/patriot"
+            },
+            {
+              "label": "Rhino",
+              "href": "#/wiki/ships/rhino"
+            },
+            {
+              "label": "Startracker",
+              "href": "#/wiki/ships/startracker"
+            }
+          ]
+        }
+      ],
+      "tables": [],
+      "description": "DIAMETER: 12,753 km\nMASS: 5.98 x 10²⁴ kg\nTERRAIN: Terrestrial\nTEMPERATURE: -46°C to 43°C\nESCAPE VELOCITY: 11.27 km/s",
+      "descriptionOg": true,
+      "images": [
+        "images/wiki/planets/planet-manhattan-surface.webp",
+        "images/wiki/planets/planet-manhattan-orbit.webp"
+      ],
+      "source": "c3b415a4575a",
+      "added": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "planet-mojave",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Planet Mojave",
+      "subtitle": "California",
+      "house": "Liberty",
+      "systemId": "california",
+      "stats": [
+        {
+          "label": "System",
+          "value": "California",
+          "og": true,
+          "links": [
+            {
+              "label": "California",
+              "href": "#/wiki/systems/california"
+            }
+          ]
+        },
+        {
+          "label": "Landable",
+          "value": "No",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "DIAMETER: 10,253 km\nMASS: 4.21 x 10²⁴ kg\nTERRAIN: Volcanic\nTEMPERATURE: -62°C to -48°C\nESCAPE VELOCITY: 10.83 km/s\nA common landmark along the Trade Lane between the New York Jump Gate and Los Angeles, Mojave is an otherwise unremarkable planet without appreciable resources despite traces of volcanic activity.",
+      "descriptionOg": true,
+      "images": [
+        "images/wiki/planets/planet-mojave-orbit.webp"
+      ],
+      "source": "ba80534475ea",
+      "added": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "planet-pittsburgh",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Planet Pittsburgh",
+      "subtitle": "New York · Landable",
+      "house": "Liberty",
+      "systemId": "new-york",
+      "stats": [
+        {
+          "label": "System",
+          "value": "New York",
+          "og": true,
+          "links": [
+            {
+              "label": "New York",
+              "href": "#/wiki/systems/new-york"
+            }
+          ]
+        },
+        {
+          "label": "Landable",
+          "value": "Yes",
+          "og": true
+        },
+        {
+          "label": "Faction",
+          "value": "Deep Space Engineering",
+          "og": true
+        },
+        {
+          "label": "Ships sold here",
+          "value": "Rhino",
+          "og": true,
+          "links": [
+            {
+              "label": "Rhino",
+              "href": "#/wiki/ships/rhino"
+            }
+          ]
+        }
+      ],
+      "tables": [],
+      "description": "DIAMETER: 6,485 km\nMASS: 4.73 x 10²⁴ kg\nTERRAIN: Desert\nTEMPERATURE: -38°C to 69°C\nESCAPE VELOCITY: 9.04 km/s",
+      "descriptionOg": true,
+      "images": [
+        "images/wiki/planets/planet-pittsburgh-surface.webp",
+        "images/wiki/planets/planet-pittsburgh-orbit.webp"
+      ],
+      "source": "60240446f5b4",
+      "added": "2026-12-16",
+      "updated": "2026-12-16"
+    }
+  ]
+}

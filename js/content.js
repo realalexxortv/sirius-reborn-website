@@ -18,6 +18,7 @@
   var WIKI_KINDS = [
     { key: 'ships', title: 'Ships', one: 'Ship' },
     { key: 'systems', title: 'Systems', one: 'System' },
+    { key: 'planets', title: 'Planets', one: 'Planet' },
     { key: 'stations', title: 'Stations', one: 'Station' },
     { key: 'weapons', title: 'Weapons', one: 'Weapon' }
   ];

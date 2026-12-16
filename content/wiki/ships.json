@@ -21,11 +21,13 @@
         },
         {
           "base": "Battleship Osiris",
-          "system": "Hudson"
+          "system": "Hudson",
+          "systemId": "hudson"
         },
         {
           "base": "Battleship Osiris",
-          "system": "New York"
+          "system": "New York",
+          "systemId": "new-york"
         },
         {
           "base": "Battleship Osiris",
@@ -41,7 +43,8 @@
         },
         {
           "base": "Battleship Osiris",
-          "system": "Texas"
+          "system": "Texas",
+          "systemId": "texas"
         }
       ],
       "stats": [
@@ -132,7 +135,7 @@
       ],
       "source": "926468a391af",
       "added": "2026-12-06",
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     },
     {
       "id": "atlas",
@@ -337,7 +340,9 @@
       "soldAt": [
         {
           "base": "Planet Curacao",
-          "system": "Cortez"
+          "system": "Cortez",
+          "planetId": "planet-curacao",
+          "systemId": "cortez"
         },
         {
           "base": "Planet Honshu",
@@ -435,7 +440,7 @@
       ],
       "source": "8f5debd65751",
       "added": "2026-11-06",
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     },
     {
       "id": "bison",
@@ -453,7 +458,8 @@
         {
           "base": "Baltimore Shipyard",
           "system": "New York",
-          "stationId": "baltimore-shipyard"
+          "stationId": "baltimore-shipyard",
+          "systemId": "new-york"
         }
       ],
       "stats": [
@@ -539,7 +545,7 @@
       ],
       "source": "bfc9d3b6ca83",
       "added": "2026-11-20",
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     },
     {
       "id": "blitzkrieg",
@@ -628,7 +634,8 @@
         {
           "base": "Rochester Base",
           "system": "New York",
-          "stationId": "rochester-base"
+          "stationId": "rochester-base",
+          "systemId": "new-york"
         }
       ],
       "stats": [
@@ -719,7 +726,7 @@
       ],
       "source": "cbffc5c1d450",
       "added": "2026-11-06",
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     },
     {
       "id": "centurion",
@@ -956,12 +963,14 @@
         {
           "base": "Leiden Base",
           "system": "Galileo",
-          "stationId": "leiden-base"
+          "stationId": "leiden-base",
+          "systemId": "galileo"
         },
         {
           "base": "Mactan Base",
           "system": "Magellan",
-          "stationId": "mactan-base"
+          "stationId": "mactan-base",
+          "systemId": "magellan"
         }
       ],
       "stats": [
@@ -1052,7 +1061,7 @@
       ],
       "source": "55db3cc7d1be",
       "added": "2026-12-08",
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     },
     {
       "id": "constellation",
@@ -1212,7 +1221,8 @@
         {
           "base": "Buffalo Base",
           "system": "New York",
-          "stationId": "buffalo-base"
+          "stationId": "buffalo-base",
+          "systemId": "new-york"
         }
       ],
       "stats": [
@@ -1303,7 +1313,7 @@
       ],
       "source": "9dc7b5302e73",
       "added": "2026-11-06",
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     },
     {
       "id": "defender",
@@ -1321,22 +1331,26 @@
         {
           "base": "Battleship Yukon",
           "system": "California",
-          "stationId": "battleship-yukon"
+          "stationId": "battleship-yukon",
+          "systemId": "california"
         },
         {
           "base": "Battleship Rio Grande",
           "system": "Colorado",
-          "stationId": "battleship-rio-grande"
+          "stationId": "battleship-rio-grande",
+          "systemId": "colorado"
         },
         {
           "base": "Battleship Missouri",
           "system": "New York",
-          "stationId": "battleship-missouri"
+          "stationId": "battleship-missouri",
+          "systemId": "new-york"
         },
         {
           "base": "Battleship Mississippi",
           "system": "Texas",
-          "stationId": "battleship-mississippi"
+          "stationId": "battleship-mississippi",
+          "systemId": "texas"
         }
       ],
       "stats": [
@@ -1427,7 +1441,7 @@
       ],
       "source": "2c0aabca0058",
       "added": "2026-10-20",
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     },
     {
       "id": "donnerkeil",
@@ -1627,12 +1641,14 @@
         {
           "base": "Leiden Base",
           "system": "Galileo",
-          "stationId": "leiden-base"
+          "stationId": "leiden-base",
+          "systemId": "galileo"
         },
         {
           "base": "Mactan Base",
           "system": "Magellan",
-          "stationId": "mactan-base"
+          "stationId": "mactan-base",
+          "systemId": "magellan"
         }
       ],
       "stats": [
@@ -1723,7 +1739,7 @@
       ],
       "source": "e8666ef60e30",
       "added": "2026-11-06",
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     },
     {
       "id": "drone",
@@ -1969,7 +1985,9 @@
         },
         {
           "base": "Planet Kurile",
-          "system": "Sigma-17"
+          "system": "Sigma-17",
+          "planetId": "planet-kurile",
+          "systemId": "sigma-17"
         },
         {
           "base": "Planet Baden-Baden",
@@ -2068,7 +2086,7 @@
       ],
       "source": "bcb4a99f174a",
       "added": "2026-11-25",
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     },
     {
       "id": "g-tterd-mmerung",
@@ -2452,7 +2470,8 @@
         {
           "base": "Rochester Base",
           "system": "New York",
-          "stationId": "rochester-base"
+          "stationId": "rochester-base",
+          "systemId": "new-york"
         }
       ],
       "stats": [
@@ -2543,7 +2562,7 @@
       ],
       "source": "8365ea12227c",
       "added": "2026-11-20",
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     },
     {
       "id": "luxury-liner",
@@ -2735,12 +2754,14 @@
         {
           "base": "Alcatraz Depot",
           "system": "California",
-          "stationId": "alcatraz-depot"
+          "stationId": "alcatraz-depot",
+          "systemId": "california"
         },
         {
           "base": "Rochester Base",
           "system": "New York",
-          "stationId": "rochester-base"
+          "stationId": "rochester-base",
+          "systemId": "new-york"
         }
       ],
       "stats": [
@@ -2831,7 +2852,7 @@
       ],
       "source": "6c459e979fad",
       "added": "2026-11-06",
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     },
     {
       "id": "nomad-fighter",
@@ -2919,23 +2940,33 @@
       "soldAt": [
         {
           "base": "California Minor",
-          "system": "California"
+          "system": "California",
+          "planetId": "california-minor",
+          "systemId": "california"
         },
         {
           "base": "Planet Los Angeles",
-          "system": "California"
+          "system": "California",
+          "planetId": "planet-los-angeles",
+          "systemId": "california"
         },
         {
           "base": "Planet Denver",
-          "system": "Colorado"
+          "system": "Colorado",
+          "planetId": "planet-denver",
+          "systemId": "colorado"
         },
         {
           "base": "Planet Manhattan",
-          "system": "New York"
+          "system": "New York",
+          "planetId": "planet-manhattan",
+          "systemId": "new-york"
         },
         {
           "base": "Planet Houston",
-          "system": "Texas"
+          "system": "Texas",
+          "planetId": "planet-houston",
+          "systemId": "texas"
         }
       ],
       "stats": [
@@ -3021,7 +3052,7 @@
       ],
       "source": "8c6273a7d01c",
       "added": "2026-10-31",
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     },
     {
       "id": "percheron",
@@ -3388,23 +3419,33 @@
       "soldAt": [
         {
           "base": "Planet Los Angeles",
-          "system": "California"
+          "system": "California",
+          "planetId": "planet-los-angeles",
+          "systemId": "california"
         },
         {
           "base": "Planet Denver",
-          "system": "Colorado"
+          "system": "Colorado",
+          "planetId": "planet-denver",
+          "systemId": "colorado"
         },
         {
           "base": "Planet Manhattan",
-          "system": "New York"
+          "system": "New York",
+          "planetId": "planet-manhattan",
+          "systemId": "new-york"
         },
         {
           "base": "Planet Pittsburgh",
-          "system": "New York"
+          "system": "New York",
+          "planetId": "planet-pittsburgh",
+          "systemId": "new-york"
         },
         {
           "base": "Planet Houston",
-          "system": "Texas"
+          "system": "Texas",
+          "planetId": "planet-houston",
+          "systemId": "texas"
         }
       ],
       "stats": [
@@ -3495,7 +3536,7 @@
       ],
       "source": "11b38f332b13",
       "added": "2026-10-20",
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     },
     {
       "id": "sabre",
@@ -3797,19 +3838,27 @@
       "soldAt": [
         {
           "base": "Planet Los Angeles",
-          "system": "California"
+          "system": "California",
+          "planetId": "planet-los-angeles",
+          "systemId": "california"
         },
         {
           "base": "Planet Denver",
-          "system": "Colorado"
+          "system": "Colorado",
+          "planetId": "planet-denver",
+          "systemId": "colorado"
         },
         {
           "base": "Planet Manhattan",
-          "system": "New York"
+          "system": "New York",
+          "planetId": "planet-manhattan",
+          "systemId": "new-york"
         },
         {
           "base": "Planet Houston",
-          "system": "Texas"
+          "system": "Texas",
+          "planetId": "planet-houston",
+          "systemId": "texas"
         }
       ],
       "stats": [
@@ -3895,7 +3944,7 @@
       ],
       "source": "ba7579c829b2",
       "added": "2026-10-31",
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     },
     {
       "id": "stiletto",
@@ -4125,7 +4174,8 @@
         {
           "base": "Montezuma Base",
           "system": "Cortez",
-          "stationId": "montezuma-base"
+          "stationId": "montezuma-base",
+          "systemId": "cortez"
         },
         {
           "base": "Arranmore Base",
@@ -4220,7 +4270,7 @@
       ],
       "source": "4e28ef8e6222",
       "added": "2026-11-06",
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     },
     {
       "id": "wraith",
@@ -4238,12 +4288,14 @@
         {
           "base": "Willard Research Station",
           "system": "California",
-          "stationId": "willard-research-station"
+          "stationId": "willard-research-station",
+          "systemId": "california"
         },
         {
           "base": "Norfolk Shipyard",
           "system": "New York",
-          "stationId": "norfolk-shipyard"
+          "stationId": "norfolk-shipyard",
+          "systemId": "new-york"
         }
       ],
       "stats": [
@@ -4329,7 +4381,7 @@
       ],
       "source": "2eb68a9281c9",
       "added": "2026-12-15",
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     }
   ]
 }

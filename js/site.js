@@ -282,10 +282,11 @@
   }
 
   var HOUSE_ORDER = ['Liberty', 'Bretonia', 'Rheinland', 'Kusari', 'Border Worlds', 'Edge Worlds', 'Independent Worlds', 'Independents'];
-  var GROUPED_KINDS = { ships: 'Independents', stations: 'Independent Worlds' };
+  var GROUPED_KINDS = { ships: 'Independents', planets: 'Independent Worlds', stations: 'Independent Worlds' };
   var WIKI_HUB_META = {
     ships:    { blurb: 'Fighters, freighters, transports and capital ships by house', cover: 'defender' },
     systems:  { blurb: 'Rebuilt Sirius star systems', cover: 'new-york' },
+    planets:  { blurb: 'Landable worlds and uninhabited planets by space', cover: 'planet-manhattan' },
     stations: { blurb: 'Dockable stations, outposts and shipyards by house', cover: 'baltimore-shipyard' },
     weapons:  { blurb: 'Gun lines, signature Epics, missiles and mines', cover: 'justice' }
   };
@@ -385,7 +386,7 @@
             '</div></a>';
         }).join('');
         view.innerHTML = '<div class="wiki">' +
-          '<p class="wiki-intro">Every ship, system, station and weapon rebuilt for Sirius Reborn so far. Pick a category below to browse.</p>' +
+          '<p class="wiki-intro">Every ship, system, planet, station and weapon rebuilt for Sirius Reborn so far. Pick a category below to browse.</p>' +
           '<div class="wiki-hub">' + cards + '</div></div>';
       });
     }
@@ -469,7 +470,16 @@
     });
   }
 
-  function ogValue(row) { return esc(row.value) + (row.og ? ' ' + SR.ogIcon() : ''); }
+  function ogValue(row) {
+    var val = Array.isArray(row.links) && row.links.length
+      ? row.links.map(function (it) {
+          return it.href
+            ? '<a class="wiki-inline-link" href="' + esc(it.href) + '">' + esc(it.label) + '</a>'
+            : esc(it.label);
+        }).join(', ')
+      : esc(row.value);
+    return val + (row.og ? ' ' + SR.ogIcon() : '');
+  }
 
   function wikiTableHtml(t) {
     return '<div class="wiki-table-wrap"><table class="wiki-table">' +
@@ -523,9 +533,16 @@
       var buyableHtml = '';
       if (buyable.length || soldAt.length) {
         var saleChips = soldAt.map(function (s) {
-          var sysPart = s.system ? ' <small>(' + esc(s.system) + ')</small>' : '';
-          if (s.stationId) {
-            return '<a class="wiki-sale-chip wiki-sale-link" href="#/wiki/stations/' + encodeURIComponent(s.stationId) + '">' +
+          var targetHref = s.stationId ? '#/wiki/stations/' + encodeURIComponent(s.stationId)
+            : s.planetId ? '#/wiki/planets/' + encodeURIComponent(s.planetId)
+            : '';
+          var sysPart = s.system
+            ? (s.systemId && !targetHref
+                ? ' <small>(<a class="wiki-sale-sys" href="#/wiki/systems/' + encodeURIComponent(s.systemId) + '">' + esc(s.system) + '</a>)</small>'
+                : ' <small>(' + esc(s.system) + ')</small>')
+            : '';
+          if (targetHref) {
+            return '<a class="wiki-sale-chip wiki-sale-link" href="' + targetHref + '">' +
               esc(s.base) + sysPart + '</a>';
           }
           return '<span class="wiki-sale-chip">' + esc(s.base) + sysPart + '</span>';
@@ -538,9 +555,10 @@
           (saleChips ? '<div class="wiki-sale-list">' + saleChips + '</div>' : '') +
         '</div>';
       }
+      var mapSysId = k.key === 'systems' ? e.id : ((k.key === 'planets' || k.key === 'stations') && e.systemId ? e.systemId : '');
       view.innerHTML = '<article class="wiki-entry' + (k.key === 'weapons' && e.epic ? ' wiki-entry-epic' : '') + '">' +
         '<a class="more back" href="#/wiki/' + k.key + '">' + esc(k.title) + '</a>' +
-        (k.key === 'systems' ? ' <a class="more" style="margin-left:14px" href="#/map/' + encodeURIComponent(e.id) + '">View on Nav Map</a>' : '') +
+        (mapSysId ? ' <a class="more" style="margin-left:14px" href="#/map/' + encodeURIComponent(mapSysId) + '">View on Nav Map</a>' : '') +
         (imgs.length ? '<figure class="wiki-hero"><a href="' + esc(imgs[0]) + '" target="_blank" rel="noopener">' +
           '<img src="' + esc(imgs[0]) + '" alt="' + esc(e.name) + '"></a></figure>' : '') +
         (imgs.length > 1 ? '<div class="wiki-thumbs">' + imgs.map(function (src, i) {

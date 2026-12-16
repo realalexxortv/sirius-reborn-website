@@ -8,16 +8,34 @@
       "name": "Alcatraz Depot",
       "subtitle": "California",
       "house": "Liberty",
+      "systemId": "california",
       "stats": [
         {
           "label": "System",
           "value": "California",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "California",
+              "href": "#/wiki/systems/california"
+            }
+          ]
         },
         {
           "label": "Faction",
           "value": "Liberty Rogues",
           "og": true
+        },
+        {
+          "label": "Ships sold here",
+          "value": "Mule",
+          "og": true,
+          "links": [
+            {
+              "label": "Mule",
+              "href": "#/wiki/ships/mule"
+            }
+          ]
         }
       ],
       "tables": [],
@@ -29,7 +47,7 @@
       ],
       "source": "ed4ec3fe0d44",
       "added": "2026-12-02",
-      "updated": "2026-12-11"
+      "updated": "2026-12-16"
     },
     {
       "id": "ames-research-station",
@@ -39,11 +57,18 @@
       "name": "Ames Research Station",
       "subtitle": "Kepler",
       "house": "Independent Worlds",
+      "systemId": "kepler",
       "stats": [
         {
           "label": "System",
           "value": "Kepler",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Kepler",
+              "href": "#/wiki/systems/kepler"
+            }
+          ]
         },
         {
           "label": "Faction",
@@ -60,7 +85,7 @@
       ],
       "source": "4d861ce07a87",
       "added": "2026-12-06",
-      "updated": "2026-12-08"
+      "updated": "2026-12-16"
     },
     {
       "id": "asteroid-miner",
@@ -70,11 +95,18 @@
       "name": "Asteroid Miner",
       "subtitle": "Magellan",
       "house": "Independent Worlds",
+      "systemId": "magellan",
       "stats": [
         {
           "label": "System",
           "value": "Magellan",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Magellan",
+              "href": "#/wiki/systems/magellan"
+            }
+          ]
         },
         {
           "label": "Faction",
@@ -91,7 +123,7 @@
       ],
       "source": "9e53bf895e13",
       "added": "2026-12-08",
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     },
     {
       "id": "atka-research-station",
@@ -101,11 +133,18 @@
       "name": "Atka Research Station",
       "subtitle": "Sigma-17",
       "house": "Border Worlds",
+      "systemId": "sigma-17",
       "stats": [
         {
           "label": "System",
           "value": "Sigma-17",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Sigma-17",
+              "href": "#/wiki/systems/sigma-17"
+            }
+          ]
         },
         {
           "label": "Faction",
@@ -122,7 +161,7 @@
       ],
       "source": "25564caff650",
       "added": "2026-11-12",
-      "updated": "2026-12-08"
+      "updated": "2026-12-16"
     },
     {
       "id": "baltimore-shipyard",
@@ -132,16 +171,34 @@
       "name": "Baltimore Shipyard",
       "subtitle": "New York",
       "house": "Liberty",
+      "systemId": "new-york",
       "stats": [
         {
           "label": "System",
           "value": "New York",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "New York",
+              "href": "#/wiki/systems/new-york"
+            }
+          ]
         },
         {
           "label": "Faction",
           "value": "Deep Space Engineering",
           "og": true
+        },
+        {
+          "label": "Ships sold here",
+          "value": "Bison",
+          "og": true,
+          "links": [
+            {
+              "label": "Bison",
+              "href": "#/wiki/ships/bison"
+            }
+          ]
         }
       ],
       "tables": [],
@@ -153,7 +210,7 @@
       ],
       "source": "b8865911f1bc",
       "added": "2026-10-26",
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     },
     {
       "id": "barrow-base",
@@ -163,11 +220,18 @@
       "name": "Barrow Base",
       "subtitle": "Hudson",
       "house": "Independent Worlds",
+      "systemId": "hudson",
       "stats": [
         {
           "label": "System",
           "value": "Hudson",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Hudson",
+              "href": "#/wiki/systems/hudson"
+            }
+          ]
         },
         {
           "label": "Faction",
@@ -184,7 +248,7 @@
       ],
       "source": "5d14c3d76561",
       "added": "2026-12-02",
-      "updated": "2026-12-11"
+      "updated": "2026-12-16"
     },
     {
       "id": "battleship-mississippi",
@@ -194,16 +258,34 @@
       "name": "Battleship Mississippi",
       "subtitle": "Texas",
       "house": "Liberty",
+      "systemId": "texas",
       "stats": [
         {
           "label": "System",
           "value": "Texas",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Texas",
+              "href": "#/wiki/systems/texas"
+            }
+          ]
         },
         {
           "label": "Faction",
           "value": "Liberty Navy",
           "og": true
+        },
+        {
+          "label": "Ships sold here",
+          "value": "Defender",
+          "og": true,
+          "links": [
+            {
+              "label": "Defender",
+              "href": "#/wiki/ships/defender"
+            }
+          ]
         }
       ],
       "tables": [],
@@ -215,7 +297,7 @@
       ],
       "source": "7e783e5ddcbe",
       "added": "2026-12-15",
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     },
     {
       "id": "battleship-missouri",
@@ -225,16 +307,34 @@
       "name": "Battleship Missouri",
       "subtitle": "New York",
       "house": "Liberty",
+      "systemId": "new-york",
       "stats": [
         {
           "label": "System",
           "value": "New York",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "New York",
+              "href": "#/wiki/systems/new-york"
+            }
+          ]
         },
         {
           "label": "Faction",
           "value": "Liberty Navy",
           "og": true
+        },
+        {
+          "label": "Ships sold here",
+          "value": "Defender",
+          "og": true,
+          "links": [
+            {
+              "label": "Defender",
+              "href": "#/wiki/ships/defender"
+            }
+          ]
         }
       ],
       "tables": [],
@@ -246,7 +346,7 @@
       ],
       "source": "7e783e5ddcbe",
       "added": "2026-11-12",
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     },
     {
       "id": "battleship-rio-grande",
@@ -256,16 +356,34 @@
       "name": "Battleship Rio Grande",
       "subtitle": "Colorado",
       "house": "Liberty",
+      "systemId": "colorado",
       "stats": [
         {
           "label": "System",
           "value": "Colorado",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Colorado",
+              "href": "#/wiki/systems/colorado"
+            }
+          ]
         },
         {
           "label": "Faction",
           "value": "Liberty Navy",
           "og": true
+        },
+        {
+          "label": "Ships sold here",
+          "value": "Defender",
+          "og": true,
+          "links": [
+            {
+              "label": "Defender",
+              "href": "#/wiki/ships/defender"
+            }
+          ]
         }
       ],
       "tables": [],
@@ -277,7 +395,7 @@
       ],
       "source": "7e783e5ddcbe",
       "added": "2026-12-15",
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     },
     {
       "id": "battleship-yukon",
@@ -287,16 +405,34 @@
       "name": "Battleship Yukon",
       "subtitle": "California",
       "house": "Liberty",
+      "systemId": "california",
       "stats": [
         {
           "label": "System",
           "value": "California",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "California",
+              "href": "#/wiki/systems/california"
+            }
+          ]
         },
         {
           "label": "Faction",
           "value": "Liberty Navy",
           "og": true
+        },
+        {
+          "label": "Ships sold here",
+          "value": "Defender",
+          "og": true,
+          "links": [
+            {
+              "label": "Defender",
+              "href": "#/wiki/ships/defender"
+            }
+          ]
         }
       ],
       "tables": [],
@@ -308,7 +444,7 @@
       ],
       "source": "7e783e5ddcbe",
       "added": "2026-12-15",
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     },
     {
       "id": "beaumont-base",
@@ -318,11 +454,18 @@
       "name": "Beaumont Base",
       "subtitle": "Texas",
       "house": "Liberty",
+      "systemId": "texas",
       "stats": [
         {
           "label": "System",
           "value": "Texas",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Texas",
+              "href": "#/wiki/systems/texas"
+            }
+          ]
         },
         {
           "label": "Faction",
@@ -339,7 +482,7 @@
       ],
       "source": "cebd5e027859",
       "added": "2026-12-15",
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     },
     {
       "id": "buffalo-base",
@@ -349,16 +492,34 @@
       "name": "Buffalo Base",
       "subtitle": "New York",
       "house": "Liberty",
+      "systemId": "new-york",
       "stats": [
         {
           "label": "System",
           "value": "New York",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "New York",
+              "href": "#/wiki/systems/new-york"
+            }
+          ]
         },
         {
           "label": "Faction",
           "value": "Liberty Rogues",
           "og": true
+        },
+        {
+          "label": "Ships sold here",
+          "value": "Dagger",
+          "og": true,
+          "links": [
+            {
+              "label": "Dagger",
+              "href": "#/wiki/ships/dagger"
+            }
+          ]
         }
       ],
       "tables": [],
@@ -370,7 +531,7 @@
       ],
       "source": "ed4ec3fe0d44",
       "added": "2026-10-26",
-      "updated": "2026-12-11"
+      "updated": "2026-12-16"
     },
     {
       "id": "dawson-base",
@@ -380,11 +541,18 @@
       "name": "Dawson Base",
       "subtitle": "Hudson",
       "house": "Independent Worlds",
+      "systemId": "hudson",
       "stats": [
         {
           "label": "System",
           "value": "Hudson",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Hudson",
+              "href": "#/wiki/systems/hudson"
+            }
+          ]
         },
         {
           "label": "Faction",
@@ -401,7 +569,7 @@
       ],
       "source": "882bb751b24e",
       "added": "2026-12-02",
-      "updated": "2026-12-11"
+      "updated": "2026-12-16"
     },
     {
       "id": "detroit-munitions",
@@ -411,11 +579,18 @@
       "name": "Detroit Munitions",
       "subtitle": "New York",
       "house": "Liberty",
+      "systemId": "new-york",
       "stats": [
         {
           "label": "System",
           "value": "New York",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "New York",
+              "href": "#/wiki/systems/new-york"
+            }
+          ]
         },
         {
           "label": "Faction",
@@ -432,7 +607,7 @@
       ],
       "source": "1ffebafcd1bf",
       "added": "2026-12-02",
-      "updated": "2026-12-08"
+      "updated": "2026-12-16"
     },
     {
       "id": "fort-bush",
@@ -442,11 +617,18 @@
       "name": "Fort Bush",
       "subtitle": "New York",
       "house": "Liberty",
+      "systemId": "new-york",
       "stats": [
         {
           "label": "System",
           "value": "New York",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "New York",
+              "href": "#/wiki/systems/new-york"
+            }
+          ]
         },
         {
           "label": "Faction",
@@ -463,7 +645,7 @@
       ],
       "source": "2aaaa0296119",
       "added": "2026-12-11",
-      "updated": "2026-12-11"
+      "updated": "2026-12-16"
     },
     {
       "id": "freeport-2",
@@ -473,11 +655,18 @@
       "name": "Freeport 2",
       "subtitle": "Bering",
       "house": "Independent Worlds",
+      "systemId": "bering",
       "stats": [
         {
           "label": "System",
           "value": "Bering",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Bering",
+              "href": "#/wiki/systems/bering"
+            }
+          ]
         },
         {
           "label": "Faction",
@@ -494,7 +683,7 @@
       ],
       "source": "5a0c9050914e",
       "added": "2026-11-25",
-      "updated": "2026-12-08"
+      "updated": "2026-12-16"
     },
     {
       "id": "freeport-4",
@@ -504,11 +693,18 @@
       "name": "Freeport 4",
       "subtitle": "Magellan",
       "house": "Independent Worlds",
+      "systemId": "magellan",
       "stats": [
         {
           "label": "System",
           "value": "Magellan",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Magellan",
+              "href": "#/wiki/systems/magellan"
+            }
+          ]
         },
         {
           "label": "Faction",
@@ -525,7 +721,7 @@
       ],
       "source": "f5531d011fda",
       "added": "2026-11-25",
-      "updated": "2026-12-08"
+      "updated": "2026-12-16"
     },
     {
       "id": "gas-miner",
@@ -535,11 +731,18 @@
       "name": "Gas Miner",
       "subtitle": "Sigma-13",
       "house": "Border Worlds",
+      "systemId": "sigma-13",
       "stats": [
         {
           "label": "System",
           "value": "Sigma-13",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Sigma-13",
+              "href": "#/wiki/systems/sigma-13"
+            }
+          ]
         },
         {
           "label": "Faction",
@@ -556,7 +759,7 @@
       ],
       "source": "6a13dfe525c4",
       "added": "2026-11-25",
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     },
     {
       "id": "gas-miner-naha",
@@ -566,11 +769,18 @@
       "name": "Gas Miner Naha",
       "subtitle": "Sigma-13",
       "house": "Border Worlds",
+      "systemId": "sigma-13",
       "stats": [
         {
           "label": "System",
           "value": "Sigma-13",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Sigma-13",
+              "href": "#/wiki/systems/sigma-13"
+            }
+          ]
         },
         {
           "label": "Faction",
@@ -587,7 +797,7 @@
       ],
       "source": "ac5527fd2282",
       "added": "2026-11-20",
-      "updated": "2026-12-08"
+      "updated": "2026-12-16"
     },
     {
       "id": "gas-miner-ogashawa",
@@ -597,11 +807,18 @@
       "name": "Gas Miner Ogashawa",
       "subtitle": "Sigma-19",
       "house": "Border Worlds",
+      "systemId": "sigma-19",
       "stats": [
         {
           "label": "System",
           "value": "Sigma-19",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Sigma-19",
+              "href": "#/wiki/systems/sigma-19"
+            }
+          ]
         },
         {
           "label": "Faction",
@@ -618,7 +835,7 @@
       ],
       "source": "ac5527fd2282",
       "added": "2026-12-08",
-      "updated": "2026-12-08"
+      "updated": "2026-12-16"
     },
     {
       "id": "helgoland-station",
@@ -628,11 +845,18 @@
       "name": "Helgoland Station",
       "subtitle": "Sigma-13",
       "house": "Border Worlds",
+      "systemId": "sigma-13",
       "stats": [
         {
           "label": "System",
           "value": "Sigma-13",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Sigma-13",
+              "href": "#/wiki/systems/sigma-13"
+            }
+          ]
         },
         {
           "label": "Faction",
@@ -649,7 +873,7 @@
       ],
       "source": "295322cbcff0",
       "added": "2026-12-15",
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     },
     {
       "id": "leiden-base",
@@ -659,16 +883,38 @@
       "name": "Leiden Base",
       "subtitle": "Galileo",
       "house": "Independent Worlds",
+      "systemId": "galileo",
       "stats": [
         {
           "label": "System",
           "value": "Galileo",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Galileo",
+              "href": "#/wiki/systems/galileo"
+            }
+          ]
         },
         {
           "label": "Faction",
           "value": "Lane Hackers",
           "og": true
+        },
+        {
+          "label": "Ships sold here",
+          "value": "Conduit, Dromedary",
+          "og": true,
+          "links": [
+            {
+              "label": "Conduit",
+              "href": "#/wiki/ships/conduit"
+            },
+            {
+              "label": "Dromedary",
+              "href": "#/wiki/ships/dromedary"
+            }
+          ]
         }
       ],
       "tables": [],
@@ -680,7 +926,7 @@
       ],
       "source": "98bee7553c44",
       "added": "2026-12-08",
-      "updated": "2026-12-08"
+      "updated": "2026-12-16"
     },
     {
       "id": "lpi-huntsville",
@@ -690,11 +936,18 @@
       "name": "LPI Huntsville",
       "subtitle": "Texas",
       "house": "Liberty",
+      "systemId": "texas",
       "stats": [
         {
           "label": "System",
           "value": "Texas",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Texas",
+              "href": "#/wiki/systems/texas"
+            }
+          ]
         },
         {
           "label": "Faction",
@@ -711,7 +964,7 @@
       ],
       "source": "62039c68d48a",
       "added": "2026-12-06",
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     },
     {
       "id": "lpi-sugarland",
@@ -721,11 +974,18 @@
       "name": "LPI Sugarland",
       "subtitle": "Texas",
       "house": "Liberty",
+      "systemId": "texas",
       "stats": [
         {
           "label": "System",
           "value": "Texas",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Texas",
+              "href": "#/wiki/systems/texas"
+            }
+          ]
         },
         {
           "label": "Faction",
@@ -742,7 +1002,7 @@
       ],
       "source": "62039c68d48a",
       "added": "2026-12-15",
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     },
     {
       "id": "luxury-liner-hawaii",
@@ -752,11 +1012,18 @@
       "name": "Luxury Liner Hawaii",
       "subtitle": "Sigma-19",
       "house": "Border Worlds",
+      "systemId": "sigma-19",
       "stats": [
         {
           "label": "System",
           "value": "Sigma-19",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Sigma-19",
+              "href": "#/wiki/systems/sigma-19"
+            }
+          ]
         },
         {
           "label": "Faction",
@@ -773,7 +1040,7 @@
       ],
       "source": "64c27c1a29ea",
       "added": "2026-12-08",
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     },
     {
       "id": "mactan-base",
@@ -783,16 +1050,38 @@
       "name": "Mactan Base",
       "subtitle": "Magellan",
       "house": "Independent Worlds",
+      "systemId": "magellan",
       "stats": [
         {
           "label": "System",
           "value": "Magellan",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Magellan",
+              "href": "#/wiki/systems/magellan"
+            }
+          ]
         },
         {
           "label": "Faction",
           "value": "Lane Hackers",
           "og": true
+        },
+        {
+          "label": "Ships sold here",
+          "value": "Conduit, Dromedary",
+          "og": true,
+          "links": [
+            {
+              "label": "Conduit",
+              "href": "#/wiki/ships/conduit"
+            },
+            {
+              "label": "Dromedary",
+              "href": "#/wiki/ships/dromedary"
+            }
+          ]
         }
       ],
       "tables": [],
@@ -804,7 +1093,7 @@
       ],
       "source": "5d14c3d76561",
       "added": "2026-12-02",
-      "updated": "2026-12-11"
+      "updated": "2026-12-16"
     },
     {
       "id": "montezuma-base",
@@ -814,16 +1103,34 @@
       "name": "Montezuma Base",
       "subtitle": "Cortez",
       "house": "Independent Worlds",
+      "systemId": "cortez",
       "stats": [
         {
           "label": "System",
           "value": "Cortez",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Cortez",
+              "href": "#/wiki/systems/cortez"
+            }
+          ]
         },
         {
           "label": "Faction",
           "value": "Liberty Rogues",
           "og": true
+        },
+        {
+          "label": "Ships sold here",
+          "value": "Wolfhound",
+          "og": true,
+          "links": [
+            {
+              "label": "Wolfhound",
+              "href": "#/wiki/ships/wolfhound"
+            }
+          ]
         }
       ],
       "tables": [],
@@ -835,7 +1142,7 @@
       ],
       "source": "ed4ec3fe0d44",
       "added": "2026-12-06",
-      "updated": "2026-12-11"
+      "updated": "2026-12-16"
     },
     {
       "id": "newark-station",
@@ -845,11 +1152,18 @@
       "name": "Newark Station",
       "subtitle": "New York",
       "house": "Liberty",
+      "systemId": "new-york",
       "stats": [
         {
           "label": "System",
           "value": "New York",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "New York",
+              "href": "#/wiki/systems/new-york"
+            }
+          ]
         },
         {
           "label": "Faction",
@@ -866,7 +1180,7 @@
       ],
       "source": "f05bc70ed201",
       "added": "2026-10-20",
-      "updated": "2026-12-11"
+      "updated": "2026-12-16"
     },
     {
       "id": "nome-base",
@@ -876,11 +1190,18 @@
       "name": "Nome Base",
       "subtitle": "Kepler",
       "house": "Independent Worlds",
+      "systemId": "kepler",
       "stats": [
         {
           "label": "System",
           "value": "Kepler",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Kepler",
+              "href": "#/wiki/systems/kepler"
+            }
+          ]
         },
         {
           "label": "Faction",
@@ -897,7 +1218,7 @@
       ],
       "source": "882bb751b24e",
       "added": "2026-12-06",
-      "updated": "2026-12-11"
+      "updated": "2026-12-16"
     },
     {
       "id": "norfolk-shipyard",
@@ -907,16 +1228,34 @@
       "name": "Norfolk Shipyard",
       "subtitle": "New York",
       "house": "Liberty",
+      "systemId": "new-york",
       "stats": [
         {
           "label": "System",
           "value": "New York",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "New York",
+              "href": "#/wiki/systems/new-york"
+            }
+          ]
         },
         {
           "label": "Faction",
           "value": "Liberty Navy",
           "og": true
+        },
+        {
+          "label": "Ships sold here",
+          "value": "Wraith",
+          "og": true,
+          "links": [
+            {
+              "label": "Wraith",
+              "href": "#/wiki/ships/wraith"
+            }
+          ]
         }
       ],
       "tables": [],
@@ -928,7 +1267,7 @@
       ],
       "source": "b8865911f1bc",
       "added": "2026-12-15",
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     },
     {
       "id": "orbital-station",
@@ -938,11 +1277,18 @@
       "name": "Orbital Station",
       "subtitle": "Cortez",
       "house": "Independent Worlds",
+      "systemId": "cortez",
       "stats": [
         {
           "label": "System",
           "value": "Cortez",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Cortez",
+              "href": "#/wiki/systems/cortez"
+            }
+          ]
         },
         {
           "label": "Faction",
@@ -959,7 +1305,7 @@
       ],
       "source": "2a78a0cab88b",
       "added": "2026-10-20",
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     },
     {
       "id": "ouray-base",
@@ -969,11 +1315,18 @@
       "name": "Ouray Base",
       "subtitle": "Colorado",
       "house": "Liberty",
+      "systemId": "colorado",
       "stats": [
         {
           "label": "System",
           "value": "Colorado",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Colorado",
+              "href": "#/wiki/systems/colorado"
+            }
+          ]
         },
         {
           "label": "Faction",
@@ -990,7 +1343,7 @@
       ],
       "source": "5d14c3d76561",
       "added": "2026-12-02",
-      "updated": "2026-12-11"
+      "updated": "2026-12-16"
     },
     {
       "id": "pacifica-base",
@@ -1000,11 +1353,18 @@
       "name": "Pacifica Base",
       "subtitle": "Bering",
       "house": "Independent Worlds",
+      "systemId": "bering",
       "stats": [
         {
           "label": "System",
           "value": "Bering",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Bering",
+              "href": "#/wiki/systems/bering"
+            }
+          ]
         },
         {
           "label": "Faction",
@@ -1021,7 +1381,7 @@
       ],
       "source": "882bb751b24e",
       "added": "2026-12-02",
-      "updated": "2026-12-11"
+      "updated": "2026-12-16"
     },
     {
       "id": "padua-base",
@@ -1031,11 +1391,18 @@
       "name": "Padua Base",
       "subtitle": "Galileo",
       "house": "Independent Worlds",
+      "systemId": "galileo",
       "stats": [
         {
           "label": "System",
           "value": "Galileo",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Galileo",
+              "href": "#/wiki/systems/galileo"
+            }
+          ]
         },
         {
           "label": "Faction",
@@ -1052,7 +1419,7 @@
       ],
       "source": "5d14c3d76561",
       "added": "2026-12-08",
-      "updated": "2026-12-11"
+      "updated": "2026-12-16"
     },
     {
       "id": "prison-station-mitchell",
@@ -1062,11 +1429,18 @@
       "name": "Prison Station Mitchell",
       "subtitle": "Alaska",
       "house": "Liberty",
+      "systemId": "alaska",
       "stats": [
         {
           "label": "System",
           "value": "Alaska",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Alaska",
+              "href": "#/wiki/systems/alaska"
+            }
+          ]
         },
         {
           "label": "Faction",
@@ -1083,7 +1457,7 @@
       ],
       "source": "62039c68d48a",
       "added": "2026-12-15",
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     },
     {
       "id": "pueblo-station",
@@ -1093,11 +1467,18 @@
       "name": "Pueblo Station",
       "subtitle": "Colorado",
       "house": "Liberty",
+      "systemId": "colorado",
       "stats": [
         {
           "label": "System",
           "value": "Colorado",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Colorado",
+              "href": "#/wiki/systems/colorado"
+            }
+          ]
         },
         {
           "label": "Faction",
@@ -1114,7 +1495,7 @@
       ],
       "source": "b8865911f1bc",
       "added": "2026-12-15",
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     },
     {
       "id": "rochester-base",
@@ -1124,16 +1505,42 @@
       "name": "Rochester Base",
       "subtitle": "New York",
       "house": "Liberty",
+      "systemId": "new-york",
       "stats": [
         {
           "label": "System",
           "value": "New York",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "New York",
+              "href": "#/wiki/systems/new-york"
+            }
+          ]
         },
         {
           "label": "Faction",
           "value": "Junkers",
           "og": true
+        },
+        {
+          "label": "Ships sold here",
+          "value": "Bloodhound, Hermit, Mule",
+          "og": true,
+          "links": [
+            {
+              "label": "Bloodhound",
+              "href": "#/wiki/ships/bloodhound"
+            },
+            {
+              "label": "Hermit",
+              "href": "#/wiki/ships/hermit"
+            },
+            {
+              "label": "Mule",
+              "href": "#/wiki/ships/mule"
+            }
+          ]
         }
       ],
       "tables": [],
@@ -1145,7 +1552,7 @@
       ],
       "source": "cebd5e027859",
       "added": "2026-12-11",
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     },
     {
       "id": "san-diego-border-station",
@@ -1155,11 +1562,18 @@
       "name": "San Diego Border Station",
       "subtitle": "California",
       "house": "Liberty",
+      "systemId": "california",
       "stats": [
         {
           "label": "System",
           "value": "California",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "California",
+              "href": "#/wiki/systems/california"
+            }
+          ]
         },
         {
           "label": "Faction",
@@ -1176,7 +1590,7 @@
       ],
       "source": "7e76a5d6c594",
       "added": "2026-12-06",
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     },
     {
       "id": "skagway-base",
@@ -1186,11 +1600,18 @@
       "name": "Skagway Base",
       "subtitle": "Alaska",
       "house": "Liberty",
+      "systemId": "alaska",
       "stats": [
         {
           "label": "System",
           "value": "Alaska",
-          "og": false
+          "og": false,
+          "links": [
+            {
+              "label": "Alaska",
+              "href": "#/wiki/systems/alaska"
+            }
+          ]
         },
         {
           "label": "Faction",
@@ -1207,7 +1628,7 @@
       ],
       "source": "882bb751b24e",
       "added": "2026-11-20",
-      "updated": "2026-12-11"
+      "updated": "2026-12-16"
     },
     {
       "id": "trenton-outpost",
@@ -1217,11 +1638,18 @@
       "name": "Trenton Outpost",
       "subtitle": "New York",
       "house": "Liberty",
+      "systemId": "new-york",
       "stats": [
         {
           "label": "System",
           "value": "New York",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "New York",
+              "href": "#/wiki/systems/new-york"
+            }
+          ]
         },
         {
           "label": "Faction",
@@ -1238,7 +1666,7 @@
       ],
       "source": "69e0ab69207a",
       "added": "2026-10-20",
-      "updated": "2026-12-08"
+      "updated": "2026-12-16"
     },
     {
       "id": "west-point-military-academy",
@@ -1248,11 +1676,18 @@
       "name": "West Point Military Academy",
       "subtitle": "New York",
       "house": "Liberty",
+      "systemId": "new-york",
       "stats": [
         {
           "label": "System",
           "value": "New York",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "New York",
+              "href": "#/wiki/systems/new-york"
+            }
+          ]
         },
         {
           "label": "Faction",
@@ -1269,7 +1704,7 @@
       ],
       "source": "088666ce2f95",
       "added": "2026-10-26",
-      "updated": "2026-12-08"
+      "updated": "2026-12-16"
     },
     {
       "id": "willard-research-station",
@@ -1279,16 +1714,34 @@
       "name": "Willard Research Station",
       "subtitle": "California",
       "house": "Liberty",
+      "systemId": "california",
       "stats": [
         {
           "label": "System",
           "value": "California",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "California",
+              "href": "#/wiki/systems/california"
+            }
+          ]
         },
         {
           "label": "Faction",
           "value": "Liberty Navy",
           "og": true
+        },
+        {
+          "label": "Ships sold here",
+          "value": "Wraith",
+          "og": true,
+          "links": [
+            {
+              "label": "Wraith",
+              "href": "#/wiki/ships/wraith"
+            }
+          ]
         }
       ],
       "tables": [],
@@ -1300,7 +1753,7 @@
       ],
       "source": "035762adb0b4",
       "added": "2026-10-26",
-      "updated": "2026-12-08"
+      "updated": "2026-12-16"
     },
     {
       "id": "yanagi-depot",
@@ -1310,11 +1763,18 @@
       "name": "Yanagi Depot",
       "subtitle": "Sigma-13",
       "house": "Border Worlds",
+      "systemId": "sigma-13",
       "stats": [
         {
           "label": "System",
           "value": "Sigma-13",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Sigma-13",
+              "href": "#/wiki/systems/sigma-13"
+            }
+          ]
         },
         {
           "label": "Faction",
@@ -1331,7 +1791,7 @@
       ],
       "source": "cebd5e027859",
       "added": "2026-12-11",
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     }
   ]
 }

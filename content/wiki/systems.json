@@ -6,17 +6,27 @@
       "body": "",
       "hidden": false,
       "name": "Alaska",
-      "subtitle": "Liberty space",
+      "subtitle": "Liberty",
       "stats": [
         {
-          "label": "House",
+          "label": "Region",
           "value": "Liberty",
           "og": true
         },
         {
           "label": "Bases",
           "value": "Prison Station Mitchell, Skagway Base",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Prison Station Mitchell",
+              "href": "#/wiki/stations/prison-station-mitchell"
+            },
+            {
+              "label": "Skagway Base",
+              "href": "#/wiki/stations/skagway-base"
+            }
+          ]
         },
         {
           "label": "Jump gates",
@@ -31,7 +41,17 @@
         {
           "label": "Connects to",
           "value": "New York, Sigma-13",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "New York",
+              "href": "#/wiki/systems/new-york"
+            },
+            {
+              "label": "Sigma-13",
+              "href": "#/wiki/systems/sigma-13"
+            }
+          ]
         }
       ],
       "tables": [],
@@ -43,7 +63,7 @@
       ],
       "source": "4d4db828c748",
       "added": "2026-11-20",
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     },
     {
       "id": "bering",
@@ -51,17 +71,27 @@
       "body": "",
       "hidden": false,
       "name": "Bering",
-      "subtitle": "Independent space",
+      "subtitle": "Independent Worlds",
       "stats": [
         {
-          "label": "House",
-          "value": "Independent",
+          "label": "Region",
+          "value": "Independent Worlds",
           "og": true
         },
         {
           "label": "Bases",
           "value": "Pacifica Base, Freeport 2",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Pacifica Base",
+              "href": "#/wiki/stations/pacifica-base"
+            },
+            {
+              "label": "Freeport 2",
+              "href": "#/wiki/stations/freeport-2"
+            }
+          ]
         },
         {
           "label": "Trade lanes",
@@ -81,7 +111,20 @@
         {
           "label": "Connects to",
           "value": "Hamburg, Texas, Hudson",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Hamburg"
+            },
+            {
+              "label": "Texas",
+              "href": "#/wiki/systems/texas"
+            },
+            {
+              "label": "Hudson",
+              "href": "#/wiki/systems/hudson"
+            }
+          ]
         }
       ],
       "tables": [],
@@ -93,7 +136,7 @@
       ],
       "source": "fab630d50ba1",
       "added": "2026-11-25",
-      "updated": "2026-12-08"
+      "updated": "2026-12-16"
     },
     {
       "id": "california",
@@ -101,22 +144,62 @@
       "body": "",
       "hidden": false,
       "name": "California",
-      "subtitle": "Liberty space",
+      "subtitle": "Liberty",
       "stats": [
         {
-          "label": "House",
+          "label": "Region",
           "value": "Liberty",
           "og": true
         },
         {
           "label": "Planets",
           "value": "Planet Los Angeles, Planet Mojave, California Minor",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Planet Los Angeles",
+              "href": "#/wiki/planets/planet-los-angeles"
+            },
+            {
+              "label": "Planet Mojave",
+              "href": "#/wiki/planets/planet-mojave"
+            },
+            {
+              "label": "California Minor",
+              "href": "#/wiki/planets/california-minor"
+            }
+          ]
         },
         {
           "label": "Bases",
           "value": "Planet Los Angeles, California Minor, Battleship Yukon, Willard Research Station, San Diego Border Station, Alcatraz Depot",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Planet Los Angeles",
+              "href": "#/wiki/planets/planet-los-angeles"
+            },
+            {
+              "label": "California Minor",
+              "href": "#/wiki/planets/california-minor"
+            },
+            {
+              "label": "Battleship Yukon",
+              "href": "#/wiki/stations/battleship-yukon"
+            },
+            {
+              "label": "Willard Research Station",
+              "href": "#/wiki/stations/willard-research-station"
+            },
+            {
+              "label": "San Diego Border Station",
+              "href": "#/wiki/stations/san-diego-border-station"
+            },
+            {
+              "label": "Alcatraz Depot",
+              "href": "#/wiki/stations/alcatraz-depot"
+            }
+          ]
         },
         {
           "label": "Trade lanes",
@@ -136,7 +219,25 @@
         {
           "label": "Connects to",
           "value": "New York, Cortez, Magellan, Texas",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "New York",
+              "href": "#/wiki/systems/new-york"
+            },
+            {
+              "label": "Cortez",
+              "href": "#/wiki/systems/cortez"
+            },
+            {
+              "label": "Magellan",
+              "href": "#/wiki/systems/magellan"
+            },
+            {
+              "label": "Texas",
+              "href": "#/wiki/systems/texas"
+            }
+          ]
         }
       ],
       "tables": [],
@@ -148,7 +249,7 @@
       ],
       "source": "ba80534475ea",
       "added": "2026-10-26",
-      "updated": "2026-12-08"
+      "updated": "2026-12-16"
     },
     {
       "id": "colorado",
@@ -156,22 +257,54 @@
       "body": "",
       "hidden": false,
       "name": "Colorado",
-      "subtitle": "Liberty space",
+      "subtitle": "Liberty",
       "stats": [
         {
-          "label": "House",
+          "label": "Region",
           "value": "Liberty",
           "og": true
         },
         {
           "label": "Planets",
           "value": "Planet Denver, Planet Gunnison, Durango",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Planet Denver",
+              "href": "#/wiki/planets/planet-denver"
+            },
+            {
+              "label": "Planet Gunnison",
+              "href": "#/wiki/planets/planet-gunnison"
+            },
+            {
+              "label": "Durango",
+              "href": "#/wiki/planets/durango"
+            }
+          ]
         },
         {
           "label": "Bases",
           "value": "Planet Denver, Battleship Rio Grande, Ouray Base, Pueblo Station",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Planet Denver",
+              "href": "#/wiki/planets/planet-denver"
+            },
+            {
+              "label": "Battleship Rio Grande",
+              "href": "#/wiki/stations/battleship-rio-grande"
+            },
+            {
+              "label": "Ouray Base",
+              "href": "#/wiki/stations/ouray-base"
+            },
+            {
+              "label": "Pueblo Station",
+              "href": "#/wiki/stations/pueblo-station"
+            }
+          ]
         },
         {
           "label": "Trade lanes",
@@ -191,7 +324,21 @@
         {
           "label": "Connects to",
           "value": "New York, Galileo, Kepler",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "New York",
+              "href": "#/wiki/systems/new-york"
+            },
+            {
+              "label": "Galileo",
+              "href": "#/wiki/systems/galileo"
+            },
+            {
+              "label": "Kepler",
+              "href": "#/wiki/systems/kepler"
+            }
+          ]
         }
       ],
       "tables": [],
@@ -203,7 +350,7 @@
       ],
       "source": "ba7a60cfe911",
       "added": "2026-12-02",
-      "updated": "2026-12-11"
+      "updated": "2026-12-16"
     },
     {
       "id": "cortez",
@@ -211,22 +358,38 @@
       "body": "",
       "hidden": false,
       "name": "Cortez",
-      "subtitle": "Independent space",
+      "subtitle": "Independent Worlds",
       "stats": [
         {
-          "label": "House",
-          "value": "Independent",
+          "label": "Region",
+          "value": "Independent Worlds",
           "og": true
         },
         {
           "label": "Planets",
           "value": "Planet Curacao",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Planet Curacao",
+              "href": "#/wiki/planets/planet-curacao"
+            }
+          ]
         },
         {
           "label": "Bases",
           "value": "Planet Curacao, Montezuma Base",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Planet Curacao",
+              "href": "#/wiki/planets/planet-curacao"
+            },
+            {
+              "label": "Montezuma Base",
+              "href": "#/wiki/stations/montezuma-base"
+            }
+          ]
         },
         {
           "label": "Trade lanes",
@@ -246,7 +409,20 @@
         {
           "label": "Connects to",
           "value": "Manchester, California, Magellan",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Manchester"
+            },
+            {
+              "label": "California",
+              "href": "#/wiki/systems/california"
+            },
+            {
+              "label": "Magellan",
+              "href": "#/wiki/systems/magellan"
+            }
+          ]
         }
       ],
       "tables": [],
@@ -258,7 +434,7 @@
       ],
       "source": "c4146e980739",
       "added": "2026-12-06",
-      "updated": "2026-12-08"
+      "updated": "2026-12-16"
     },
     {
       "id": "galileo",
@@ -266,17 +442,27 @@
       "body": "",
       "hidden": false,
       "name": "Galileo",
-      "subtitle": "Independent space",
+      "subtitle": "Independent Worlds",
       "stats": [
         {
-          "label": "House",
-          "value": "Independent",
+          "label": "Region",
+          "value": "Independent Worlds",
           "og": true
         },
         {
           "label": "Bases",
           "value": "Leiden Base, Padua Base",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Leiden Base",
+              "href": "#/wiki/stations/leiden-base"
+            },
+            {
+              "label": "Padua Base",
+              "href": "#/wiki/stations/padua-base"
+            }
+          ]
         },
         {
           "label": "Trade lanes",
@@ -296,7 +482,20 @@
         {
           "label": "Connects to",
           "value": "Shikoku, Colorado, Kepler",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Shikoku"
+            },
+            {
+              "label": "Colorado",
+              "href": "#/wiki/systems/colorado"
+            },
+            {
+              "label": "Kepler",
+              "href": "#/wiki/systems/kepler"
+            }
+          ]
         }
       ],
       "tables": [],
@@ -308,7 +507,7 @@
       ],
       "source": "58ff4ac95032",
       "added": "2026-12-08",
-      "updated": "2026-12-08"
+      "updated": "2026-12-16"
     },
     {
       "id": "hudson",
@@ -316,22 +515,38 @@
       "body": "",
       "hidden": false,
       "name": "Hudson",
-      "subtitle": "Independent space",
+      "subtitle": "Independent Worlds",
       "stats": [
         {
-          "label": "House",
-          "value": "Independent",
+          "label": "Region",
+          "value": "Independent Worlds",
           "og": true
         },
         {
           "label": "Planets",
           "value": "Planet Atka",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Planet Atka",
+              "href": "#/wiki/planets/planet-atka"
+            }
+          ]
         },
         {
           "label": "Bases",
           "value": "Barrow Base, Dawson Base",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Barrow Base",
+              "href": "#/wiki/stations/barrow-base"
+            },
+            {
+              "label": "Dawson Base",
+              "href": "#/wiki/stations/dawson-base"
+            }
+          ]
         },
         {
           "label": "Trade lanes",
@@ -351,7 +566,20 @@
         {
           "label": "Connects to",
           "value": "Hamburg, Texas, Bering",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Hamburg"
+            },
+            {
+              "label": "Texas",
+              "href": "#/wiki/systems/texas"
+            },
+            {
+              "label": "Bering",
+              "href": "#/wiki/systems/bering"
+            }
+          ]
         }
       ],
       "tables": [],
@@ -363,7 +591,7 @@
       ],
       "source": "3798bdd93fee",
       "added": "2026-12-02",
-      "updated": "2026-12-08"
+      "updated": "2026-12-16"
     },
     {
       "id": "kepler",
@@ -371,17 +599,27 @@
       "body": "",
       "hidden": false,
       "name": "Kepler",
-      "subtitle": "Independent space",
+      "subtitle": "Independent Worlds",
       "stats": [
         {
-          "label": "House",
-          "value": "Independent",
+          "label": "Region",
+          "value": "Independent Worlds",
           "og": true
         },
         {
           "label": "Bases",
           "value": "Ames Research Station, Nome Base",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Ames Research Station",
+              "href": "#/wiki/stations/ames-research-station"
+            },
+            {
+              "label": "Nome Base",
+              "href": "#/wiki/stations/nome-base"
+            }
+          ]
         },
         {
           "label": "Trade lanes",
@@ -401,7 +639,20 @@
         {
           "label": "Connects to",
           "value": "Shikoku, Colorado, Galileo",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Shikoku"
+            },
+            {
+              "label": "Colorado",
+              "href": "#/wiki/systems/colorado"
+            },
+            {
+              "label": "Galileo",
+              "href": "#/wiki/systems/galileo"
+            }
+          ]
         }
       ],
       "tables": [],
@@ -413,7 +664,7 @@
       ],
       "source": "ff481722a9f2",
       "added": "2026-12-06",
-      "updated": "2026-12-08"
+      "updated": "2026-12-16"
     },
     {
       "id": "magellan",
@@ -421,17 +672,27 @@
       "body": "",
       "hidden": false,
       "name": "Magellan",
-      "subtitle": "Independent space",
+      "subtitle": "Independent Worlds",
       "stats": [
         {
-          "label": "House",
-          "value": "Independent",
+          "label": "Region",
+          "value": "Independent Worlds",
           "og": true
         },
         {
           "label": "Bases",
           "value": "Freeport 4, Mactan Base",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Freeport 4",
+              "href": "#/wiki/stations/freeport-4"
+            },
+            {
+              "label": "Mactan Base",
+              "href": "#/wiki/stations/mactan-base"
+            }
+          ]
         },
         {
           "label": "Trade lanes",
@@ -451,7 +712,27 @@
         {
           "label": "Connects to",
           "value": "Manchester, California, Cortez, New York, Leeds",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Manchester"
+            },
+            {
+              "label": "California",
+              "href": "#/wiki/systems/california"
+            },
+            {
+              "label": "Cortez",
+              "href": "#/wiki/systems/cortez"
+            },
+            {
+              "label": "New York",
+              "href": "#/wiki/systems/new-york"
+            },
+            {
+              "label": "Leeds"
+            }
+          ]
         }
       ],
       "tables": [],
@@ -463,7 +744,7 @@
       ],
       "source": "83d39075da10",
       "added": "2026-11-25",
-      "updated": "2026-12-08"
+      "updated": "2026-12-16"
     },
     {
       "id": "new-york",
@@ -471,22 +752,86 @@
       "body": "",
       "hidden": false,
       "name": "New York",
-      "subtitle": "Liberty space",
+      "subtitle": "Liberty",
       "stats": [
         {
-          "label": "House",
+          "label": "Region",
           "value": "Liberty",
           "og": true
         },
         {
           "label": "Planets",
           "value": "Planet Manhattan, Planet Pittsburgh, Maine",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Planet Manhattan",
+              "href": "#/wiki/planets/planet-manhattan"
+            },
+            {
+              "label": "Planet Pittsburgh",
+              "href": "#/wiki/planets/planet-pittsburgh"
+            },
+            {
+              "label": "Maine",
+              "href": "#/wiki/planets/maine"
+            }
+          ]
         },
         {
           "label": "Bases",
           "value": "Planet Manhattan, Planet Pittsburgh, Battleship Missouri, Trenton Outpost, Norfolk Shipyard, Newark Station, West Point Military Academy, Detroit Munitions, Fort Bush, Buffalo Base, Rochester Base, Baltimore Shipyard",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Planet Manhattan",
+              "href": "#/wiki/planets/planet-manhattan"
+            },
+            {
+              "label": "Planet Pittsburgh",
+              "href": "#/wiki/planets/planet-pittsburgh"
+            },
+            {
+              "label": "Battleship Missouri",
+              "href": "#/wiki/stations/battleship-missouri"
+            },
+            {
+              "label": "Trenton Outpost",
+              "href": "#/wiki/stations/trenton-outpost"
+            },
+            {
+              "label": "Norfolk Shipyard",
+              "href": "#/wiki/stations/norfolk-shipyard"
+            },
+            {
+              "label": "Newark Station",
+              "href": "#/wiki/stations/newark-station"
+            },
+            {
+              "label": "West Point Military Academy",
+              "href": "#/wiki/stations/west-point-military-academy"
+            },
+            {
+              "label": "Detroit Munitions",
+              "href": "#/wiki/stations/detroit-munitions"
+            },
+            {
+              "label": "Fort Bush",
+              "href": "#/wiki/stations/fort-bush"
+            },
+            {
+              "label": "Buffalo Base",
+              "href": "#/wiki/stations/buffalo-base"
+            },
+            {
+              "label": "Rochester Base",
+              "href": "#/wiki/stations/rochester-base"
+            },
+            {
+              "label": "Baltimore Shipyard",
+              "href": "#/wiki/stations/baltimore-shipyard"
+            }
+          ]
         },
         {
           "label": "Trade lanes",
@@ -506,7 +851,29 @@
         {
           "label": "Connects to",
           "value": "California, Colorado, Texas, Alaska, Magellan",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "California",
+              "href": "#/wiki/systems/california"
+            },
+            {
+              "label": "Colorado",
+              "href": "#/wiki/systems/colorado"
+            },
+            {
+              "label": "Texas",
+              "href": "#/wiki/systems/texas"
+            },
+            {
+              "label": "Alaska",
+              "href": "#/wiki/systems/alaska"
+            },
+            {
+              "label": "Magellan",
+              "href": "#/wiki/systems/magellan"
+            }
+          ]
         }
       ],
       "tables": [],
@@ -518,7 +885,7 @@
       ],
       "source": "771b0bf2c14d",
       "added": "2026-10-20",
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     },
     {
       "id": "sigma-13",
@@ -526,17 +893,35 @@
       "body": "",
       "hidden": false,
       "name": "Sigma-13",
-      "subtitle": "Independent space",
+      "subtitle": "Border Worlds",
       "stats": [
         {
-          "label": "House",
-          "value": "Independent",
+          "label": "Region",
+          "value": "Border Worlds",
           "og": true
         },
         {
           "label": "Bases",
           "value": "Gas Miner Naha, Helgoland Station, Yanagi Depot, Asteroid Miner",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Gas Miner Naha",
+              "href": "#/wiki/stations/gas-miner-naha"
+            },
+            {
+              "label": "Helgoland Station",
+              "href": "#/wiki/stations/helgoland-station"
+            },
+            {
+              "label": "Yanagi Depot",
+              "href": "#/wiki/stations/yanagi-depot"
+            },
+            {
+              "label": "Asteroid Miner",
+              "href": "#/wiki/stations/asteroid-miner"
+            }
+          ]
         },
         {
           "label": "Trade lanes",
@@ -556,7 +941,33 @@
         {
           "label": "Connects to",
           "value": "Frankfurt, Honshu, Sigma-17, Sigma-19, Chugoku, New Berlin, Alaska",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Frankfurt"
+            },
+            {
+              "label": "Honshu"
+            },
+            {
+              "label": "Sigma-17",
+              "href": "#/wiki/systems/sigma-17"
+            },
+            {
+              "label": "Sigma-19",
+              "href": "#/wiki/systems/sigma-19"
+            },
+            {
+              "label": "Chugoku"
+            },
+            {
+              "label": "New Berlin"
+            },
+            {
+              "label": "Alaska",
+              "href": "#/wiki/systems/alaska"
+            }
+          ]
         }
       ],
       "tables": [],
@@ -568,7 +979,7 @@
       ],
       "source": "939178b18fe9",
       "added": "2026-11-20",
-      "updated": "2026-12-11"
+      "updated": "2026-12-16"
     },
     {
       "id": "sigma-17",
@@ -576,22 +987,38 @@
       "body": "",
       "hidden": false,
       "name": "Sigma-17",
-      "subtitle": "Independent space",
+      "subtitle": "Border Worlds",
       "stats": [
         {
-          "label": "House",
-          "value": "Independent",
+          "label": "Region",
+          "value": "Border Worlds",
           "og": true
         },
         {
           "label": "Planets",
           "value": "Planet Kurile",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Planet Kurile",
+              "href": "#/wiki/planets/planet-kurile"
+            }
+          ]
         },
         {
           "label": "Bases",
           "value": "Planet Kurile, Atka Research Station",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Planet Kurile",
+              "href": "#/wiki/planets/planet-kurile"
+            },
+            {
+              "label": "Atka Research Station",
+              "href": "#/wiki/stations/atka-research-station"
+            }
+          ]
         },
         {
           "label": "Jump gates",
@@ -606,7 +1033,20 @@
         {
           "label": "Connects to",
           "value": "Omicron Theta, Sigma-19, Sigma-13",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Omicron Theta"
+            },
+            {
+              "label": "Sigma-19",
+              "href": "#/wiki/systems/sigma-19"
+            },
+            {
+              "label": "Sigma-13",
+              "href": "#/wiki/systems/sigma-13"
+            }
+          ]
         }
       ],
       "tables": [],
@@ -618,7 +1058,7 @@
       ],
       "source": "9fb588a163a1",
       "added": "2026-11-08",
-      "updated": "2026-12-08"
+      "updated": "2026-12-16"
     },
     {
       "id": "sigma-19",
@@ -626,22 +1066,46 @@
       "body": "",
       "hidden": false,
       "name": "Sigma-19",
-      "subtitle": "Independent space",
+      "subtitle": "Border Worlds",
       "stats": [
         {
-          "label": "House",
-          "value": "Independent",
+          "label": "Region",
+          "value": "Border Worlds",
           "og": true
         },
         {
           "label": "Planets",
           "value": "Planet Hiran, Planet Hades, Planet Cerebus",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Planet Hiran",
+              "href": "#/wiki/planets/planet-hiran"
+            },
+            {
+              "label": "Planet Hades",
+              "href": "#/wiki/planets/planet-hades"
+            },
+            {
+              "label": "Planet Cerebus",
+              "href": "#/wiki/planets/planet-cerebus"
+            }
+          ]
         },
         {
           "label": "Bases",
           "value": "Luxury Liner Hawaii, Gas Miner Ogashawa",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Luxury Liner Hawaii",
+              "href": "#/wiki/stations/luxury-liner-hawaii"
+            },
+            {
+              "label": "Gas Miner Ogashawa",
+              "href": "#/wiki/stations/gas-miner-ogashawa"
+            }
+          ]
         },
         {
           "label": "Trade lanes",
@@ -661,7 +1125,23 @@
         {
           "label": "Connects to",
           "value": "Honshu, Sigma-17, Omicron Beta, Sigma-13",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Honshu"
+            },
+            {
+              "label": "Sigma-17",
+              "href": "#/wiki/systems/sigma-17"
+            },
+            {
+              "label": "Omicron Beta"
+            },
+            {
+              "label": "Sigma-13",
+              "href": "#/wiki/systems/sigma-13"
+            }
+          ]
         }
       ],
       "tables": [],
@@ -673,7 +1153,7 @@
       ],
       "source": "0ab14ad42357",
       "added": "2026-12-08",
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     },
     {
       "id": "texas",
@@ -681,22 +1161,62 @@
       "body": "",
       "hidden": false,
       "name": "Texas",
-      "subtitle": "Liberty space",
+      "subtitle": "Liberty",
       "stats": [
         {
-          "label": "House",
+          "label": "Region",
           "value": "Liberty",
           "og": true
         },
         {
           "label": "Planets",
           "value": "Planet Chisos, Abilene, Planet Brazos, Planet Houston",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Planet Chisos",
+              "href": "#/wiki/planets/planet-chisos"
+            },
+            {
+              "label": "Abilene",
+              "href": "#/wiki/planets/abilene"
+            },
+            {
+              "label": "Planet Brazos",
+              "href": "#/wiki/planets/planet-brazos"
+            },
+            {
+              "label": "Planet Houston",
+              "href": "#/wiki/planets/planet-houston"
+            }
+          ]
         },
         {
           "label": "Bases",
           "value": "Planet Houston, LPI Huntsville, Battleship Mississippi, Beaumont Base, LPI Sugarland",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "Planet Houston",
+              "href": "#/wiki/planets/planet-houston"
+            },
+            {
+              "label": "LPI Huntsville",
+              "href": "#/wiki/stations/lpi-huntsville"
+            },
+            {
+              "label": "Battleship Mississippi",
+              "href": "#/wiki/stations/battleship-mississippi"
+            },
+            {
+              "label": "Beaumont Base",
+              "href": "#/wiki/stations/beaumont-base"
+            },
+            {
+              "label": "LPI Sugarland",
+              "href": "#/wiki/stations/lpi-sugarland"
+            }
+          ]
         },
         {
           "label": "Trade lanes",
@@ -716,7 +1236,25 @@
         {
           "label": "Connects to",
           "value": "New York, Bering, Hudson, California",
-          "og": true
+          "og": true,
+          "links": [
+            {
+              "label": "New York",
+              "href": "#/wiki/systems/new-york"
+            },
+            {
+              "label": "Bering",
+              "href": "#/wiki/systems/bering"
+            },
+            {
+              "label": "Hudson",
+              "href": "#/wiki/systems/hudson"
+            },
+            {
+              "label": "California",
+              "href": "#/wiki/systems/california"
+            }
+          ]
         }
       ],
       "tables": [],
@@ -728,7 +1266,7 @@
       ],
       "source": "3a553b359a63",
       "added": "2026-11-12",
-      "updated": "2026-12-08"
+      "updated": "2026-12-16"
     }
   ]
 }

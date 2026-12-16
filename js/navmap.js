@@ -674,9 +674,14 @@
         return;
       }
       var sec = sectorLabel(obj.x, obj.y, span);
+      var wikiHref = obj.wikiId
+        ? '#/wiki/' + (obj.type === 'planet' ? 'planets' : 'stations') + '/' + encodeURIComponent(obj.wikiId)
+        : '';
       var media = '';
       if (obj.image) {
-        media = '<div class="navmap-thumb"><img src="' + esc(obj.image) + '" alt="' + esc(obj.name) + '"></div>';
+        media = wikiHref
+          ? '<a class="navmap-thumb" href="' + wikiHref + '"><img src="' + esc(obj.image) + '" alt="' + esc(obj.name) + '"></a>'
+          : '<div class="navmap-thumb"><img src="' + esc(obj.image) + '" alt="' + esc(obj.name) + '"></div>';
       } else if (obj.type === 'station' && obj.icon) {
         media = '<div class="navmap-icon-preview"><img src="images/map/icons/' + esc(obj.icon) + '.webp" alt=""></div>';
       }
@@ -687,8 +692,8 @@
         } else {
           action = '<p class="navmap-dim-note">Leads to ' + esc(obj.destName) + ' (not yet rebuilt)</p>';
         }
-      } else if (obj.wikiId) {
-        action = '<a class="navmap-cta" href="#/wiki/stations/' + encodeURIComponent(obj.wikiId) + '">Open Station Wiki &rarr;</a>';
+      } else if (wikiHref) {
+        action = '<a class="navmap-cta" href="' + wikiHref + '">' + (obj.type === 'planet' ? 'Open Planet Wiki' : 'Open Station Wiki') + ' &rarr;</a>';
       }
       var desc = obj.description ? '<p class="navmap-desc">' + esc(obj.description.split(/\n+/)[0]) + '</p>' : '';
       var lootHtml = '';

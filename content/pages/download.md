@@ -11,7 +11,7 @@ You don't need to have it run on your PC, my Mod just needs the files (extract t
 
 ## Step 2: Download Sirius Reborn
 
-ModDb: coming soon
+ModDb: https://www.moddb.com/mods/sirius-reborn
 
 NexusMods: coming soon
 

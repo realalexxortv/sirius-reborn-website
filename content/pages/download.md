@@ -3,10 +3,23 @@ title: Download
 subtitle: Join the Flight
 ---
 
-## Not quite ready for launch
+## Step 1: Original Freelancer
 
-Sirius Reborn is currently in its **alpha development phase**. There's no public build yet. When there is, it will be available right here.
-There will be early playable demos though!
+Since Microsoft gave up entirely on the game, you can just download it from the archive.org website: https://archive.org/download/Freelancer_201807/Freelancer.iso
+
+You don't need to have it run on your PC, my Mod just needs the files (extract the ISO somewhere onto your PC (Right Click on it -> Unzip))
+
+## Step 2: Download Sirius Reborn
+
+ModDb: coming soon
+
+NexusMods: coming soon
+
+## Step 3: Install and Play
+
+When the game launches it will automatically search your PC for the Freelancer install or you can point it at the folder.
+
+Have fun!
 
 ## Stay in the loop
 

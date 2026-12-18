@@ -5,7 +5,7 @@ subtitle: Vibecoding Sirius Reborn
 
 # 99% Vibecoded
 
-Yes, you read that right. The entire game from beginning to end is 99% coded by Claude Code (only).
+Yes, you read that right. The entire game from beginning to end is 99% coded by AI Agents.
 Multiple agents on both my PCs run all day doing what I tell them to do and to put in the game.
 
 ## "So you didn't do anything?"
@@ -33,11 +33,9 @@ So this whole thing of "just do X" in a prompt isn't really working. Not yet, an
 ## How I do it
 
 So what I learned along the way is the following:
-1. Claude Code is lightyears ahead of others. Turns out having an AI specialized in something makes it really good at it
-2. The prompt is VERY important. It doesn't have to be verbose, but the clearer you describe, the better
-3. "Godprompts" are a meme. People talk about sending one massive prompt and then the Agent does everything over night are bullshitting you. The more tasks the Agent has to go through, the sloppier they become, or the more details they miss. Granular, clear prompts work best (like "pull the data for all guns into Unreal Engine" and then do the graphics, VFX, and sound in another one).
-4. Code peak. Visuals nah. AI is amazing, truly amazing, at writing code at this point. But when it comes to creating visually appealing things from thin air, they suck badly. I had it try build ships or stations. Nightmares. So you need:
-5. The AI Chain. I have an idea, I put that into an image creator and sift through 20 shitty ones to finally get the good one. Have the other AI upscale, clean it, and create multiple views of it. Have the third AI create a 3D model of the image. Clean the model, THEN put it in game.
+Luckily I am a dev myself :D I've been developing software for 20 years and this helps A LOT. I do extensive testing, smoke tests, soak tests, etc. on my PC. I set up branches and PRs and I have an extensive setup for my agents.md so the AI writes proper code.
+
+AI is good at code but sucks at anything visual. It's getting better but still needs a lot of input from me or multiple iterations before anything looks good. The nebulas I have remade about 6 times now xD
 
 You can already tell at this point that this isn't just sending one prompt and it's all done. It's a lot of work. 
 The beauty of it though (especially as a programmer on my 9-5) is, that it takes the tedious stuff away from you.

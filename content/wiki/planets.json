@@ -84,11 +84,12 @@
       "description": "DIAMETER: 3,101 km\nMASS: 2.77 x 10²⁴ kg\nTERRAIN: Ice\nTEMPERATURE: -110°C to -12°C\nESCAPE VELOCITY: 6.7 km/s",
       "descriptionOg": true,
       "images": [
+        "images/wiki/planets/california-minor-surface.webp",
         "images/wiki/planets/california-minor-orbit.webp"
       ],
-      "source": "ba80534475ea",
+      "source": "b80f8007c599",
       "added": "2026-12-16",
-      "updated": "2026-12-16"
+      "updated": "2026-12-19"
     },
     {
       "id": "durango",
@@ -160,9 +161,9 @@
       "images": [
         "images/wiki/planets/maine-orbit.webp"
       ],
-      "source": "771b0bf2c14d",
+      "source": "7a61dcf3f7c1",
       "added": "2026-12-16",
-      "updated": "2026-12-16"
+      "updated": "2026-12-19"
     },
     {
       "id": "planet-atka",
@@ -362,9 +363,9 @@
         "images/wiki/planets/planet-curacao-surface.webp",
         "images/wiki/planets/planet-curacao-orbit.webp"
       ],
-      "source": "90c20e03ab99",
+      "source": "f0c00d9277fa",
       "added": "2026-12-16",
-      "updated": "2026-12-16"
+      "updated": "2026-12-19"
     },
     {
       "id": "planet-denver",
@@ -711,9 +712,9 @@
         "images/wiki/planets/planet-los-angeles-surface.webp",
         "images/wiki/planets/planet-los-angeles-orbit.webp"
       ],
-      "source": "3cf028f11cde",
+      "source": "98077de04e7a",
       "added": "2026-12-16",
-      "updated": "2026-12-16"
+      "updated": "2026-12-19"
     },
     {
       "id": "planet-manhattan",
@@ -773,9 +774,9 @@
         "images/wiki/planets/planet-manhattan-surface.webp",
         "images/wiki/planets/planet-manhattan-orbit.webp"
       ],
-      "source": "c3b415a4575a",
+      "source": "d949767c6c74",
       "added": "2026-12-16",
-      "updated": "2026-12-16"
+      "updated": "2026-12-19"
     },
     {
       "id": "planet-mojave",
@@ -810,9 +811,9 @@
       "images": [
         "images/wiki/planets/planet-mojave-orbit.webp"
       ],
-      "source": "ba80534475ea",
+      "source": "4dafacdef10e",
       "added": "2026-12-16",
-      "updated": "2026-12-16"
+      "updated": "2026-12-19"
     },
     {
       "id": "planet-pittsburgh",
@@ -864,9 +865,9 @@
         "images/wiki/planets/planet-pittsburgh-surface.webp",
         "images/wiki/planets/planet-pittsburgh-orbit.webp"
       ],
-      "source": "60240446f5b4",
+      "source": "6210d1d64bb7",
       "added": "2026-12-16",
-      "updated": "2026-12-16"
+      "updated": "2026-12-19"
     }
   ]
 }

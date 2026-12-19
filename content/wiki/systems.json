@@ -61,9 +61,9 @@
         "images/wiki/systems/alaska-sunward.webp",
         "images/wiki/systems/alaska-planet.webp"
       ],
-      "source": "4d4db828c748",
+      "source": "a6c3a6d029e5",
       "added": "2026-11-20",
-      "updated": "2026-12-16"
+      "updated": "2026-12-19"
     },
     {
       "id": "bering",
@@ -247,9 +247,9 @@
         "images/wiki/systems/california-sunward.webp",
         "images/wiki/systems/california-planet.webp"
       ],
-      "source": "ba80534475ea",
+      "source": "4dafacdef10e",
       "added": "2026-10-26",
-      "updated": "2026-12-16"
+      "updated": "2026-12-19"
     },
     {
       "id": "colorado",
@@ -432,9 +432,9 @@
         "images/wiki/systems/cortez-sunward.webp",
         "images/wiki/systems/cortez-planet.webp"
       ],
-      "source": "c4146e980739",
+      "source": "8278a601ee13",
       "added": "2026-12-06",
-      "updated": "2026-12-16"
+      "updated": "2026-12-19"
     },
     {
       "id": "galileo",
@@ -883,9 +883,9 @@
         "images/wiki/systems/new-york-sunward.webp",
         "images/wiki/systems/new-york-planet.webp"
       ],
-      "source": "771b0bf2c14d",
+      "source": "7a61dcf3f7c1",
       "added": "2026-10-20",
-      "updated": "2026-12-16"
+      "updated": "2026-12-19"
     },
     {
       "id": "sigma-13",

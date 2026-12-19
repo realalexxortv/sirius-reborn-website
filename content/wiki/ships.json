@@ -3273,6 +3273,77 @@
       "updated": "2026-12-15"
     },
     {
+      "id": "prison-liner",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Prison Liner",
+      "subtitle": "Capital Ship · Civilian",
+      "house": "Independents",
+      "buyableIn": [],
+      "buyableInOg": true,
+      "soldAt": [],
+      "stats": [
+        {
+          "label": "Class",
+          "value": "Capital Ship",
+          "og": true
+        },
+        {
+          "label": "Hull strength",
+          "value": "69,300",
+          "og": true
+        },
+        {
+          "label": "Top speed",
+          "value": "30 m/s",
+          "og": true
+        },
+        {
+          "label": "Cruise speed",
+          "value": "300 m/s",
+          "og": true
+        },
+        {
+          "label": "Power capacity",
+          "value": "50,000",
+          "og": true
+        },
+        {
+          "label": "Power regeneration",
+          "value": "50,000 /s",
+          "og": true
+        },
+        {
+          "label": "Thrust capacity",
+          "value": "1,000",
+          "og": true
+        },
+        {
+          "label": "Cargo hold",
+          "value": "1,000,000 units",
+          "og": true
+        },
+        {
+          "label": "Mass",
+          "value": "5,000",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/ships/prison-liner-hero.webp",
+        "images/wiki/ships/prison-liner-side.webp",
+        "images/wiki/ships/prison-liner-top.webp",
+        "images/wiki/ships/prison-liner-rear.webp"
+      ],
+      "source": "4039980e84c9",
+      "added": "2026-12-19",
+      "updated": "2026-12-19"
+    },
+    {
       "id": "prison-ship",
       "summary": "",
       "body": "",
@@ -3292,6 +3363,31 @@
         {
           "label": "Hull strength",
           "value": "7,500",
+          "og": false
+        },
+        {
+          "label": "Top speed",
+          "value": "80 m/s",
+          "og": false
+        },
+        {
+          "label": "Cruise speed",
+          "value": "300 m/s",
+          "og": false
+        },
+        {
+          "label": "Power capacity",
+          "value": "50,000",
+          "og": false
+        },
+        {
+          "label": "Power regeneration",
+          "value": "50,000 /s",
+          "og": false
+        },
+        {
+          "label": "Thrust capacity",
+          "value": "1,000",
           "og": false
         },
         {
@@ -3331,7 +3427,7 @@
       ],
       "source": "4039980e84c9",
       "added": "2026-11-20",
-      "updated": "2026-12-15"
+      "updated": "2026-12-19"
     },
     {
       "id": "repair-ship",

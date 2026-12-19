@@ -1,8 +1,8 @@
 {
   "phase": "Liberty Release",
-  "percent": 91,
-  "release": "ALpha 0.5.2",
-  "date": "2026-12-15",
+  "percent": 95,
+  "release": "Alpha 0.5.3",
+  "date": "2026-12-19",
   "areas": [
     {
       "name": "Combat",
@@ -279,10 +279,6 @@
       "name": "Missions",
       "items": [
         {
-          "title": "Story Mission 1",
-          "done": false
-        },
-        {
           "title": "Story Mission 2",
           "done": false
         },
@@ -300,6 +296,10 @@
         },
         {
           "title": "Missions and Jobs",
+          "done": true
+        },
+        {
+          "title": "Story Mission 1",
           "done": true
         }
       ]
@@ -324,10 +324,6 @@
     {
       "name": "Online and social",
       "items": [
-        {
-          "title": "Wings: player groups up to 6",
-          "done": false
-        },
         {
           "title": "Character Select and Trent and Juni",
           "done": true
@@ -478,7 +474,51 @@
               "done": false
             },
             {
-              "title": "Bretonia and Tau stations needing new designs",
+              "title": "System: New London",
+              "done": false
+            },
+            {
+              "title": "System: Manchester",
+              "done": false
+            },
+            {
+              "title": "System: Cambridge",
+              "done": false
+            },
+            {
+              "title": "System: Leeds",
+              "done": false
+            },
+            {
+              "title": "System: Dublin",
+              "done": false
+            },
+            {
+              "title": "System: Edinburgh",
+              "done": false
+            },
+            {
+              "title": "Bretonia and Omega stations needing new designs",
+              "done": false
+            },
+            {
+              "title": "System: Omega-3",
+              "done": false
+            },
+            {
+              "title": "System: Omega-5",
+              "done": false
+            },
+            {
+              "title": "System: Omega-7",
+              "done": false
+            },
+            {
+              "title": "System: Omega-11",
+              "done": false
+            },
+            {
+              "title": "System: Omega-41",
               "done": false
             },
             {
@@ -525,6 +565,10 @@
           "items": [
             {
               "title": "Anti-cheat: trade limits and new account limits (against botting)",
+              "done": false
+            },
+            {
+              "title": "Wings: player groups up to 6",
               "done": false
             },
             {
@@ -603,12 +647,12 @@
               "done": false
             },
             {
-              "title": "Subtitles",
+              "title": "NPCs walking around on stations",
               "done": false
             },
             {
-              "title": "NPCs walking around on stations",
-              "done": false
+              "title": "Subtitles",
+              "done": true
             }
           ]
         }
@@ -679,11 +723,55 @@
               "done": false
             },
             {
-              "title": "The Order: a place to reach in the open world",
+              "title": "Cloud station gas giant base",
               "done": false
             },
             {
-              "title": "Cloud station gas giant base",
+              "title": "System: Tau-23",
+              "done": false
+            },
+            {
+              "title": "System: Tau-29",
+              "done": false
+            },
+            {
+              "title": "System: Tau-31",
+              "done": false
+            },
+            {
+              "title": "System: Tau-37",
+              "done": false
+            },
+            {
+              "title": "System: New Tokyo",
+              "done": false
+            },
+            {
+              "title": "System: Shikoku",
+              "done": false
+            },
+            {
+              "title": "System: Kyushu",
+              "done": false
+            },
+            {
+              "title": "System: Honshu",
+              "done": false
+            },
+            {
+              "title": "System: Hokkaido",
+              "done": false
+            },
+            {
+              "title": "System: Chugoku",
+              "done": false
+            },
+            {
+              "title": "System: Tohoku",
+              "done": false
+            },
+            {
+              "title": "Kusari and Tau stations needing new designs",
               "done": false
             }
           ]
@@ -731,6 +819,71 @@
     {
       "name": "Rheinland Release",
       "areas": [
+        {
+          "name": "Systems and World",
+          "items": [
+            {
+              "title": "The Order: a place to reach in the open world",
+              "done": false
+            },
+            {
+              "title": "System: New Berlin",
+              "done": false
+            },
+            {
+              "title": "System: Hamburg",
+              "done": false
+            },
+            {
+              "title": "System: Stuttgart",
+              "done": false
+            },
+            {
+              "title": "System: Frankfurt",
+              "done": false
+            },
+            {
+              "title": "System: Dresden",
+              "done": false
+            },
+            {
+              "title": "System: Omicron Alpha",
+              "done": false
+            },
+            {
+              "title": "System: Omicron Beta",
+              "done": false
+            },
+            {
+              "title": "System: Omicron Gamma",
+              "done": false
+            },
+            {
+              "title": "System: Omicron Theta",
+              "done": false
+            },
+            {
+              "title": "System: Unknown (Omicron Alpha)",
+              "done": false
+            },
+            {
+              "title": "System: Unknown (Omicron Gamma)",
+              "done": false
+            },
+            {
+              "title": "System: Omicron Minor (Toledo)",
+              "done": false
+            },
+            {
+              "title": "System: Omicron Beta (Story / Nomad Lair)",
+              "done": false
+            },
+            {
+              "title": "System: Omicron Major (Dyson Sphere)",
+              "done": false
+            }
+          ]
+        },
         {
           "name": "Industry and Progression",
           "items": [

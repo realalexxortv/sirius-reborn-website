@@ -133,9 +133,9 @@
         "images/wiki/ships/anubis-top.webp",
         "images/wiki/ships/anubis-rear.webp"
       ],
-      "source": "926468a391af",
+      "source": "30621be605f8",
       "added": "2026-12-06",
-      "updated": "2026-12-16"
+      "updated": "2026-12-20"
     },
     {
       "id": "atlas",
@@ -1960,6 +1960,122 @@
       "source": "697f5a2a150f",
       "added": "2026-11-25",
       "updated": "2026-12-15"
+    },
+    {
+      "id": "enforcer",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Enforcer",
+      "subtitle": "Heavy Fighter · Liberty Navy",
+      "house": "Liberty",
+      "buyableIn": [
+        "Liberty space"
+      ],
+      "buyableInOg": false,
+      "soldAt": [
+        {
+          "base": "Battleship Yukon",
+          "system": "California",
+          "stationId": "battleship-yukon",
+          "systemId": "california"
+        },
+        {
+          "base": "Battleship Missouri",
+          "system": "New York",
+          "stationId": "battleship-missouri",
+          "systemId": "new-york"
+        }
+      ],
+      "stats": [
+        {
+          "label": "Class",
+          "value": "Heavy Fighter",
+          "og": false
+        },
+        {
+          "label": "Hull strength",
+          "value": "3,750",
+          "og": false
+        },
+        {
+          "label": "Shield capacity",
+          "value": "1,678",
+          "og": false
+        },
+        {
+          "label": "Top speed",
+          "value": "80 m/s",
+          "og": false
+        },
+        {
+          "label": "Cruise speed",
+          "value": "300 m/s",
+          "og": false
+        },
+        {
+          "label": "Power capacity",
+          "value": "3,500",
+          "og": false
+        },
+        {
+          "label": "Power regeneration",
+          "value": "350 /s",
+          "og": false
+        },
+        {
+          "label": "Thrust capacity",
+          "value": "1,000",
+          "og": false
+        },
+        {
+          "label": "Cargo hold",
+          "value": "35 units",
+          "og": false
+        },
+        {
+          "label": "Nanobots",
+          "value": "30",
+          "og": false
+        },
+        {
+          "label": "Shield batteries",
+          "value": "30",
+          "og": false
+        },
+        {
+          "label": "Mass",
+          "value": "145",
+          "og": false
+        },
+        {
+          "label": "Hull price",
+          "value": "60,000 credits",
+          "og": false
+        },
+        {
+          "label": "Gun mounts",
+          "value": "4 large, 2 medium",
+          "og": false
+        },
+        {
+          "label": "Turret mounts",
+          "value": "1 medium",
+          "og": false
+        }
+      ],
+      "tables": [],
+      "description": "Enforcer\nAn up-armored, heavier successor to the Defender built for Liberty Navy strike wings and senior Liberty Security Force agents. Twin wide-mouth main thrusters backed by upper afterburners drive a reinforced angular airframe carrying six forward gun mounts, a dorsal turret, and heavy ordnance hardpoints, bridging the gap between frontline Defenders and LSF covert interceptors.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/ships/enforcer-hero.webp",
+        "images/wiki/ships/enforcer-side.webp",
+        "images/wiki/ships/enforcer-top.webp",
+        "images/wiki/ships/enforcer-rear.webp"
+      ],
+      "source": "946f0d705e4f",
+      "added": "2026-12-20",
+      "updated": "2026-12-20"
     },
     {
       "id": "falcon",

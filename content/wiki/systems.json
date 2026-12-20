@@ -247,9 +247,9 @@
         "images/wiki/systems/california-sunward.webp",
         "images/wiki/systems/california-planet.webp"
       ],
-      "source": "4dafacdef10e",
+      "source": "33176781da65",
       "added": "2026-10-26",
-      "updated": "2026-12-19"
+      "updated": "2026-12-20"
     },
     {
       "id": "colorado",
@@ -348,9 +348,9 @@
         "images/wiki/systems/colorado-sunward.webp",
         "images/wiki/systems/colorado-planet.webp"
       ],
-      "source": "ba7a60cfe911",
+      "source": "865ac2a88363",
       "added": "2026-12-02",
-      "updated": "2026-12-16"
+      "updated": "2026-12-20"
     },
     {
       "id": "cortez",
@@ -432,9 +432,9 @@
         "images/wiki/systems/cortez-sunward.webp",
         "images/wiki/systems/cortez-planet.webp"
       ],
-      "source": "8278a601ee13",
+      "source": "39224a028f9c",
       "added": "2026-12-06",
-      "updated": "2026-12-19"
+      "updated": "2026-12-20"
     },
     {
       "id": "galileo",

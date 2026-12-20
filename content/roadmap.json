@@ -1,8 +1,8 @@
 {
   "phase": "Liberty Release",
   "percent": 95,
-  "release": "Alpha 0.5.3",
-  "date": "2026-12-19",
+  "release": "Liberty 0.5.4",
+  "date": "2026-12-20",
   "areas": [
     {
       "name": "Combat",
@@ -97,10 +97,6 @@
           "done": false
         },
         {
-          "title": "System: Cortez (border)",
-          "done": false
-        },
-        {
           "title": "Star Systems map",
           "done": true
         },
@@ -126,6 +122,10 @@
         },
         {
           "title": "System: Magellan (border)",
+          "done": true
+        },
+        {
+          "title": "System: Cortez (border)",
           "done": true
         },
         {
@@ -279,10 +279,6 @@
       "name": "Missions",
       "items": [
         {
-          "title": "Story Mission 2",
-          "done": false
-        },
-        {
           "title": "Story Mission 3",
           "done": false
         },
@@ -300,6 +296,10 @@
         },
         {
           "title": "Story Mission 1",
+          "done": true
+        },
+        {
+          "title": "Story Mission 2",
           "done": true
         }
       ]
@@ -568,10 +568,6 @@
               "done": false
             },
             {
-              "title": "Wings: player groups up to 6",
-              "done": false
-            },
-            {
               "title": "Game master tools: run events and the war by hand",
               "done": false
             },
@@ -810,6 +806,10 @@
             },
             {
               "title": "Wanted heat: police and hunters come looking for pirates",
+              "done": false
+            },
+            {
+              "title": "Signal-hunting missions: derelict salvage & search and rescue (frequency tuning + ping beacon)",
               "done": false
             }
           ]

@@ -327,12 +327,16 @@
         },
         {
           "label": "Ships sold here",
-          "value": "Defender",
+          "value": "Defender, Enforcer",
           "og": true,
           "links": [
             {
               "label": "Defender",
               "href": "#/wiki/ships/defender"
+            },
+            {
+              "label": "Enforcer",
+              "href": "#/wiki/ships/enforcer"
             }
           ]
         }
@@ -346,7 +350,7 @@
       ],
       "source": "7e783e5ddcbe",
       "added": "2026-11-12",
-      "updated": "2026-12-16"
+      "updated": "2026-12-20"
     },
     {
       "id": "battleship-rio-grande",
@@ -425,12 +429,16 @@
         },
         {
           "label": "Ships sold here",
-          "value": "Defender",
+          "value": "Defender, Enforcer",
           "og": true,
           "links": [
             {
               "label": "Defender",
               "href": "#/wiki/ships/defender"
+            },
+            {
+              "label": "Enforcer",
+              "href": "#/wiki/ships/enforcer"
             }
           ]
         }
@@ -444,7 +452,7 @@
       ],
       "source": "7e783e5ddcbe",
       "added": "2026-12-15",
-      "updated": "2026-12-16"
+      "updated": "2026-12-20"
     },
     {
       "id": "beaumont-base",
@@ -567,9 +575,9 @@
         "images/wiki/stations/dawson-base-wide.webp",
         "images/wiki/stations/dawson-base-wide_opposite.webp"
       ],
-      "source": "882bb751b24e",
+      "source": "11ab89bc016c",
       "added": "2026-12-02",
-      "updated": "2026-12-16"
+      "updated": "2026-12-20"
     },
     {
       "id": "detroit-munitions",
@@ -1216,9 +1224,9 @@
         "images/wiki/stations/nome-base-wide.webp",
         "images/wiki/stations/nome-base-wide_opposite.webp"
       ],
-      "source": "882bb751b24e",
+      "source": "11ab89bc016c",
       "added": "2026-12-06",
-      "updated": "2026-12-16"
+      "updated": "2026-12-20"
     },
     {
       "id": "norfolk-shipyard",
@@ -1379,9 +1387,9 @@
         "images/wiki/stations/pacifica-base-wide.webp",
         "images/wiki/stations/pacifica-base-wide_opposite.webp"
       ],
-      "source": "882bb751b24e",
+      "source": "11ab89bc016c",
       "added": "2026-12-02",
-      "updated": "2026-12-16"
+      "updated": "2026-12-20"
     },
     {
       "id": "padua-base",
@@ -1626,9 +1634,9 @@
         "images/wiki/stations/skagway-base-wide.webp",
         "images/wiki/stations/skagway-base-wide_opposite.webp"
       ],
-      "source": "882bb751b24e",
+      "source": "11ab89bc016c",
       "added": "2026-11-20",
-      "updated": "2026-12-16"
+      "updated": "2026-12-20"
     },
     {
       "id": "trenton-outpost",

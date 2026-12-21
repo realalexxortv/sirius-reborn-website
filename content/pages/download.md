@@ -9,6 +9,8 @@ Since Microsoft gave up entirely on the game, you can just download it from the 
 
 You don't need to have it run on your PC, my Mod just needs the files (extract the ISO somewhere onto your PC (Right Click on it -> Unzip))
 
+***DISCLAIMER:** I am not responsible for archive.org uploading the game on their servers or any copyright infringements coming from this.*
+
 ## Step 2: Download Sirius Reborn
 
 ### My Servers: 
@@ -26,7 +28,7 @@ NexusMods: coming soon
 
 ## Step 3: Install and Play
 
-When the game launches it will automatically search your PC for the Freelancer install or you can point it at the folder.
+No install needed, run the Launcher and it will download and/or update your game and check for your Freelancer install on Launch.
 
 Have fun!
 

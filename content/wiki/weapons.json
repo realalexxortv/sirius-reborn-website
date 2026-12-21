@@ -412,6 +412,80 @@
       "updated": "2026-12-08"
     },
     {
+      "id": "bloodstone",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "BLOODSTONE",
+      "subtitle": "Heavy",
+      "line": "special_gun02",
+      "epic": false,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Heavy (gun)",
+          "og": false
+        },
+        {
+          "label": "Refire rate",
+          "value": "3 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "600 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "650 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Small",
+          "og": false
+        },
+        {
+          "label": "Trait",
+          "value": "Corrosion: A hit eats the hull for 4 s, up to 3 stacks",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "BLOODSTONE",
+              "1,042",
+              "260",
+              "3,126",
+              "41.7",
+              "115,660 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "Weapon Codename: BLOODSTONE\nINFORMATION CLASSIFIED\nThere is no information available on this weapon other than its project name.",
+      "descriptionOg": true,
+      "images": [
+        "images/wiki/weapons/bloodstone-model.webp"
+      ],
+      "source": "c611107845c7",
+      "added": "2026-12-21",
+      "updated": "2026-12-21"
+    },
+    {
       "id": "carillon",
       "summary": "",
       "body": "",
@@ -1785,6 +1859,80 @@
       "updated": "2026-12-15"
     },
     {
+      "id": "jade",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "JADE",
+      "subtitle": "Assault",
+      "line": "special_gun03",
+      "epic": false,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Assault (gun)",
+          "og": false
+        },
+        {
+          "label": "Refire rate",
+          "value": "5 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "650 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "750 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Small",
+          "og": false
+        },
+        {
+          "label": "Trait",
+          "value": "Venom: A hit slows the target's engine 10 % for 3 s, up to 30 %",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "JADE",
+              "275",
+              "275",
+              "1,375",
+              "20",
+              "115,660 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "Weapon Codename: JADE\nINFORMATION CLASSIFIED\nThere is no information available on this weapon other than its project name.",
+      "descriptionOg": true,
+      "images": [
+        "images/wiki/weapons/jade-model.webp"
+      ],
+      "source": "2fa005c7a7e8",
+      "added": "2026-12-21",
+      "updated": "2026-12-21"
+    },
+    {
       "id": "justice",
       "summary": "",
       "body": "",
@@ -2385,6 +2533,80 @@
       "source": "76afaa81aad1",
       "added": "2026-12-11",
       "updated": "2026-12-11"
+    },
+    {
+      "id": "onyx",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "ONYX",
+      "subtitle": "Railgun",
+      "line": "special_gun01",
+      "epic": false,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Railgun (gun)",
+          "og": false
+        },
+        {
+          "label": "Refire rate",
+          "value": "1.5 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "900 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "850 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Medium",
+          "og": false
+        },
+        {
+          "label": "Trait",
+          "value": "Black bolt: Every 5th shot hits 2x and knocks the target off course",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "ONYX",
+              "3,083",
+              "771",
+              "4,625",
+              "147",
+              "115,660 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "Weapon Codename: ONYX\nINFORMATION CLASSIFIED\nThere is no information available on this weapon other than its project name.",
+      "descriptionOg": true,
+      "images": [
+        "images/wiki/weapons/onyx-model.webp"
+      ],
+      "source": "0454a4d0cd7c",
+      "added": "2026-12-21",
+      "updated": "2026-12-21"
     },
     {
       "id": "parabellum",

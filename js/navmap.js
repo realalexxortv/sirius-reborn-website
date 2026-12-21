@@ -701,7 +701,10 @@
         lootHtml = '<div class="navmap-loot"><h4>Loot</h4><ul>' + obj.loot.map(function (it) {
           var rCls = 'rarity-' + String(it.rarity || 'common').toLowerCase();
           var qty = it.count > 1 ? '<span class="navmap-loot-qty">' + it.count + '&times;</span> ' : '';
-          return '<li class="' + esc(rCls) + '">' + qty + esc(it.name) + '</li>';
+          var label = it.wikiId
+            ? '<a href="#/wiki/weapons/' + encodeURIComponent(it.wikiId) + '">' + esc(it.name) + '</a>'
+            : esc(it.name);
+          return '<li class="' + esc(rCls) + '">' + qty + label + '</li>';
         }).join('') + '</ul></div>';
       }
       infoEl.innerHTML =

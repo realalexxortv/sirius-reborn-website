@@ -11,6 +11,15 @@ You don't need to have it run on your PC, my Mod just needs the files (extract t
 
 ## Step 2: Download Sirius Reborn
 
+### My Servers: 
+Linux: https://dl.siriusreborn.com/launcher/sirius-launcher
+
+Windows: https://dl.siriusreborn.com/launcher/SiriusLauncher.exe
+
+---
+
+### Mirrors:
+
 ModDb: https://www.moddb.com/mods/sirius-reborn
 
 NexusMods: coming soon

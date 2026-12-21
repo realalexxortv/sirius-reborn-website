@@ -8,43 +8,16 @@
       "name": "Anubis",
       "subtitle": "Heavy Fighter · Order",
       "house": "Independents",
-      "buyableIn": [
-        "Liberty space",
-        "Rheinland space",
-        "the Independent Worlds"
-      ],
+      "buyableIn": [],
       "buyableInOg": true,
       "soldAt": [
         {
           "base": "Battleship Osiris",
-          "system": "Hamburg"
-        },
-        {
-          "base": "Battleship Osiris",
-          "system": "Hudson",
-          "systemId": "hudson"
-        },
-        {
-          "base": "Battleship Osiris",
-          "system": "New York",
-          "systemId": "new-york"
-        },
-        {
-          "base": "Battleship Osiris",
-          "system": "Omicron Beta"
-        },
-        {
-          "base": "Battleship Osiris",
-          "system": "Omicron Minor"
+          "system": ""
         },
         {
           "base": "Planet Toledo",
           "system": "Omicron Minor"
-        },
-        {
-          "base": "Battleship Osiris",
-          "system": "Texas",
-          "systemId": "texas"
         }
       ],
       "stats": [
@@ -135,7 +108,7 @@
       ],
       "source": "30621be605f8",
       "added": "2026-12-06",
-      "updated": "2026-12-20"
+      "updated": "2026-12-21"
     },
     {
       "id": "atlas",
@@ -209,9 +182,9 @@
         "images/wiki/ships/atlas-top.webp",
         "images/wiki/ships/atlas-rear.webp"
       ],
-      "source": "bfc9d3b6ca83",
+      "source": "5fef4662b966",
       "added": "2026-11-20",
-      "updated": "2026-12-15"
+      "updated": "2026-12-21"
     },
     {
       "id": "banshee",
@@ -543,9 +516,9 @@
         "images/wiki/ships/bison-top.webp",
         "images/wiki/ships/bison-rear.webp"
       ],
-      "source": "bfc9d3b6ca83",
+      "source": "5fef4662b966",
       "added": "2026-11-20",
-      "updated": "2026-12-16"
+      "updated": "2026-12-21"
     },
     {
       "id": "blitzkrieg",
@@ -1201,9 +1174,9 @@
         "images/wiki/ships/constitution-top.webp",
         "images/wiki/ships/constitution-rear.webp"
       ],
-      "source": "d665e5ddb495",
+      "source": "14f48e4daf7d",
       "added": "2026-12-11",
-      "updated": "2026-12-15"
+      "updated": "2026-12-21"
     },
     {
       "id": "dagger",
@@ -3546,77 +3519,6 @@
       "updated": "2026-12-19"
     },
     {
-      "id": "repair-ship",
-      "summary": "",
-      "body": "",
-      "hidden": false,
-      "name": "Repair Ship",
-      "subtitle": "Freighter · Civilian",
-      "house": "Independents",
-      "buyableIn": [],
-      "buyableInOg": true,
-      "soldAt": [],
-      "stats": [
-        {
-          "label": "Class",
-          "value": "Freighter",
-          "og": true
-        },
-        {
-          "label": "Hull strength",
-          "value": "1,600",
-          "og": true
-        },
-        {
-          "label": "Top speed",
-          "value": "61.3 m/s",
-          "og": true
-        },
-        {
-          "label": "Cruise speed",
-          "value": "300 m/s",
-          "og": true
-        },
-        {
-          "label": "Power capacity",
-          "value": "50,000",
-          "og": true
-        },
-        {
-          "label": "Power regeneration",
-          "value": "50,000 /s",
-          "og": true
-        },
-        {
-          "label": "Thrust capacity",
-          "value": "1,000",
-          "og": true
-        },
-        {
-          "label": "Cargo hold",
-          "value": "100 units",
-          "og": true
-        },
-        {
-          "label": "Mass",
-          "value": "400",
-          "og": true
-        }
-      ],
-      "tables": [],
-      "description": "",
-      "descriptionOg": false,
-      "images": [
-        "images/wiki/ships/repair-ship-hero.webp",
-        "images/wiki/ships/repair-ship-side.webp",
-        "images/wiki/ships/repair-ship-top.webp",
-        "images/wiki/ships/repair-ship-rear.webp"
-      ],
-      "source": "831c1a50ddc2",
-      "added": "2026-11-20",
-      "updated": "2026-12-15"
-    },
-    {
       "id": "rhino",
       "summary": "",
       "body": "",
@@ -4368,6 +4270,77 @@
       "source": "ab993c567108",
       "added": "2026-11-06",
       "updated": "2026-12-15"
+    },
+    {
+      "id": "vulcan",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Vulcan",
+      "subtitle": "Freighter · Civilian",
+      "house": "Independents",
+      "buyableIn": [],
+      "buyableInOg": true,
+      "soldAt": [],
+      "stats": [
+        {
+          "label": "Class",
+          "value": "Freighter",
+          "og": true
+        },
+        {
+          "label": "Hull strength",
+          "value": "1,600",
+          "og": true
+        },
+        {
+          "label": "Top speed",
+          "value": "61.3 m/s",
+          "og": true
+        },
+        {
+          "label": "Cruise speed",
+          "value": "300 m/s",
+          "og": true
+        },
+        {
+          "label": "Power capacity",
+          "value": "50,000",
+          "og": true
+        },
+        {
+          "label": "Power regeneration",
+          "value": "50,000 /s",
+          "og": true
+        },
+        {
+          "label": "Thrust capacity",
+          "value": "1,000",
+          "og": true
+        },
+        {
+          "label": "Cargo hold",
+          "value": "100 units",
+          "og": true
+        },
+        {
+          "label": "Mass",
+          "value": "400",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/ships/vulcan-hero.webp",
+        "images/wiki/ships/vulcan-side.webp",
+        "images/wiki/ships/vulcan-top.webp",
+        "images/wiki/ships/vulcan-rear.webp"
+      ],
+      "source": "831c1a50ddc2",
+      "added": "2026-12-21",
+      "updated": "2026-12-21"
     },
     {
       "id": "wolfhound",

@@ -87,9 +87,9 @@
         "images/wiki/planets/california-minor-surface.webp",
         "images/wiki/planets/california-minor-orbit.webp"
       ],
-      "source": "b80f8007c599",
+      "source": "10420576f834",
       "added": "2026-12-16",
-      "updated": "2026-12-19"
+      "updated": "2026-12-21"
     },
     {
       "id": "durango",
@@ -363,9 +363,9 @@
         "images/wiki/planets/planet-curacao-surface.webp",
         "images/wiki/planets/planet-curacao-orbit.webp"
       ],
-      "source": "c03f8d5d4b99",
+      "source": "4b71d5ea1227",
       "added": "2026-12-16",
-      "updated": "2026-12-20"
+      "updated": "2026-12-21"
     },
     {
       "id": "planet-denver",
@@ -711,9 +711,9 @@
       "images": [
         "images/wiki/planets/planet-los-angeles-orbit.webp"
       ],
-      "source": "1484023839a3",
+      "source": "e0f417db8b5f",
       "added": "2026-12-16",
-      "updated": "2026-12-20"
+      "updated": "2026-12-21"
     },
     {
       "id": "planet-manhattan",
@@ -773,9 +773,9 @@
         "images/wiki/planets/planet-manhattan-surface.webp",
         "images/wiki/planets/planet-manhattan-orbit.webp"
       ],
-      "source": "08c119c0d872",
+      "source": "e18a55acda3c",
       "added": "2026-12-16",
-      "updated": "2026-12-20"
+      "updated": "2026-12-21"
     },
     {
       "id": "planet-mojave",
@@ -864,9 +864,9 @@
         "images/wiki/planets/planet-pittsburgh-surface.webp",
         "images/wiki/planets/planet-pittsburgh-orbit.webp"
       ],
-      "source": "90b20bd79daf",
+      "source": "5c970e349405",
       "added": "2026-12-16",
-      "updated": "2026-12-20"
+      "updated": "2026-12-21"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "phase": "Liberty Release",
   "percent": 95,
-  "release": "Liberty 0.5.4",
-  "date": "2026-12-20",
+  "release": "Liberty 0.5.5",
+  "date": "2026-12-21",
   "areas": [
     {
       "name": "Combat",
@@ -606,11 +606,7 @@
           "name": "Industry",
           "items": [
             {
-              "title": "Mining: ore rocks, mining beam and heat minigame",
-              "done": false
-            },
-            {
-              "title": "Mining: shared deposits, richness by danger, pirates drawn to miners",
+              "title": "Mining: ore rocks, heat minigame, shared deposits and risk",
               "done": false
             },
             {
@@ -624,6 +620,10 @@
             {
               "title": "Mining ships and equipment",
               "done": false
+            },
+            {
+              "title": "Mining: shared deposits, richness by danger, pirates drawn to miners",
+              "done": true
             }
           ]
         },

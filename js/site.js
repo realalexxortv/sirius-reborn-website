@@ -288,7 +288,7 @@
     systems:  { blurb: 'Rebuilt Sirius star systems', cover: 'new-york' },
     planets:  { blurb: 'Landable worlds and uninhabited planets by space', cover: 'planet-manhattan' },
     stations: { blurb: 'Dockable stations, outposts and shipyards by house', cover: 'baltimore-shipyard' },
-    weapons:  { blurb: 'Gun lines, signature Epics, missiles and mines', cover: 'justice' }
+    weapons:  { blurb: 'Gun lines, signature Epics, Legendaries, missiles and mines', cover: 'justice' }
   };
 
   function wikiKind(key) { return SR.WIKI_KINDS.filter(function (k) { return k.key === key; })[0]; }
@@ -296,9 +296,13 @@
   function wikiCardHtml(kind, e) {
     var img = e.images && e.images[0];
     var epic = kind === 'weapons' && e.epic;
-    return '<a class="wiki-card' + (epic ? ' wiki-card-epic' : '') + '" href="#/wiki/' + kind + '/' + encodeURIComponent(e.id) + '">' +
+    var legendary = kind === 'weapons' && e.legendary;
+    var cls = 'wiki-card' + (legendary ? ' wiki-card-legendary' : epic ? ' wiki-card-epic' : '');
+    var tag = legendary ? '<span class="wiki-legendary-tag">Legendary</span>'
+      : epic ? '<span class="wiki-epic-tag">Signature Epic</span>' : '';
+    return '<a class="' + cls + '" href="#/wiki/' + kind + '/' + encodeURIComponent(e.id) + '">' +
       (img ? '<img src="' + esc(img) + '" alt="" loading="lazy">' : '<span class="wiki-noimg"></span>') +
-      (epic ? '<span class="wiki-epic-tag">Signature Epic</span>' : '') +
+      tag +
       '<b>' + esc(e.name) + '</b>' + (e.subtitle ? '<small>' + esc(e.subtitle) + '</small>' : '') + '</a>';
   }
 
@@ -409,10 +413,28 @@
             '<div class="wiki-grid">' + g.entries.map(function (e) { return wikiCardHtml(k.key, e); }).join('') + '</div></div>';
         }).join('');
       } else if (k.key === 'weapons') {
-        var lines = groupWeaponsByLine(list);
-        body = '<div class="wiki-weapon-lines">' + lines.map(function (g) {
+        var legendaries = list.filter(function (e) { return e.legendary; }).sort(function (a, b) {
+          return (a.name || '').localeCompare(b.name || '');
+        });
+        var standard = list.filter(function (e) { return !e.legendary; });
+        var lines = groupWeaponsByLine(standard);
+        var linesHtml = '<div class="wiki-weapon-lines">' + lines.map(function (g) {
           return '<div class="wiki-weapon-line">' + g.entries.map(function (e) { return wikiCardHtml(k.key, e); }).join('') + '</div>';
         }).join('') + '</div>';
+        if (legendaries.length) {
+          jump = wikiJumpHtml([
+            { id: 'wiki-group-weapons-legendary', title: 'Legendary', count: legendaries.length },
+            { id: 'wiki-group-weapons-lines', title: 'Weapon Lines', count: standard.length }
+          ], 'Jump to weapons group');
+          body = '<div class="wiki-group wiki-group-legendary" id="wiki-group-weapons-legendary">' +
+            '<h3>Legendary <span>' + legendaries.length + '</span></h3>' +
+            '<div class="wiki-grid">' + legendaries.map(function (e) { return wikiCardHtml(k.key, e); }).join('') + '</div></div>' +
+            '<div class="wiki-group" id="wiki-group-weapons-lines">' +
+            '<h3>Weapon Lines <span>' + standard.length + '</span></h3>' +
+            linesHtml + '</div>';
+        } else {
+          body = linesHtml;
+        }
       } else {
         body = '<div class="wiki-grid">' + list.map(function (e) { return wikiCardHtml(k.key, e); }).join('') + '</div>';
       }
@@ -434,7 +456,7 @@
     setHead('Weapon Affixes', 'Sirius Wiki · Weapons', 'Weapon Affixes | Wiki');
     return loadWiki('weapons').then(function (list) {
       var baseByLine = {};
-      list.forEach(function (e) { if (e.line && !e.epic) baseByLine[e.line] = e; });
+      list.forEach(function (e) { if (e.line && !e.epic && !e.legendary) baseByLine[e.line] = e; });
       var byAffix = {};
       list.forEach(function (e) {
         var tr = (e.stats || []).filter(function (r) { return r.label === 'Trait'; })[0];
@@ -451,12 +473,13 @@
         return g;
       });
       var html = affixes.map(function (a) {
+        var allLeg = a.weapons.length > 0 && a.weapons.every(function (w) { return w.legendary; });
         var chips = a.weapons.map(function (w) {
           var base = w.line ? baseByLine[w.line] : null;
-          return '<a class="wiki-affix-chip" href="#/wiki/weapons/' + encodeURIComponent(w.id) + '">' +
+          return '<a class="wiki-affix-chip' + (w.legendary ? ' wiki-affix-chip-legendary' : '') + '" href="#/wiki/weapons/' + encodeURIComponent(w.id) + '">' +
             '<b>' + esc(w.name) + '</b>' + (base ? ' <span>(' + esc(base.name) + ')</span>' : '') + '</a>';
         }).join('');
-        return '<section class="wiki-affix-card">' +
+        return '<section class="wiki-affix-card' + (allLeg ? ' wiki-affix-card-legendary' : '') + '">' +
           '<div class="wiki-affix-head"><h3>' + esc(a.name) + '</h3>' +
             '<span class="wiki-affix-count">' + a.weapons.length + (a.weapons.length === 1 ? ' weapon' : ' weapons') + '</span></div>' +
           (a.desc ? '<p class="wiki-affix-desc">' + esc(a.desc) + '</p>' : '') +
@@ -465,7 +488,7 @@
       view.innerHTML = '<div class="wiki">' +
         wikiSubNavHtml('weapons') +
         wikiWeaponSubtabsHtml('affixes') +
-        '<p class="wiki-intro">Signature Epic weapon bonuses and every gun that carries them.</p>' +
+        '<p class="wiki-intro">Signature Epic and Legendary weapon bonuses and every gun that carries them.</p>' +
         (html ? '<div class="wiki-affixes">' + html + '</div>' : '<p class="empty">No weapon affixes yet.</p>') + '</div>';
     });
   }
@@ -513,7 +536,9 @@
         ? list.filter(function (x) { return x.line === e.line && x.id !== e.id; })
         : [];
       var lineLinkHtml = '';
-      if (siblings.length) {
+      if (k.key === 'weapons' && e.legendary) {
+        lineLinkHtml = '<p class="wiki-line-link wiki-line-link-legendary">Legendary weapon &middot; built in the Gun Workshop from salvaged parts</p>';
+      } else if (siblings.length) {
         if (e.epic) {
           var base = siblings[0];
           lineLinkHtml = '<p class="wiki-line-link">Signature Epic of the <a href="#/wiki/weapons/' +
@@ -556,7 +581,8 @@
         '</div>';
       }
       var mapSysId = k.key === 'systems' ? e.id : ((k.key === 'planets' || k.key === 'stations') && e.systemId ? e.systemId : '');
-      view.innerHTML = '<article class="wiki-entry' + (k.key === 'weapons' && e.epic ? ' wiki-entry-epic' : '') + '">' +
+      var entryCls = 'wiki-entry' + (k.key === 'weapons' && e.legendary ? ' wiki-entry-legendary' : k.key === 'weapons' && e.epic ? ' wiki-entry-epic' : '');
+      view.innerHTML = '<article class="' + entryCls + '">' +
         '<a class="more back" href="#/wiki/' + k.key + '">' + esc(k.title) + '</a>' +
         (mapSysId ? ' <a class="more" style="margin-left:14px" href="#/map/' + encodeURIComponent(mapSysId) + '">View on Nav Map</a>' : '') +
         (imgs.length ? '<figure class="wiki-hero"><a href="' + esc(imgs[0]) + '" target="_blank" rel="noopener">' +
@@ -567,13 +593,13 @@
         }).join('') + '</div>' : '') +
         (e.summary ? '<p class="wiki-summary">' + esc(e.summary) + '</p>' : '') +
         (e.body ? '<div class="md">' + SR.renderMarkdown(e.body) + '</div>' : '') +
-        (e.epic ? lineLinkHtml : '') +
+        ((e.epic || e.legendary) ? lineLinkHtml : '') +
         buyableHtml +
         (stats.length ? '<table class="wiki-stats"><tbody>' + stats.map(function (r) {
           return '<tr><th>' + esc(r.label) + '</th><td>' + ogValue(r) + '</td></tr>';
         }).join('') + '</tbody></table>' : '') +
         tables.map(wikiTableHtml).join('') +
-        (!e.epic ? lineLinkHtml : '') +
+        (!(e.epic || e.legendary) ? lineLinkHtml : '') +
         (desc.length ? '<section class="wiki-og-text"><h3>' +
           (descOg ? 'From the original game ' + SR.ogIcon() : 'Description') + '</h3>' +
           desc.map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('') + '</section>' : '') +

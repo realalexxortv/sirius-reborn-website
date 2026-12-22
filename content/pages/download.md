@@ -7,7 +7,7 @@ subtitle: Join the Flight
 
 Since Microsoft gave up entirely on the game, you can just download it from the archive.org website: https://archive.org/download/Freelancer_201807/Freelancer.iso
 
-You don't need to have it run on your PC, my Mod just needs the files (extract the ISO somewhere onto your PC (Right Click on it -> Unzip))
+You don't need to have it run on your PC, the launcher takes care of it.
 
 ***DISCLAIMER:** I am not responsible for archive.org uploading the game on their servers or any copyright infringements coming from this.*
 

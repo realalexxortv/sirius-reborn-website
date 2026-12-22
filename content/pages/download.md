@@ -13,10 +13,10 @@ You don't need to have it run on your PC, the launcher takes care of it.
 
 ## Step 2: Download Sirius Reborn
 
-### My Servers: 
-Linux: https://dl.siriusreborn.com/launcher/sirius-launcher
+### My Servers:
 
-Windows: https://dl.siriusreborn.com/launcher/SiriusLauncher.exe
+[Download Linux Here](https://dl.siriusreborn.com/launcher/sirius-launcher "button")
+[Download Windows Here](https://dl.siriusreborn.com/launcher/SiriusLauncher.exe "button")
 
 ---
 

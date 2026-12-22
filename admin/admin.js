@@ -267,6 +267,28 @@
           var url = prompt('Link address', 'https://');
           if (url) surround(ta, '[', '](' + url + ')', 'link text');
           return;
+        case 'button':
+          var sel = ta.value.slice(ta.selectionStart, ta.selectionEnd).trim();
+          var label = sel || prompt('Button label', 'Download');
+          if (!label) return;
+          var btnUrl = prompt('Button link address', 'https://');
+          if (!btnUrl) return;
+          var snippet = '[' + label.trim() + '](' + btnUrl.trim() + ' "button")';
+          if (sel) {
+            ta.setRangeText(snippet, ta.selectionStart, ta.selectionEnd, 'end');
+            ta.focus();
+            ta.dispatchEvent(new Event('input', { bubbles: true }));
+          } else {
+            var before = ta.value.slice(0, ta.selectionStart);
+            if (/["'](?:button|btn)(?:-primary)?["']\)\s*\n$/.test(before)) {
+              ta.setRangeText(snippet + '\n', ta.selectionStart, ta.selectionEnd, 'end');
+              ta.focus();
+              ta.dispatchEvent(new Event('input', { bubbles: true }));
+            } else {
+              insertBlock(ta, snippet);
+            }
+          }
+          return;
         case 'video':
           var v = prompt('YouTube link');
           var m = v && /(?:youtu\.be\/|v=|embed\/|shorts\/)([\w-]{11})/.exec(v);

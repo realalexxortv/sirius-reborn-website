@@ -385,6 +385,53 @@ img { display: block; }
 .md h3 { font-size: 20px; }
 .md a { color: #7fc3ff; text-decoration-color: #7fc3ff66; text-underline-offset: 3px; }
 .md a:hover { color: #b5dcff; }
+.md a.md-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 11px 22px; margin: 4px 0;
+  font: 600 14.5px/1.2 var(--sans); letter-spacing: .1em; text-transform: uppercase;
+  color: #eef5ff; text-decoration: none;
+  background: linear-gradient(180deg, #162e4d 0%, #0d1c33 100%);
+  border: 1px solid #4fa9ff99; border-radius: 6px;
+  box-shadow: 0 2px 10px #000a, inset 0 1px 0 #8fd0ff33;
+  cursor: pointer;
+  transition: background .16s ease, border-color .16s ease, color .16s ease, box-shadow .16s ease, transform .12s ease;
+}
+.md a.md-btn:hover, .md a.md-btn:focus-visible {
+  color: #fff;
+  background: linear-gradient(180deg, #224a78 0%, #143054 100%);
+  border-color: #7cc9ff;
+  box-shadow: 0 0 18px #4fa9ff77, 0 4px 14px #000c, inset 0 1px 0 #b8e2ff55;
+  transform: translateY(-1px); outline: none;
+}
+.md a.md-btn:active {
+  color: #dfefff;
+  background: linear-gradient(180deg, #10243d 0%, #0a1628 100%);
+  border-color: #4fa9ff;
+  box-shadow: 0 0 8px #4fa9ff55, inset 0 2px 5px #000a;
+  transform: translateY(1px);
+}
+.md a.md-btn.md-btn-primary {
+  color: #04101f;
+  background: linear-gradient(180deg, #62c5ff 0%, #2a90e2 100%);
+  border-color: #9ce0ff;
+  box-shadow: 0 2px 12px #39b2ff44, inset 0 1px 0 #ffffff66;
+}
+.md a.md-btn.md-btn-primary:hover, .md a.md-btn.md-btn-primary:focus-visible {
+  color: #020b17;
+  background: linear-gradient(180deg, #82d3ff 0%, #3ca2f2 100%);
+  border-color: #cef0ff;
+  box-shadow: 0 0 22px #5cc2ff99, 0 4px 14px #000c, inset 0 1px 0 #ffffff88;
+}
+.md a.md-btn.md-btn-primary:active {
+  color: #04101f;
+  background: linear-gradient(180deg, #43aef0 0%, #1f7cc8 100%);
+  border-color: #78ceff;
+  box-shadow: 0 0 10px #39b2ff66, inset 0 2px 5px #0006;
+}
+.md p:has(> a.md-btn + a.md-btn) {
+  display: flex; flex-wrap: wrap; gap: 12px; align-items: center;
+}
+.md p:has(> a.md-btn + a.md-btn) > a.md-btn { margin: 0; }
 .md strong { color: #e6ecf5; }
 .md img, .md video, .md iframe {
   max-width: 100%; height: auto;
@@ -1046,6 +1093,7 @@ img { display: block; }
 .compact .wiki-stats th { width: 44%; }
 .compact .post-title { font-size: 25px; }
 .compact .md { font-size: 16px; }
+.compact .md a.md-btn { padding: 10px 18px; font-size: 14px; }
 
 .compact .site-footer { position: static; padding: 0; background: none; }
 .compact .footer-inner { width: auto; }

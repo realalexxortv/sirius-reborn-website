@@ -90,9 +90,19 @@
       }
     });
     DOMPurify.addHook('afterSanitizeAttributes', function (node) {
-      if (node.tagName === 'A' && /^https?:/i.test(node.getAttribute('href') || '')) {
-        node.setAttribute('target', '_blank');
-        node.setAttribute('rel', 'noopener');
+      if (node.tagName === 'A') {
+        var title = (node.getAttribute('title') || '').trim().toLowerCase();
+        if (title === 'button' || title === 'btn') {
+          node.classList.add('md-btn');
+          node.removeAttribute('title');
+        } else if (title === 'button-primary' || title === 'btn-primary') {
+          node.classList.add('md-btn', 'md-btn-primary');
+          node.removeAttribute('title');
+        }
+        if (/^https?:/i.test(node.getAttribute('href') || '')) {
+          node.setAttribute('target', '_blank');
+          node.setAttribute('rel', 'noopener');
+        }
       }
     });
   }

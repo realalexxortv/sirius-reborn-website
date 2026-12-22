@@ -585,6 +585,21 @@ img { display: block; }
 .wiki-subtabs a.wiki-subtab-epic[aria-current="page"] {
   color: #fff; border-color: #c084fc; background: #26143d; box-shadow: 0 0 12px #a855f744;
 }
+.wiki-subtabs a.wiki-subtab-cores { border-color: #38bdf866; color: #bae6fd; }
+.wiki-subtabs a.wiki-subtab-cores:hover,
+.wiki-subtabs a.wiki-subtab-cores[aria-current="page"] {
+  color: #fff; border-color: #38bdf8; background: #0e283b; box-shadow: 0 0 12px #38bdf844;
+}
+.wiki-subtabs a.wiki-subtab-stabilizers { border-color: #34d39966; color: #bbf7d0; }
+.wiki-subtabs a.wiki-subtab-stabilizers:hover,
+.wiki-subtabs a.wiki-subtab-stabilizers[aria-current="page"] {
+  color: #fff; border-color: #34d399; background: #0e2c22; box-shadow: 0 0 12px #34d39944;
+}
+.wiki-subtabs a.wiki-subtab-protocols { border-color: #fb923c66; color: #fed7aa; }
+.wiki-subtabs a.wiki-subtab-protocols:hover,
+.wiki-subtabs a.wiki-subtab-protocols[aria-current="page"] {
+  color: #fff; border-color: #fb923c; background: #331c0d; box-shadow: 0 0 12px #fb923c44;
+}
 
 .wiki-affixes { display: flex; flex-direction: column; gap: 14px; max-width: 860px; }
 .wiki-affix-card {
@@ -618,6 +633,105 @@ img { display: block; }
 }
 .wiki-affix-chip-legendary span { color: #fbbf24; }
 .wiki-affix-chip-legendary:hover, .wiki-affix-chip-legendary:focus-visible { border-color: #fcd34d; box-shadow: 0 0 12px #f59e0b55; outline: none; }
+
+.wiki-armory-group + .wiki-armory-group { margin-top: 28px; }
+.wiki-armory-group-head { margin: 0 0 14px; }
+.wiki-armory-group-head h2 {
+  display: flex; align-items: baseline; gap: 10px;
+  margin: 0 0 4px; padding-bottom: 6px;
+  font-family: var(--serif); font-size: 21px; font-weight: 600; letter-spacing: .04em; color: #eef2f8;
+  border-bottom: 1px solid #22314a;
+}
+.wiki-armory-group-head h2 span { font-family: var(--sans); font-size: 13px; font-weight: 500; color: var(--ink-3); }
+.wiki-armory-group-head p { margin: 6px 0 0; font-size: 15px; color: var(--ink-3); }
+
+.wiki-armory-list { display: flex; flex-direction: column; gap: 14px; max-width: 900px; }
+.wiki-armory-card {
+  display: flex; align-items: flex-start; gap: 18px;
+  padding: 18px 20px;
+  border: 1px solid #4fa9ff44; border-left: 3px solid #4fa9ff; border-radius: 6px;
+  background: linear-gradient(180deg, #111b2c, #090e18);
+}
+.wiki-armory-card.wiki-armory-offense {
+  border-color: #f8717155; border-left-color: #f87171;
+  background: linear-gradient(180deg, #1f1116, #0d080c);
+}
+.wiki-armory-card.wiki-armory-utility {
+  border-color: #38bdf855; border-left-color: #38bdf8;
+  background: linear-gradient(180deg, #0f1c29, #080e16);
+}
+.wiki-armory-card.rarity-free {
+  border-color: #34d39955; border-left-color: #34d399;
+  background: linear-gradient(180deg, #0d201a, #08100d);
+}
+.wiki-armory-card.rarity-rare {
+  border-color: #38bdf855; border-left-color: #38bdf8;
+  background: linear-gradient(180deg, #0f1b2b, #080e17);
+}
+.wiki-armory-card.rarity-epic {
+  border-color: #a855f755; border-left-color: #c084fc;
+  background: linear-gradient(180deg, #161024, #0b0914);
+}
+.wiki-armory-card.rarity-legendary {
+  border-color: #f59e0b66; border-left-color: #fbbf24;
+  background: linear-gradient(180deg, #241908, #110b04);
+}
+.wiki-armory-icon {
+  flex: 0 0 58px; width: 58px; height: 58px;
+  object-fit: contain; border-radius: 6px;
+  padding: 5px; background: #070b12; border: 1px solid #8c9bb333;
+}
+.wiki-armory-main { flex: 1 1 auto; min-width: 0; }
+.wiki-armory-head {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 8px 12px; margin-bottom: 8px;
+}
+.wiki-armory-title { display: inline-flex; align-items: center; gap: 10px; }
+.wiki-armory-code {
+  display: inline-block; padding: 2px 7px; border-radius: 4px;
+  font-size: 12px; font-weight: 700; letter-spacing: .1em;
+  background: #0a101b; border: 1px solid #8c9bb344; color: #dbe6f5;
+}
+.wiki-armory-head h3 {
+  margin: 0; font-family: var(--serif); font-size: 20px; font-weight: 600; letter-spacing: .04em; color: #f1f5fb;
+}
+.wiki-armory-badges { display: inline-flex; flex-wrap: wrap; gap: 6px; }
+.wiki-armory-badge {
+  padding: 2px 9px; border-radius: 4px;
+  font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase;
+  border: 1px solid #8c9bb344; background: #0c1422; color: var(--ink-2);
+}
+.wiki-armory-badge.wiki-armory-offense { border-color: #f8717166; background: #2c1218; color: #fecaca; }
+.wiki-armory-badge.wiki-armory-utility { border-color: #38bdf866; background: #0d2536; color: #bae6fd; }
+.wiki-armory-badge.rarity-free { border-color: #34d39977; background: #0c2c20; color: #a7f3d0; }
+.wiki-armory-badge.rarity-uncommon { border-color: #4ade8066; background: #0f2918; color: #bbf7d0; }
+.wiki-armory-badge.rarity-rare { border-color: #38bdf877; background: #0d2438; color: #bae6fd; }
+.wiki-armory-badge.rarity-epic { border-color: #c084fc77; background: #24123b; color: #e9d5ff; }
+.wiki-armory-badge.rarity-legendary { border-color: #fbbf2488; background: #332006; color: #fef3c7; }
+.wiki-armory-summary {
+  margin: 0 0 10px; font-size: 16px; font-weight: 600; line-height: 1.45; color: #e2ebf8;
+}
+.wiki-armory-body {
+  margin: 0 0 10px; font-size: 15.5px; line-height: 1.6; color: var(--ink-2);
+}
+.wiki-armory-grades { display: flex; flex-wrap: wrap; gap: 7px; margin: 10px 0 12px; }
+.wiki-armory-grade {
+  display: inline-flex; align-items: baseline; gap: 5px;
+  padding: 4px 10px; border-radius: 4px;
+  font-size: 13.5px; color: #dce7f5;
+  background: #0b1320; border: 1px solid #8c9bb338;
+}
+.wiki-armory-grade b { font-size: 12px; letter-spacing: .06em; color: var(--ink-3); }
+.wiki-armory-grade.is-oc { border-color: #fbbf2488; background: #2c1e07; color: #fef3c7; }
+.wiki-armory-grade.is-oc b { color: #fbbf24; }
+.wiki-armory-source {
+  margin: 10px 0 0; padding-top: 9px;
+  border-top: 1px solid #8c9bb322;
+  font-size: 13.5px; line-height: 1.45; color: var(--ink-3);
+}
+.wiki-armory-source b { color: var(--ink-2); font-weight: 600; }
+.compact .wiki-armory-card { flex-direction: column; gap: 12px; padding: 14px 16px; }
+.compact .wiki-armory-icon { width: 46px; height: 46px; flex-basis: 46px; }
 
 .wiki-jump {
   display: flex; flex-wrap: wrap; gap: 10px;

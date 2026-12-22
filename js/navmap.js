@@ -407,7 +407,8 @@
           var status = hit.rebuilt
             ? '<span class="tip-ready">Click to open system map</span>'
             : '<span class="tip-dim">Not yet rebuilt</span>';
-          tip.innerHTML = '<b>' + esc(hit.name) + '</b><small>' + esc(hit.house) + '</small>' + status;
+          var dangerTxt = hit.danger ? (' · Danger ' + hit.danger + (hit.dangerWord ? ' (' + hit.dangerWord + ')' : '')) : '';
+          tip.innerHTML = '<b>' + esc(hit.name) + '</b><small>' + esc(hit.house) + esc(dangerTxt) + '</small>' + status;
           tip.hidden = false;
           var r = canvas.getBoundingClientRect();
           var tx = Math.min(r.width - 210, Math.max(12, sx + 16));
@@ -617,6 +618,7 @@
           '<div class="navmap-bar-left">' +
             '<a class="navmap-back" href="#/map">&larr; Universe Map</a>' +
             '<a class="navmap-wiki-link" href="#/wiki/systems/' + encodeURIComponent(sys.id) + '">Wiki Page &rarr;</a>' +
+            (sys.danger ? '<a class="navmap-pill" href="#/wiki/guides/danger-levels">Danger <b>' + esc(String(sys.danger)) + '</b>' + (sys.dangerWord ? ' (' + esc(sys.dangerWord) + ')' : '') + '</a>' : '') +
           '</div>' +
           '<div class="navmap-bar-right">' +
             '<label class="navmap-chk"><input type="checkbox" data-layer="grid" checked>Grid</label>' +

@@ -14,6 +14,17 @@
           "og": true
         },
         {
+          "label": "Danger",
+          "value": "13 (Severe)",
+          "og": false,
+          "links": [
+            {
+              "label": "13 (Severe)",
+              "href": "#/wiki/guides/danger-levels"
+            }
+          ]
+        },
+        {
           "label": "Bases",
           "value": "Prison Station Mitchell, Skagway Base",
           "og": true,
@@ -77,6 +88,17 @@
           "label": "Region",
           "value": "Independent Worlds",
           "og": true
+        },
+        {
+          "label": "Danger",
+          "value": "12 (Severe)",
+          "og": false,
+          "links": [
+            {
+              "label": "12 (Severe)",
+              "href": "#/wiki/guides/danger-levels"
+            }
+          ]
         },
         {
           "label": "Bases",
@@ -150,6 +172,17 @@
           "label": "Region",
           "value": "Liberty",
           "og": true
+        },
+        {
+          "label": "Danger",
+          "value": "4 (Moderate)",
+          "og": false,
+          "links": [
+            {
+              "label": "4 (Moderate)",
+              "href": "#/wiki/guides/danger-levels"
+            }
+          ]
         },
         {
           "label": "Planets",
@@ -265,6 +298,17 @@
           "og": true
         },
         {
+          "label": "Danger",
+          "value": "3 (Low)",
+          "og": false,
+          "links": [
+            {
+              "label": "3 (Low)",
+              "href": "#/wiki/guides/danger-levels"
+            }
+          ]
+        },
+        {
           "label": "Planets",
           "value": "Planet Denver, Planet Gunnison, Durango",
           "og": true,
@@ -366,6 +410,17 @@
           "og": true
         },
         {
+          "label": "Danger",
+          "value": "7 (Moderate)",
+          "og": false,
+          "links": [
+            {
+              "label": "7 (Moderate)",
+              "href": "#/wiki/guides/danger-levels"
+            }
+          ]
+        },
+        {
           "label": "Planets",
           "value": "Planet Curacao",
           "og": true,
@@ -450,6 +505,17 @@
           "og": true
         },
         {
+          "label": "Danger",
+          "value": "9 (High)",
+          "og": false,
+          "links": [
+            {
+              "label": "9 (High)",
+              "href": "#/wiki/guides/danger-levels"
+            }
+          ]
+        },
+        {
           "label": "Bases",
           "value": "Leiden Base, Padua Base",
           "og": true,
@@ -521,6 +587,17 @@
           "label": "Region",
           "value": "Independent Worlds",
           "og": true
+        },
+        {
+          "label": "Danger",
+          "value": "11 (High)",
+          "og": false,
+          "links": [
+            {
+              "label": "11 (High)",
+              "href": "#/wiki/guides/danger-levels"
+            }
+          ]
         },
         {
           "label": "Planets",
@@ -607,6 +684,17 @@
           "og": true
         },
         {
+          "label": "Danger",
+          "value": "9 (High)",
+          "og": false,
+          "links": [
+            {
+              "label": "9 (High)",
+              "href": "#/wiki/guides/danger-levels"
+            }
+          ]
+        },
+        {
           "label": "Bases",
           "value": "Ames Research Station, Nome Base",
           "og": true,
@@ -678,6 +766,17 @@
           "label": "Region",
           "value": "Independent Worlds",
           "og": true
+        },
+        {
+          "label": "Danger",
+          "value": "7 (Moderate)",
+          "og": false,
+          "links": [
+            {
+              "label": "7 (Moderate)",
+              "href": "#/wiki/guides/danger-levels"
+            }
+          ]
         },
         {
           "label": "Bases",
@@ -758,6 +857,17 @@
           "label": "Region",
           "value": "Liberty",
           "og": true
+        },
+        {
+          "label": "Danger",
+          "value": "2 (Low)",
+          "og": false,
+          "links": [
+            {
+              "label": "2 (Low)",
+              "href": "#/wiki/guides/danger-levels"
+            }
+          ]
         },
         {
           "label": "Planets",
@@ -901,6 +1011,17 @@
           "og": true
         },
         {
+          "label": "Danger",
+          "value": "12 (Severe)",
+          "og": false,
+          "links": [
+            {
+              "label": "12 (Severe)",
+              "href": "#/wiki/guides/danger-levels"
+            }
+          ]
+        },
+        {
           "label": "Bases",
           "value": "Gas Miner Naha, Helgoland Station, Yanagi Depot, Asteroid Miner",
           "og": true,
@@ -995,6 +1116,17 @@
           "og": true
         },
         {
+          "label": "Danger",
+          "value": "13 (Severe)",
+          "og": false,
+          "links": [
+            {
+              "label": "13 (Severe)",
+              "href": "#/wiki/guides/danger-levels"
+            }
+          ]
+        },
+        {
           "label": "Planets",
           "value": "Planet Kurile",
           "og": true,
@@ -1072,6 +1204,17 @@
           "label": "Region",
           "value": "Border Worlds",
           "og": true
+        },
+        {
+          "label": "Danger",
+          "value": "10 (High)",
+          "og": false,
+          "links": [
+            {
+              "label": "10 (High)",
+              "href": "#/wiki/guides/danger-levels"
+            }
+          ]
         },
         {
           "label": "Planets",
@@ -1167,6 +1310,17 @@
           "label": "Region",
           "value": "Liberty",
           "og": true
+        },
+        {
+          "label": "Danger",
+          "value": "3 (Low)",
+          "og": false,
+          "links": [
+            {
+              "label": "3 (Low)",
+              "href": "#/wiki/guides/danger-levels"
+            }
+          ]
         },
         {
           "label": "Planets",

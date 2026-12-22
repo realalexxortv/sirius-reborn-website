@@ -978,7 +978,8 @@ img { display: block; }
   border-radius: 4px;
 }
 .navmap-bar-left, .navmap-bar-right { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
-.navmap-pill { font-size: 14px; color: var(--ink-2); padding-right: 6px; }
+.navmap-pill { font-size: 14px; color: var(--ink-2); padding-right: 6px; text-decoration: none; }
+a.navmap-pill:hover { color: #e8f3ff; }
 .navmap-pill b { color: #8be8ff; font-weight: 600; }
 .navmap-select {
   background: #091527; color: #e8f1fb;

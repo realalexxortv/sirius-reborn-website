@@ -1,6 +1,17 @@
 {
   "posts": [
     {
+      "slug": "patch-notes-v0-5-7",
+      "title": "Patch notes: Liberty 0.5.7",
+      "date": "2026-12-22",
+      "tag": "Patch Notes",
+      "image": "images/wiki/systems/california-sunward.webp",
+      "showImage": true,
+      "excerpt": "Liberty 0.5.7 adds the upscaled launch intro movie with subtitles, ship frost on snowy planets like California Minor, and fixes for text focus, bar cutscene music, and Linux compatibility.",
+      "body": "**New in the game**\n\n*World*\n\n- Ships now gradually frost over when landing on snowy planets like California Minor, including surface traffic, and thaw in space.\n\n*Interface*\n\n- Plays the original launch intro movie from your install, upscaled to widescreen with timed subtitles and Esc to skip.\n\n**New and changed in the [wiki](#/wiki)**\n\n- **[California](#/wiki/systems/california)**: Ships now gradually frost over while landing on snowy California Minor and thaw back in space.\n- **[Planet Mojave](#/wiki/planets/planet-mojave)**: New in-game shots.\n\n**Bugfixes**\n\n- Bug Report, Save Game, Hangar, Map search, and Chat inputs keep keyboard focus in flight.\n- Closing UI panels finish smoothly when paused, and Photo mode disables while docked.\n- Bar music in story cutscenes now loops cleanly at balanced volume.\n- Launching the Windows build via Proton on Linux now renders lighting cleanly without crashing.\n",
+      "draft": false
+    },
+    {
       "slug": "patch-notes-v0-5-6",
       "title": "Patch notes: Liberty 0.5.6",
       "date": "2026-12-22",

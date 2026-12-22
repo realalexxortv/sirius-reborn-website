@@ -733,6 +733,53 @@ img { display: block; }
 .compact .wiki-armory-card { flex-direction: column; gap: 12px; padding: 14px 16px; }
 .compact .wiki-armory-icon { width: 46px; height: 46px; flex-basis: 46px; }
 
+.wiki-guides-list { display: flex; flex-direction: column; gap: 16px; max-width: 900px; }
+.wiki-guide-card {
+  display: flex; align-items: stretch; gap: 20px;
+  border: 1px solid #4fa9ff44; border-left: 3px solid #4fa9ff; border-radius: 6px;
+  overflow: hidden; text-decoration: none;
+  background: linear-gradient(180deg, #111b2d, #080e19);
+  transition: border-color .15s, box-shadow .15s;
+}
+.wiki-guide-card:hover, .wiki-guide-card:focus-visible {
+  border-color: #4fa9ffbb; box-shadow: 0 0 18px #4fa9ff33; outline: none;
+}
+.wiki-guide-thumb {
+  flex: 0 0 240px; width: 240px; object-fit: cover;
+  background: #070c16; border-right: 1px solid #22314a;
+}
+.wiki-guide-body { flex: 1 1 auto; min-width: 0; padding: 18px 22px 18px 0; display: flex; flex-direction: column; }
+.wiki-guide-card:not(:has(.wiki-guide-thumb)) .wiki-guide-body { padding-left: 22px; }
+.wiki-guide-body h3 {
+  margin: 0 0 4px; font-family: var(--serif); font-size: 21px; font-weight: 600;
+  letter-spacing: .04em; color: #eef3fb;
+}
+.wiki-guide-sub {
+  margin: 0 0 10px; font-size: 13px; font-weight: 600; letter-spacing: .07em;
+  text-transform: uppercase; color: #7cb9f5;
+}
+.wiki-guide-body p { margin: 0 0 12px; font-size: 15.5px; line-height: 1.55; color: var(--ink-2); }
+.wiki-guide-cta {
+  margin-top: auto; font-size: 13.5px; font-weight: 600; letter-spacing: .06em;
+  text-transform: uppercase; color: #67b7ff;
+}
+.wiki-entry-guide .md { max-width: 860px; }
+.wiki-entry-guide .md table {
+  width: 100%; border-collapse: collapse; margin: 16px 0 22px; font-size: 15px;
+  border: 1px solid #22314a; background: #0a1220;
+}
+.wiki-entry-guide .md th, .wiki-entry-guide .md td {
+  padding: 9px 13px; text-align: left; border-bottom: 1px solid #1b2940;
+}
+.wiki-entry-guide .md th {
+  font-size: 12.5px; font-weight: 600; letter-spacing: .07em; text-transform: uppercase;
+  color: #9bb4d4; background: #101b2e;
+}
+.wiki-entry-guide .md td { color: var(--ink-2); }
+.compact .wiki-guide-card { flex-direction: column; gap: 0; }
+.compact .wiki-guide-thumb { width: 100%; flex-basis: auto; aspect-ratio: 16 / 9; border-right: 0; border-bottom: 1px solid #22314a; }
+.compact .wiki-guide-body { padding: 14px 16px 16px; }
+
 .wiki-jump {
   display: flex; flex-wrap: wrap; gap: 10px;
   margin: 0 0 26px;

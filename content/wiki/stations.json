@@ -36,10 +36,35 @@
               "href": "#/wiki/ships/mule"
             }
           ]
+        },
+        {
+          "label": "Class",
+          "value": "Leviathan",
+          "og": true
+        },
+        {
+          "label": "Gravity",
+          "value": "Complete",
+          "og": true
+        },
+        {
+          "label": "Docking",
+          "value": "Yes",
+          "og": true
+        },
+        {
+          "label": "Amenities",
+          "value": "Limited",
+          "og": true
+        },
+        {
+          "label": "Population",
+          "value": "Unknown",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "CLASS: Leviathan\nGRAVITY: Complete\nDOCKING: Yes\nAMENITIES: Limited\nPOPULATION: Unknown",
+      "description": "The Rogues are a product of over two centuries of systematic lower-class cleansing that occurred on the Liberty planets of Manhattan, Denver, and Los Angeles. Relocated to the Texas prison system, many of them end up planetside on Houston upon release. Some stayed straight and joined the population scratching out a living. The rest returned to their life of crime, often ending up vaporized by a pursuing Liberty police patrol or back in prison for longer stretches, manning the prison factories that are the economic lifeblood of the Texas System.\nSome say the massive LPI roundups of even minor offenders in Liberty have more to do with staffing these plants cheaply than reducing crime. Fresh out of the incubator of the Texas prison system, they have limited choices. Either they work in the factories of Houston for a pittance, join the Bounty Hunters and hunt down their former brethren, go radical and hook up with the Xenos, or rejoin their former partners in crime. The latter path is the obvious one for most. Simply put, these are not-too-quick opportunists, people willing to do whatever it takes to make a buck and get by until tomorrow. Usually they end up taking the fall for anything illegal that occurs in Liberty, whether they were involved or not.\nThe Rogues are generally a disorganized lot. They are responsible for most of the Trade Lane attacks in Liberty space and the adjacent Independent Worlds, usually operating in groups of only two or three ships, without much grasp of advanced tactics. They also provide shelter for the Outcasts in exchange for Cardamine. Recently they have become the smugglers for much of the Cardamine in Liberty space, supplementing or even replacing the Outcasts on certain high-risk routes. This has made them accomplices to the most persecuted criminal group in Liberty space. They admire the Outcasts, wishing they could be as smart and careful as the Edge World faction. But they regard the LPI as their ultimate masters, perhaps aware that soon they will probably be under the LPI’s thumb once again.\nThe primary Rogue base is Buffalo, deep within the confines of the Badlands of New York. Secondary bases are in the Whitney Asteroid Field in California, the Reppu Cloud in Galileo, the Corcovado Field in Cortez, and the Wrangell Field in Hudson. Rogues are frequent visitors to Junker and Lane Hacker bases.",
       "descriptionOg": true,
       "images": [
         "images/wiki/stations/alcatraz-depot-wide.webp",
@@ -47,7 +72,7 @@
       ],
       "source": "ed4ec3fe0d44",
       "added": "2026-12-02",
-      "updated": "2026-12-16"
+      "updated": "2026-12-22"
     },
     {
       "id": "ames-research-station",
@@ -74,10 +99,35 @@
           "label": "Faction",
           "value": "Zoners",
           "og": true
+        },
+        {
+          "label": "Class",
+          "value": "Cochrane",
+          "og": true
+        },
+        {
+          "label": "Gravity",
+          "value": "Partial",
+          "og": true
+        },
+        {
+          "label": "Docking",
+          "value": "Restricted",
+          "og": true
+        },
+        {
+          "label": "Amenities",
+          "value": "Limited",
+          "og": true
+        },
+        {
+          "label": "Population",
+          "value": "200",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "CLASS: Cochrane\nGRAVITY: Partial\nDOCKING: Restricted\nAMENITIES: Limited\nPOPULATION: 200",
+      "description": "The Ames Research Station was originally established in 550 AS to study the movements of the strange clouds of dark matter in the system. The station is now largely occupied by Zoners, but a contingent of Deep Space Engineering support staff remains aboard.",
       "descriptionOg": true,
       "images": [
         "images/wiki/stations/ames-research-station-wide.webp",
@@ -85,7 +135,7 @@
       ],
       "source": "4d861ce07a87",
       "added": "2026-12-06",
-      "updated": "2026-12-16"
+      "updated": "2026-12-22"
     },
     {
       "id": "asteroid-miner",
@@ -150,10 +200,35 @@
           "label": "Faction",
           "value": "Cryer Pharmaceuticals",
           "og": true
+        },
+        {
+          "label": "Class",
+          "value": "Tyrell",
+          "og": true
+        },
+        {
+          "label": "Gravity",
+          "value": "Complete",
+          "og": true
+        },
+        {
+          "label": "Docking",
+          "value": "Yes",
+          "og": true
+        },
+        {
+          "label": "Amenities",
+          "value": "Yes",
+          "og": true
+        },
+        {
+          "label": "Population",
+          "value": "200",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "CLASS: Tyrell\nGRAVITY: Complete\nDOCKING: Yes\nAMENITIES: Yes\nPOPULATION: 200",
+      "description": "The Atka Research Center was constructed by Cryer Pharmaceuticals to study the Alien Organisms commonly found in the Edge clouds. Cryer is intensely interested in the commercial applications of these Organisms because they have proven useful in several phases of terraforming. Cryer imports substantial quantities from the nearby Samura operation on Kurile.",
       "descriptionOg": true,
       "images": [
         "images/wiki/stations/atka-research-station-wide.webp",
@@ -161,7 +236,7 @@
       ],
       "source": "25564caff650",
       "added": "2026-11-12",
-      "updated": "2026-12-16"
+      "updated": "2026-12-22"
     },
     {
       "id": "baltimore-shipyard",
@@ -199,10 +274,35 @@
               "href": "#/wiki/ships/bison"
             }
           ]
+        },
+        {
+          "label": "Class",
+          "value": "Delaware",
+          "og": true
+        },
+        {
+          "label": "Gravity",
+          "value": "Partial",
+          "og": true
+        },
+        {
+          "label": "Docking",
+          "value": "Yes",
+          "og": true
+        },
+        {
+          "label": "Amenities",
+          "value": "Yes",
+          "og": true
+        },
+        {
+          "label": "Population",
+          "value": "9K",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "CLASS: Delaware\nGRAVITY: Partial\nDOCKING: Yes\nAMENITIES: Yes\nPOPULATION: 9K",
+      "description": "Deep Space Engineering constructed the Baltimore Shipyard as part of its overall operations, but when not at full capacity it also builds prison ships and cruise liners for sale on spec.",
       "descriptionOg": true,
       "images": [
         "images/wiki/stations/baltimore-shipyard-wide.webp",
@@ -210,7 +310,7 @@
       ],
       "source": "b8865911f1bc",
       "added": "2026-10-26",
-      "updated": "2026-12-16"
+      "updated": "2026-12-22"
     },
     {
       "id": "barrow-base",
@@ -237,10 +337,35 @@
           "label": "Faction",
           "value": "Xenos",
           "og": true
+        },
+        {
+          "label": "Class",
+          "value": "Unknown",
+          "og": true
+        },
+        {
+          "label": "Gravity",
+          "value": "Complete",
+          "og": true
+        },
+        {
+          "label": "Docking",
+          "value": "Yes",
+          "og": true
+        },
+        {
+          "label": "Amenities",
+          "value": "Limited",
+          "og": true
+        },
+        {
+          "label": "Population",
+          "value": "Unknown",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "CLASS: Unknown\nGRAVITY: Complete\nDOCKING: Yes\nAMENITIES: Limited\nPOPULATION: Unknown",
+      "description": "This group was originally comprised of heavy manufacturing and mining workers within Colorado and Texas. Many of their ancestors also worked in the research station, which was a good employer for generations. But Liberty increasingly made money from its information technology licensing and Trade Lane associated monopolies rather than hard, manufactured goods. Over time most of the blue-collar workers became unemployed and were pushed to the economic fringe of Liberty society. As the Liberty rich moved to Colorado to escape the paradise lost in California, the Xenos were displaced to a small base in the mined out Silverton Asteroid Field. Once there the Xenos launched sporadic raids focused against foreign shippers.\nWhenever they were captured they were sent to Huntsville Prison in Texas, where cross-fertilization with other inmates only helped to swell their ranks. Xenos also hate the foreigner Outcasts that feed the habits of Liberty’s morally corrupt rich. For this reason, most of those declared NCR for drug crimes are placed aboard the Sugarland to keep the two groups separate.\nBecause of the Xeno preference for other Houses’ ships, Universal Shipping has actually benefited from the attacks and has lobbied the government to take it easy on them. It is rumored that some of their attacks on foreign shipping were not Xenos, but actually mercenaries hired by Universal to harass the competition.\nThere are two additional Xeno bases in the Independent World systems of Hudson and Kepler. Here the Xenos have been able to operate more freely, with only occasional Liberty Navy patrols and Bounty Hunters to secure the areas. They make hit-and-run attacks into Texas frequently, especially to attack the Junker base at Beaumont and confront Outcasts.\nThe Xenos are currently one of the poorest of all the criminal factions, so they have little resources to buy better ships and weapons. To gain a more stable income stream, they hope to evict the Junkers from Texas, and ultimately New York, and thus control a crucial market for Cardamine.\nThe Xenos’ love of Side Arms has brought them into conflict with Ageira, especially around its Detroit Munitions plant. They also regularly attack Junkers in the Jersey Debris Field of northern New York.",
       "descriptionOg": true,
       "images": [
         "images/wiki/stations/barrow-base-wide.webp",
@@ -248,7 +373,7 @@
       ],
       "source": "5d14c3d76561",
       "added": "2026-12-02",
-      "updated": "2026-12-16"
+      "updated": "2026-12-22"
     },
     {
       "id": "battleship-mississippi",
@@ -286,10 +411,25 @@
               "href": "#/wiki/ships/defender"
             }
           ]
+        },
+        {
+          "label": "Class",
+          "value": "Eagle",
+          "og": true
+        },
+        {
+          "label": "Crew",
+          "value": "CLASSIFIED",
+          "og": true
+        },
+        {
+          "label": "Armament",
+          "value": "CLASSIFIED",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "CLASS: Eagle\nCREW: CLASSIFIED\nARMAMENT: CLASSIFIED",
+      "description": "The Battleship Mississippi, constructed in 745 AS, is the oldest ship still serving in the Liberty Navy. Affectionately referred to by more than one high-ranking officer as “Old Miss,” the Mississippi is set to be decommissioned in 805 AS and turned into an orbiting military museum. Until that time, it is assigned to the Texas System where it provides additional security for the prison ships in orbit around Houston and attempts to hold the Texas Line surrounding the F-Zone. The Mississippi is under the command of Captain Dane Caruthers.",
       "descriptionOg": true,
       "images": [
         "images/wiki/stations/battleship-mississippi-wide.webp",
@@ -297,7 +437,7 @@
       ],
       "source": "7e783e5ddcbe",
       "added": "2026-12-15",
-      "updated": "2026-12-16"
+      "updated": "2026-12-22"
     },
     {
       "id": "battleship-missouri",
@@ -339,10 +479,25 @@
               "href": "#/wiki/ships/enforcer"
             }
           ]
+        },
+        {
+          "label": "Class",
+          "value": "Overlord",
+          "og": true
+        },
+        {
+          "label": "Crew",
+          "value": "CLASSIFIED",
+          "og": true
+        },
+        {
+          "label": "Armament",
+          "value": "CLASSIFIED",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "CLASS: Overlord\nCREW: CLASSIFIED\nARMAMENT: CLASSIFIED",
+      "description": "The Battleship Missouri is the flagship of the Liberty Navy. The Missouri has state-of-the-art weaponry and is constructed around a unique triple-hulled design that incorporates integrated armor plating. The armor plating is specially manufactured in the Norfolk Shipyards for the Liberty Navy using a classified, proprietary process. The Missouri has not yet seen action in any major conflict, but its presence serves as both a warning and a reminder to those who visit the New York System of the indomitable Liberty spirit. Captain Wendi White currently commands the Missouri.",
       "descriptionOg": true,
       "images": [
         "images/wiki/stations/battleship-missouri-wide.webp",
@@ -350,7 +505,7 @@
       ],
       "source": "7e783e5ddcbe",
       "added": "2026-11-12",
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     {
       "id": "battleship-rio-grande",
@@ -388,10 +543,25 @@
               "href": "#/wiki/ships/defender"
             }
           ]
+        },
+        {
+          "label": "Class",
+          "value": "Monument",
+          "og": true
+        },
+        {
+          "label": "Crew",
+          "value": "CLASSIFIED",
+          "og": true
+        },
+        {
+          "label": "Armament",
+          "value": "CLASSIFIED",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "CLASS: Monument\nCREW: CLASSIFIED\nARMAMENT: CLASSIFIED",
+      "description": "Constructed in 777 AS, the Battleship Rio Grande became famous in the 792 AS campaign against the Xenos in the Hudson System. The Rio Grande, currently commanded by Captain John Palmer, protects the economically vital Ageira Technologies manufacturing facility at Pueblo Station, and also patrols the Trade Lanes into Kepler and Galileo.",
       "descriptionOg": true,
       "images": [
         "images/wiki/stations/battleship-rio-grande-wide.webp",
@@ -399,7 +569,7 @@
       ],
       "source": "7e783e5ddcbe",
       "added": "2026-12-15",
-      "updated": "2026-12-16"
+      "updated": "2026-12-22"
     },
     {
       "id": "battleship-yukon",
@@ -441,10 +611,25 @@
               "href": "#/wiki/ships/enforcer"
             }
           ]
+        },
+        {
+          "label": "Class",
+          "value": "Overlord",
+          "og": true
+        },
+        {
+          "label": "Crew",
+          "value": "CLASSIFIED",
+          "og": true
+        },
+        {
+          "label": "Armament",
+          "value": "CLASSIFIED",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "CLASS: Overlord\nCREW: CLASSIFIED\nARMAMENT: CLASSIFIED",
+      "description": "Deployed in orbit around California, the Battleship Yukon is part of the Liberty Navy’s effort to keep a close eye on Lane Hackers and to crack down on pirate activity. It is also used as a base for patrolling the Trade Lanes to and from Magellan and Cortez that are plagued by pirate attacks.",
       "descriptionOg": true,
       "images": [
         "images/wiki/stations/battleship-yukon-wide.webp",
@@ -452,7 +637,7 @@
       ],
       "source": "7e783e5ddcbe",
       "added": "2026-12-15",
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     {
       "id": "beaumont-base",
@@ -479,10 +664,35 @@
           "label": "Faction",
           "value": "Junkers",
           "og": true
+        },
+        {
+          "label": "Class",
+          "value": "Unknown",
+          "og": true
+        },
+        {
+          "label": "Gravity",
+          "value": "Unknown",
+          "og": true
+        },
+        {
+          "label": "Docking",
+          "value": "Unknown",
+          "og": true
+        },
+        {
+          "label": "Amenities",
+          "value": "Unknown",
+          "og": true
+        },
+        {
+          "label": "Population",
+          "value": "Unknown",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "CLASS: Unknown\nGRAVITY: Unknown\nDOCKING: Unknown\nAMENITIES: Unknown\nPOPULATION: Unknown",
+      "description": "Where there’s junk, there are the Junkers. They’ve been around since the earliest days of the Trade Lanes. Descended from the working classes, they developed within the House systems as a sort of necessary evil, handling the dirty work that no one else would. They do well salvaging valuable materials from the ever-increasing debris fields throughout Sirius, with the notable exception of Kusari. To this day they remain held at bay by the Hogosha.\nAnyone who deals with Junkers knows they live by a strict code; if you’re not a Junker, you’re not part of the family. A Junker will double-cross you without a second thought, and they’re fiercely protective of each other. Most House corporations consider the Junkers to be simple criminals, but Junkers will occasionally do favors for the police, turning in the odd, mid-level criminal or letting them know about the occasional drug shipment. So despite some harassment, the police stop short of shutting them down. The infrequent police cleanup operations are little more than exercises in public relations, though there’s no love lost between the two groups.\nThe Junkers make their official money from salvaging debris within the fields, but also have a good deal going with various criminals, who like their “no questions asked” policy. Tolerated by the governments, Junkers sometimes deal in contraband, but they are extremely hard to catch red-handed. They are frequently patronized by the criminal element for the refuge they offer within the often hostile territory of House capital systems.\nLiberty has two groups: a major population in the New York System, and a smaller enclave in Texas. The Junker base of operations in New London is located near the shipyards within the Southampton Debris Field. In New Berlin they scavenge the remaining pockets of industrial waste and scrap within the asteroid fields. Their latest foray is a departure — a base in the Border Worlds. Attracted by the ALG operation in Sigma-13, they have set up shop near the facility and do most of the dirty work, picking off the best loot from the old ships for themselves. It also serves as a convenient launching point for Cardamine and Artifact runs into New Berlin. Long-distance smuggling is new for the faction, which is still perfecting this skill.",
       "descriptionOg": true,
       "images": [
         "images/wiki/stations/beaumont-base-wide.webp",
@@ -490,7 +700,7 @@
       ],
       "source": "cebd5e027859",
       "added": "2026-12-15",
-      "updated": "2026-12-16"
+      "updated": "2026-12-22"
     },
     {
       "id": "buffalo-base",
@@ -528,10 +738,35 @@
               "href": "#/wiki/ships/dagger"
             }
           ]
+        },
+        {
+          "label": "Class",
+          "value": "Leviathan",
+          "og": true
+        },
+        {
+          "label": "Gravity",
+          "value": "Complete",
+          "og": true
+        },
+        {
+          "label": "Docking",
+          "value": "Yes",
+          "og": true
+        },
+        {
+          "label": "Amenities",
+          "value": "Limited",
+          "og": true
+        },
+        {
+          "label": "Population",
+          "value": "Unknown",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "CLASS: Leviathan\nGRAVITY: Complete\nDOCKING: Yes\nAMENITIES: Limited\nPOPULATION: Unknown",
+      "description": "The Rogues are a product of over two centuries of systematic lower-class cleansing that occurred on the Liberty planets of Manhattan, Denver, and Los Angeles. Relocated to the Texas prison system, many of them end up planetside on Houston upon release. Some stayed straight and joined the population scratching out a living. The rest returned to their life of crime, often ending up vaporized by a pursuing Liberty police patrol or back in prison for longer stretches, manning the prison factories that are the economic lifeblood of the Texas System.\nSome say the massive LPI roundups of even minor offenders in Liberty have more to do with staffing these plants cheaply than reducing crime. Fresh out of the incubator of the Texas prison system, they have limited choices. Either they work in the factories of Houston for a pittance, join the Bounty Hunters and hunt down their former brethren, go radical and hook up with the Xenos, or rejoin their former partners in crime. The latter path is the obvious one for most. Simply put, these are not-too-quick opportunists, people willing to do whatever it takes to make a buck and get by until tomorrow. Usually they end up taking the fall for anything illegal that occurs in Liberty, whether they were involved or not.\nThe Rogues are generally a disorganized lot. They are responsible for most of the Trade Lane attacks in Liberty space and the adjacent Independent Worlds, usually operating in groups of only two or three ships, without much grasp of advanced tactics. They also provide shelter for the Outcasts in exchange for Cardamine. Recently they have become the smugglers for much of the Cardamine in Liberty space, supplementing or even replacing the Outcasts on certain high-risk routes. This has made them accomplices to the most persecuted criminal group in Liberty space. They admire the Outcasts, wishing they could be as smart and careful as the Edge World faction. But they regard the LPI as their ultimate masters, perhaps aware that soon they will probably be under the LPI’s thumb once again.\nThe primary Rogue base is Buffalo, deep within the confines of the Badlands of New York. Secondary bases are in the Whitney Asteroid Field in California, the Reppu Cloud in Galileo, the Corcovado Field in Cortez, and the Wrangell Field in Hudson. Rogues are frequent visitors to Junker and Lane Hacker bases.",
       "descriptionOg": true,
       "images": [
         "images/wiki/stations/buffalo-base-wide.webp",
@@ -539,7 +774,7 @@
       ],
       "source": "ed4ec3fe0d44",
       "added": "2026-10-26",
-      "updated": "2026-12-16"
+      "updated": "2026-12-22"
     },
     {
       "id": "dawson-base",
@@ -566,10 +801,35 @@
           "label": "Faction",
           "value": "Liberty Rogues",
           "og": true
+        },
+        {
+          "label": "Class",
+          "value": "Unknown",
+          "og": true
+        },
+        {
+          "label": "Gravity",
+          "value": "Complete",
+          "og": true
+        },
+        {
+          "label": "Docking",
+          "value": "Yes",
+          "og": true
+        },
+        {
+          "label": "Amenities",
+          "value": "Limited",
+          "og": true
+        },
+        {
+          "label": "Population",
+          "value": "Unknown",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "CLASS: Unknown\nGRAVITY: Complete\nDOCKING: Yes\nAMENITIES: Limited\nPOPULATION: Unknown",
+      "description": "The Rogues are a product of over two centuries of systematic lower-class cleansing that occurred on the Liberty planets of Manhattan, Denver, and Los Angeles. Relocated to the Texas prison system, many of them end up planetside on Houston upon release. Some stayed straight and joined the population scratching out a living. The rest returned to their life of crime, often ending up vaporized by a pursuing Liberty police patrol or back in prison for longer stretches, manning the prison factories that are the economic lifeblood of the Texas System.\nSome say the massive LPI roundups of even minor offenders in Liberty have more to do with staffing these plants cheaply than reducing crime. Fresh out of the incubator of the Texas prison system, they have limited choices. Either they work in the factories of Houston for a pittance, join the Bounty Hunters and hunt down their former brethren, go radical and hook up with the Xenos, or rejoin their former partners in crime. The latter path is the obvious one for most. Simply put, these are not-too-quick opportunists, people willing to do whatever it takes to make a buck and get by until tomorrow. Usually they end up taking the fall for anything illegal that occurs in Liberty, whether they were involved or not.\nThe Rogues are generally a disorganized lot. They are responsible for most of the Trade Lane attacks in Liberty space and the adjacent Independent Worlds, usually operating in groups of only two or three ships, without much grasp of advanced tactics. They also provide shelter for the Outcasts in exchange for Cardamine. Recently they have become the smugglers for much of the Cardamine in Liberty space, supplementing or even replacing the Outcasts on certain high-risk routes. This has made them accomplices to the most persecuted criminal group in Liberty space. They admire the Outcasts, wishing they could be as smart and careful as the Edge World faction. But they regard the LPI as their ultimate masters, perhaps aware that soon they will probably be under the LPI’s thumb once again.\nThe primary Rogue base is Buffalo, deep within the confines of the Badlands of New York. Secondary bases are in the Whitney Asteroid Field in California, the Reppu Cloud in Galileo, the Corcovado Field in Cortez, and the Wrangell Field in Hudson. Rogues are frequent visitors to Junker and Lane Hacker bases.",
       "descriptionOg": true,
       "images": [
         "images/wiki/stations/dawson-base-wide.webp",
@@ -577,7 +837,7 @@
       ],
       "source": "11ab89bc016c",
       "added": "2026-12-02",
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     {
       "id": "detroit-munitions",
@@ -604,10 +864,35 @@
           "label": "Faction",
           "value": "Ageira Technologies",
           "og": true
+        },
+        {
+          "label": "Class",
+          "value": "Ford",
+          "og": true
+        },
+        {
+          "label": "Gravity",
+          "value": "Partial",
+          "og": true
+        },
+        {
+          "label": "Docking",
+          "value": "Yes",
+          "og": true
+        },
+        {
+          "label": "Amenities",
+          "value": "No",
+          "og": true
+        },
+        {
+          "label": "Population",
+          "value": "1K",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "CLASS: Ford\nGRAVITY: Partial\nDOCKING: Yes\nAMENITIES: No\nPOPULATION: 1K",
+      "description": "Detroit is the headquarters for Detroit Munitions, one of the oldest privately owned companies in Liberty. Detroit has been manufacturing small- and medium-sized arms since its founding by patriarch Ed Garner in 614 AS. His name still graces the company’s most popular line of blasters.",
       "descriptionOg": true,
       "images": [
         "images/wiki/stations/detroit-munitions-wide.webp",
@@ -615,7 +900,7 @@
       ],
       "source": "1ffebafcd1bf",
       "added": "2026-12-02",
-      "updated": "2026-12-16"
+      "updated": "2026-12-22"
     },
     {
       "id": "fort-bush",
@@ -642,10 +927,35 @@
           "label": "Faction",
           "value": "Liberty Police, Inc.",
           "og": true
+        },
+        {
+          "label": "Class",
+          "value": "Goliath",
+          "og": true
+        },
+        {
+          "label": "Gravity",
+          "value": "Complete",
+          "og": true
+        },
+        {
+          "label": "Docking",
+          "value": "Yes",
+          "og": true
+        },
+        {
+          "label": "Amenities",
+          "value": "Yes",
+          "og": true
+        },
+        {
+          "label": "Population",
+          "value": "5K",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "CLASS: Goliath\nGRAVITY: Complete\nDOCKING: Yes\nAMENITIES: Yes\nPOPULATION: 5K",
+      "description": "Ft. Bush was one of the earliest outposts established during the settlement of Liberty. As Liberty expanded, Fort Bush became a popular jumping-off point for any number of wild business ventures as explorers set out to make their fortunes among the stars. Today Ft. Bush provides a haven for traders from all over Sirius who have business to conduct in Liberty. A branch of Liberty Police, Inc. (LPI) headquartered aboard the station helps maintain the peace necessary to a free economy by suppressing pirate activity in the debris fields and administrating automated weapons platforms that defend the nearby Trade Lane junction.",
       "descriptionOg": true,
       "images": [
         "images/wiki/stations/fort-bush-wide.webp",
@@ -653,7 +963,7 @@
       ],
       "source": "2aaaa0296119",
       "added": "2026-12-11",
-      "updated": "2026-12-16"
+      "updated": "2026-12-22"
     },
     {
       "id": "freeport-2",
@@ -680,10 +990,35 @@
           "label": "Faction",
           "value": "Zoners",
           "og": true
+        },
+        {
+          "label": "Class",
+          "value": "Dern",
+          "og": true
+        },
+        {
+          "label": "Gravity",
+          "value": "Complete",
+          "og": true
+        },
+        {
+          "label": "Docking",
+          "value": "Yes",
+          "og": true
+        },
+        {
+          "label": "Amenities",
+          "value": "Yes",
+          "og": true
+        },
+        {
+          "label": "Population",
+          "value": "850",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "CLASS: Dern\nGRAVITY: Complete\nDOCKING: Yes\nAMENITIES: Yes\nPOPULATION: 850",
+      "description": "Built out of the old framework of an abandoned Rheinland Empire Shipping outpost, Freeport 2 was founded in 650 AS by displaced Texas settlers, Hamburg drifters, and a variety of other individuals looking for safe haven. They aligned themselves with the Zoner movement and its open-to-all philosophy, then purchased a series of Synth Foods biodomes for Food production. The exploding demand for Food from the adjacent Texas System and from local criminal elements has provided them with a steady market for their surplus. Aside from the Zoners, Xenos and Unioners also frequent the station.",
       "descriptionOg": true,
       "images": [
         "images/wiki/stations/freeport-2-wide.webp",
@@ -691,7 +1026,7 @@
       ],
       "source": "5a0c9050914e",
       "added": "2026-11-25",
-      "updated": "2026-12-16"
+      "updated": "2026-12-22"
     },
     {
       "id": "freeport-4",
@@ -718,10 +1053,35 @@
           "label": "Faction",
           "value": "Independent Miners Guild",
           "og": true
+        },
+        {
+          "label": "Class",
+          "value": "Unknown",
+          "og": true
+        },
+        {
+          "label": "Gravity",
+          "value": "Partial",
+          "og": true
+        },
+        {
+          "label": "Docking",
+          "value": "Yes",
+          "og": true
+        },
+        {
+          "label": "Amenities",
+          "value": "Yes",
+          "og": true
+        },
+        {
+          "label": "Population",
+          "value": "1K",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "CLASS: Unknown\nGRAVITY: Partial\nDOCKING: Yes\nAMENITIES: Yes\nPOPULATION: 1K",
+      "description": "Freeport 4 was originally a Bretonian station that was abandoned but later reopened by unemployed miners from New London. The miners eventually joined the Independent Mining Guild (IMG) and declared the station a Freeport, open to all. The population largely subsists on whatever income it can manage by selling Water and ice to the IMG, freelancers, or anyone else who has the credits, and by repairing the odd commercial transport damaged by asteroids or pirate raids.",
       "descriptionOg": true,
       "images": [
         "images/wiki/stations/freeport-4-wide.webp",
@@ -729,7 +1089,7 @@
       ],
       "source": "f5531d011fda",
       "added": "2026-11-25",
-      "updated": "2026-12-16"
+      "updated": "2026-12-22"
     },
     {
       "id": "gas-miner",
@@ -794,10 +1154,25 @@
           "label": "Faction",
           "value": "Gas Miners Guild",
           "og": true
+        },
+        {
+          "label": "Class",
+          "value": "Nostromo",
+          "og": true
+        },
+        {
+          "label": "Amenities",
+          "value": "Limited",
+          "og": true
+        },
+        {
+          "label": "Crew",
+          "value": "400",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "CLASS: Nostromo\nAMENITIES: Limited\nCREW: 400",
+      "description": "Rich in vital gas resources, the Sigma-13 System has been contested by a number of groups since its discovery in 60 AS. Conflict reached a fever pitch when the system became one of the more fiercely contested prizes during the 80-Years War between the Gas Mining Guild (GMG) and Rheinland. Using speed and a thorough knowledge of the territory, the GMG managed to push back the Rheinland forces, finally obliterating the bulk of the Rheinland Navy at the Battle of the Yanagi Nebula. Since that time the system has been almost exclusively under GMG control, and the Gas Miner Naha has provided support for the GMG’s extensive mining operations.",
       "descriptionOg": true,
       "images": [
         "images/wiki/stations/gas-miner-naha-wide.webp",
@@ -805,7 +1180,7 @@
       ],
       "source": "ac5527fd2282",
       "added": "2026-11-20",
-      "updated": "2026-12-16"
+      "updated": "2026-12-22"
     },
     {
       "id": "gas-miner-ogashawa",
@@ -832,10 +1207,25 @@
           "label": "Faction",
           "value": "Gas Miners Guild",
           "og": true
+        },
+        {
+          "label": "Class",
+          "value": "Nostromo",
+          "og": true
+        },
+        {
+          "label": "Amenities",
+          "value": "Limited",
+          "og": true
+        },
+        {
+          "label": "Crew",
+          "value": "350",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "CLASS: Nostromo\nAMENITIES: Limited\nCREW: 350",
+      "description": "The Gas Mining Guild (GMG) first surveyed the Sigma-19 System in 550 AS and determined that it was rich in resources — though far distant from the GMG’s usual markets. After intense negotiations, the GMG signed an agreement with Kishiro to finance a Jump Gate to the system in exchange for mining rights. Once the Jump Gate was opened in 650 AS, the Gas Miner Ogashawa was stationed in the system by the GMG and began full-scale operations. The fact that several Kishiro expert advisors are permanently assigned to the ship and that the Ogashawa provides support for Kishiro’s own mining activities in the system has reportedly not been well received by its corporate rival, Samura.",
       "descriptionOg": true,
       "images": [
         "images/wiki/stations/gas-miner-ogashawa-wide.webp",
@@ -843,7 +1233,7 @@
       ],
       "source": "ac5527fd2282",
       "added": "2026-12-08",
-      "updated": "2026-12-16"
+      "updated": "2026-12-22"
     },
     {
       "id": "helgoland-station",
@@ -870,10 +1260,35 @@
           "label": "Faction",
           "value": "ALG Waste Disposal",
           "og": true
+        },
+        {
+          "label": "Class",
+          "value": "Abbey",
+          "og": true
+        },
+        {
+          "label": "Gravity",
+          "value": "Partial",
+          "og": true
+        },
+        {
+          "label": "Docking",
+          "value": "Yes",
+          "og": true
+        },
+        {
+          "label": "Amenities",
+          "value": "Yes",
+          "og": true
+        },
+        {
+          "label": "Population",
+          "value": "200",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "CLASS: Abbey\nGRAVITY: Partial\nDOCKING: Yes\nAMENITIES: Yes\nPOPULATION: 200",
+      "description": "At the Battle of the Yanagi Nebula, the forces of the Gas Mining Guild managed to obliterate almost the entire Rheinland Navy in a surprise maneuver. The remnant of that great battle is a vast field of Scrap Metal and radioactive cores that has rendered the area a major navigational hazard. Under an agreement brokered by Interspace Commerce (IC), ALG Waste Disposal has been allowed to build Helgoland Station and begin clean-up of the affected area, shipping Scrap Metal and other waste back to Rheinland for re-smelting.",
       "descriptionOg": true,
       "images": [
         "images/wiki/stations/helgoland-station-wide.webp",
@@ -881,7 +1296,7 @@
       ],
       "source": "295322cbcff0",
       "added": "2026-12-15",
-      "updated": "2026-12-16"
+      "updated": "2026-12-22"
     },
     {
       "id": "leiden-base",
@@ -923,10 +1338,35 @@
               "href": "#/wiki/ships/dromedary"
             }
           ]
+        },
+        {
+          "label": "Class",
+          "value": "Unknown",
+          "og": true
+        },
+        {
+          "label": "Gravity",
+          "value": "Complete.",
+          "og": true
+        },
+        {
+          "label": "Docking",
+          "value": "Yes",
+          "og": true
+        },
+        {
+          "label": "Amenities",
+          "value": "Yes",
+          "og": true
+        },
+        {
+          "label": "Population",
+          "value": "Unknown",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "CLASS: Unknown\nGRAVITY: Complete.\nDOCKING: Yes\nAMENITIES: Yes\nPOPULATION: Unknown",
+      "description": "A Lane Hacker base. Lane Hackers use their proprietary technology to interrupt and seize shipments from Trade Lanes.",
       "descriptionOg": true,
       "images": [
         "images/wiki/stations/leiden-base-wide.webp",
@@ -934,7 +1374,7 @@
       ],
       "source": "98bee7553c44",
       "added": "2026-12-08",
-      "updated": "2026-12-16"
+      "updated": "2026-12-22"
     },
     {
       "id": "lpi-huntsville",
@@ -961,10 +1401,35 @@
           "label": "Faction",
           "value": "Liberty Police, Inc.",
           "og": true
+        },
+        {
+          "label": "Class",
+          "value": "Tantalus",
+          "og": true
+        },
+        {
+          "label": "Gravity",
+          "value": "Complete",
+          "og": true
+        },
+        {
+          "label": "Docking",
+          "value": "Restricted",
+          "og": true
+        },
+        {
+          "label": "Amenities",
+          "value": "Limited",
+          "og": true
+        },
+        {
+          "label": "Population",
+          "value": "8K",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "CLASS: Tantalus\nGRAVITY: Complete\nDOCKING: Restricted\nAMENITIES: Limited\nPOPULATION: 8K",
+      "description": "The prison ship Huntsville, under the control of Liberty Police, Inc. (LPI), is commonly referred to by prisoners and locals alike as “The Wall.” Xenos make up a large percentage of the population and are isolated here to minimize exposure to other inmates in the penal system. Apart from the prisoners and jailers, the Bounty Hunters Guild also maintains an onboard presence in the event of any unforeseen escape attempts.",
       "descriptionOg": true,
       "images": [
         "images/wiki/stations/lpi-huntsville-wide.webp",
@@ -972,7 +1437,7 @@
       ],
       "source": "62039c68d48a",
       "added": "2026-12-06",
-      "updated": "2026-12-16"
+      "updated": "2026-12-22"
     },
     {
       "id": "lpi-sugarland",
@@ -999,10 +1464,35 @@
           "label": "Faction",
           "value": "Liberty Police, Inc.",
           "og": true
+        },
+        {
+          "label": "Class",
+          "value": "Tantalus",
+          "og": true
+        },
+        {
+          "label": "Gravity",
+          "value": "Complete",
+          "og": true
+        },
+        {
+          "label": "Docking",
+          "value": "Restricted",
+          "og": true
+        },
+        {
+          "label": "Amenities",
+          "value": "Limited",
+          "og": true
+        },
+        {
+          "label": "Population",
+          "value": "6K",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "CLASS: Tantalus\nGRAVITY: Complete\nDOCKING: Restricted\nAMENITIES: Limited\nPOPULATION: 6K",
+      "description": "The prison ship Sugarland, under the control of Liberty Police, Inc. (LPI), was built in 600 AS to handle the overflow from Huntsville. Sugarland is a particularly hard time, as a smelter worked by prison labor operates around the clock to re-process scrap from the Texas and New York debris fields. Apart from the prison population, a large contingent of Liberty Police, Inc. (LPI), Bounty Hunters, and representatives of ALG Waste Disposal round out the personnel on board.",
       "descriptionOg": true,
       "images": [
         "images/wiki/stations/lpi-sugarland-wide.webp",
@@ -1010,7 +1500,7 @@
       ],
       "source": "62039c68d48a",
       "added": "2026-12-15",
-      "updated": "2026-12-16"
+      "updated": "2026-12-22"
     },
     {
       "id": "luxury-liner-hawaii",
@@ -1037,10 +1527,25 @@
           "label": "Faction",
           "value": "Orbital Spa and Cruise Lines",
           "og": true
+        },
+        {
+          "label": "Class",
+          "value": "Wilde",
+          "og": true
+        },
+        {
+          "label": "Amenities",
+          "value": "Yes",
+          "og": true
+        },
+        {
+          "label": "Passengers",
+          "value": "500",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "CLASS: Wilde\nAMENITIES: Yes\nPASSENGERS: 500",
+      "description": "The spectacular vistas of the Sigma-19 System — said by many to be among the most beautiful in all of Sirius — did not go unnoticed by the tourist industry for long, and in 791 AS Orbital Spa and Cruise Lines stationed its state-of-the-art luxury liner Hawaii in the system. An incredibly popular destination, the Hawaii has operated at near capacity almost from the beginning. The location of the ship outside the policed boundaries of the colonies is also rumored to be part of the attraction, and much of the popularity of the Hawaii lies in the implied promise of forbidden fruit available to those who can afford a ticket.",
       "descriptionOg": true,
       "images": [
         "images/wiki/stations/luxury-liner-hawaii-wide.webp",
@@ -1048,7 +1553,7 @@
       ],
       "source": "64c27c1a29ea",
       "added": "2026-12-08",
-      "updated": "2026-12-16"
+      "updated": "2026-12-22"
     },
     {
       "id": "mactan-base",
@@ -1090,10 +1595,35 @@
               "href": "#/wiki/ships/dromedary"
             }
           ]
+        },
+        {
+          "label": "Class",
+          "value": "Unknown",
+          "og": true
+        },
+        {
+          "label": "Gravity",
+          "value": "Complete",
+          "og": true
+        },
+        {
+          "label": "Docking",
+          "value": "Yes",
+          "og": true
+        },
+        {
+          "label": "Amenities",
+          "value": "Yes",
+          "og": true
+        },
+        {
+          "label": "Population",
+          "value": "Unknown",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "CLASS: Unknown\nGRAVITY: Complete\nDOCKING: Yes\nAMENITIES: Yes\nPOPULATION: Unknown",
+      "description": "Lane Hackers are mostly composed of former Los Angeles Ageira Technologies employees who created the extremely complex scanning and database system known as USI (Universal Ship Identification). Departing the company rather acrimoniously in 750 AS, they have become a growing problem in the Independent Worlds.\nThe Lane Hackers in Magellan and Galileo share one common origin — Ageira. The scandal that erupted within the company after the great Galileo bypass project, which resulted in the unnecessary construction of a hugely expensive set of Jump Gates and Trade Lanes, forced several executives and an elite development team out. This would become the second part of the core of the Lane Hackers, along with the original California scanner group that fled to Magellan.\nThe investigation continues to this day, but has so far been unsuccessful in locating the Lane Hacker bases. No Hacker has ever been captured, although various Rogues in the Independent Worlds have been caught possessing remarkably accurate information regarding upcoming high-value shipments.\nSecurity measures have been added to the software, but the Hackers remain one step ahead, leading Ageira security experts to believe that there are many sympathetic programmers still within the company, possibly being secretly paid off with the proceeds from the thefts. The Lane Hackers prefer to sell their information to others rather than do the dirty work themselves, although they sometimes swoop in and tractor in a cargo if it’s particularly juicy. Fancying themselves as modern-day Robinhoods, they avoid direct confrontation when possible, unless it is the henchmen of the despised IC and Ageira.\nThey like to frequent Freeport 4 and the Ames Research Station, as their asteroid bases within the clouds can become claustrophobic. Their Cardamine addiction forces the Hackers to trade drugs for Trade Lane info with the Outcasts at the Mactan base. Leiden is a key transfer point for smuggled goods between Kusari and Liberty, especially the Artifact trade, which the Hogosha dominate. A steady stream of Hogosha ships make the journey to the Galileo System. The Lane Hackers have also been spotted in Colorado, leading authorities to speculate that there may be multiple Jump Hole routes into that system from the Independent Worlds.",
       "descriptionOg": true,
       "images": [
         "images/wiki/stations/mactan-base-wide.webp",
@@ -1101,7 +1631,7 @@
       ],
       "source": "5d14c3d76561",
       "added": "2026-12-02",
-      "updated": "2026-12-16"
+      "updated": "2026-12-22"
     },
     {
       "id": "montezuma-base",
@@ -1139,10 +1669,35 @@
               "href": "#/wiki/ships/wolfhound"
             }
           ]
+        },
+        {
+          "label": "Class",
+          "value": "Unknown",
+          "og": true
+        },
+        {
+          "label": "Gravity",
+          "value": "Complete",
+          "og": true
+        },
+        {
+          "label": "Docking",
+          "value": "Yes",
+          "og": true
+        },
+        {
+          "label": "Amenities",
+          "value": "Limited",
+          "og": true
+        },
+        {
+          "label": "Population",
+          "value": "Unknown",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "CLASS: Unknown\nGRAVITY: Complete\nDOCKING: Yes\nAMENITIES: Limited\nPOPULATION: Unknown",
+      "description": "The Rogues are a product of over two centuries of systematic lower-class cleansing that occurred on the Liberty planets of Manhattan, Denver, and Los Angeles. Relocated to the Texas prison system, many of them end up planetside on Houston upon release. Some stayed straight and joined the population scratching out a living. The rest returned to their life of crime, often ending up vaporized by a pursuing Liberty police patrol or back in prison for longer stretches, manning the prison factories that are the economic lifeblood of the Texas System.\nSome say the massive LPI roundups of even minor offenders in Liberty have more to do with staffing these plants cheaply than reducing crime. Fresh out of the incubator of the Texas prison system, they have limited choices. Either they work in the factories of Houston for a pittance, join the Bounty Hunters and hunt down their former brethren, go radical and hook up with the Xenos, or rejoin their former partners in crime. The latter path is the obvious one for most. Simply put, these are not-too-quick opportunists, people willing to do whatever it takes to make a buck and get by until tomorrow. Usually they end up taking the fall for anything illegal that occurs in Liberty, whether they were involved or not.\nThe Rogues are generally a disorganized lot. They are responsible for most of the Trade Lane attacks in Liberty space and the adjacent Independent Worlds, usually operating in groups of only two or three ships, without much grasp of advanced tactics. They also provide shelter for the Outcasts in exchange for Cardamine. Recently they have become the smugglers for much of the Cardamine in Liberty space, supplementing or even replacing the Outcasts on certain high-risk routes. This has made them accomplices to the most persecuted criminal group in Liberty space. They admire the Outcasts, wishing they could be as smart and careful as the Edge World faction. But they regard the LPI as their ultimate masters, perhaps aware that soon they will probably be under the LPI’s thumb once again.\nThe primary Rogue base is Buffalo, deep within the confines of the Badlands of New York. Secondary bases are in the Whitney Asteroid Field in California, the Reppu Cloud in Galileo, the Corcovado Field in Cortez, and the Wrangell Field in Hudson. Rogues are frequent visitors to Junker and Lane Hacker bases.",
       "descriptionOg": true,
       "images": [
         "images/wiki/stations/montezuma-base-wide.webp",
@@ -1150,7 +1705,7 @@
       ],
       "source": "ed4ec3fe0d44",
       "added": "2026-12-06",
-      "updated": "2026-12-16"
+      "updated": "2026-12-22"
     },
     {
       "id": "newark-station",
@@ -1177,10 +1732,35 @@
           "label": "Faction",
           "value": "Interspace Commerce",
           "og": true
+        },
+        {
+          "label": "Class",
+          "value": "Chasins",
+          "og": true
+        },
+        {
+          "label": "Gravity",
+          "value": "Complete",
+          "og": true
+        },
+        {
+          "label": "Docking",
+          "value": "Yes",
+          "og": true
+        },
+        {
+          "label": "Amenities",
+          "value": "Yes",
+          "og": true
+        },
+        {
+          "label": "Population",
+          "value": "5K",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "CLASS: Chasins\nGRAVITY: Complete\nDOCKING: Yes\nAMENITIES: Yes\nPOPULATION: 5K",
+      "description": "Newark Station is the local headquarters for Interspace Commerce (IC), one of the largest financial concerns in the Sirius Sector. While IC was initially responsible for financing the construction of the vast Jump Gate and Trade Lane network that connects the various colonies, it was forced to divest itself of these holdings as a result of the Rheinland-Kusari Trade Embargo in 521 AS. IC has since transitioned to insuring cargo shipments within and between the various colonies. The remainder of the Newark Station population is a constantly shifting crowd of traders, technocrats, executives, and Bounty Hunters, all cutting deals and arranging for the transport or protection of their goods.",
       "descriptionOg": true,
       "images": [
         "images/wiki/stations/newark-station-wide.webp",
@@ -1188,7 +1768,7 @@
       ],
       "source": "f05bc70ed201",
       "added": "2026-10-20",
-      "updated": "2026-12-16"
+      "updated": "2026-12-22"
     },
     {
       "id": "nome-base",
@@ -1215,10 +1795,35 @@
           "label": "Faction",
           "value": "Xenos",
           "og": true
+        },
+        {
+          "label": "Class",
+          "value": "Unknown",
+          "og": true
+        },
+        {
+          "label": "Gravity",
+          "value": "Complete",
+          "og": true
+        },
+        {
+          "label": "Docking",
+          "value": "Yes",
+          "og": true
+        },
+        {
+          "label": "Amenities",
+          "value": "Limited",
+          "og": true
+        },
+        {
+          "label": "Population",
+          "value": "Unknown",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "CLASS: Unknown\nGRAVITY: Complete\nDOCKING: Yes\nAMENITIES: Limited\nPOPULATION: Unknown",
+      "description": "This group was originally comprised of heavy manufacturing and mining workers within Colorado and Texas. Many of their ancestors also worked in the research station, which was a good employer for generations. But Liberty increasingly made money from its information technology licensing and Trade Lane associated monopolies rather than hard, manufactured goods. Over time most of the blue-collar workers became unemployed and were pushed to the economic fringe of Liberty society. As the Liberty rich moved to Colorado to escape the paradise lost in California, the Xenos were displaced to a small base in the mined out Silverton Asteroid Field. Once there the Xenos launched sporadic raids focused against foreign shippers.\nWhenever they were captured they were sent to Huntsville Prison in Texas, where cross-fertilization with other inmates only helped to swell their ranks. Xenos also hate the foreigner Outcasts that feed the habits of Liberty’s morally corrupt rich. For this reason, most of those declared NCR for drug crimes are placed aboard the Sugarland to keep the two groups separate.\nBecause of the Xeno preference for other Houses’ ships, Universal Shipping has actually benefited from the attacks and has lobbied the government to take it easy on them. It is rumored that some of their attacks on foreign shipping were not Xenos, but actually mercenaries hired by Universal to harass the competition.\nThere are two additional Xeno bases in the Independent World systems of Hudson and Kepler. Here the Xenos have been able to operate more freely, with only occasional Liberty Navy patrols and Bounty Hunters to secure the areas. They make hit-and-run attacks into Texas frequently, especially to attack the Junker base at Beaumont and confront Outcasts.\nThe Xenos are currently one of the poorest of all the criminal factions, so they have little resources to buy better ships and weapons. To gain a more stable income stream, they hope to evict the Junkers from Texas, and ultimately New York, and thus control a crucial market for Cardamine.\nThe Xenos’ love of Side Arms has brought them into conflict with Ageira, especially around its Detroit Munitions plant. They also regularly attack Junkers in the Jersey Debris Field of northern New York.",
       "descriptionOg": true,
       "images": [
         "images/wiki/stations/nome-base-wide.webp",
@@ -1226,7 +1831,7 @@
       ],
       "source": "11ab89bc016c",
       "added": "2026-12-06",
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     {
       "id": "norfolk-shipyard",
@@ -1264,10 +1869,35 @@
               "href": "#/wiki/ships/wraith"
             }
           ]
+        },
+        {
+          "label": "Class",
+          "value": "Alabama",
+          "og": true
+        },
+        {
+          "label": "Gravity",
+          "value": "Partial",
+          "og": true
+        },
+        {
+          "label": "Docking",
+          "value": "Yes",
+          "og": true
+        },
+        {
+          "label": "Amenities",
+          "value": "Yes",
+          "og": true
+        },
+        {
+          "label": "Population",
+          "value": "9K",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "CLASS: Alabama\nGRAVITY: Partial\nDOCKING: Yes\nAMENITIES: Yes\nPOPULATION: 9K",
+      "description": "The Norfolk Shipyard, in continuous operation since its construction in 230 AS, has the honor of being the oldest functional shipyard in the Sirius Sector. The facilities at Norfolk are chiefly used by the Liberty Navy.",
       "descriptionOg": true,
       "images": [
         "images/wiki/stations/norfolk-shipyard-wide.webp",
@@ -1275,7 +1905,7 @@
       ],
       "source": "b8865911f1bc",
       "added": "2026-12-15",
-      "updated": "2026-12-16"
+      "updated": "2026-12-22"
     },
     {
       "id": "orbital-station",
@@ -1340,10 +1970,35 @@
           "label": "Faction",
           "value": "Xenos",
           "og": true
+        },
+        {
+          "label": "Class",
+          "value": "Unknown",
+          "og": true
+        },
+        {
+          "label": "Gravity",
+          "value": "Complete",
+          "og": true
+        },
+        {
+          "label": "Docking",
+          "value": "Yes",
+          "og": true
+        },
+        {
+          "label": "Amenities",
+          "value": "Unknown",
+          "og": true
+        },
+        {
+          "label": "Population",
+          "value": "Unknown",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "CLASS: Unknown\nGRAVITY: Complete\nDOCKING: Yes\nAMENITIES: Unknown\nPOPULATION: Unknown",
+      "description": "This group was originally comprised of heavy manufacturing and mining workers within Colorado and Texas. Many of their ancestors also worked in the research station, which was a good employer for generations. But Liberty increasingly made money from its information technology licensing and Trade Lane associated monopolies rather than hard, manufactured goods. Over time most of the blue-collar workers became unemployed and were pushed to the economic fringe of Liberty society. As the Liberty rich moved to Colorado to escape the paradise lost in California, the Xenos were displaced to a small base in the mined out Silverton Asteroid Field. Once there the Xenos launched sporadic raids focused against foreign shippers.\nWhenever they were captured they were sent to Huntsville Prison in Texas, where cross-fertilization with other inmates only helped to swell their ranks. Xenos also hate the foreigner Outcasts that feed the habits of Liberty’s morally corrupt rich. For this reason, most of those declared NCR for drug crimes are placed aboard the Sugarland to keep the two groups separate.\nBecause of the Xeno preference for other Houses’ ships, Universal Shipping has actually benefited from the attacks and has lobbied the government to take it easy on them. It is rumored that some of their attacks on foreign shipping were not Xenos, but actually mercenaries hired by Universal to harass the competition.\nThere are two additional Xeno bases in the Independent World systems of Hudson and Kepler. Here the Xenos have been able to operate more freely, with only occasional Liberty Navy patrols and Bounty Hunters to secure the areas. They make hit-and-run attacks into Texas frequently, especially to attack the Junker base at Beaumont and confront Outcasts.\nThe Xenos are currently one of the poorest of all the criminal factions, so they have little resources to buy better ships and weapons. To gain a more stable income stream, they hope to evict the Junkers from Texas, and ultimately New York, and thus control a crucial market for Cardamine.\nThe Xenos’ love of Side Arms has brought them into conflict with Ageira, especially around its Detroit Munitions plant. They also regularly attack Junkers in the Jersey Debris Field of northern New York.",
       "descriptionOg": true,
       "images": [
         "images/wiki/stations/ouray-base-wide.webp",
@@ -1351,7 +2006,7 @@
       ],
       "source": "5d14c3d76561",
       "added": "2026-12-02",
-      "updated": "2026-12-16"
+      "updated": "2026-12-22"
     },
     {
       "id": "pacifica-base",
@@ -1378,10 +2033,35 @@
           "label": "Faction",
           "value": "Unioners",
           "og": true
+        },
+        {
+          "label": "Class",
+          "value": "Unknown",
+          "og": true
+        },
+        {
+          "label": "Gravity",
+          "value": "Partial",
+          "og": true
+        },
+        {
+          "label": "Docking",
+          "value": "Yes",
+          "og": true
+        },
+        {
+          "label": "Amenities",
+          "value": "Limited",
+          "og": true
+        },
+        {
+          "label": "Population",
+          "value": "Unknown",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "CLASS: Unknown\nGRAVITY: Partial\nDOCKING: Yes\nAMENITIES: Limited\nPOPULATION: Unknown",
+      "description": "The history of the Unioners is intimately tied to Alster. The shipyard opened in 412 AS, specializing in commercial transports and heavy lifters. Conditions were appalling in the yards, worker safety being merely a tertiary concern of the owners. Coupled with the excessively long spaceside rotations, the workers’ morale gradually deteriorated until a major accident killed several hundred workers in 512 AS.\nThree months later, the workers formed the Alster Union. Because of their highly specialized skills, the management had no choice but to capitulate to their demands. During the next century the union gradually strengthened and eventually included the dockworkers on the Altona Station above Hamburg. By the end of the 80-Years War, the union demanded increasingly high wages and progressively fewer annual hours. The system was out of balance. Empire Shipping was no longer competitive with Kusari shipbuilders.\nWith the war over, demand for ships plummeted. The bloated headcount of Alster was now a sore point for Rheinland Empire Shipping, desperately trying to restore profitablity. Management was now back in the driver’s seat after almost 200 years of acceding to union demands. They fired tens of thousands and won major concessions from the remaining workers, who lost centuries of gains in a matter of days.\nAs unemployment rocketed towards 30 percent in Hamburg, a radicalized version of the union reformed — more of a revolutionary cell than anything. The presence of Freeport 2 in Bering proved alluring to the nascent Unioner movement of Rheinland during the unsettled times. Following the popular uprising of 702, the station’s population exploded. In 720 the Zoners laid down the ultimatum: Take your criminal activities somewhere else. They would sell basic supplies to the rebels, but no more. So the Unioners carved their Pacifica base out of an asteroid in the Tanner Belt.\nThe Unioners range from Bering to New Berlin. Most of their attacks are focused on the Altona Outpost and the Alster Shipyard in Hamburg, which has alienated them from some of their still employed brethren. The bulk of their Trade Lane raids are directed against Empire Shipping ships traversing the Independent Worlds. Their main commodity is Diamonds, which they run from Kreuzberg to Dawson. Unioners are often spotted buying supplies on Freeport 2.",
       "descriptionOg": true,
       "images": [
         "images/wiki/stations/pacifica-base-wide.webp",
@@ -1389,7 +2069,7 @@
       ],
       "source": "11ab89bc016c",
       "added": "2026-12-02",
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     {
       "id": "padua-base",
@@ -1416,10 +2096,35 @@
           "label": "Faction",
           "value": "Liberty Rogues",
           "og": true
+        },
+        {
+          "label": "Class",
+          "value": "Unknown",
+          "og": true
+        },
+        {
+          "label": "Gravity",
+          "value": "Complete",
+          "og": true
+        },
+        {
+          "label": "Docking",
+          "value": "Yes",
+          "og": true
+        },
+        {
+          "label": "Amenities",
+          "value": "Limited",
+          "og": true
+        },
+        {
+          "label": "Population",
+          "value": "Unknown",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "CLASS: Unknown\nGRAVITY: Complete\nDOCKING: Yes\nAMENITIES: Limited\nPOPULATION: Unknown",
+      "description": "The Rogues are a product of over two centuries of systematic lower-class cleansing that occurred on the Liberty planets of Manhattan, Denver, and Los Angeles. Relocated to the Texas prison system, many of them end up planetside on Houston upon release. Some stayed straight and joined the population scratching out a living. The rest returned to their life of crime, often ending up vaporized by a pursuing Liberty police patrol or back in prison for longer stretches, manning the prison factories that are the economic lifeblood of the Texas System.\nSome say the massive LPI roundups of even minor offenders in Liberty have more to do with staffing these plants cheaply than reducing crime. Fresh out of the incubator of the Texas prison system, they have limited choices. Either they work in the factories of Houston for a pittance, join the Bounty Hunters and hunt down their former brethren, go radical and hook up with the Xenos, or rejoin their former partners in crime. The latter path is the obvious one for most. Simply put, these are not-too-quick opportunists, people willing to do whatever it takes to make a buck and get by until tomorrow. Usually they end up taking the fall for anything illegal that occurs in Liberty, whether they were involved or not.\nThe Rogues are generally a disorganized lot. They are responsible for most of the Trade Lane attacks in Liberty space and the adjacent Independent Worlds, usually operating in groups of only two or three ships, without much grasp of advanced tactics. They also provide shelter for the Outcasts in exchange for Cardamine. Recently they have become the smugglers for much of the Cardamine in Liberty space, supplementing or even replacing the Outcasts on certain high-risk routes. This has made them accomplices to the most persecuted criminal group in Liberty space. They admire the Outcasts, wishing they could be as smart and careful as the Edge World faction. But they regard the LPI as their ultimate masters, perhaps aware that soon they will probably be under the LPI’s thumb once again.\nThe primary Rogue base is Buffalo, deep within the confines of the Badlands of New York. Secondary bases are in the Whitney Asteroid Field in California, the Reppu Cloud in Galileo, the Corcovado Field in Cortez, and the Wrangell Field in Hudson. Rogues are frequent visitors to Junker and Lane Hacker bases.",
       "descriptionOg": true,
       "images": [
         "images/wiki/stations/padua-base-wide.webp",
@@ -1427,7 +2132,7 @@
       ],
       "source": "5d14c3d76561",
       "added": "2026-12-08",
-      "updated": "2026-12-16"
+      "updated": "2026-12-22"
     },
     {
       "id": "prison-station-mitchell",
@@ -1454,10 +2159,35 @@
           "label": "Faction",
           "value": "Liberty Navy",
           "og": true
+        },
+        {
+          "label": "Class",
+          "value": "Tantalus",
+          "og": true
+        },
+        {
+          "label": "Gravity",
+          "value": "Complete",
+          "og": true
+        },
+        {
+          "label": "Docking",
+          "value": "Restricted",
+          "og": true
+        },
+        {
+          "label": "Amenities",
+          "value": "Limited",
+          "og": true
+        },
+        {
+          "label": "Population",
+          "value": "Unknown",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "CLASS: Tantalus\nGRAVITY: Complete\nDOCKING: Restricted\nAMENITIES: Limited\nPOPULATION: Unknown",
+      "description": "The LCI Mitchell is a prison ship operated by the Liberty Security Force (LSF).",
       "descriptionOg": true,
       "images": [
         "images/wiki/stations/prison-station-mitchell-wide.webp",
@@ -1465,7 +2195,7 @@
       ],
       "source": "62039c68d48a",
       "added": "2026-12-15",
-      "updated": "2026-12-16"
+      "updated": "2026-12-22"
     },
     {
       "id": "pueblo-station",
@@ -1492,10 +2222,35 @@
           "label": "Faction",
           "value": "Ageira Technologies",
           "og": true
+        },
+        {
+          "label": "Class",
+          "value": "CLASSIFIED",
+          "og": true
+        },
+        {
+          "label": "Gravity",
+          "value": "CLASSIFIED",
+          "og": true
+        },
+        {
+          "label": "Docking",
+          "value": "CLASSIFIED",
+          "og": true
+        },
+        {
+          "label": "Amenities",
+          "value": "CLASSIFIED",
+          "og": true
+        },
+        {
+          "label": "Population",
+          "value": "CLASSIFIED",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "CLASS: CLASSIFIED\nGRAVITY: CLASSIFIED\nDOCKING: CLASSIFIED\nAMENITIES: CLASSIFIED\nPOPULATION: CLASSIFIED\n>>>HIGH SECURITY<<<",
+      "description": ">>>HIGH SECURITY<<<\n\nAgeira Technologies manufacturing facility. Notice: All ships should be aware that Ageira Technologies facilities are protected by private security authorized to use deadly force against any deviation from standard flight procedures.",
       "descriptionOg": true,
       "images": [
         "images/wiki/stations/pueblo-station-wide.webp",
@@ -1503,7 +2258,7 @@
       ],
       "source": "b8865911f1bc",
       "added": "2026-12-15",
-      "updated": "2026-12-16"
+      "updated": "2026-12-22"
     },
     {
       "id": "rochester-base",
@@ -1549,10 +2304,35 @@
               "href": "#/wiki/ships/mule"
             }
           ]
+        },
+        {
+          "label": "Class",
+          "value": "Unknown",
+          "og": true
+        },
+        {
+          "label": "Gravity",
+          "value": "Unknown",
+          "og": true
+        },
+        {
+          "label": "Docking",
+          "value": "Unknown",
+          "og": true
+        },
+        {
+          "label": "Amenities",
+          "value": "Unknown",
+          "og": true
+        },
+        {
+          "label": "Population",
+          "value": "Unknown",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "CLASS: Unknown\nGRAVITY: Unknown\nDOCKING: Unknown\nAMENITIES: Unknown\nPOPULATION: Unknown",
+      "description": "Where there’s junk, there are the Junkers. They’ve been around since the earliest days of the Trade Lanes. Descended from the working classes, they developed within the House systems as a sort of necessary evil, handling the dirty work that no one else would. They do well salvaging valuable materials from the ever-increasing debris fields throughout Sirius, with the notable exception of Kusari. To this day they remain held at bay by the Hogosha.\nAnyone who deals with Junkers knows they live by a strict code; if you’re not a Junker, you’re not part of the family. A Junker will double-cross you without a second thought, and they’re fiercely protective of each other. Most House corporations consider the Junkers to be simple criminals, but Junkers will occasionally do favors for the police, turning in the odd, mid-level criminal or letting them know about the occasional drug shipment. So despite some harassment, the police stop short of shutting them down. The infrequent police cleanup operations are little more than exercises in public relations, though there’s no love lost between the two groups.\nThe Junkers make their official money from salvaging debris within the fields, but also have a good deal going with various criminals, who like their “no questions asked” policy. Tolerated by the governments, Junkers sometimes deal in contraband, but they are extremely hard to catch red-handed. They are frequently patronized by the criminal element for the refuge they offer within the often hostile territory of House capital systems.\nLiberty has two groups: a major population in the New York System, and a smaller enclave in Texas. The Junker base of operations in New London is located near the shipyards within the Southampton Debris Field. In New Berlin they scavenge the remaining pockets of industrial waste and scrap within the asteroid fields. Their latest foray is a departure — a base in the Border Worlds. Attracted by the ALG operation in Sigma-13, they have set up shop near the facility and do most of the dirty work, picking off the best loot from the old ships for themselves. It also serves as a convenient launching point for Cardamine and Artifact runs into New Berlin. Long-distance smuggling is new for the faction, which is still perfecting this skill.",
       "descriptionOg": true,
       "images": [
         "images/wiki/stations/rochester-base-wide.webp",
@@ -1560,7 +2340,7 @@
       ],
       "source": "cebd5e027859",
       "added": "2026-12-11",
-      "updated": "2026-12-16"
+      "updated": "2026-12-22"
     },
     {
       "id": "san-diego-border-station",
@@ -1587,10 +2367,35 @@
           "label": "Faction",
           "value": "Liberty Police, Inc.",
           "og": true
+        },
+        {
+          "label": "Class",
+          "value": "Tyrell",
+          "og": true
+        },
+        {
+          "label": "Gravity",
+          "value": "Complete",
+          "og": true
+        },
+        {
+          "label": "Docking",
+          "value": "Yes",
+          "og": true
+        },
+        {
+          "label": "Amenities",
+          "value": "Yes",
+          "og": true
+        },
+        {
+          "label": "Population",
+          "value": "150",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "CLASS: Tyrell\nGRAVITY: Complete\nDOCKING: Yes\nAMENITIES: Yes\nPOPULATION: 150",
+      "description": "San Diego Border Station monitors the Magellan Jump Gate to stem the rise of criminal activity throughout the area, particularly that of Lane Hackers, Rogues, and Outcasts. The facility is entirely owned and operated by Liberty Police, Inc. (LPI) and its support staff.",
       "descriptionOg": true,
       "images": [
         "images/wiki/stations/san-diego-border-station-wide.webp",
@@ -1598,7 +2403,7 @@
       ],
       "source": "7e76a5d6c594",
       "added": "2026-12-06",
-      "updated": "2026-12-16"
+      "updated": "2026-12-22"
     },
     {
       "id": "skagway-base",
@@ -1625,10 +2430,35 @@
           "label": "Faction",
           "value": "Liberty Rogues",
           "og": false
+        },
+        {
+          "label": "Class",
+          "value": "Leviathan",
+          "og": false
+        },
+        {
+          "label": "Gravity",
+          "value": "Partial",
+          "og": false
+        },
+        {
+          "label": "Docking",
+          "value": "Yes",
+          "og": false
+        },
+        {
+          "label": "Amenities",
+          "value": "Limited",
+          "og": false
+        },
+        {
+          "label": "Population",
+          "value": "Unknown",
+          "og": false
         }
       ],
       "tables": [],
-      "description": "CLASS: Leviathan\nGRAVITY: Partial\nDOCKING: Yes\nAMENITIES: Limited\nPOPULATION: Unknown",
+      "description": "Skagway Base\nNobody leaves Prison Station Mitchell, the Navy says. Skagway is where the ones who did ended up: a hollowed ice rock deep in the Alaska fog, far below the plane and far from the New York gate the Navy watches day and night. The Rogues run it the old way, a cut on everything that passes through and no questions about where it came from.\nTwo trades keep it alive. Freed prisoners are worth more here than anywhere in Liberty, and the Rogues pay for every one brought out of a Navy transport or a cell. Alien artifacts come in through the jump hole from Sigma-13, where the Junkers of Yanagi Depot comb the wrecks for them, and leave again for the collectors of Liberty at many times the price.\nThe Navy knows the base exists. It has never found it in the fog.",
       "descriptionOg": false,
       "images": [
         "images/wiki/stations/skagway-base-wide.webp",
@@ -1636,7 +2466,7 @@
       ],
       "source": "11ab89bc016c",
       "added": "2026-11-20",
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     {
       "id": "trenton-outpost",
@@ -1663,10 +2493,35 @@
           "label": "Faction",
           "value": "Universal Shipping",
           "og": true
+        },
+        {
+          "label": "Class",
+          "value": "Cochrane",
+          "og": true
+        },
+        {
+          "label": "Gravity",
+          "value": "Partial",
+          "og": true
+        },
+        {
+          "label": "Docking",
+          "value": "Yes",
+          "og": true
+        },
+        {
+          "label": "Amenities",
+          "value": "Yes",
+          "og": true
+        },
+        {
+          "label": "Population",
+          "value": "1K",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "CLASS: Cochrane\nGRAVITY: Partial\nDOCKING: Yes\nAMENITIES: Yes\nPOPULATION: 1K",
+      "description": "Trenton Outpost is home to Universal Shipping, one of the Big Three family of Liberty companies that also includes Ageira Technologies and Deep Space Engineering. Universal Shipping made its fortune by gambling on shipping silver from California to Colorado for use in terraforming Los Angeles, long before Jump Gates and Trade Lanes reduced the risk of transporting goods over such long distances. Universal then cemented its reputation as the premiere Liberty shipping company in 181 AS by signing a contract to handle all shipping between Ageira Technologies facilities and Deep Space Engineering construction sites.",
       "descriptionOg": true,
       "images": [
         "images/wiki/stations/trenton-outpost-wide.webp",
@@ -1674,7 +2529,7 @@
       ],
       "source": "69e0ab69207a",
       "added": "2026-10-20",
-      "updated": "2026-12-16"
+      "updated": "2026-12-22"
     },
     {
       "id": "west-point-military-academy",
@@ -1701,10 +2556,35 @@
           "label": "Faction",
           "value": "Liberty Navy",
           "og": true
+        },
+        {
+          "label": "Class",
+          "value": "Military",
+          "og": true
+        },
+        {
+          "label": "Gravity",
+          "value": "CLASSIFIED",
+          "og": true
+        },
+        {
+          "label": "Docking",
+          "value": "CLASSIFIED",
+          "og": true
+        },
+        {
+          "label": "Amenities",
+          "value": "CLASSIFIED",
+          "og": true
+        },
+        {
+          "label": "Population",
+          "value": "CLASSIFIED",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "CLASS: Military\nGRAVITY: CLASSIFIED\nDOCKING: CLASSIFIED\nAMENITIES: CLASSIFIED\nPOPULATION: CLASSIFIED",
+      "description": "West Point Military Academy has been training the best and brightest officers in the Liberty military for over 600 years. The commandant for West Point is currently Admiral Walter Evans, and his staff includes decorated veterans such as Captain Jason Findley and Captain Marcus Walker.",
       "descriptionOg": true,
       "images": [
         "images/wiki/stations/west-point-military-academy-wide.webp",
@@ -1712,7 +2592,7 @@
       ],
       "source": "088666ce2f95",
       "added": "2026-10-26",
-      "updated": "2026-12-16"
+      "updated": "2026-12-22"
     },
     {
       "id": "willard-research-station",
@@ -1750,10 +2630,35 @@
               "href": "#/wiki/ships/wraith"
             }
           ]
+        },
+        {
+          "label": "Class",
+          "value": "Unknown",
+          "og": true
+        },
+        {
+          "label": "Gravity",
+          "value": "Complete",
+          "og": true
+        },
+        {
+          "label": "Docking",
+          "value": "Yes",
+          "og": true
+        },
+        {
+          "label": "Amenities",
+          "value": "Unknown",
+          "og": true
+        },
+        {
+          "label": "Population",
+          "value": "Unknown",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "CLASS: Unknown\nGRAVITY: Complete\nDOCKING: Yes\nAMENITIES: Unknown\nPOPULATION: Unknown",
+      "description": "Willard Research Station operates under the auspices of the Liberty Navy. Its research is classified.",
       "descriptionOg": true,
       "images": [
         "images/wiki/stations/willard-research-station-wide.webp",
@@ -1761,7 +2666,7 @@
       ],
       "source": "035762adb0b4",
       "added": "2026-10-26",
-      "updated": "2026-12-16"
+      "updated": "2026-12-22"
     },
     {
       "id": "yanagi-depot",
@@ -1788,10 +2693,35 @@
           "label": "Faction",
           "value": "Junkers",
           "og": true
+        },
+        {
+          "label": "Class",
+          "value": "Unknown",
+          "og": true
+        },
+        {
+          "label": "Gravity",
+          "value": "Partial",
+          "og": true
+        },
+        {
+          "label": "Docking",
+          "value": "Yes",
+          "og": true
+        },
+        {
+          "label": "Amenities",
+          "value": "Limited",
+          "og": true
+        },
+        {
+          "label": "Population",
+          "value": "Unknown",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "CLASS: Unknown\nGRAVITY: Partial\nDOCKING: Yes\nAMENITIES: Limited\nPOPULATION: Unknown",
+      "description": "Where there’s junk, there are the Junkers. They’ve been around since the earliest days of the Trade Lanes. Descended from the working classes, they developed within the House systems as a sort of necessary evil, handling the dirty work that no one else would. They do well salvaging valuable materials from the ever-increasing debris fields throughout Sirius, with the notable exception of Kusari. To this day they remain held at bay by the Hogosha.\nAnyone who deals with Junkers knows they live by a strict code; if you’re not a Junker, you’re not part of the family. A Junker will double-cross you without a second thought, and they’re fiercely protective of each other. Most House corporations consider the Junkers to be simple criminals, but Junkers will occasionally do favors for the police, turning in the odd, mid-level criminal or letting them know about the occasional drug shipment. So despite some harassment, the police stop short of shutting them down. The infrequent police cleanup operations are little more than exercises in public relations, though there’s no love lost between the two groups.\nThe Junkers make their official money from salvaging debris within the fields, but also have a good deal going with various criminals, who like their “no questions asked” policy. Tolerated by the governments, Junkers sometimes deal in contraband, but they are extremely hard to catch red-handed. They are frequently patronized by the criminal element for the refuge they offer within the often hostile territory of House capital systems.\nLiberty has two groups: a major population in the New York System, and a smaller enclave in Texas. The Junker base of operations in New London is located near the shipyards within the Southampton Debris Field. In New Berlin they scavenge the remaining pockets of industrial waste and scrap within the asteroid fields. Their latest foray is a departure — a base in the Border Worlds. Attracted by the ALG operation in Sigma-13, they have set up shop near the facility and do most of the dirty work, picking off the best loot from the old ships for themselves. It also serves as a convenient launching point for Cardamine and Artifact runs into New Berlin. Long-distance smuggling is new for the faction, which is still perfecting this skill.",
       "descriptionOg": true,
       "images": [
         "images/wiki/stations/yanagi-depot-wide.webp",
@@ -1799,7 +2729,7 @@
       ],
       "source": "cebd5e027859",
       "added": "2026-12-11",
-      "updated": "2026-12-16"
+      "updated": "2026-12-22"
     }
   ]
 }

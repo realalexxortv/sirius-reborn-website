@@ -20,7 +20,8 @@
     { key: 'systems', title: 'Systems', one: 'System' },
     { key: 'planets', title: 'Planets', one: 'Planet' },
     { key: 'stations', title: 'Stations', one: 'Station' },
-    { key: 'weapons', title: 'Weapons', one: 'Weapon' }
+    { key: 'weapons', title: 'Weapons', one: 'Weapon' },
+    { key: 'guides', title: 'Guides', one: 'Guide' }
   ];
 
   // Marks a wiki value taken from the original game's data: a small CD (the game came on one).

@@ -288,7 +288,8 @@
     systems:  { blurb: 'Rebuilt Sirius star systems', cover: 'new-york' },
     planets:  { blurb: 'Landable worlds and uninhabited planets by space', cover: 'planet-manhattan' },
     stations: { blurb: 'Dockable stations, outposts and shipyards by house', cover: 'baltimore-shipyard' },
-    weapons:  { blurb: 'Gun lines, signature Epics, Legendaries, missiles and mines', cover: 'justice' }
+    weapons:  { blurb: 'Gun lines, signature Epics, Legendaries, missiles and mines', cover: 'justice' },
+    guides:   { blurb: 'How the Armory, Legendary Workshop, loot, contracts and ship customization work', cover: 'armory-weapon-engineering' }
   };
 
   function wikiKind(key) { return SR.WIKI_KINDS.filter(function (k) { return k.key === key; })[0]; }
@@ -438,6 +439,19 @@
         } else {
           body = linesHtml;
         }
+      } else if (k.key === 'guides') {
+        body = '<p class="wiki-intro">In-depth pilot guides covering how Sirius Reborn&rsquo;s gameplay systems work.</p>' +
+          '<div class="wiki-guides-list">' + list.map(function (e) {
+            var img = e.images && e.images[0];
+            return '<a class="wiki-guide-card" href="#/wiki/guides/' + encodeURIComponent(e.id) + '">' +
+              (img ? '<img class="wiki-guide-thumb" src="' + esc(img) + '" alt="" loading="lazy">' : '') +
+              '<div class="wiki-guide-body">' +
+                '<h3>' + esc(e.name) + '</h3>' +
+                (e.subtitle ? '<div class="wiki-guide-sub">' + esc(e.subtitle) + '</div>' : '') +
+                (e.summary ? '<p>' + esc(e.summary) + '</p>' : '') +
+                '<span class="wiki-guide-cta">Read guide &rarr;</span>' +
+              '</div></a>';
+          }).join('') + '</div>';
       } else {
         body = '<div class="wiki-grid">' + list.map(function (e) { return wikiCardHtml(k.key, e); }).join('') + '</div>';
       }
@@ -685,8 +699,9 @@
         '</div>';
       }
       var mapSysId = k.key === 'systems' ? e.id : ((k.key === 'planets' || k.key === 'stations') && e.systemId ? e.systemId : '');
-      var entryCls = 'wiki-entry' + (k.key === 'weapons' && e.legendary ? ' wiki-entry-legendary' : k.key === 'weapons' && e.epic ? ' wiki-entry-epic' : '');
+      var entryCls = 'wiki-entry' + (k.key === 'weapons' && e.legendary ? ' wiki-entry-legendary' : k.key === 'weapons' && e.epic ? ' wiki-entry-epic' : k.key === 'guides' ? ' wiki-entry-guide' : '');
       view.innerHTML = '<article class="' + entryCls + '">' +
+        (k.key === 'guides' ? wikiSubNavHtml('guides') : '') +
         '<a class="more back" href="#/wiki/' + k.key + '">' + esc(k.title) + '</a>' +
         (mapSysId ? ' <a class="more" style="margin-left:14px" href="#/map/' + encodeURIComponent(mapSysId) + '">View on Nav Map</a>' : '') +
         (imgs.length ? '<figure class="wiki-hero"><a href="' + esc(imgs[0]) + '" target="_blank" rel="noopener">' +

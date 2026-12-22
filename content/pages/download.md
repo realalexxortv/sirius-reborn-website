@@ -24,7 +24,7 @@ You don't need to have it run on your PC, the launcher takes care of it.
 
 ModDb: https://www.moddb.com/mods/sirius-reborn
 
-NexusMods: coming soon
+NexusMods: https://www.nexusmods.com/freelancer/mods/38
 
 ## Step 3: Install and Play
 

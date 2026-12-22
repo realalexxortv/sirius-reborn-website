@@ -1412,80 +1412,9 @@
         "images/wiki/ships/defender-top.webp",
         "images/wiki/ships/defender-rear.webp"
       ],
-      "source": "2c0aabca0058",
+      "source": "6b919c364f9b",
       "added": "2026-10-20",
-      "updated": "2026-12-16"
-    },
-    {
-      "id": "donnerkeil",
-      "summary": "",
-      "body": "",
-      "hidden": false,
-      "name": "Donnerkeil",
-      "subtitle": "Cruiser · Rheinland Military",
-      "house": "Rheinland",
-      "buyableIn": [],
-      "buyableInOg": true,
-      "soldAt": [],
-      "stats": [
-        {
-          "label": "Class",
-          "value": "Cruiser",
-          "og": true
-        },
-        {
-          "label": "Hull strength",
-          "value": "43,300",
-          "og": true
-        },
-        {
-          "label": "Top speed",
-          "value": "30 m/s",
-          "og": true
-        },
-        {
-          "label": "Cruise speed",
-          "value": "300 m/s",
-          "og": true
-        },
-        {
-          "label": "Power capacity",
-          "value": "50,000",
-          "og": true
-        },
-        {
-          "label": "Power regeneration",
-          "value": "50,000 /s",
-          "og": true
-        },
-        {
-          "label": "Thrust capacity",
-          "value": "1,000",
-          "og": true
-        },
-        {
-          "label": "Cargo hold",
-          "value": "1,000,000 units",
-          "og": true
-        },
-        {
-          "label": "Mass",
-          "value": "5,000",
-          "og": true
-        }
-      ],
-      "tables": [],
-      "description": "",
-      "descriptionOg": false,
-      "images": [
-        "images/wiki/ships/donnerkeil-hero.webp",
-        "images/wiki/ships/donnerkeil-side.webp",
-        "images/wiki/ships/donnerkeil-top.webp",
-        "images/wiki/ships/donnerkeil-rear.webp"
-      ],
-      "source": "c06739d8c743",
-      "added": "2026-11-25",
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     {
       "id": "dragon",
@@ -2176,77 +2105,6 @@
       "source": "bcb4a99f174a",
       "added": "2026-11-25",
       "updated": "2026-12-16"
-    },
-    {
-      "id": "g-tterd-mmerung",
-      "summary": "",
-      "body": "",
-      "hidden": false,
-      "name": "Götterdämmerung",
-      "subtitle": "Capital Ship · Rheinland Military",
-      "house": "Rheinland",
-      "buyableIn": [],
-      "buyableInOg": true,
-      "soldAt": [],
-      "stats": [
-        {
-          "label": "Class",
-          "value": "Capital Ship",
-          "og": true
-        },
-        {
-          "label": "Hull strength",
-          "value": "69,300",
-          "og": true
-        },
-        {
-          "label": "Top speed",
-          "value": "30 m/s",
-          "og": true
-        },
-        {
-          "label": "Cruise speed",
-          "value": "300 m/s",
-          "og": true
-        },
-        {
-          "label": "Power capacity",
-          "value": "50,000",
-          "og": true
-        },
-        {
-          "label": "Power regeneration",
-          "value": "50,000 /s",
-          "og": true
-        },
-        {
-          "label": "Thrust capacity",
-          "value": "1,000",
-          "og": true
-        },
-        {
-          "label": "Cargo hold",
-          "value": "1,000,000 units",
-          "og": true
-        },
-        {
-          "label": "Mass",
-          "value": "100,000",
-          "og": true
-        }
-      ],
-      "tables": [],
-      "description": "",
-      "descriptionOg": false,
-      "images": [
-        "images/wiki/ships/g-tterd-mmerung-hero.webp",
-        "images/wiki/ships/g-tterd-mmerung-side.webp",
-        "images/wiki/ships/g-tterd-mmerung-top.webp",
-        "images/wiki/ships/g-tterd-mmerung-rear.webp"
-      ],
-      "source": "ca6c7312e643",
-      "added": "2026-12-08",
-      "updated": "2026-12-15"
     },
     {
       "id": "hammerhead",
@@ -2944,6 +2802,118 @@
       "updated": "2026-12-16"
     },
     {
+      "id": "night-raven",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Night Raven",
+      "subtitle": "Heavy Fighter · Rheinland Military",
+      "house": "Rheinland",
+      "buyableIn": [
+        "Rheinland space"
+      ],
+      "buyableInOg": false,
+      "soldAt": [
+        {
+          "base": "Battleship Westfalen",
+          "system": "Hamburg"
+        },
+        {
+          "base": "Oder Shipyard",
+          "system": "New Berlin"
+        }
+      ],
+      "stats": [
+        {
+          "label": "Class",
+          "value": "Heavy Fighter",
+          "og": false
+        },
+        {
+          "label": "Hull strength",
+          "value": "9,750",
+          "og": false
+        },
+        {
+          "label": "Shield capacity",
+          "value": "4,303",
+          "og": false
+        },
+        {
+          "label": "Top speed",
+          "value": "80 m/s",
+          "og": false
+        },
+        {
+          "label": "Cruise speed",
+          "value": "300 m/s",
+          "og": false
+        },
+        {
+          "label": "Power capacity",
+          "value": "8,600",
+          "og": false
+        },
+        {
+          "label": "Power regeneration",
+          "value": "860 /s",
+          "og": false
+        },
+        {
+          "label": "Thrust capacity",
+          "value": "1,000",
+          "og": false
+        },
+        {
+          "label": "Cargo hold",
+          "value": "55 units",
+          "og": false
+        },
+        {
+          "label": "Nanobots",
+          "value": "48",
+          "og": false
+        },
+        {
+          "label": "Shield batteries",
+          "value": "48",
+          "og": false
+        },
+        {
+          "label": "Mass",
+          "value": "130",
+          "og": false
+        },
+        {
+          "label": "Hull price",
+          "value": "240,000 credits",
+          "og": false
+        },
+        {
+          "label": "Gun mounts",
+          "value": "4 large, 2 medium",
+          "og": false
+        },
+        {
+          "label": "Turret mounts",
+          "value": "1 medium",
+          "og": false
+        }
+      ],
+      "tables": [],
+      "description": "Night Raven\nAn elite heavy interceptor commissioned by the Rheinland Military at Oder Shipyard as a high-performance strike counterpart to the mainline Valkyrie. Its dark-armored triple-blade wing frame houses a boosted Imperial fusion core feeding six forward weapon mounts and a ventral turret, vented through signature crimson-glowing radiator intakes. Issued only to senior Imperial squadrons and trusted pilots of high standing.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/ships/night-raven-hero.webp",
+        "images/wiki/ships/night-raven-side.webp",
+        "images/wiki/ships/night-raven-top.webp",
+        "images/wiki/ships/night-raven-rear.webp"
+      ],
+      "source": "0485a574c544",
+      "added": "2026-12-22",
+      "updated": "2026-12-22"
+    },
+    {
       "id": "nomad-fighter",
       "summary": "",
       "body": "",
@@ -3139,9 +3109,9 @@
         "images/wiki/ships/patriot-top.webp",
         "images/wiki/ships/patriot-rear.webp"
       ],
-      "source": "8c6273a7d01c",
+      "source": "fbbef738d57c",
       "added": "2026-10-31",
-      "updated": "2026-12-16"
+      "updated": "2026-12-22"
     },
     {
       "id": "percheron",
@@ -4164,6 +4134,148 @@
       "updated": "2026-12-15"
     },
     {
+      "id": "thunderbolt",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Thunderbolt",
+      "subtitle": "Cruiser · Rheinland Military",
+      "house": "Rheinland",
+      "buyableIn": [],
+      "buyableInOg": true,
+      "soldAt": [],
+      "stats": [
+        {
+          "label": "Class",
+          "value": "Cruiser",
+          "og": true
+        },
+        {
+          "label": "Hull strength",
+          "value": "43,300",
+          "og": true
+        },
+        {
+          "label": "Top speed",
+          "value": "30 m/s",
+          "og": true
+        },
+        {
+          "label": "Cruise speed",
+          "value": "300 m/s",
+          "og": true
+        },
+        {
+          "label": "Power capacity",
+          "value": "50,000",
+          "og": true
+        },
+        {
+          "label": "Power regeneration",
+          "value": "50,000 /s",
+          "og": true
+        },
+        {
+          "label": "Thrust capacity",
+          "value": "1,000",
+          "og": true
+        },
+        {
+          "label": "Cargo hold",
+          "value": "1,000,000 units",
+          "og": true
+        },
+        {
+          "label": "Mass",
+          "value": "5,000",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/ships/thunderbolt-hero.webp",
+        "images/wiki/ships/thunderbolt-side.webp",
+        "images/wiki/ships/thunderbolt-top.webp",
+        "images/wiki/ships/thunderbolt-rear.webp"
+      ],
+      "source": "c06739d8c743",
+      "added": "2026-12-22",
+      "updated": "2026-12-22"
+    },
+    {
+      "id": "twilight-of-the-gods",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Twilight of the Gods",
+      "subtitle": "Capital Ship · Rheinland Military",
+      "house": "Rheinland",
+      "buyableIn": [],
+      "buyableInOg": true,
+      "soldAt": [],
+      "stats": [
+        {
+          "label": "Class",
+          "value": "Capital Ship",
+          "og": true
+        },
+        {
+          "label": "Hull strength",
+          "value": "69,300",
+          "og": true
+        },
+        {
+          "label": "Top speed",
+          "value": "30 m/s",
+          "og": true
+        },
+        {
+          "label": "Cruise speed",
+          "value": "300 m/s",
+          "og": true
+        },
+        {
+          "label": "Power capacity",
+          "value": "50,000",
+          "og": true
+        },
+        {
+          "label": "Power regeneration",
+          "value": "50,000 /s",
+          "og": true
+        },
+        {
+          "label": "Thrust capacity",
+          "value": "1,000",
+          "og": true
+        },
+        {
+          "label": "Cargo hold",
+          "value": "1,000,000 units",
+          "og": true
+        },
+        {
+          "label": "Mass",
+          "value": "100,000",
+          "og": true
+        }
+      ],
+      "tables": [],
+      "description": "",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/ships/twilight-of-the-gods-hero.webp",
+        "images/wiki/ships/twilight-of-the-gods-side.webp",
+        "images/wiki/ships/twilight-of-the-gods-top.webp",
+        "images/wiki/ships/twilight-of-the-gods-rear.webp"
+      ],
+      "source": "ca6c7312e643",
+      "added": "2026-12-22",
+      "updated": "2026-12-22"
+    },
+    {
       "id": "valkyrie",
       "summary": "",
       "body": "",
@@ -4267,9 +4379,9 @@
         "images/wiki/ships/valkyrie-top.webp",
         "images/wiki/ships/valkyrie-rear.webp"
       ],
-      "source": "ab993c567108",
+      "source": "8ea59fe74a88",
       "added": "2026-11-06",
-      "updated": "2026-12-15"
+      "updated": "2026-12-22"
     },
     {
       "id": "vulcan",
@@ -4491,12 +4603,12 @@
         },
         {
           "label": "Hull strength",
-          "value": "5,750",
+          "value": "9,000",
           "og": false
         },
         {
           "label": "Shield capacity",
-          "value": "2,297",
+          "value": "4,303",
           "og": false
         },
         {
@@ -4511,47 +4623,47 @@
         },
         {
           "label": "Power capacity",
-          "value": "4,700",
+          "value": "8,200",
           "og": false
         },
         {
           "label": "Power regeneration",
-          "value": "465 /s",
+          "value": "820 /s",
           "og": false
         },
         {
           "label": "Thrust capacity",
-          "value": "1,000",
+          "value": "1,250",
           "og": false
         },
         {
           "label": "Cargo hold",
-          "value": "45 units",
+          "value": "50 units",
           "og": false
         },
         {
           "label": "Nanobots",
-          "value": "30",
+          "value": "46",
           "og": false
         },
         {
           "label": "Shield batteries",
-          "value": "30",
+          "value": "46",
           "og": false
         },
         {
           "label": "Mass",
-          "value": "125",
+          "value": "110",
           "og": false
         },
         {
           "label": "Hull price",
-          "value": "130,000 credits",
+          "value": "230,000 credits",
           "og": false
         },
         {
           "label": "Gun mounts",
-          "value": "3 large, 2 medium",
+          "value": "4 large, 1 medium",
           "og": false
         }
       ],
@@ -4566,7 +4678,7 @@
       ],
       "source": "2eb68a9281c9",
       "added": "2026-12-15",
-      "updated": "2026-12-16"
+      "updated": "2026-12-22"
     }
   ]
 }

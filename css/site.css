@@ -18,8 +18,9 @@
   --ink-3: #9ea8b8;
   --accent: #5cb6ff;
   --panel: #00050b;
-  --sans: "Barlow", "Segoe UI", system-ui, sans-serif;
-  --serif: "Cinzel", "Trajan Pro", Georgia, serif;
+  --sans: "Chakra Petch", "Segoe UI", system-ui, sans-serif;
+  --serif: "Chakra Petch", "Segoe UI", system-ui, sans-serif;
+  --footer-font: "Barlow", "Segoe UI", system-ui, sans-serif;
 }
 
 * { box-sizing: border-box; }
@@ -149,7 +150,7 @@ img { display: block; }
 .nav-gallery  { --glow: #4fa9ff; }
 .nav-about    { --glow: #3fd6e6; }
 .nav-download { --glow: #ff9b3d; }
-.nav-how      { --glow: #4fe08a; }
+.nav-wiki     { --glow: #4fe08a; }
 .nav-roadmap  { --glow: #ff6e82; }
 .nav-map      { --glow: #38d9ff; }
 
@@ -1116,6 +1117,7 @@ img { display: block; }
 .site-footer {
   position: fixed; left: 0; right: 0; bottom: 0; z-index: 3;
   padding-top: 26px;
+  font-family: var(--footer-font);
   background: linear-gradient(to top, #02040a 0, #02040af0 calc(100% - 26px), #02040a00 100%);
 }
 .footer-inner { width: min(var(--col), 100% - 32px); margin: 0 auto; }
@@ -1221,7 +1223,7 @@ img { display: block; }
   padding: 6px 4px 10px;
   max-width: 560px; margin: 0 auto;
 }
-.compact .nav-download, .compact .nav-how { grid-column: 1 / -1; justify-self: center; width: 50%; }
+.compact .nav-download, .compact .nav-wiki { grid-column: 1 / -1; justify-self: center; width: 50%; }
 
 .compact .panel { --fs: .5; margin: 0; width: auto; min-height: 0; }
 .compact .panel-head {

@@ -317,6 +317,9 @@
     return '<nav class="wiki-subtabs" aria-label="Weapons views">' +
       '<a href="#/wiki/weapons"' + (active === 'list' ? ' aria-current="page"' : '') + '>All Weapons</a>' +
       '<a class="wiki-subtab-epic" href="#/wiki/weapons/affixes"' + (active === 'affixes' ? ' aria-current="page"' : '') + '>Affixes</a>' +
+      '<a class="wiki-subtab-cores" href="#/wiki/weapons/cores"' + (active === 'cores' ? ' aria-current="page"' : '') + '>Cores</a>' +
+      '<a class="wiki-subtab-stabilizers" href="#/wiki/weapons/stabilizers"' + (active === 'stabilizers' ? ' aria-current="page"' : '') + '>Stabilizers</a>' +
+      '<a class="wiki-subtab-protocols" href="#/wiki/weapons/protocols"' + (active === 'protocols' ? ' aria-current="page"' : '') + '>Protocols</a>' +
     '</nav>';
   }
 
@@ -493,6 +496,107 @@
     });
   }
 
+  var armoryCache = null;
+  function loadArmory() {
+    return armoryCache || (armoryCache = getJSON('content/wiki/armory.json').catch(function () {
+      return { cores: [], stabilizers: [], protocols: [] };
+    }));
+  }
+
+  function armoryParagraphsHtml(text) {
+    return String(text || '').split(/\n\n+/).map(function (p) { return p.trim(); }).filter(Boolean).map(function (p) {
+      return '<p class="wiki-armory-body">' + esc(p).replace(/\n/g, '<br>') + '</p>';
+    }).join('');
+  }
+
+  function armoryRarityClass(rarity) {
+    return 'rarity-' + String(rarity || 'common').toLowerCase().replace(/[^a-z0-9]+/g, '');
+  }
+
+  function renderWikiArmory(section) {
+    var meta = {
+      cores: {
+        title: 'Weapon Cores',
+        intro: 'Offense and Utility Weapon Cores install into weapon sockets at the Hangar Armory Workbench. Each craft advances a core from Grade I to Grade V (or Grade VI Overclocked) while spending Frame Tolerance. Tractoring cores deposits them straight into your Armory bank with zero cargo volume.'
+      },
+      stabilizers: {
+        title: 'Armory Stabilizers',
+        intro: 'Optional modifiers slotted to the left of the core selector on the Armory Workbench. A Stabilizer is consumed alongside your next core craft to protect Frame Tolerance, preserve roll percentiles, mutate cores, weld a core into the frame, or overclock a core past Grade V.'
+      },
+      protocols: {
+        title: 'Armory Protocols',
+        intro: 'Macro weapon operations slotted to the right of the core selector on the Armory Workbench. Protocols extract cores, recalibrate rolled values, strip unwanted cores, rewire socket layouts, transfer mods to a higher-Mark chassis, or duplicate a finished weapon.'
+      }
+    }[section];
+    setHead(meta.title, 'Sirius Wiki · Weapons', meta.title + ' | Wiki');
+    return loadArmory().then(function (armory) {
+      var content = '';
+      if (section === 'cores') {
+        var list = armory.cores || [];
+        var sides = [
+          { key: 'Offense', title: 'Offense Cores', cls: 'wiki-armory-offense', note: 'Install into the left-hand Offense sockets of the Workbench.' },
+          { key: 'Utility', title: 'Utility Cores', cls: 'wiki-armory-utility', note: 'Install into the right-hand Utility sockets of the Workbench.' }
+        ];
+        content = sides.map(function (s) {
+          var items = list.filter(function (c) { return c.side === s.key; });
+          if (!items.length) return '';
+          var cards = items.map(function (c) {
+            var grades = (c.grades || []).map(function (g) {
+              var oc = g.grade === 'OC' ? ' is-oc' : '';
+              return '<span class="wiki-armory-grade' + oc + '"><b>' + esc(g.grade) + '</b> ' + esc(g.range) + '</span>';
+            }).join('');
+            var leadText = String(c.description || '').split(/\n\n+/)[0] || '';
+            return '<article class="wiki-armory-card ' + s.cls + '">' +
+              (c.icon ? '<img class="wiki-armory-icon" src="' + esc(c.icon) + '" alt="" loading="lazy">' : '') +
+              '<div class="wiki-armory-main">' +
+                '<div class="wiki-armory-head">' +
+                  '<div class="wiki-armory-title">' +
+                    (c.code ? '<span class="wiki-armory-code">' + esc(c.code) + '</span>' : '') +
+                    '<h3>' + esc(c.name) + '</h3>' +
+                  '</div>' +
+                  '<div class="wiki-armory-badges">' +
+                    '<span class="wiki-armory-badge ' + s.cls + '">' + esc(c.side) + '</span>' +
+                    '<span class="wiki-armory-badge ' + armoryRarityClass(c.rarity) + '">' + esc(c.rarity) + '</span>' +
+                  '</div>' +
+                '</div>' +
+                (leadText ? '<p class="wiki-armory-body">' + esc(leadText) + '</p>' : '') +
+                (grades ? '<div class="wiki-armory-grades">' + grades + '</div>' : '') +
+                (c.source ? '<p class="wiki-armory-source"><b>Where to find:</b> ' + esc(c.source) + '</p>' : '') +
+              '</div></article>';
+          }).join('');
+          return '<section class="wiki-armory-group">' +
+            '<div class="wiki-armory-group-head"><h2>' + esc(s.title) + ' <span>' + items.length + '</span></h2>' +
+            '<p>' + esc(s.note) + '</p></div>' +
+            '<div class="wiki-armory-list">' + cards + '</div></section>';
+        }).join('');
+      } else {
+        var list2 = armory[section] || [];
+        var cards2 = list2.map(function (it) {
+          var rCls = armoryRarityClass(it.rarity);
+          return '<article class="wiki-armory-card ' + rCls + '">' +
+            (it.icon ? '<img class="wiki-armory-icon" src="' + esc(it.icon) + '" alt="" loading="lazy">' : '') +
+            '<div class="wiki-armory-main">' +
+              '<div class="wiki-armory-head">' +
+                '<h3>' + esc(it.name) + '</h3>' +
+                '<div class="wiki-armory-badges">' +
+                  '<span class="wiki-armory-badge ' + rCls + '">' + esc(it.rarity) + '</span>' +
+                '</div>' +
+              '</div>' +
+              (it.summary ? '<p class="wiki-armory-summary">' + esc(it.summary) + '</p>' : '') +
+              armoryParagraphsHtml(it.description) +
+              (it.source ? '<p class="wiki-armory-source"><b>Where to find:</b> ' + esc(it.source) + '</p>' : '') +
+            '</div></article>';
+        }).join('');
+        content = cards2 ? '<div class="wiki-armory-list">' + cards2 + '</div>' : '';
+      }
+      view.innerHTML = '<div class="wiki">' +
+        wikiSubNavHtml('weapons') +
+        wikiWeaponSubtabsHtml(section) +
+        '<p class="wiki-intro">' + esc(meta.intro) + '</p>' +
+        (content || '<p class="empty">Nothing here yet.</p>') + '</div>';
+    });
+  }
+
   function ogValue(row) {
     var val = Array.isArray(row.links) && row.links.length
       ? row.links.map(function (it) {
@@ -657,7 +761,12 @@
     else if (parts[0] === 'news' && parts[1]) job = renderPost(parts[1]);
     else if (parts[0] === 'roadmap') { navKey = 'roadmap'; job = renderRoadmap(); }
     else if (parts[0] === 'map') { navKey = 'map'; job = renderMap(parts[1]); }
-    else if (parts[0] === 'wiki') { navKey = 'wiki'; job = parts[1] === 'weapons' && parts[2] === 'affixes' ? renderWikiAffixes() : parts[2] ? renderWikiEntry(parts[1], parts[2]) : renderWiki(parts[1]); }
+    else if (parts[0] === 'wiki') {
+      navKey = 'wiki';
+      if (parts[1] === 'weapons' && parts[2] === 'affixes') job = renderWikiAffixes();
+      else if (parts[1] === 'weapons' && (parts[2] === 'cores' || parts[2] === 'stabilizers' || parts[2] === 'protocols')) job = renderWikiArmory(parts[2]);
+      else job = parts[2] ? renderWikiEntry(parts[1], parts[2]) : renderWiki(parts[1]);
+    }
     else if (SR.PAGES.indexOf(parts[0]) >= 0) { navKey = parts[0]; job = renderPage(parts[0]); }
     else job = Promise.resolve(renderNotFound());
 

@@ -1,0 +1,409 @@
+{
+  "cores": [
+    {
+      "id": "affix_muzzle_velocity",
+      "code": "BS",
+      "name": "Bolt Speed Core",
+      "side": "Offense",
+      "rarity": "Uncommon",
+      "icon": "images/wiki/armory/weaponcore_offense.webp",
+      "summary": "+3–25% Bolt Speed (Offense)",
+      "description": "Offense Weapon Core. Install or upgrade on any gun at the Hangar Armory Workbench (zero cargo volume).\n\nBolt Speed by Grade:\nI: +3–5%  ·  II: +6–10%  ·  III: +11–15%  ·  IV: +16–20%  ·  V: +21–25%  ·  OC: +28%",
+      "source": "Drops from d1+ enemy kills (1–2 at d8+), hidden loot wrecks (2–3 at d8+), and the Extract Protocol.",
+      "grades": [
+        {
+          "grade": "I",
+          "range": "+3–5%"
+        },
+        {
+          "grade": "II",
+          "range": "+6–10%"
+        },
+        {
+          "grade": "III",
+          "range": "+11–15%"
+        },
+        {
+          "grade": "IV",
+          "range": "+16–20%"
+        },
+        {
+          "grade": "V",
+          "range": "+21–25%"
+        },
+        {
+          "grade": "OC",
+          "range": "+28%"
+        }
+      ]
+    },
+    {
+      "id": "affix_hull_damage",
+      "code": "HD",
+      "name": "Hull Damage Core",
+      "side": "Offense",
+      "rarity": "Uncommon",
+      "icon": "images/wiki/armory/weaponcore_offense.webp",
+      "summary": "+2–22% Hull Damage (Offense)",
+      "description": "Offense Weapon Core. Install or upgrade on any gun at the Hangar Armory Workbench (zero cargo volume).\n\nHull Damage by Grade:\nI: +2–4%  ·  II: +5–8%  ·  III: +9–12%  ·  IV: +13–16%  ·  V: +17–22%  ·  OC: +25%",
+      "source": "Drops from d1+ enemy kills (1–2 at d8+), hidden loot wrecks (2–3 at d8+), and the Extract Protocol.",
+      "grades": [
+        {
+          "grade": "I",
+          "range": "+2–4%"
+        },
+        {
+          "grade": "II",
+          "range": "+5–8%"
+        },
+        {
+          "grade": "III",
+          "range": "+9–12%"
+        },
+        {
+          "grade": "IV",
+          "range": "+13–16%"
+        },
+        {
+          "grade": "V",
+          "range": "+17–22%"
+        },
+        {
+          "grade": "OC",
+          "range": "+25%"
+        }
+      ]
+    },
+    {
+      "id": "affix_refire_rate",
+      "code": "RF",
+      "name": "Refire Rate Core",
+      "side": "Offense",
+      "rarity": "Uncommon",
+      "icon": "images/wiki/armory/weaponcore_offense.webp",
+      "summary": "+2–18% Refire Rate (Offense)",
+      "description": "Offense Weapon Core. Install or upgrade on any gun at the Hangar Armory Workbench (zero cargo volume).\n\nRefire Rate by Grade:\nI: +2–3%  ·  II: +4–6%  ·  III: +7–10%  ·  IV: +11–14%  ·  V: +15–18%  ·  OC: +21%",
+      "source": "Drops from d1+ enemy kills (1–2 at d8+), hidden loot wrecks (2–3 at d8+), and the Extract Protocol.",
+      "grades": [
+        {
+          "grade": "I",
+          "range": "+2–3%"
+        },
+        {
+          "grade": "II",
+          "range": "+4–6%"
+        },
+        {
+          "grade": "III",
+          "range": "+7–10%"
+        },
+        {
+          "grade": "IV",
+          "range": "+11–14%"
+        },
+        {
+          "grade": "V",
+          "range": "+15–18%"
+        },
+        {
+          "grade": "OC",
+          "range": "+21%"
+        }
+      ]
+    },
+    {
+      "id": "affix_shield_damage",
+      "code": "SD",
+      "name": "Shield Damage Core",
+      "side": "Offense",
+      "rarity": "Uncommon",
+      "icon": "images/wiki/armory/weaponcore_offense.webp",
+      "summary": "+2–22% Shield Damage (Offense)",
+      "description": "Offense Weapon Core. Install or upgrade on any gun at the Hangar Armory Workbench (zero cargo volume).\n\nShield Damage by Grade:\nI: +2–4%  ·  II: +5–8%  ·  III: +9–12%  ·  IV: +13–16%  ·  V: +17–22%  ·  OC: +25%",
+      "source": "Drops from d1+ enemy kills (1–2 at d8+), hidden loot wrecks (2–3 at d8+), and the Extract Protocol.",
+      "grades": [
+        {
+          "grade": "I",
+          "range": "+2–4%"
+        },
+        {
+          "grade": "II",
+          "range": "+5–8%"
+        },
+        {
+          "grade": "III",
+          "range": "+9–12%"
+        },
+        {
+          "grade": "IV",
+          "range": "+13–16%"
+        },
+        {
+          "grade": "V",
+          "range": "+17–22%"
+        },
+        {
+          "grade": "OC",
+          "range": "+25%"
+        }
+      ]
+    },
+    {
+      "id": "affix_condition_wear",
+      "code": "CW",
+      "name": "Condition Wear Core",
+      "side": "Utility",
+      "rarity": "Uncommon",
+      "icon": "images/wiki/armory/weaponcore_utility.webp",
+      "summary": "-6–50% Condition Wear (Utility)",
+      "description": "Utility Weapon Core. Install or upgrade on any gun at the Hangar Armory Workbench (zero cargo volume).\n\nCondition Wear by Grade:\nI: -6–10%  ·  II: -11–18%  ·  III: -19–28%  ·  IV: -29–38%  ·  V: -39–50%  ·  OC: -55%",
+      "source": "Drops from d1+ enemy kills (1–2 at d8+), hidden loot wrecks (2–3 at d8+), and the Extract Protocol.",
+      "grades": [
+        {
+          "grade": "I",
+          "range": "-6–10%"
+        },
+        {
+          "grade": "II",
+          "range": "-11–18%"
+        },
+        {
+          "grade": "III",
+          "range": "-19–28%"
+        },
+        {
+          "grade": "IV",
+          "range": "-29–38%"
+        },
+        {
+          "grade": "V",
+          "range": "-39–50%"
+        },
+        {
+          "grade": "OC",
+          "range": "-55%"
+        }
+      ]
+    },
+    {
+      "id": "affix_energy_cost",
+      "code": "EN",
+      "name": "Energy Cost Core",
+      "side": "Utility",
+      "rarity": "Uncommon",
+      "icon": "images/wiki/armory/weaponcore_utility.webp",
+      "summary": "-2–20% Energy Cost (Utility)",
+      "description": "Utility Weapon Core. Install or upgrade on any gun at the Hangar Armory Workbench (zero cargo volume).\n\nEnergy Cost by Grade:\nI: -2–4%  ·  II: -5–7%  ·  III: -8–11%  ·  IV: -12–15%  ·  V: -16–20%  ·  OC: -23%",
+      "source": "Drops from d1+ enemy kills (1–2 at d8+), hidden loot wrecks (2–3 at d8+), and the Extract Protocol.",
+      "grades": [
+        {
+          "grade": "I",
+          "range": "-2–4%"
+        },
+        {
+          "grade": "II",
+          "range": "-5–7%"
+        },
+        {
+          "grade": "III",
+          "range": "-8–11%"
+        },
+        {
+          "grade": "IV",
+          "range": "-12–15%"
+        },
+        {
+          "grade": "V",
+          "range": "-16–20%"
+        },
+        {
+          "grade": "OC",
+          "range": "-23%"
+        }
+      ]
+    },
+    {
+      "id": "affix_salvage_yield",
+      "code": "SY",
+      "name": "Salvage Yield Core",
+      "side": "Utility",
+      "rarity": "Uncommon",
+      "icon": "images/wiki/armory/weaponcore_utility.webp",
+      "summary": "+1–15% Salvage Yield (Utility)",
+      "description": "Utility Weapon Core. Install or upgrade on any gun at the Hangar Armory Workbench (zero cargo volume).\n\nSalvage Yield by Grade:\nI: +1–2%  ·  II: +3–4%  ·  III: +5–7%  ·  IV: +8–10%  ·  V: +11–15%  ·  OC: +18%",
+      "source": "Drops from d1+ enemy kills (1–2 at d8+), hidden loot wrecks (2–3 at d8+), and the Extract Protocol.",
+      "grades": [
+        {
+          "grade": "I",
+          "range": "+1–2%"
+        },
+        {
+          "grade": "II",
+          "range": "+3–4%"
+        },
+        {
+          "grade": "III",
+          "range": "+5–7%"
+        },
+        {
+          "grade": "IV",
+          "range": "+8–10%"
+        },
+        {
+          "grade": "V",
+          "range": "+11–15%"
+        },
+        {
+          "grade": "OC",
+          "range": "+18%"
+        }
+      ]
+    },
+    {
+      "id": "affix_range",
+      "code": "RG",
+      "name": "Weapon Range Core",
+      "side": "Utility",
+      "rarity": "Uncommon",
+      "icon": "images/wiki/armory/weaponcore_utility.webp",
+      "summary": "+3–25% Weapon Range (Utility)",
+      "description": "Utility Weapon Core. Install or upgrade on any gun at the Hangar Armory Workbench (zero cargo volume).\n\nWeapon Range by Grade:\nI: +3–5%  ·  II: +6–10%  ·  III: +11–15%  ·  IV: +16–20%  ·  V: +21–25%  ·  OC: +28%",
+      "source": "Drops from d1+ enemy kills (1–2 at d8+), hidden loot wrecks (2–3 at d8+), and the Extract Protocol.",
+      "grades": [
+        {
+          "grade": "I",
+          "range": "+3–5%"
+        },
+        {
+          "grade": "II",
+          "range": "+6–10%"
+        },
+        {
+          "grade": "III",
+          "range": "+11–15%"
+        },
+        {
+          "grade": "IV",
+          "range": "+16–20%"
+        },
+        {
+          "grade": "V",
+          "range": "+21–25%"
+        },
+        {
+          "grade": "OC",
+          "range": "+28%"
+        }
+      ]
+    }
+  ],
+  "stabilizers": [
+    {
+      "id": "mod_stabilizer_weld",
+      "name": "Chassis Weld",
+      "rarity": "Epic",
+      "icon": "images/wiki/armory/stabilizer.webp",
+      "summary": "Chance to weld a Grade I-IV core into the frame, freeing its socket",
+      "description": "Attempts to permanently weld an installed Grade I-IV core directly into the weapon's frame instead of upgrading it, freeing its main socket so the gun can hold a 5th stat core.\n\nSuccess chance: 100% at Grade I, 75% at Grade II, 50% at Grade III, 25% at Grade IV. If the weld fails, the core upgrades by +1 Grade as normal. Maximum 1 welded core per weapon.",
+      "source": "Epic Stabilizer pool — d6+ enemy kills and d6+ hidden loot wrecks."
+    },
+    {
+      "id": "mod_stabilizer_flux",
+      "name": "Flux Stabilizer",
+      "rarity": "Rare",
+      "icon": "images/wiki/armory/stabilizer.webp",
+      "summary": "Upgrades +1 Grade and mutates the core into another on the same side",
+      "description": "Upgrades the selected core by +1 Grade while mutating it into a different random core on the same side (Offense to Offense, or Utility to Utility) that is not already installed on the weapon.\n\nGreat for salvaging a weapon that dropped with an unwanted core.",
+      "source": "Rare Stabilizer pool — d3+ enemy kills and hidden loot wrecks."
+    },
+    {
+      "id": "mod_stabilizer",
+      "name": "Frame Stabilizer",
+      "rarity": "Rare",
+      "icon": "images/wiki/armory/stabilizer.webp",
+      "summary": "25% chance to spend 0 Frame Tolerance on the next craft",
+      "description": "Adds a 25% chance that your next core install or upgrade consumes 0 Frame Tolerance, letting you push more upgrades onto the same weapon.\n\nWorks on any Offense, Utility, or Signature Core craft.",
+      "source": "Rare Stabilizer pool — d3+ enemy kills and hidden loot wrecks."
+    },
+    {
+      "id": "mod_stabilizer_harmonic",
+      "name": "Harmonic Stabilizer",
+      "rarity": "Rare",
+      "icon": "images/wiki/armory/stabilizer.webp",
+      "summary": "Preserves your roll percentile when upgrading to the next Grade",
+      "description": "Locks your core's current roll percentile when upgrading to the next Grade. For example, a top-rolled Grade II core becomes a top-rolled Grade III core instead of rolling randomly.\n\nRequires an already-installed Offense or Utility core below Grade V.",
+      "source": "Rare Stabilizer pool — d3+ enemy kills and hidden loot wrecks."
+    },
+    {
+      "id": "mod_stabilizer_overclock",
+      "name": "Overclock Stabilizer",
+      "rarity": "Epic",
+      "icon": "images/wiki/armory/stabilizer.webp",
+      "summary": "Max-rolls (or pushes Grade V to Overclocked); drains all FT & wears to 50%",
+      "description": "High-stakes finishing stabilizer. Guarantees the maximum roll on the next core craft — and when used on a Grade V core, pushes it past factory limits into Grade VI (Overclocked).\n\nDrains all remaining Frame Tolerance to 0 (finalizing the weapon) and wears its condition down to 50%, requiring a repair before full output.",
+      "source": "Epic Stabilizer pool — d6+ enemy kills and d6+ hidden loot wrecks."
+    }
+  ],
+  "protocols": [
+    {
+      "id": "mod_protocol_clone",
+      "name": "Blueprint Clone Protocol",
+      "rarity": "Legendary",
+      "free": false,
+      "icon": "images/wiki/armory/protocol.webp",
+      "summary": "Duplicates the weapon & all mods into Storage; sets both to 0 FT",
+      "description": "Creates an exact duplicate of the selected engineered weapon — copying all cores, Grades, rolls, Chassis Weld, Rewire layout, and Signature Core — and places the copy in Storage.\n\nSets both the original and the clone to 0 Frame Tolerance so neither can be modified or cloned again. Ideal for building matched pairs across fighter hardpoints.",
+      "source": "Ultra-rare d10+ enemy drop (scales with Outrank) and d10+ Outer Worlds loot wrecks."
+    },
+    {
+      "id": "mod_protocol_calibration",
+      "name": "Calibration Protocol",
+      "rarity": "Rare",
+      "free": false,
+      "icon": "images/wiki/armory/protocol.webp",
+      "summary": "Rerolls all installed stat values within their Grade ranges (1-12 FT)",
+      "description": "Recalibrates every installed Offense, Utility, and Chassis-Welded core on the weapon, rerolling their stat percentages within their current Grade ranges (Overclocked Grade VI cores remain locked at maximum).\n\nConsumes 1-12 Frame Tolerance. Use this to polish low rolls on a high-Grade weapon.",
+      "source": "Rare Protocol pool — d3+ enemy kills and hidden loot wrecks."
+    },
+    {
+      "id": "mod_protocol_extract",
+      "name": "Extract Protocol",
+      "rarity": "Free",
+      "free": true,
+      "icon": "images/wiki/armory/protocol.webp",
+      "summary": "Destroys the weapon and banks 1-Grade cores per affix + Signature",
+      "description": "Dismantles the selected weapon permanently and recovers its engineered components into your Armory.\n\nEach installed main and welded core yields between 1 and its Grade in matching cores, and any inherent or engineered Signature trait is banked as a Signature Core. Unmodded weapons yield 1 core matched to their weapon family. Always free to use.",
+      "source": "Always available for free on the Armory Workbench."
+    },
+    {
+      "id": "mod_protocol_rechassis",
+      "name": "Re-Chassis Protocol",
+      "rarity": "Epic",
+      "free": false,
+      "icon": "images/wiki/armory/protocol.webp",
+      "summary": "Transfers mods onto an unmodded higher-Mark gun (-1 Grade per core)",
+      "description": "Consumes the selected engineered weapon and transfers all of its cores, Chassis Weld, Rewire layout, and Signature Core onto an unmodded higher-Mark gun of the same weapon line in your Storage.\n\nEach stat core drops by 1 Grade (minimum Grade I) while preserving its roll percentile, and the new chassis starts with half its default Frame Tolerance so you can finish upgrading it.",
+      "source": "Epic Protocol pool — d6+ enemy kills and d6+ hidden loot wrecks."
+    },
+    {
+      "id": "mod_protocol_rewire",
+      "name": "Rewire Protocol",
+      "rarity": "Epic",
+      "free": false,
+      "icon": "images/wiki/armory/protocol.webp",
+      "summary": "Randomly rewires sockets to 3 Offense / 1 Utility or 1 / 3 (8-12 FT)",
+      "description": "Permanently reconfigures the weapon's socket layout from 2 Offense / 2 Utility into either 3 Offense / 1 Utility or 1 Offense / 3 Utility at random (if one side already holds 2 cores, it rewires toward the legal layout).\n\nConsumes 8-12 Frame Tolerance and can only be used once per weapon.",
+      "source": "Epic Protocol pool — d6+ enemy kills and d6+ hidden loot wrecks."
+    },
+    {
+      "id": "mod_protocol_strip",
+      "name": "Strip Protocol",
+      "rarity": "Rare",
+      "free": false,
+      "icon": "images/wiki/armory/protocol.webp",
+      "summary": "Removes 1 random main core and refunds its Grade in cores (1-12 FT)",
+      "description": "Removes 1 random main Offense or Utility core from the weapon, freeing its socket, and refunds a number of matching cores equal to the removed core's Grade (e.g., Grade IV refunds 4 cores).\n\nConsumes 1-12 Frame Tolerance. Permanently Chassis-Welded cores cannot be stripped.",
+      "source": "Rare Protocol pool — d3+ enemy kills and hidden loot wrecks."
+    }
+  ]
+}

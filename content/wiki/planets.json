@@ -25,17 +25,42 @@
           "label": "Landable",
           "value": "No",
           "og": true
+        },
+        {
+          "label": "Diameter",
+          "value": "9,291 km",
+          "og": true
+        },
+        {
+          "label": "Mass",
+          "value": "3.81 x 10²⁴ kg",
+          "og": true
+        },
+        {
+          "label": "Terrain",
+          "value": "Barren",
+          "og": true
+        },
+        {
+          "label": "Temperature",
+          "value": "-46°C to 43°C",
+          "og": true
+        },
+        {
+          "label": "Escape velocity",
+          "value": "8.03 km/s",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "DIAMETER: 9,291 km\nMASS: 3.81 x 10²⁴ kg\nTERRAIN: Barren\nTEMPERATURE: -46°C to 43°C\nESCAPE VELOCITY: 8.03 km/s\nA bleak moon with no atmosphere to protect it from the meteor strikes that have gouged ragged holes in its crust.",
+      "description": "A bleak moon with no atmosphere to protect it from the meteor strikes that have gouged ragged holes in its crust.",
       "descriptionOg": true,
       "images": [
         "images/wiki/planets/abilene-orbit.webp"
       ],
       "source": "3a553b359a63",
       "added": "2026-12-16",
-      "updated": "2026-12-16"
+      "updated": "2026-12-22"
     },
     {
       "id": "california-minor",
@@ -78,10 +103,35 @@
               "href": "#/wiki/ships/patriot"
             }
           ]
+        },
+        {
+          "label": "Diameter",
+          "value": "3,101 km",
+          "og": true
+        },
+        {
+          "label": "Mass",
+          "value": "2.77 x 10²⁴ kg",
+          "og": true
+        },
+        {
+          "label": "Terrain",
+          "value": "Ice",
+          "og": true
+        },
+        {
+          "label": "Temperature",
+          "value": "-110°C to -12°C",
+          "og": true
+        },
+        {
+          "label": "Escape velocity",
+          "value": "6.7 km/s",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "DIAMETER: 3,101 km\nMASS: 2.77 x 10²⁴ kg\nTERRAIN: Ice\nTEMPERATURE: -110°C to -12°C\nESCAPE VELOCITY: 6.7 km/s",
+      "description": "A small icy planet with an unusually active volcanic system. Previously considered unsuitable for conventional terraforming, Planetform, Inc. has designed a new process to channel the planet’s enormous subterranean stores of geothermal energy. Despite harsh conditions, the potential for jobs has attracted coarse, manual laborers to its few hospitable areas.",
       "descriptionOg": true,
       "images": [
         "images/wiki/planets/california-minor-surface.webp",
@@ -89,7 +139,7 @@
       ],
       "source": "10420576f834",
       "added": "2026-12-16",
-      "updated": "2026-12-21"
+      "updated": "2026-12-22"
     },
     {
       "id": "durango",
@@ -116,17 +166,42 @@
           "label": "Landable",
           "value": "No",
           "og": true
+        },
+        {
+          "label": "Diameter",
+          "value": "1,800 km",
+          "og": true
+        },
+        {
+          "label": "Mass",
+          "value": "0.98 x 10²⁴ kg",
+          "og": true
+        },
+        {
+          "label": "Terrain",
+          "value": "Volcanic",
+          "og": true
+        },
+        {
+          "label": "Temperature",
+          "value": "-23°C to 78°C",
+          "og": true
+        },
+        {
+          "label": "Escape velocity",
+          "value": "1.34 km/s",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "DIAMETER: 1,800 km\nMASS: 0.98 x 10²⁴ kg\nTERRAIN: Volcanic\nTEMPERATURE: -23°C to 78°C\nESCAPE VELOCITY: 1.34 km/s\nA tiny, volcanically active moon incapable of supporting life. Cinder cones will occasionally explode, spewing great plumes of sulfur hundreds of kilometers above the surface.",
+      "description": "A tiny, volcanically active moon incapable of supporting life. Cinder cones will occasionally explode, spewing great plumes of sulfur hundreds of kilometers above the surface.",
       "descriptionOg": true,
       "images": [
         "images/wiki/planets/durango-orbit.webp"
       ],
       "source": "865ac2a88363",
       "added": "2026-12-16",
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     {
       "id": "maine",
@@ -153,17 +228,42 @@
           "label": "Landable",
           "value": "No",
           "og": true
+        },
+        {
+          "label": "Diameter",
+          "value": "5,228 km",
+          "og": true
+        },
+        {
+          "label": "Mass",
+          "value": "2.77 x 10²⁴ kg",
+          "og": true
+        },
+        {
+          "label": "Terrain",
+          "value": "Ice",
+          "og": true
+        },
+        {
+          "label": "Temperature",
+          "value": "-88°C to -46°C",
+          "og": true
+        },
+        {
+          "label": "Escape velocity",
+          "value": "4.11 km/s",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "DIAMETER: 5,228 km\nMASS: 2.77 x 10²⁴ kg\nTERRAIN: Ice\nTEMPERATURE: -88°C to -46°C\nESCAPE VELOCITY: 4.11 km/s\nAn icy moon with no atmosphere and no resources worth developing. Deep Space Engineering — headquartered on Pittsburgh — will sometimes conduct field tests of new equipment on the planet.",
+      "description": "An icy moon with no atmosphere and no resources worth developing. Deep Space Engineering — headquartered on Pittsburgh — will sometimes conduct field tests of new equipment on the planet.",
       "descriptionOg": true,
       "images": [
         "images/wiki/planets/maine-orbit.webp"
       ],
       "source": "7a61dcf3f7c1",
       "added": "2026-12-16",
-      "updated": "2026-12-19"
+      "updated": "2026-12-22"
     },
     {
       "id": "planet-atka",
@@ -190,17 +290,42 @@
           "label": "Landable",
           "value": "No",
           "og": true
+        },
+        {
+          "label": "Diameter",
+          "value": "13,100 km",
+          "og": true
+        },
+        {
+          "label": "Mass",
+          "value": "6.72 x 10²⁴ kg",
+          "og": true
+        },
+        {
+          "label": "Terrain",
+          "value": "Ice",
+          "og": true
+        },
+        {
+          "label": "Temperature",
+          "value": "-50°C to -10°C",
+          "og": true
+        },
+        {
+          "label": "Escape velocity",
+          "value": "10.02 km/s",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "DIAMETER: 13,100 km\nMASS: 6.72 x 10²⁴ kg\nTERRAIN: Ice\nTEMPERATURE: -50°C to -10°C\nESCAPE VELOCITY: 10.02 km/s\nThe frozen planet of Atka was once targeted to be terraformed by the Liberty government in an attempt to relocate manufacturing and economic undesirables to the Independent Worlds. That plan is currently on hold until the system can be made more secure for commerce.",
+      "description": "The frozen planet of Atka was once targeted to be terraformed by the Liberty government in an attempt to relocate manufacturing and economic undesirables to the Independent Worlds. That plan is currently on hold until the system can be made more secure for commerce.",
       "descriptionOg": true,
       "images": [
         "images/wiki/planets/planet-atka-orbit.webp"
       ],
       "source": "3798bdd93fee",
       "added": "2026-12-16",
-      "updated": "2026-12-16"
+      "updated": "2026-12-22"
     },
     {
       "id": "planet-brazos",
@@ -227,17 +352,32 @@
           "label": "Landable",
           "value": "No",
           "og": true
+        },
+        {
+          "label": "Diameter",
+          "value": "11,282 km",
+          "og": true
+        },
+        {
+          "label": "Mass",
+          "value": "3.72 x 10²⁴ kg",
+          "og": true
+        },
+        {
+          "label": "Escape velocity",
+          "value": "9.67 km/s",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "DIAMETER: 11,282 km\nMASS: 3.72 x 10²⁴ kg\nTERRAIN: N/A\nTEMPERATURE: N/A\nESCAPE VELOCITY: 9.67 km/s\nA relatively small gas planet with no useful resources. The LPI Sugarland prison ship and recycling operation orbits nearby, dumping much of its toxic waste into Brazos’ gravity well.",
+      "description": "A relatively small gas planet with no useful resources. The LPI Sugarland prison ship and recycling operation orbits nearby, dumping much of its toxic waste into Brazos’ gravity well.",
       "descriptionOg": true,
       "images": [
         "images/wiki/planets/planet-brazos-orbit.webp"
       ],
       "source": "3a553b359a63",
       "added": "2026-12-16",
-      "updated": "2026-12-16"
+      "updated": "2026-12-22"
     },
     {
       "id": "planet-cerebus",
@@ -264,17 +404,42 @@
           "label": "Landable",
           "value": "No",
           "og": true
+        },
+        {
+          "label": "Diameter",
+          "value": "11,321 km",
+          "og": true
+        },
+        {
+          "label": "Mass",
+          "value": "5.11 x 10²⁴ kg",
+          "og": true
+        },
+        {
+          "label": "Terrain",
+          "value": "Barren",
+          "og": true
+        },
+        {
+          "label": "Temperature",
+          "value": "-88°C to -46°C",
+          "og": true
+        },
+        {
+          "label": "Escape velocity",
+          "value": "12.81 km/s",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "DIAMETER: 11,321 km\nMASS: 5.11 x 10²⁴ kg\nTERRAIN: Barren\nTEMPERATURE: -88°C to -46°C\nESCAPE VELOCITY: 12.81 km/s\nA medium-sized world of swirling methane clouds locked in a gravitational embrace with its twin, Hades. Scientists have been unable to determine how two similar planets reached their present configuration.",
+      "description": "A medium-sized world of swirling methane clouds locked in a gravitational embrace with its twin, Hades. Scientists have been unable to determine how two similar planets reached their present configuration.",
       "descriptionOg": true,
       "images": [
         "images/wiki/planets/planet-cerebus-orbit.webp"
       ],
       "source": "0ab14ad42357",
       "added": "2026-12-16",
-      "updated": "2026-12-16"
+      "updated": "2026-12-22"
     },
     {
       "id": "planet-chisos",
@@ -301,17 +466,42 @@
           "label": "Landable",
           "value": "No",
           "og": true
+        },
+        {
+          "label": "Diameter",
+          "value": "14,891 km",
+          "og": true
+        },
+        {
+          "label": "Mass",
+          "value": "6.22 x 10²⁴ kg",
+          "og": true
+        },
+        {
+          "label": "Terrain",
+          "value": "Barren",
+          "og": true
+        },
+        {
+          "label": "Temperature",
+          "value": "-69°C to 72°C",
+          "og": true
+        },
+        {
+          "label": "Escape velocity",
+          "value": "13.66 km/s",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "DIAMETER: 14,891 km\nMASS: 6.22 x 10²⁴ kg\nTERRAIN: Barren\nTEMPERATURE: -69°C to 72°C\nESCAPE VELOCITY: 13.66 km/s\nA hellish world of freezing nights and burning days, devoid of any life. Terraforming is impossible and settlement infeasible.",
+      "description": "A hellish world of freezing nights and burning days, devoid of any life. Terraforming is impossible and settlement infeasible.",
       "descriptionOg": true,
       "images": [
         "images/wiki/planets/planet-chisos-orbit.webp"
       ],
       "source": "3a553b359a63",
       "added": "2026-12-16",
-      "updated": "2026-12-16"
+      "updated": "2026-12-22"
     },
     {
       "id": "planet-curacao",
@@ -354,10 +544,35 @@
               "href": "#/wiki/ships/barracuda"
             }
           ]
+        },
+        {
+          "label": "Diameter",
+          "value": "19,443 km",
+          "og": true
+        },
+        {
+          "label": "Mass",
+          "value": "6.98 x 10²⁵ kg",
+          "og": true
+        },
+        {
+          "label": "Terrain",
+          "value": "Terrestrial",
+          "og": true
+        },
+        {
+          "label": "Temperature",
+          "value": "-56°C to 53°C",
+          "og": true
+        },
+        {
+          "label": "Escape velocity",
+          "value": "13.27 km/s",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "DIAMETER: 19,443 km\nMASS: 6.98 x 10²⁵ kg\nTERRAIN: Terrestrial\nTEMPERATURE: -56°C to 53°C\nESCAPE VELOCITY: 13.27 km/s",
+      "description": "Unfettered by colony law, Curacao is run by Orbital Spa and Cruise Lines as a pleasure planet where every whim and decadent urge is fulfilled. The only sound that can be heard over the lapping waves on its fabulous beaches is the tremendous outpouring of credits by its patrons. This is not a planet for the idle vacationer; it was established to cater to the affluent from Manhattan and Los Angeles who, in many cases, have more currency than morals.",
       "descriptionOg": true,
       "images": [
         "images/wiki/planets/planet-curacao-surface.webp",
@@ -365,7 +580,7 @@
       ],
       "source": "4b71d5ea1227",
       "added": "2026-12-16",
-      "updated": "2026-12-21"
+      "updated": "2026-12-22"
     },
     {
       "id": "planet-denver",
@@ -416,17 +631,42 @@
               "href": "#/wiki/ships/startracker"
             }
           ]
+        },
+        {
+          "label": "Diameter",
+          "value": "12,211 km",
+          "og": true
+        },
+        {
+          "label": "Mass",
+          "value": "5.54 x 10²⁴ kg",
+          "og": true
+        },
+        {
+          "label": "Terrain",
+          "value": "Terrestrial",
+          "og": true
+        },
+        {
+          "label": "Temperature",
+          "value": "-88°C to 59.1°C",
+          "og": true
+        },
+        {
+          "label": "Escape velocity",
+          "value": "10.02 km/s",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "DIAMETER: 12,211 km\nMASS: 5.54 x 10²⁴ kg\nTERRAIN: Terrestrial\nTEMPERATURE: -88°C to 59.1°C\nESCAPE VELOCITY: 10.02 km/s",
+      "description": "Denver was originally the home of miners, smelters, and shipyard workers, but these industries eventually collapsed in 600 AS. With the declining long-term water situation in the California System, however, the wealthy elite of Los Angeles began to look elsewhere for a vacation spot and found Denver’s rough, beautiful vistas to be ideal. Emigration from Los Angeles and Manhattan injected new life into the Denver economy, reviving the planet even as the new upper-class assumed control of the local government. Today Cryer Pharmaceuticals maintains a major research lab on Denver, while Ageira Technologies has a planetside headquarters to oversee its interests in the system. Liberty Police, Inc. (LPI) is well paid by Colorado’s new elite to handle security.",
       "descriptionOg": true,
       "images": [
         "images/wiki/planets/planet-denver-orbit.webp"
       ],
       "source": "865ac2a88363",
       "added": "2026-12-16",
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     {
       "id": "planet-gunnison",
@@ -453,17 +693,42 @@
           "label": "Landable",
           "value": "No",
           "og": true
+        },
+        {
+          "label": "Diameter",
+          "value": "10,102 km",
+          "og": true
+        },
+        {
+          "label": "Mass",
+          "value": "4.25 x 10²⁴ kg",
+          "og": true
+        },
+        {
+          "label": "Terrain",
+          "value": "Barren",
+          "og": true
+        },
+        {
+          "label": "Temperature",
+          "value": "-68°C to 43°C",
+          "og": true
+        },
+        {
+          "label": "Escape velocity",
+          "value": "6.88 km/s",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "DIAMETER: 10,102 km\nMASS: 4.25 x 10²⁴ kg\nTERRAIN: Barren\nTEMPERATURE: -68°C to 43°C\nESCAPE VELOCITY: 6.88 km/s\nA desolate, airless planet, pockmarked by craters from stray asteroids.",
+      "description": "A desolate, airless planet, pockmarked by craters from stray asteroids.",
       "descriptionOg": true,
       "images": [
         "images/wiki/planets/planet-gunnison-orbit.webp"
       ],
       "source": "865ac2a88363",
       "added": "2026-12-16",
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     {
       "id": "planet-hades",
@@ -490,17 +755,42 @@
           "label": "Landable",
           "value": "No",
           "og": true
+        },
+        {
+          "label": "Diameter",
+          "value": "12,190 km",
+          "og": true
+        },
+        {
+          "label": "Mass",
+          "value": "5.12 x 10²⁴ kg",
+          "og": true
+        },
+        {
+          "label": "Terrain",
+          "value": "Barren",
+          "og": true
+        },
+        {
+          "label": "Temperature",
+          "value": "-86°C to -42°C",
+          "og": true
+        },
+        {
+          "label": "Escape velocity",
+          "value": "12.83 km/s",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "DIAMETER: 12,190 km\nMASS: 5.12 x 10²⁴ kg\nTERRAIN: Barren\nTEMPERATURE: -86°C to -42°C\nESCAPE VELOCITY: 12.83 km/s\nA medium-sized world of swirling methane clouds locked in a gravitational embrace with its twin, Cerebus. Scientists have been unable to determine how two planets so similar to each other reached their present configuration.",
+      "description": "A medium-sized world of swirling methane clouds locked in a gravitational embrace with its twin, Cerebus. Scientists have been unable to determine how two planets so similar to each other reached their present configuration.",
       "descriptionOg": true,
       "images": [
         "images/wiki/planets/planet-hades-orbit.webp"
       ],
       "source": "0ab14ad42357",
       "added": "2026-12-16",
-      "updated": "2026-12-16"
+      "updated": "2026-12-22"
     },
     {
       "id": "planet-hiran",
@@ -527,17 +817,32 @@
           "label": "Landable",
           "value": "No",
           "og": true
+        },
+        {
+          "label": "Diameter",
+          "value": "18,816 km",
+          "og": true
+        },
+        {
+          "label": "Mass",
+          "value": "6.78 x 10²⁴ kg",
+          "og": true
+        },
+        {
+          "label": "Escape velocity",
+          "value": "15.21 km/s",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "DIAMETER: 18,816 km\nMASS: 6.78 x 10²⁴ kg\nTERRAIN: N/A\nTEMPERATURE: N/A\nESCAPE VELOCITY: 15.21 km/s\nA gas giant with few resources worth the climb out of its steep gravity well, Hiran’s unique composition provides a colorful, vibrant attraction for tourists aboard the nearby Luxury Liner Hawaii.",
+      "description": "A gas giant with few resources worth the climb out of its steep gravity well, Hiran’s unique composition provides a colorful, vibrant attraction for tourists aboard the nearby Luxury Liner Hawaii.",
       "descriptionOg": true,
       "images": [
         "images/wiki/planets/planet-hiran-orbit.webp"
       ],
       "source": "0ab14ad42357",
       "added": "2026-12-16",
-      "updated": "2026-12-16"
+      "updated": "2026-12-22"
     },
     {
       "id": "planet-houston",
@@ -588,17 +893,42 @@
               "href": "#/wiki/ships/startracker"
             }
           ]
+        },
+        {
+          "label": "Diameter",
+          "value": "8,201 km",
+          "og": true
+        },
+        {
+          "label": "Mass",
+          "value": "3.38 x 10²⁴ kg",
+          "og": true
+        },
+        {
+          "label": "Terrain",
+          "value": "Desert",
+          "og": true
+        },
+        {
+          "label": "Temperature",
+          "value": "-88°C to 100°C",
+          "og": true
+        },
+        {
+          "label": "Escape velocity",
+          "value": "9.02 km/s",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "DIAMETER: 8,201 km\nMASS: 3.38 x 10²⁴ kg\nTERRAIN: Desert\nTEMPERATURE: -88°C to 100°C\nESCAPE VELOCITY: 9.02 km/s",
+      "description": "Houston is an arid world whose population consists mostly of what Manhattanites would term the economically undesirable, many of them former inmates of the orbiting prison ships. The cheap labor force has attracted a number of industries, however, including a major Deep Space Engineering manufacturing plant and several factories specializing in Consumer Goods and Construction Machinery. The presence of phosphates in Houston’s alkaline deserts has also produced a booming market in Fertilizers. But Houston’s biggest industry is fueled by its substantial criminal problem, with both the Bounty Hunters Guild and Liberty Police, Inc. (LPI) maintaining their respective local headquarters on the planet.",
       "descriptionOg": true,
       "images": [
         "images/wiki/planets/planet-houston-orbit.webp"
       ],
       "source": "3a553b359a63",
       "added": "2026-12-16",
-      "updated": "2026-12-16"
+      "updated": "2026-12-22"
     },
     {
       "id": "planet-kurile",
@@ -641,10 +971,35 @@
               "href": "#/wiki/ships/falcon"
             }
           ]
+        },
+        {
+          "label": "Diameter",
+          "value": "12,802 km",
+          "og": true
+        },
+        {
+          "label": "Mass",
+          "value": "5.88 x 10²⁴ kg",
+          "og": true
+        },
+        {
+          "label": "Terrain",
+          "value": "Water",
+          "og": true
+        },
+        {
+          "label": "Temperature",
+          "value": "2°C to 38°C",
+          "og": true
+        },
+        {
+          "label": "Escape velocity",
+          "value": "11.83 km/s",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "DIAMETER: 12,802 km\nMASS: 5.88 x 10²⁴ kg\nTERRAIN: Water\nTEMPERATURE: 2°C to 38°C\nESCAPE VELOCITY: 11.83 km/s",
+      "description": "Initially discovered by the Gas Mining Guild (GMG) in 620 AS, the planet Kurile exists in the heart of an astronomical anomaly — a gravitational tidal pool that creates a clear zone in the middle of an otherwise treacherous nebula. The planet itself is entirely covered in water with a saline content so high that it is toxic to almost all known aquatic life elsewhere in Sirius. Despite this, Kurile possesses a single native life form, a microorganism that manages to thrive in its otherwise poisonous oceans. Samura eventually managed to construct a research platform on Kurile as part of an effort to harvest the microorganisms for use as fish food on Junyo — an incredibly success initiative.",
       "descriptionOg": true,
       "images": [
         "images/wiki/planets/planet-kurile-surface.webp",
@@ -652,7 +1007,7 @@
       ],
       "source": "6f12b97445fc",
       "added": "2026-12-16",
-      "updated": "2026-12-16"
+      "updated": "2026-12-22"
     },
     {
       "id": "planet-los-angeles",
@@ -703,17 +1058,42 @@
               "href": "#/wiki/ships/startracker"
             }
           ]
+        },
+        {
+          "label": "Diameter",
+          "value": "8,351 km",
+          "og": true
+        },
+        {
+          "label": "Mass",
+          "value": "3.22 x 10²⁴ kg",
+          "og": true
+        },
+        {
+          "label": "Terrain",
+          "value": "Terrestrial",
+          "og": true
+        },
+        {
+          "label": "Temperature",
+          "value": "-40°C to 45°C",
+          "og": true
+        },
+        {
+          "label": "Escape velocity",
+          "value": "8.98 km/s",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "DIAMETER: 8,351 km\nMASS: 3.22 x 10²⁴ kg\nTERRAIN: Terrestrial\nTEMPERATURE: -40°C to 45°C\nESCAPE VELOCITY: 8.98 km/s",
+      "description": "Mostly covered in deep salt water oceans, Los Angeles was popular among upper-class Manhattanites before terraforming efforts failed during the Great California Drought of 543 AS. The planet’s popularity has resurged with the economic windfall generated by Synth Foods. Synth Foods has perfected an engineered plant matter that can flourish in harsh environments and then processed into Synth Paste. The booming technology market recently induced Ageira Technologies to locate an optical chip plant here.",
       "descriptionOg": true,
       "images": [
         "images/wiki/planets/planet-los-angeles-orbit.webp"
       ],
       "source": "e0f417db8b5f",
       "added": "2026-12-16",
-      "updated": "2026-12-21"
+      "updated": "2026-12-22"
     },
     {
       "id": "planet-manhattan",
@@ -764,10 +1144,35 @@
               "href": "#/wiki/ships/startracker"
             }
           ]
+        },
+        {
+          "label": "Diameter",
+          "value": "12,753 km",
+          "og": true
+        },
+        {
+          "label": "Mass",
+          "value": "5.98 x 10²⁴ kg",
+          "og": true
+        },
+        {
+          "label": "Terrain",
+          "value": "Terrestrial",
+          "og": true
+        },
+        {
+          "label": "Temperature",
+          "value": "-46°C to 43°C",
+          "og": true
+        },
+        {
+          "label": "Escape velocity",
+          "value": "11.27 km/s",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "DIAMETER: 12,753 km\nMASS: 5.98 x 10²⁴ kg\nTERRAIN: Terrestrial\nTEMPERATURE: -46°C to 43°C\nESCAPE VELOCITY: 11.27 km/s",
+      "description": "Founded in the year 1 AS, Manhattan was the first human colony established in the Sirius Sector. Over the last eight centuries it has grown into a teeming world of 220 million people who live and work in a single city that covers the vast majority of the planet. Nearly the entire population is dedicated to the manifest destiny of the Liberty free market, and today Manhattan is the hub of a vast commercial network that stretches into almost every corner of Sirius. While “going to Manhattan” has become a commonly accepted phrase for leaving home to seek your fortune, the cost of living on Manhattan itself is extravagantly high. If a trend is new and exciting — and expensive — then it almost certainly originated here.",
       "descriptionOg": true,
       "images": [
         "images/wiki/planets/planet-manhattan-surface.webp",
@@ -775,7 +1180,7 @@
       ],
       "source": "e18a55acda3c",
       "added": "2026-12-16",
-      "updated": "2026-12-21"
+      "updated": "2026-12-22"
     },
     {
       "id": "planet-mojave",
@@ -802,17 +1207,42 @@
           "label": "Landable",
           "value": "No",
           "og": true
+        },
+        {
+          "label": "Diameter",
+          "value": "10,253 km",
+          "og": true
+        },
+        {
+          "label": "Mass",
+          "value": "4.21 x 10²⁴ kg",
+          "og": true
+        },
+        {
+          "label": "Terrain",
+          "value": "Volcanic",
+          "og": true
+        },
+        {
+          "label": "Temperature",
+          "value": "-62°C to -48°C",
+          "og": true
+        },
+        {
+          "label": "Escape velocity",
+          "value": "10.83 km/s",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "DIAMETER: 10,253 km\nMASS: 4.21 x 10²⁴ kg\nTERRAIN: Volcanic\nTEMPERATURE: -62°C to -48°C\nESCAPE VELOCITY: 10.83 km/s\nA common landmark along the Trade Lane between the New York Jump Gate and Los Angeles, Mojave is an otherwise unremarkable planet without appreciable resources despite traces of volcanic activity.",
+      "description": "A common landmark along the Trade Lane between the New York Jump Gate and Los Angeles, Mojave is an otherwise unremarkable planet without appreciable resources despite traces of volcanic activity.",
       "descriptionOg": true,
       "images": [
         "images/wiki/planets/planet-mojave-orbit.webp"
       ],
       "source": "33176781da65",
       "added": "2026-12-16",
-      "updated": "2026-12-20"
+      "updated": "2026-12-22"
     },
     {
       "id": "planet-pittsburgh",
@@ -855,10 +1285,35 @@
               "href": "#/wiki/ships/rhino"
             }
           ]
+        },
+        {
+          "label": "Diameter",
+          "value": "6,485 km",
+          "og": true
+        },
+        {
+          "label": "Mass",
+          "value": "4.73 x 10²⁴ kg",
+          "og": true
+        },
+        {
+          "label": "Terrain",
+          "value": "Desert",
+          "og": true
+        },
+        {
+          "label": "Temperature",
+          "value": "-38°C to 69°C",
+          "og": true
+        },
+        {
+          "label": "Escape velocity",
+          "value": "9.04 km/s",
+          "og": true
         }
       ],
       "tables": [],
-      "description": "DIAMETER: 6,485 km\nMASS: 4.73 x 10²⁴ kg\nTERRAIN: Desert\nTEMPERATURE: -38°C to 69°C\nESCAPE VELOCITY: 9.04 km/s",
+      "description": "Pittsburgh is covered by a single vast desert, broken only by large rocky outcroppings that have yet to be consumed by the sand. Without any ice asteroids in close proximity, the planet was not considered a good candidate for terraforming and remained sparsely populated until a full-scale mineral survey in 650 AS pinpointed deposits of Boron in the form of borax salts deep within the Corridera Plateau. A mining operation was established on the planet in 660 AS by Deep Space Engineering to exploit these deposits, and it is now the only raw material extraction facility within Liberty space.",
       "descriptionOg": true,
       "images": [
         "images/wiki/planets/planet-pittsburgh-surface.webp",
@@ -866,7 +1321,7 @@
       ],
       "source": "5c970e349405",
       "added": "2026-12-16",
-      "updated": "2026-12-21"
+      "updated": "2026-12-22"
     }
   ]
 }

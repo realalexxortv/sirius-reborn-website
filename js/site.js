@@ -289,7 +289,7 @@
     planets:  { blurb: 'Landable worlds and uninhabited planets by space', cover: 'planet-manhattan' },
     stations: { blurb: 'Dockable stations, outposts and shipyards by house', cover: 'baltimore-shipyard' },
     weapons:  { blurb: 'Gun lines, signature Epics, Legendaries, missiles and mines', cover: 'justice' },
-    guides:   { blurb: 'How the Armory, Legendary Workshop, loot, contracts and ship customization work', cover: 'armory-weapon-engineering' }
+    guides:   { blurb: 'How Danger levels, the Armory, Legendary Workshop, loot, contracts and ship customization work', cover: 'armory-weapon-engineering' }
   };
 
   function wikiKind(key) { return SR.WIKI_KINDS.filter(function (k) { return k.key === key; })[0]; }
@@ -527,6 +527,12 @@
     return 'rarity-' + String(rarity || 'common').toLowerCase().replace(/[^a-z0-9]+/g, '');
   }
 
+  function armorySourceHtml(text) {
+    return esc(text).replace(/Danger\s+\d+\+/g, function (m) {
+      return '<a class="wiki-inline-link" href="#/wiki/guides/danger-levels">' + m + '</a>';
+    });
+  }
+
   function renderWikiArmory(section) {
     var meta = {
       cores: {
@@ -575,7 +581,7 @@
                 '</div>' +
                 (leadText ? '<p class="wiki-armory-body">' + esc(leadText) + '</p>' : '') +
                 (grades ? '<div class="wiki-armory-grades">' + grades + '</div>' : '') +
-                (c.source ? '<p class="wiki-armory-source"><b>Where to find:</b> ' + esc(c.source) + '</p>' : '') +
+                (c.source ? '<p class="wiki-armory-source"><b>Where to find:</b> ' + armorySourceHtml(c.source) + '</p>' : '') +
               '</div></article>';
           }).join('');
           return '<section class="wiki-armory-group">' +
@@ -598,7 +604,7 @@
               '</div>' +
               (it.summary ? '<p class="wiki-armory-summary">' + esc(it.summary) + '</p>' : '') +
               armoryParagraphsHtml(it.description) +
-              (it.source ? '<p class="wiki-armory-source"><b>Where to find:</b> ' + esc(it.source) + '</p>' : '') +
+              (it.source ? '<p class="wiki-armory-source"><b>Where to find:</b> ' + armorySourceHtml(it.source) + '</p>' : '') +
             '</div></article>';
         }).join('');
         content = cards2 ? '<div class="wiki-armory-list">' + cards2 + '</div>' : '';

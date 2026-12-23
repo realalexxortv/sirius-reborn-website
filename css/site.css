@@ -37,6 +37,7 @@ body {
 
 a { color: inherit; }
 img { display: block; }
+[hidden] { display: none !important; }
 
 /* --------------------------------------------------------------- backdrop */
 

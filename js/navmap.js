@@ -3,6 +3,8 @@
   'use strict';
 
   var esc = SR.escapeHtml;
+  // Shared jump-hole visibility across Universe and System views (hidden by default on load)
+  var showJumpHoles = false;
 
   var HOUSE_COLORS = {
     'Liberty': '#8ccdff',
@@ -354,7 +356,7 @@
             '</select>' +
           '</div>' +
           '<div class="navmap-bar-right">' +
-            (holeLinks.length ? '<label class="navmap-chk"><input type="checkbox" data-layer="holes">Show jump holes</label>' : '') +
+            (holeLinks.length ? '<label class="navmap-chk"><input type="checkbox" data-layer="holes"' + (showJumpHoles ? ' checked' : '') + '>Show jump holes</label>' : '') +
             '<button type="button" class="navmap-btn" data-act="in" title="Zoom in">+</button>' +
             '<button type="button" class="navmap-btn" data-act="out" title="Zoom out">&minus;</button>' +
             '<button type="button" class="navmap-btn" data-act="reset" title="Reset view">Reset</button>' +
@@ -367,7 +369,7 @@
             '<span><i class="dot rebuilt"></i>Rebuilt (click to open)</span>' +
             '<span><i class="dot unbuilt"></i>Not yet rebuilt</span>' +
             '<span><i class="line gate"></i>Jump gate</span>' +
-            (holeLinks.length ? '<span class="navmap-legend-hole" hidden><i class="line hole"></i>Jump hole</span>' : '') +
+            (holeLinks.length ? '<span class="navmap-legend-hole"' + (showJumpHoles ? '' : ' hidden') + '><i class="line hole"></i>Jump hole</span>' : '') +
           '</div>' +
         '</div>' +
       '</div>';
@@ -379,12 +381,13 @@
       if (sel.value) location.hash = '#/map/' + encodeURIComponent(sel.value);
     });
 
-    var showHoles = false;
+    var showHoles = showJumpHoles;
     var holesCb = container.querySelector('.navmap-chk input[data-layer="holes"]');
     var holeLegend = container.querySelector('.navmap-legend-hole');
     if (holesCb) {
+      holesCb.checked = showHoles;
       holesCb.addEventListener('change', function () {
-        showHoles = holesCb.checked;
+        showHoles = showJumpHoles = holesCb.checked;
         if (holeLegend) holeLegend.hidden = !showHoles;
         schedule();
       });
@@ -687,7 +690,7 @@
             '<label class="navmap-chk"><input type="checkbox" data-layer="zones" checked>Zones</label>' +
             '<label class="navmap-chk"><input type="checkbox" data-layer="lanes" checked>Lanes</label>' +
             '<label class="navmap-chk"><input type="checkbox" data-layer="labels" checked>Labels</label>' +
-            (counts.hole ? '<label class="navmap-chk"><input type="checkbox" data-layer="holes">Show jump holes</label>' : '') +
+            (counts.hole ? '<label class="navmap-chk"><input type="checkbox" data-layer="holes"' + (showJumpHoles ? ' checked' : '') + '>Show jump holes</label>' : '') +
             (counts.wreck ? '<label class="navmap-chk"><input type="checkbox" data-layer="wrecks">Show wrecks</label>' : '') +
             '<button type="button" class="navmap-btn" data-act="in" title="Zoom in">+</button>' +
             '<button type="button" class="navmap-btn" data-act="out" title="Zoom out">&minus;</button>' +
@@ -706,16 +709,21 @@
     var canvas = container.querySelector('.navmap-canvas');
     var coordEl = container.querySelector('.navmap-coord');
     var infoEl = container.querySelector('.navmap-info');
-    var layers = { grid: true, zones: true, lanes: true, labels: true, holes: false, wrecks: false };
+    var layers = { grid: true, zones: true, lanes: true, labels: true, holes: showJumpHoles, wrecks: false };
     var hovered = null, selected = null;
 
     container.querySelectorAll('.navmap-chk input').forEach(function (cb) {
+      var initLayer = cb.getAttribute('data-layer');
+      if (initLayer === 'holes') cb.checked = showJumpHoles;
       cb.addEventListener('change', function () {
         var layer = cb.getAttribute('data-layer');
         layers[layer] = cb.checked;
-        if (layer === 'holes' && !cb.checked) {
-          if (selected && selected.type === 'hole') { selected = null; renderInfo(null); }
-          if (hovered && hovered.type === 'hole') hovered = null;
+        if (layer === 'holes') {
+          showJumpHoles = cb.checked;
+          if (!cb.checked) {
+            if (selected && selected.type === 'hole') { selected = null; renderInfo(null); }
+            if (hovered && hovered.type === 'hole') hovered = null;
+          }
         }
         if (layer === 'wrecks' && !cb.checked) {
           if (selected && selected.type === 'wreck') { selected = null; renderInfo(null); }

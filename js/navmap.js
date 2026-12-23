@@ -314,9 +314,10 @@
 
   // ========================================================================= Universe View
   function mountUniverse(container, navData) {
-    var univ = navData.universe || { systems: [], links: [] };
+    var univ = navData.universe || { systems: [], links: [], holeLinks: [] };
     var systems = univ.systems || [];
     var links = univ.links || [];
+    var holeLinks = univ.holeLinks || [];
     var byNick = {};
     var rebuiltList = [];
     systems.forEach(function (s) {
@@ -324,6 +325,11 @@
       if (s.rebuilt) rebuiltList.push(s);
     });
     rebuiltList.sort(function (a, b) { return a.name.localeCompare(b.name); });
+    var gatePairs = {};
+    links.forEach(function (lk) {
+      var a = lk[0].toLowerCase(), b = lk[1].toLowerCase();
+      gatePairs[a < b ? (a + '|' + b) : (b + '|' + a)] = true;
+    });
 
     // Precompute house watermark centres (matching UFLUniverseMap::FScene::HouseNames)
     var houseLabels = MAJOR_HOUSES.map(function (h) {
@@ -348,6 +354,7 @@
             '</select>' +
           '</div>' +
           '<div class="navmap-bar-right">' +
+            (holeLinks.length ? '<label class="navmap-chk"><input type="checkbox" data-layer="holes">Show jump holes</label>' : '') +
             '<button type="button" class="navmap-btn" data-act="in" title="Zoom in">+</button>' +
             '<button type="button" class="navmap-btn" data-act="out" title="Zoom out">&minus;</button>' +
             '<button type="button" class="navmap-btn" data-act="reset" title="Reset view">Reset</button>' +
@@ -360,6 +367,7 @@
             '<span><i class="dot rebuilt"></i>Rebuilt (click to open)</span>' +
             '<span><i class="dot unbuilt"></i>Not yet rebuilt</span>' +
             '<span><i class="line gate"></i>Jump gate</span>' +
+            (holeLinks.length ? '<span class="navmap-legend-hole" hidden><i class="line hole"></i>Jump hole</span>' : '') +
           '</div>' +
         '</div>' +
       '</div>';
@@ -370,6 +378,17 @@
     sel.addEventListener('change', function () {
       if (sel.value) location.hash = '#/map/' + encodeURIComponent(sel.value);
     });
+
+    var showHoles = false;
+    var holesCb = container.querySelector('.navmap-chk input[data-layer="holes"]');
+    var holeLegend = container.querySelector('.navmap-legend-hole');
+    if (holesCb) {
+      holesCb.addEventListener('change', function () {
+        showHoles = holesCb.checked;
+        if (holeLegend) holeLegend.hidden = !showHoles;
+        schedule();
+      });
+    }
 
     var hovered = null;
     var raf = 0;
@@ -491,7 +510,7 @@
         ctx.fillText(hl.name, p[0], p[1]);
       });
 
-      // 5. Jump gate links (jump gates only, no holes)
+      // 5. Jump gate links
       var hovNick = hovered ? hovered.nick.toLowerCase() : '';
       for (var li = 0; li < links.length; li++) {
         var a = byNick[links[li][0].toLowerCase()];
@@ -512,6 +531,49 @@
         ctx.strokeStyle = isHot ? 'rgba(130, 225, 255, 0.95)' : (bothBuilt ? 'rgba(105, 175, 255, 0.78)' : (anyBuilt ? 'rgba(90, 145, 225, 0.42)' : 'rgba(75, 115, 175, 0.22)'));
         ctx.lineWidth = isHot ? 2 : (bothBuilt ? 1.5 : 1.1);
         ctx.beginPath(); ctx.moveTo(pa[0], pa[1]); ctx.lineTo(pb[0], pb[1]); ctx.stroke();
+      }
+
+      // 5b. Jump hole links (hidden by default; bowed gently when a jump gate also links the same pair)
+      if (showHoles && holeLinks.length) {
+        ctx.save();
+        for (var hi = 0; hi < holeLinks.length; hi++) {
+          var ha = byNick[holeLinks[hi][0].toLowerCase()];
+          var hb = byNick[holeLinks[hi][1].toLowerCase()];
+          if (!ha || !hb) continue;
+          var hpa = vp.worldToScreen(ha.x, ha.y);
+          var hpb = vp.worldToScreen(hb.x, hb.y);
+          var hHot = hovNick && (ha.nick.toLowerCase() === hovNick || hb.nick.toLowerCase() === hovNick);
+          var hAny = ha.rebuilt || hb.rebuilt;
+          var hBoth = ha.rebuilt && hb.rebuilt;
+          var ka = ha.nick.toLowerCase(), kb = hb.nick.toLowerCase();
+          var hasGate = !!gatePairs[ka < kb ? (ka + '|' + kb) : (kb + '|' + ka)];
+          var cx = 0, cy = 0;
+          if (hasGate) {
+            var dx = hpb[0] - hpa[0], dy = hpb[1] - hpa[1];
+            var len = Math.hypot(dx, dy) || 1;
+            var bow = Math.min(18, Math.max(9, len * 0.14));
+            cx = (hpa[0] + hpb[0]) * 0.5 - (dy / len) * bow;
+            cy = (hpa[1] + hpb[1]) * 0.5 + (dx / len) * bow;
+          }
+
+          ctx.setLineDash([]);
+          ctx.strokeStyle = hHot ? 'rgba(197, 140, 255, 0.30)' : (hBoth ? 'rgba(175, 115, 245, 0.17)' : 'rgba(155, 100, 225, 0.08)');
+          ctx.lineWidth = hHot ? 5.5 : (hBoth ? 4 : 2.6);
+          ctx.beginPath();
+          ctx.moveTo(hpa[0], hpa[1]);
+          if (hasGate) ctx.quadraticCurveTo(cx, cy, hpb[0], hpb[1]); else ctx.lineTo(hpb[0], hpb[1]);
+          ctx.stroke();
+
+          ctx.setLineDash([6, 5]);
+          ctx.strokeStyle = hHot ? 'rgba(220, 180, 255, 0.96)' : (hBoth ? 'rgba(197, 140, 255, 0.84)' : (hAny ? 'rgba(182, 130, 242, 0.54)' : 'rgba(160, 115, 215, 0.32)'));
+          ctx.lineWidth = hHot ? 2 : (hBoth ? 1.5 : 1.15);
+          ctx.beginPath();
+          ctx.moveTo(hpa[0], hpa[1]);
+          if (hasGate) ctx.quadraticCurveTo(cx, cy, hpb[0], hpb[1]); else ctx.lineTo(hpb[0], hpb[1]);
+          ctx.stroke();
+        }
+        ctx.setLineDash([]);
+        ctx.restore();
       }
 
       // 6. Systems (dimmed unbuilt first, glowing rebuilt on top)
@@ -609,7 +671,7 @@
       if (o.type === 'station' && o.icon) loadImage('images/map/icons/' + o.icon + '.webp', schedule);
     });
 
-    var counts = { planet: 0, station: 0, gate: 0, wreck: 0 };
+    var counts = { planet: 0, station: 0, gate: 0, hole: 0, wreck: 0 };
     objs.forEach(function (o) { if (counts[o.type] != null) counts[o.type]++; });
 
     container.innerHTML =
@@ -625,6 +687,7 @@
             '<label class="navmap-chk"><input type="checkbox" data-layer="zones" checked>Zones</label>' +
             '<label class="navmap-chk"><input type="checkbox" data-layer="lanes" checked>Lanes</label>' +
             '<label class="navmap-chk"><input type="checkbox" data-layer="labels" checked>Labels</label>' +
+            (counts.hole ? '<label class="navmap-chk"><input type="checkbox" data-layer="holes">Show jump holes</label>' : '') +
             (counts.wreck ? '<label class="navmap-chk"><input type="checkbox" data-layer="wrecks">Show wrecks</label>' : '') +
             '<button type="button" class="navmap-btn" data-act="in" title="Zoom in">+</button>' +
             '<button type="button" class="navmap-btn" data-act="out" title="Zoom out">&minus;</button>' +
@@ -643,13 +706,17 @@
     var canvas = container.querySelector('.navmap-canvas');
     var coordEl = container.querySelector('.navmap-coord');
     var infoEl = container.querySelector('.navmap-info');
-    var layers = { grid: true, zones: true, lanes: true, labels: true, wrecks: false };
+    var layers = { grid: true, zones: true, lanes: true, labels: true, holes: false, wrecks: false };
     var hovered = null, selected = null;
 
     container.querySelectorAll('.navmap-chk input').forEach(function (cb) {
       cb.addEventListener('change', function () {
         var layer = cb.getAttribute('data-layer');
         layers[layer] = cb.checked;
+        if (layer === 'holes' && !cb.checked) {
+          if (selected && selected.type === 'hole') { selected = null; renderInfo(null); }
+          if (hovered && hovered.type === 'hole') hovered = null;
+        }
         if (layer === 'wrecks' && !cb.checked) {
           if (selected && selected.type === 'wreck') { selected = null; renderInfo(null); }
           if (hovered && hovered.type === 'wreck') hovered = null;
@@ -668,6 +735,7 @@
             '<div><dt>Planets</dt><dd>' + counts.planet + '</dd></div>' +
             '<div><dt>Stations</dt><dd>' + counts.station + '</dd></div>' +
             '<div><dt>Jump gates</dt><dd>' + counts.gate + '</dd></div>' +
+            (counts.hole ? '<div><dt>Jump holes</dt><dd>' + counts.hole + '</dd></div>' : '') +
             '<div><dt>Trade lanes</dt><dd>' + lanes.length + '</dd></div>' +
             (counts.wreck ? '<div><dt>Wrecks</dt><dd>' + counts.wreck + '</dd></div>' : '') +
           '</dl>' +
@@ -688,8 +756,10 @@
         media = '<div class="navmap-icon-preview"><img src="images/map/icons/' + esc(obj.icon) + '.webp" alt=""></div>';
       }
       var action = '';
-      if (obj.type === 'gate' && obj.destName) {
-        if (obj.destId) {
+      if ((obj.type === 'gate' || obj.type === 'hole') && obj.destName) {
+        if (obj.dest && obj.dest.toLowerCase() === sys.nick.toLowerCase()) {
+          action = '<p class="navmap-dim-note">Shortcut within ' + esc(sys.name) + '</p>';
+        } else if (obj.destId) {
           action = '<a class="navmap-cta" href="#/map/' + encodeURIComponent(obj.destId) + '">Jump to ' + esc(obj.destName) + ' &rarr;</a>';
         } else {
           action = '<p class="navmap-dim-note">Leads to ' + esc(obj.destName) + ' (not yet rebuilt)</p>';
@@ -729,6 +799,7 @@
       var best = null, bestD = 24;
       for (var i = 0; i < objs.length; i++) {
         var o = objs[i];
+        if (o.type === 'hole' && !layers.holes) continue;
         if (o.type === 'wreck' && !layers.wrecks) continue;
         var p = vp.worldToScreen(o.x, o.y);
         var d = Math.hypot(p[0] - sx, p[1] - sy);
@@ -762,7 +833,7 @@
       },
       onClick: function (sx, sy) {
         var hit = pickObject(sx, sy);
-        if (hit && hit === selected && hit.type === 'gate' && hit.destId) {
+        if (hit && hit === selected && (hit.type === 'gate' || hit.type === 'hole') && hit.destId && hit.destId !== sys.id) {
           location.hash = '#/map/' + encodeURIComponent(hit.destId);
           return;
         }
@@ -911,11 +982,12 @@
         if (objs[s0].type === 'sun') { sunPos = objs[s0]; break; }
       }
 
-      var order = { sun: 0, planet: 1, gate: 2, station: 3, wreck: 4 };
+      var order = { sun: 0, planet: 1, gate: 2, hole: 3, station: 4, wreck: 5 };
       var sortedObjs = objs.slice().sort(function (a, b) { return (order[a.type] || 9) - (order[b.type] || 9); });
 
       for (var oi = 0; oi < sortedObjs.length; oi++) {
         var o = sortedObjs[oi];
+        if (o.type === 'hole' && !layers.holes) continue;
         if (o.type === 'wreck' && !layers.wrecks) continue;
         var p = vp.worldToScreen(o.x, o.y);
         var isSel = selected === o;
@@ -977,6 +1049,44 @@
           if (layers.labels) {
             var gLabel = o.destName ? (o.destName + ' Gate') : o.name;
             labels.push({ x: p[0], y: p[1] + 15, text: gLabel, align: 'center', font: '600 11.5px Barlow, sans-serif', size: 12, color: o.destId ? '#8be8ff' : '#b2cce8', prio: isSel || isHov ? 100 : 65, force: isSel || isHov });
+          }
+        } else if (o.type === 'hole') {
+          var hr = 7.5;
+          var sameSys = o.dest && o.dest.toLowerCase() === sys.nick.toLowerCase();
+          var hActive = !!(o.destId || sameSys);
+          ctx.save();
+          ctx.translate(p[0], p[1]);
+          // Soft violet halo
+          ctx.beginPath();
+          ctx.arc(0, 0, hr + 4, 0, Math.PI * 2);
+          ctx.fillStyle = hActive ? 'rgba(197, 140, 255, 0.18)' : 'rgba(165, 120, 220, 0.12)';
+          ctx.fill();
+          // Dashed outer vortex ring
+          ctx.setLineDash([3.5, 2.5]);
+          ctx.beginPath();
+          ctx.arc(0, 0, hr + 2, 0, Math.PI * 2);
+          ctx.strokeStyle = isSel || isHov ? '#e6ccff' : (hActive ? '#c58cff' : '#9c78c8');
+          ctx.lineWidth = isSel || isHov ? 2.0 : 1.5;
+          ctx.stroke();
+          ctx.setLineDash([]);
+          // Dark anomaly core + bright inner rim
+          ctx.beginPath();
+          ctx.arc(0, 0, hr * 0.62, 0, Math.PI * 2);
+          ctx.fillStyle = '#090414';
+          ctx.fill();
+          ctx.strokeStyle = hActive ? '#dcc2ff' : '#b294d8';
+          ctx.lineWidth = 1.4;
+          ctx.stroke();
+          // Pinpoint centre spark
+          ctx.beginPath();
+          ctx.arc(0, 0, 1.5, 0, Math.PI * 2);
+          ctx.fillStyle = hActive ? '#f2e6ff' : '#cbb4e8';
+          ctx.fill();
+          ctx.restore();
+
+          if (layers.labels) {
+            var hLabel = (!sameSys && o.destName) ? (o.destName + ' Hole') : o.name;
+            labels.push({ x: p[0], y: p[1] + 15, text: hLabel, align: 'center', font: '600 11.5px Barlow, sans-serif', size: 12, color: hActive ? '#dcc2ff' : '#b79cd8', prio: isSel || isHov ? 100 : 60, force: isSel || isHov });
           }
         } else if (o.type === 'station') {
           var iconImg = o.icon ? loadImage('images/map/icons/' + o.icon + '.webp') : null;

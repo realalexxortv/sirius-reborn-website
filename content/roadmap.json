@@ -1,8 +1,8 @@
 {
   "phase": "Liberty Release",
   "percent": 95,
-  "release": "Liberty 0.5.7",
-  "date": "2026-12-22",
+  "release": "Liberty 0.5.8",
+  "date": "2026-12-23",
   "areas": [
     {
       "name": "Combat",

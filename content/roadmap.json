@@ -1,7 +1,7 @@
 {
   "phase": "Liberty Release",
-  "percent": 95,
-  "release": "Liberty 0.5.8",
+  "percent": 96,
+  "release": "Liberty 0.5.9",
   "date": "2026-12-23",
   "areas": [
     {

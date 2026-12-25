@@ -1,6 +1,17 @@
 {
   "posts": [
     {
+      "slug": "patch-notes-v0-5-11",
+      "title": "Patch notes: Liberty 0.5.11",
+      "date": "2026-12-25",
+      "tag": "Patch Notes",
+      "image": "images/wiki/systems/sigma-19-sunward.webp",
+      "showImage": true,
+      "excerpt": "Liberty 0.5.11 hotfix fixes missing story mission ships and the 1% health soft-lock, unlocks the Windows borderless cursor in menus, and refines sun sizing across Sirius.",
+      "body": "**New in the game**\n\n*World*\n\n- Stars across Sirius now match the original's sizes, with corona glare and heat zones scaled independently.\n- New York's sun glare is toned down, and the West Point to Norfolk trade lane now runs straight.\n- California's star and Sigma-19's Green Protostar have tuned core and corona proportions.\n\n**New and changed in the [wiki](#/wiki)**\n\n- **[Sigma-19](#/wiki/systems/sigma-19)**: Recalibrated the Green Protostar's core against its wide disc.\n- **[New York](#/wiki/systems/new-york)**: Natural star size with softer sun rays, and a straighter trade lane between West Point and Norfolk.\n- **[California](#/wiki/systems/california)**: Tuned star size and corona proportions.\n- **[Planet Hiran](#/wiki/planets/planet-hiran)**: New in-game shots.\n- **[Planet Hades](#/wiki/planets/planet-hades)**: New in-game shots.\n- **[Planet Cerebus](#/wiki/planets/planet-cerebus)**: New in-game shots.\n- **[Maine](#/wiki/planets/maine)**: New in-game shots.\n- **[Planet Mojave](#/wiki/planets/planet-mojave)**: New in-game shots.\n\n**Bugfixes**\n\n- Prison Ship XT-19, King, and Battleship Unity now spawn reliably, ending the 1% health soft-lock.\n- Windows borderless mode now frees your cursor in menus and stations instead of holding it hostage.\n- Large planets like Planet Atka in Hudson no longer pull the sun's haze off-axis.\n- The Donau ambush cutscene now uses softer cold-white lighting instead of harsh cyan glare.\n- Sirius Launcher now displays the right patch notes for double-digit versions.\n",
+      "draft": true
+    },
+    {
       "slug": "patch-notes-v0-5-10",
       "title": "Patch notes: Liberty 0.5.10",
       "date": "2026-12-25",

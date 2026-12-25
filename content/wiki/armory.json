@@ -302,7 +302,7 @@
       "id": "mod_stabilizer_weld",
       "name": "Chassis Weld",
       "rarity": "Epic",
-      "icon": "images/wiki/armory/stabilizer.webp",
+      "icon": "images/wiki/armory/epic_stabilizer.webp",
       "summary": "Chance to weld a Grade I-IV core into the frame, freeing its socket",
       "description": "Attempts to permanently weld an installed Grade I-IV core directly into the weapon's frame instead of upgrading it, freeing its main socket so the gun can hold a 5th stat core.\n\nSuccess chance: 100% at Grade I, 75% at Grade II, 50% at Grade III, 25% at Grade IV. If the weld fails, the core upgrades by +1 Grade as normal. Maximum 1 welded core per weapon.",
       "source": "Drops from Danger 6+ enemies and Danger 6+ hidden loot wrecks (Independent Worlds, Bretonia, and deeper space)."
@@ -338,7 +338,7 @@
       "id": "mod_stabilizer_overclock",
       "name": "Overclock Stabilizer",
       "rarity": "Epic",
-      "icon": "images/wiki/armory/stabilizer.webp",
+      "icon": "images/wiki/armory/epic_stabilizer.webp",
       "summary": "Max-rolls (or pushes Grade V to Overclocked); drains all FT & wears to 50%",
       "description": "High-stakes finishing stabilizer. Guarantees the maximum roll on the next core craft — and when used on a Grade V core, pushes it past factory limits into Grade VI (Overclocked).\n\nDrains all remaining Frame Tolerance to 0 (finalizing the weapon) and wears its condition down to 50%, requiring a repair before full output.",
       "source": "Drops from Danger 6+ enemies and Danger 6+ hidden loot wrecks (Independent Worlds, Bretonia, and deeper space)."
@@ -350,7 +350,7 @@
       "name": "Blueprint Clone Protocol",
       "rarity": "Legendary",
       "free": false,
-      "icon": "images/wiki/armory/protocol.webp",
+      "icon": "images/wiki/armory/blueprint_protocol.webp",
       "summary": "Duplicates the weapon & all mods into Storage; sets both to 0 FT",
       "description": "Creates an exact duplicate of the selected engineered weapon — copying all cores, Grades, rolls, Chassis Weld, Rewire layout, and Signature Core — and places the copy in Storage.\n\nSets both the original and the clone to 0 Frame Tolerance so neither can be modified or cloned again. Ideal for building matched pairs across fighter hardpoints.",
       "source": "Ultra-rare drop from Danger 10+ enemies in High-to-Deadly space (better odds on jobs above your level) and Danger 10+ hidden loot wrecks."
@@ -360,7 +360,7 @@
       "name": "Calibration Protocol",
       "rarity": "Rare",
       "free": false,
-      "icon": "images/wiki/armory/protocol.webp",
+      "icon": "images/wiki/armory/calibration_protocol.webp",
       "summary": "Rerolls all installed stat values within their Grade ranges (1-12 FT)",
       "description": "Recalibrates every installed Offense, Utility, and Chassis-Welded core on the weapon, rerolling their stat percentages within their current Grade ranges (Overclocked Grade VI cores remain locked at maximum).\n\nConsumes 1-12 Frame Tolerance. Use this to polish low rolls on a high-Grade weapon.",
       "source": "Drops from Danger 3+ enemies (outer Liberty and beyond) and any hidden loot wreck."
@@ -380,7 +380,7 @@
       "name": "Re-Chassis Protocol",
       "rarity": "Epic",
       "free": false,
-      "icon": "images/wiki/armory/protocol.webp",
+      "icon": "images/wiki/armory/rechassis_protocol.webp",
       "summary": "Transfers mods onto an unmodded higher-Mark gun (-1 Grade per core)",
       "description": "Consumes the selected engineered weapon and transfers all of its cores, Chassis Weld, Rewire layout, and Signature Core onto an unmodded higher-Mark gun of the same weapon line in your Storage.\n\nEach stat core drops by 1 Grade (minimum Grade I) while preserving its roll percentile, and the new chassis starts with half its default Frame Tolerance so you can finish upgrading it.",
       "source": "Drops from Danger 6+ enemies and Danger 6+ hidden loot wrecks (Independent Worlds, Bretonia, and deeper space)."
@@ -390,7 +390,7 @@
       "name": "Rewire Protocol",
       "rarity": "Epic",
       "free": false,
-      "icon": "images/wiki/armory/protocol.webp",
+      "icon": "images/wiki/armory/rewire_protocol.webp",
       "summary": "Randomly rewires sockets to 3 Offense / 1 Utility or 1 / 3 (8-12 FT)",
       "description": "Permanently reconfigures the weapon's socket layout from 2 Offense / 2 Utility into either 3 Offense / 1 Utility or 1 Offense / 3 Utility at random (if one side already holds 2 cores, it rewires toward the legal layout).\n\nConsumes 8-12 Frame Tolerance and can only be used once per weapon.",
       "source": "Drops from Danger 6+ enemies and Danger 6+ hidden loot wrecks (Independent Worlds, Bretonia, and deeper space)."
@@ -400,7 +400,7 @@
       "name": "Strip Protocol",
       "rarity": "Rare",
       "free": false,
-      "icon": "images/wiki/armory/protocol.webp",
+      "icon": "images/wiki/armory/strip_protocol.webp",
       "summary": "Removes 1 random main core and refunds its Grade in cores (1-12 FT)",
       "description": "Removes 1 random main Offense or Utility core from the weapon, freeing its socket, and refunds a number of matching cores equal to the removed core's Grade (e.g., Grade IV refunds 4 cores).\n\nConsumes 1-12 Frame Tolerance. Permanently Chassis-Welded cores cannot be stripped.",
       "source": "Drops from Danger 3+ enemies (outer Liberty and beyond) and any hidden loot wreck."

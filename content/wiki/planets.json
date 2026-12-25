@@ -60,7 +60,7 @@
       ],
       "source": "3a553b359a63",
       "added": "2026-12-16",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "california-minor",
@@ -139,7 +139,7 @@
       ],
       "source": "fe7bb832ccfc",
       "added": "2026-12-16",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "durango",
@@ -201,7 +201,7 @@
       ],
       "source": "865ac2a88363",
       "added": "2026-12-16",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "maine",
@@ -263,7 +263,7 @@
       ],
       "source": "7a61dcf3f7c1",
       "added": "2026-12-16",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "planet-atka",
@@ -325,7 +325,7 @@
       ],
       "source": "3798bdd93fee",
       "added": "2026-12-16",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "planet-brazos",
@@ -377,7 +377,7 @@
       ],
       "source": "3a553b359a63",
       "added": "2026-12-16",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "planet-cerebus",
@@ -439,7 +439,7 @@
       ],
       "source": "0ab14ad42357",
       "added": "2026-12-16",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "planet-chisos",
@@ -501,7 +501,7 @@
       ],
       "source": "3a553b359a63",
       "added": "2026-12-16",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "planet-curacao",
@@ -580,7 +580,7 @@
       ],
       "source": "4b71d5ea1227",
       "added": "2026-12-16",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "planet-denver",
@@ -666,7 +666,7 @@
       ],
       "source": "865ac2a88363",
       "added": "2026-12-16",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "planet-gunnison",
@@ -728,7 +728,7 @@
       ],
       "source": "865ac2a88363",
       "added": "2026-12-16",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "planet-hades",
@@ -790,7 +790,7 @@
       ],
       "source": "0ab14ad42357",
       "added": "2026-12-16",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "planet-hiran",
@@ -842,7 +842,7 @@
       ],
       "source": "0ab14ad42357",
       "added": "2026-12-16",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "planet-houston",
@@ -877,12 +877,16 @@
         },
         {
           "label": "Ships sold here",
-          "value": "Patriot, Rhino, Startracker",
+          "value": "Patriot, Piranha, Rhino, Startracker",
           "og": true,
           "links": [
             {
               "label": "Patriot",
               "href": "#/wiki/ships/patriot"
+            },
+            {
+              "label": "Piranha",
+              "href": "#/wiki/ships/piranha"
             },
             {
               "label": "Rhino",
@@ -928,7 +932,7 @@
       ],
       "source": "3a553b359a63",
       "added": "2026-12-16",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "planet-kurile",
@@ -1007,7 +1011,7 @@
       ],
       "source": "11c516284201",
       "added": "2026-12-16",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "planet-los-angeles",
@@ -1093,7 +1097,7 @@
       ],
       "source": "e0f417db8b5f",
       "added": "2026-12-16",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "planet-manhattan",
@@ -1128,7 +1132,7 @@
         },
         {
           "label": "Ships sold here",
-          "value": "Patriot, Rhino, Startracker",
+          "value": "Patriot, Rhino, Starflier, Startracker",
           "og": true,
           "links": [
             {
@@ -1138,6 +1142,10 @@
             {
               "label": "Rhino",
               "href": "#/wiki/ships/rhino"
+            },
+            {
+              "label": "Starflier",
+              "href": "#/wiki/ships/starflier"
             },
             {
               "label": "Startracker",
@@ -1178,9 +1186,9 @@
         "images/wiki/planets/planet-manhattan-surface.webp",
         "images/wiki/planets/planet-manhattan-orbit.webp"
       ],
-      "source": "aa254f262337",
+      "source": "9f604a977a8e",
       "added": "2026-12-16",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "planet-mojave",
@@ -1240,9 +1248,9 @@
       "images": [
         "images/wiki/planets/planet-mojave-orbit.webp"
       ],
-      "source": "8e39844d5844",
+      "source": "526ece0dd190",
       "added": "2026-12-16",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "planet-pittsburgh",
@@ -1321,7 +1329,7 @@
       ],
       "source": "284aaad4181f",
       "added": "2026-12-16",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     }
   ]
 }

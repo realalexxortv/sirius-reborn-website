@@ -1,8 +1,8 @@
 {
   "phase": "Liberty Release",
   "percent": 96,
-  "release": "Liberty 0.5.9",
-  "date": "2026-12-23",
+  "release": "Liberty 0.5.10",
+  "date": "2026-12-25",
   "areas": [
     {
       "name": "Combat",
@@ -433,7 +433,15 @@
               "done": false
             },
             {
+              "title": "Capital ship parts: shipyard build orders",
+              "done": false
+            },
+            {
               "title": "Early ships stay worth flying: hull upgrades, ship mastery, niches",
+              "done": false
+            },
+            {
+              "title": "Capitals: running costs, no docking, a mobile base",
               "done": false
             },
             {
@@ -690,19 +698,11 @@
           "name": "Ships",
           "items": [
             {
-              "title": "Capital ship parts: shipyard build orders",
-              "done": false
-            },
-            {
               "title": "Crewed turrets on big ships",
               "done": false
             },
             {
               "title": "Bombers: the mid-size class",
-              "done": false
-            },
-            {
-              "title": "Capitals: running costs, no docking, a mobile base",
               "done": false
             }
           ]

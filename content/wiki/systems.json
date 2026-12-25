@@ -74,7 +74,7 @@
       ],
       "source": "a6c3a6d029e5",
       "added": "2026-11-20",
-      "updated": "2026-12-19"
+      "updated": "2026-12-25"
     },
     {
       "id": "bering",
@@ -156,9 +156,9 @@
         "images/wiki/systems/bering-sunward.webp",
         "images/wiki/systems/bering-planet.webp"
       ],
-      "source": "fab630d50ba1",
+      "source": "bd86eb0ef8d1",
       "added": "2026-11-25",
-      "updated": "2026-12-16"
+      "updated": "2026-12-25"
     },
     {
       "id": "california",
@@ -280,9 +280,9 @@
         "images/wiki/systems/california-sunward.webp",
         "images/wiki/systems/california-planet.webp"
       ],
-      "source": "8e39844d5844",
+      "source": "526ece0dd190",
       "added": "2026-10-26",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "colorado",
@@ -394,7 +394,7 @@
       ],
       "source": "865ac2a88363",
       "added": "2026-12-02",
-      "updated": "2026-12-20"
+      "updated": "2026-12-25"
     },
     {
       "id": "cortez",
@@ -489,7 +489,7 @@
       ],
       "source": "39224a028f9c",
       "added": "2026-12-06",
-      "updated": "2026-12-20"
+      "updated": "2026-12-25"
     },
     {
       "id": "galileo",
@@ -573,7 +573,7 @@
       ],
       "source": "58ff4ac95032",
       "added": "2026-12-08",
-      "updated": "2026-12-16"
+      "updated": "2026-12-25"
     },
     {
       "id": "hudson",
@@ -668,7 +668,7 @@
       ],
       "source": "3798bdd93fee",
       "added": "2026-12-02",
-      "updated": "2026-12-16"
+      "updated": "2026-12-25"
     },
     {
       "id": "kepler",
@@ -752,7 +752,7 @@
       ],
       "source": "ff481722a9f2",
       "added": "2026-12-06",
-      "updated": "2026-12-16"
+      "updated": "2026-12-25"
     },
     {
       "id": "magellan",
@@ -841,9 +841,9 @@
         "images/wiki/systems/magellan-sunward.webp",
         "images/wiki/systems/magellan-planet.webp"
       ],
-      "source": "83d39075da10",
+      "source": "a27b408b526c",
       "added": "2026-11-25",
-      "updated": "2026-12-16"
+      "updated": "2026-12-25"
     },
     {
       "id": "new-york",
@@ -995,7 +995,7 @@
       ],
       "source": "7a61dcf3f7c1",
       "added": "2026-10-20",
-      "updated": "2026-12-19"
+      "updated": "2026-12-25"
     },
     {
       "id": "sigma-13",
@@ -1100,7 +1100,7 @@
       ],
       "source": "939178b18fe9",
       "added": "2026-11-20",
-      "updated": "2026-12-16"
+      "updated": "2026-12-25"
     },
     {
       "id": "sigma-17",
@@ -1190,7 +1190,7 @@
       ],
       "source": "9fb588a163a1",
       "added": "2026-11-08",
-      "updated": "2026-12-16"
+      "updated": "2026-12-25"
     },
     {
       "id": "sigma-19",
@@ -1296,7 +1296,7 @@
       ],
       "source": "0ab14ad42357",
       "added": "2026-12-08",
-      "updated": "2026-12-16"
+      "updated": "2026-12-25"
     },
     {
       "id": "texas",
@@ -1420,7 +1420,7 @@
       ],
       "source": "3a553b359a63",
       "added": "2026-11-12",
-      "updated": "2026-12-16"
+      "updated": "2026-12-25"
     }
   ]
 }

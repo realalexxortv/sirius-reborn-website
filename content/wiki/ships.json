@@ -108,7 +108,7 @@
       ],
       "source": "30621be605f8",
       "added": "2026-12-06",
-      "updated": "2026-12-21"
+      "updated": "2026-12-25"
     },
     {
       "id": "atlas",
@@ -182,9 +182,9 @@
         "images/wiki/ships/atlas-top.webp",
         "images/wiki/ships/atlas-rear.webp"
       ],
-      "source": "5fef4662b966",
+      "source": "af614bf70b58",
       "added": "2026-11-20",
-      "updated": "2026-12-21"
+      "updated": "2026-12-25"
     },
     {
       "id": "banshee",
@@ -295,7 +295,7 @@
       ],
       "source": "1ad9400767f8",
       "added": "2026-11-13",
-      "updated": "2026-12-15"
+      "updated": "2026-12-25"
     },
     {
       "id": "barracuda",
@@ -413,7 +413,7 @@
       ],
       "source": "8f5debd65751",
       "added": "2026-11-06",
-      "updated": "2026-12-16"
+      "updated": "2026-12-25"
     },
     {
       "id": "bison",
@@ -516,9 +516,9 @@
         "images/wiki/ships/bison-top.webp",
         "images/wiki/ships/bison-rear.webp"
       ],
-      "source": "5fef4662b966",
+      "source": "af614bf70b58",
       "added": "2026-11-20",
-      "updated": "2026-12-21"
+      "updated": "2026-12-25"
     },
     {
       "id": "blitzkrieg",
@@ -589,7 +589,7 @@
       ],
       "source": "c2eeaff55d11",
       "added": "2026-11-25",
-      "updated": "2026-12-15"
+      "updated": "2026-12-25"
     },
     {
       "id": "bloodhound",
@@ -602,12 +602,12 @@
       "buyableIn": [
         "Liberty space"
       ],
-      "buyableInOg": true,
+      "buyableInOg": false,
       "soldAt": [
         {
-          "base": "Rochester Base",
+          "base": "Buffalo Base",
           "system": "New York",
-          "stationId": "rochester-base",
+          "stationId": "buffalo-base",
           "systemId": "new-york"
         }
       ],
@@ -697,9 +697,9 @@
         "images/wiki/ships/bloodhound-top.webp",
         "images/wiki/ships/bloodhound-rear.webp"
       ],
-      "source": "cbffc5c1d450",
+      "source": "ae11c9f12295",
       "added": "2026-11-06",
-      "updated": "2026-12-16"
+      "updated": "2026-12-25"
     },
     {
       "id": "centurion",
@@ -802,7 +802,7 @@
       ],
       "source": "085864b9bf54",
       "added": "2026-12-02",
-      "updated": "2026-12-15"
+      "updated": "2026-12-25"
     },
     {
       "id": "clydesdale",
@@ -918,7 +918,7 @@
       ],
       "source": "a9d5122bc012",
       "added": "2026-12-02",
-      "updated": "2026-12-15"
+      "updated": "2026-12-25"
     },
     {
       "id": "conduit",
@@ -1034,7 +1034,7 @@
       ],
       "source": "55db3cc7d1be",
       "added": "2026-12-08",
-      "updated": "2026-12-16"
+      "updated": "2026-12-25"
     },
     {
       "id": "constellation",
@@ -1105,7 +1105,7 @@
       ],
       "source": "824201419901",
       "added": "2026-12-11",
-      "updated": "2026-12-15"
+      "updated": "2026-12-25"
     },
     {
       "id": "constitution",
@@ -1176,7 +1176,7 @@
       ],
       "source": "14f48e4daf7d",
       "added": "2026-12-11",
-      "updated": "2026-12-21"
+      "updated": "2026-12-25"
     },
     {
       "id": "dagger",
@@ -1189,13 +1189,13 @@
       "buyableIn": [
         "Liberty space"
       ],
-      "buyableInOg": true,
+      "buyableInOg": false,
       "soldAt": [
         {
-          "base": "Buffalo Base",
-          "system": "New York",
-          "stationId": "buffalo-base",
-          "systemId": "new-york"
+          "base": "Alcatraz Depot",
+          "system": "California",
+          "stationId": "alcatraz-depot",
+          "systemId": "california"
         }
       ],
       "stats": [
@@ -1284,9 +1284,9 @@
         "images/wiki/ships/dagger-top.webp",
         "images/wiki/ships/dagger-rear.webp"
       ],
-      "source": "9dc7b5302e73",
+      "source": "ba3915bd7aa6",
       "added": "2026-11-06",
-      "updated": "2026-12-16"
+      "updated": "2026-12-25"
     },
     {
       "id": "defender",
@@ -1412,9 +1412,9 @@
         "images/wiki/ships/defender-top.webp",
         "images/wiki/ships/defender-rear.webp"
       ],
-      "source": "6b919c364f9b",
+      "source": "7048a6dcf82d",
       "added": "2026-10-20",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "dragon",
@@ -1525,7 +1525,7 @@
       ],
       "source": "c415c873a19a",
       "added": "2026-12-11",
-      "updated": "2026-12-15"
+      "updated": "2026-12-25"
     },
     {
       "id": "dromedary",
@@ -1641,7 +1641,7 @@
       ],
       "source": "e8666ef60e30",
       "added": "2026-11-06",
-      "updated": "2026-12-16"
+      "updated": "2026-12-25"
     },
     {
       "id": "drone",
@@ -1652,9 +1652,10 @@
       "subtitle": "Freighter · Kusari",
       "house": "Kusari",
       "buyableIn": [
-        "Kusari space"
+        "Kusari space",
+        "the Border Worlds"
       ],
-      "buyableInOg": true,
+      "buyableInOg": false,
       "soldAt": [
         {
           "base": "Planet New Tokyo",
@@ -1663,6 +1664,12 @@
         {
           "base": "Planet Junyo",
           "system": "Shikoku"
+        },
+        {
+          "base": "Gas Miner Ogashawa",
+          "system": "Sigma-19",
+          "stationId": "gas-miner-ogashawa",
+          "systemId": "sigma-19"
         }
       ],
       "stats": [
@@ -1753,7 +1760,7 @@
       ],
       "source": "ce6fea54791c",
       "added": "2026-11-13",
-      "updated": "2026-12-15"
+      "updated": "2026-12-25"
     },
     {
       "id": "eagle",
@@ -1861,7 +1868,7 @@
       ],
       "source": "697f5a2a150f",
       "added": "2026-11-25",
-      "updated": "2026-12-15"
+      "updated": "2026-12-25"
     },
     {
       "id": "enforcer",
@@ -1977,7 +1984,7 @@
       ],
       "source": "946f0d705e4f",
       "added": "2026-12-20",
-      "updated": "2026-12-20"
+      "updated": "2026-12-25"
     },
     {
       "id": "falcon",
@@ -2104,7 +2111,7 @@
       ],
       "source": "bcb4a99f174a",
       "added": "2026-11-25",
-      "updated": "2026-12-16"
+      "updated": "2026-12-25"
     },
     {
       "id": "hammerhead",
@@ -2212,7 +2219,7 @@
       ],
       "source": "9ee8bb099cd3",
       "added": "2026-12-06",
-      "updated": "2026-12-15"
+      "updated": "2026-12-25"
     },
     {
       "id": "hawk",
@@ -2223,10 +2230,17 @@
       "subtitle": "Light Fighter · Civilian",
       "house": "Independents",
       "buyableIn": [
-        "Kusari space"
+        "Kusari space",
+        "the Independent Worlds"
       ],
-      "buyableInOg": true,
+      "buyableInOg": false,
       "soldAt": [
+        {
+          "base": "Freeport 2",
+          "system": "Bering",
+          "stationId": "freeport-2",
+          "systemId": "bering"
+        },
         {
           "base": "Kyoto Base",
           "system": "Chugoku"
@@ -2323,7 +2337,7 @@
       ],
       "source": "c40a49a29f2f",
       "added": "2026-11-13",
-      "updated": "2026-12-15"
+      "updated": "2026-12-25"
     },
     {
       "id": "hercules",
@@ -2394,7 +2408,7 @@
       ],
       "source": "74182878c165",
       "added": "2026-12-08",
-      "updated": "2026-12-15"
+      "updated": "2026-12-25"
     },
     {
       "id": "hermit",
@@ -2509,7 +2523,7 @@
       ],
       "source": "8365ea12227c",
       "added": "2026-11-20",
-      "updated": "2026-12-16"
+      "updated": "2026-12-25"
     },
     {
       "id": "luxury-liner",
@@ -2570,7 +2584,7 @@
       ],
       "source": "14cdc0373b54",
       "added": "2026-12-08",
-      "updated": "2026-12-15"
+      "updated": "2026-12-25"
     },
     {
       "id": "mammoth",
@@ -2581,6 +2595,7 @@
       "subtitle": "Freighter · Orbital Spa and Cruise Lines",
       "house": "Independents",
       "buyableIn": [
+        "Liberty space",
         "Bretonia space",
         "Rheinland space",
         "Kusari space"
@@ -2598,6 +2613,12 @@
         {
           "base": "Yokohama Shipyard",
           "system": "New Tokyo"
+        },
+        {
+          "base": "Baltimore Shipyard",
+          "system": "New York",
+          "stationId": "baltimore-shipyard",
+          "systemId": "new-york"
         }
       ],
       "stats": [
@@ -2681,9 +2702,9 @@
         "images/wiki/ships/mammoth-top.webp",
         "images/wiki/ships/mammoth-rear.webp"
       ],
-      "source": "0057f55713f8",
+      "source": "e69d097e8427",
       "added": "2026-11-20",
-      "updated": "2026-12-15"
+      "updated": "2026-12-25"
     },
     {
       "id": "mule",
@@ -2799,7 +2820,7 @@
       ],
       "source": "6c459e979fad",
       "added": "2026-11-06",
-      "updated": "2026-12-16"
+      "updated": "2026-12-25"
     },
     {
       "id": "night-raven",
@@ -2911,7 +2932,7 @@
       ],
       "source": "0485a574c544",
       "added": "2026-12-22",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "nomad-fighter",
@@ -2982,7 +3003,7 @@
       ],
       "source": "beac78178e52",
       "added": "2026-11-13",
-      "updated": "2026-12-15"
+      "updated": "2026-12-25"
     },
     {
       "id": "patriot",
@@ -3111,7 +3132,7 @@
       ],
       "source": "44fce8f75a1c",
       "added": "2026-10-31",
-      "updated": "2026-12-23"
+      "updated": "2026-12-25"
     },
     {
       "id": "percheron",
@@ -3212,9 +3233,9 @@
         "images/wiki/ships/percheron-top.webp",
         "images/wiki/ships/percheron-rear.webp"
       ],
-      "source": "e69983389ab4",
+      "source": "64325c17811d",
       "added": "2026-11-25",
-      "updated": "2026-12-15"
+      "updated": "2026-12-25"
     },
     {
       "id": "piranha",
@@ -3225,9 +3246,10 @@
       "subtitle": "Light Fighter · Bounty Hunters Guild",
       "house": "Independents",
       "buyableIn": [
+        "Liberty space",
         "Bretonia space"
       ],
-      "buyableInOg": true,
+      "buyableInOg": false,
       "soldAt": [
         {
           "base": "Planet Cambridge",
@@ -3244,6 +3266,18 @@
         {
           "base": "Planet New London",
           "system": "New London"
+        },
+        {
+          "base": "Newark Station",
+          "system": "New York",
+          "stationId": "newark-station",
+          "systemId": "new-york"
+        },
+        {
+          "base": "Planet Houston",
+          "system": "Texas",
+          "planetId": "planet-houston",
+          "systemId": "texas"
         }
       ],
       "stats": [
@@ -3329,7 +3363,7 @@
       ],
       "source": "647512a65e9f",
       "added": "2026-11-06",
-      "updated": "2026-12-15"
+      "updated": "2026-12-25"
     },
     {
       "id": "prison-liner",
@@ -3400,7 +3434,7 @@
       ],
       "source": "4039980e84c9",
       "added": "2026-12-19",
-      "updated": "2026-12-19"
+      "updated": "2026-12-25"
     },
     {
       "id": "prison-ship",
@@ -3486,7 +3520,7 @@
       ],
       "source": "4039980e84c9",
       "added": "2026-11-20",
-      "updated": "2026-12-19"
+      "updated": "2026-12-25"
     },
     {
       "id": "rhino",
@@ -3620,7 +3654,7 @@
       ],
       "source": "11b38f332b13",
       "added": "2026-10-20",
-      "updated": "2026-12-16"
+      "updated": "2026-12-25"
     },
     {
       "id": "sabre",
@@ -3733,7 +3767,7 @@
       ],
       "source": "2c4dc5087450",
       "added": "2026-12-06",
-      "updated": "2026-12-15"
+      "updated": "2026-12-25"
     },
     {
       "id": "shire",
@@ -3807,9 +3841,9 @@
         "images/wiki/ships/shire-top.webp",
         "images/wiki/ships/shire-rear.webp"
       ],
-      "source": "e69983389ab4",
+      "source": "64325c17811d",
       "added": "2026-11-25",
-      "updated": "2026-12-15"
+      "updated": "2026-12-25"
     },
     {
       "id": "starflier",
@@ -3819,9 +3853,18 @@
       "name": "Starflier",
       "subtitle": "Light Fighter · Civilian",
       "house": "Independents",
-      "buyableIn": [],
-      "buyableInOg": true,
-      "soldAt": [],
+      "buyableIn": [
+        "Liberty space"
+      ],
+      "buyableInOg": false,
+      "soldAt": [
+        {
+          "base": "Planet Manhattan",
+          "system": "New York",
+          "planetId": "planet-manhattan",
+          "systemId": "new-york"
+        }
+      ],
       "stats": [
         {
           "label": "Class",
@@ -3905,7 +3948,7 @@
       ],
       "source": "58c0d22121f0",
       "added": "2026-10-20",
-      "updated": "2026-12-15"
+      "updated": "2026-12-25"
     },
     {
       "id": "startracker",
@@ -4028,7 +4071,7 @@
       ],
       "source": "ba7579c829b2",
       "added": "2026-10-31",
-      "updated": "2026-12-16"
+      "updated": "2026-12-25"
     },
     {
       "id": "stiletto",
@@ -4131,7 +4174,7 @@
       ],
       "source": "3bd65e3f489b",
       "added": "2026-11-25",
-      "updated": "2026-12-15"
+      "updated": "2026-12-25"
     },
     {
       "id": "thunderbolt",
@@ -4202,7 +4245,7 @@
       ],
       "source": "c06739d8c743",
       "added": "2026-12-22",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "twilight-of-the-gods",
@@ -4273,7 +4316,7 @@
       ],
       "source": "ca6c7312e643",
       "added": "2026-12-22",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "valkyrie",
@@ -4381,7 +4424,7 @@
       ],
       "source": "8ea59fe74a88",
       "added": "2026-11-06",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "vulcan",
@@ -4452,7 +4495,7 @@
       ],
       "source": "831c1a50ddc2",
       "added": "2026-12-21",
-      "updated": "2026-12-21"
+      "updated": "2026-12-25"
     },
     {
       "id": "wolfhound",
@@ -4567,7 +4610,7 @@
       ],
       "source": "4e28ef8e6222",
       "added": "2026-11-06",
-      "updated": "2026-12-16"
+      "updated": "2026-12-25"
     },
     {
       "id": "wraith",
@@ -4678,7 +4721,7 @@
       ],
       "source": "2eb68a9281c9",
       "added": "2026-12-15",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     }
   ]
 }

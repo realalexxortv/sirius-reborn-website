@@ -28,9 +28,13 @@
         },
         {
           "label": "Ships sold here",
-          "value": "Mule",
+          "value": "Dagger, Mule",
           "og": true,
           "links": [
+            {
+              "label": "Dagger",
+              "href": "#/wiki/ships/dagger"
+            },
             {
               "label": "Mule",
               "href": "#/wiki/ships/mule"
@@ -72,7 +76,7 @@
       ],
       "source": "ed4ec3fe0d44",
       "added": "2026-12-02",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "ames-research-station",
@@ -135,7 +139,7 @@
       ],
       "source": "4d861ce07a87",
       "added": "2026-12-06",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "asteroid-miner",
@@ -173,7 +177,7 @@
       ],
       "source": "9e53bf895e13",
       "added": "2026-12-08",
-      "updated": "2026-12-16"
+      "updated": "2026-12-25"
     },
     {
       "id": "atka-research-station",
@@ -236,7 +240,7 @@
       ],
       "source": "25564caff650",
       "added": "2026-11-12",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "baltimore-shipyard",
@@ -266,12 +270,16 @@
         },
         {
           "label": "Ships sold here",
-          "value": "Bison",
+          "value": "Bison, Mammoth",
           "og": true,
           "links": [
             {
               "label": "Bison",
               "href": "#/wiki/ships/bison"
+            },
+            {
+              "label": "Mammoth",
+              "href": "#/wiki/ships/mammoth"
             }
           ]
         },
@@ -310,7 +318,7 @@
       ],
       "source": "b8865911f1bc",
       "added": "2026-10-26",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "barrow-base",
@@ -373,7 +381,7 @@
       ],
       "source": "5d14c3d76561",
       "added": "2026-12-02",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "battleship-mississippi",
@@ -437,7 +445,7 @@
       ],
       "source": "7e783e5ddcbe",
       "added": "2026-12-15",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "battleship-missouri",
@@ -505,7 +513,7 @@
       ],
       "source": "7e783e5ddcbe",
       "added": "2026-11-12",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "battleship-rio-grande",
@@ -569,7 +577,7 @@
       ],
       "source": "7e783e5ddcbe",
       "added": "2026-12-15",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "battleship-yukon",
@@ -637,7 +645,7 @@
       ],
       "source": "7e783e5ddcbe",
       "added": "2026-12-15",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "beaumont-base",
@@ -700,7 +708,7 @@
       ],
       "source": "cebd5e027859",
       "added": "2026-12-15",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "buffalo-base",
@@ -730,12 +738,12 @@
         },
         {
           "label": "Ships sold here",
-          "value": "Dagger",
+          "value": "Bloodhound",
           "og": true,
           "links": [
             {
-              "label": "Dagger",
-              "href": "#/wiki/ships/dagger"
+              "label": "Bloodhound",
+              "href": "#/wiki/ships/bloodhound"
             }
           ]
         },
@@ -774,7 +782,7 @@
       ],
       "source": "ed4ec3fe0d44",
       "added": "2026-10-26",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "dawson-base",
@@ -837,7 +845,7 @@
       ],
       "source": "11ab89bc016c",
       "added": "2026-12-02",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "detroit-munitions",
@@ -900,7 +908,7 @@
       ],
       "source": "1ffebafcd1bf",
       "added": "2026-12-02",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "fort-bush",
@@ -963,7 +971,7 @@
       ],
       "source": "2aaaa0296119",
       "added": "2026-12-11",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "freeport-2",
@@ -990,6 +998,17 @@
           "label": "Faction",
           "value": "Zoners",
           "og": true
+        },
+        {
+          "label": "Ships sold here",
+          "value": "Hawk",
+          "og": true,
+          "links": [
+            {
+              "label": "Hawk",
+              "href": "#/wiki/ships/hawk"
+            }
+          ]
         },
         {
           "label": "Class",
@@ -1026,7 +1045,7 @@
       ],
       "source": "5a0c9050914e",
       "added": "2026-11-25",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "freeport-4",
@@ -1089,7 +1108,7 @@
       ],
       "source": "f5531d011fda",
       "added": "2026-11-25",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "gas-miner",
@@ -1127,7 +1146,7 @@
       ],
       "source": "6a13dfe525c4",
       "added": "2026-11-25",
-      "updated": "2026-12-16"
+      "updated": "2026-12-25"
     },
     {
       "id": "gas-miner-naha",
@@ -1180,7 +1199,7 @@
       ],
       "source": "ac5527fd2282",
       "added": "2026-11-20",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "gas-miner-ogashawa",
@@ -1209,6 +1228,17 @@
           "og": true
         },
         {
+          "label": "Ships sold here",
+          "value": "Drone",
+          "og": true,
+          "links": [
+            {
+              "label": "Drone",
+              "href": "#/wiki/ships/drone"
+            }
+          ]
+        },
+        {
           "label": "Class",
           "value": "Nostromo",
           "og": true
@@ -1233,7 +1263,7 @@
       ],
       "source": "ac5527fd2282",
       "added": "2026-12-08",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "helgoland-station",
@@ -1296,7 +1326,7 @@
       ],
       "source": "295322cbcff0",
       "added": "2026-12-15",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "leiden-base",
@@ -1374,7 +1404,7 @@
       ],
       "source": "98bee7553c44",
       "added": "2026-12-08",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "lpi-huntsville",
@@ -1437,7 +1467,7 @@
       ],
       "source": "62039c68d48a",
       "added": "2026-12-06",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "lpi-sugarland",
@@ -1500,7 +1530,7 @@
       ],
       "source": "62039c68d48a",
       "added": "2026-12-15",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "luxury-liner-hawaii",
@@ -1553,7 +1583,7 @@
       ],
       "source": "64c27c1a29ea",
       "added": "2026-12-08",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "mactan-base",
@@ -1631,7 +1661,7 @@
       ],
       "source": "5d14c3d76561",
       "added": "2026-12-02",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "montezuma-base",
@@ -1705,7 +1735,7 @@
       ],
       "source": "ed4ec3fe0d44",
       "added": "2026-12-06",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "newark-station",
@@ -1732,6 +1762,17 @@
           "label": "Faction",
           "value": "Interspace Commerce",
           "og": true
+        },
+        {
+          "label": "Ships sold here",
+          "value": "Piranha",
+          "og": true,
+          "links": [
+            {
+              "label": "Piranha",
+              "href": "#/wiki/ships/piranha"
+            }
+          ]
         },
         {
           "label": "Class",
@@ -1768,7 +1809,7 @@
       ],
       "source": "f05bc70ed201",
       "added": "2026-10-20",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "nome-base",
@@ -1831,7 +1872,7 @@
       ],
       "source": "11ab89bc016c",
       "added": "2026-12-06",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "norfolk-shipyard",
@@ -1905,7 +1946,7 @@
       ],
       "source": "b8865911f1bc",
       "added": "2026-12-15",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "orbital-station",
@@ -1943,7 +1984,7 @@
       ],
       "source": "c5bbdb55f1a9",
       "added": "2026-10-20",
-      "updated": "2026-12-21"
+      "updated": "2026-12-25"
     },
     {
       "id": "ouray-base",
@@ -2006,7 +2047,7 @@
       ],
       "source": "5d14c3d76561",
       "added": "2026-12-02",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "pacifica-base",
@@ -2069,7 +2110,7 @@
       ],
       "source": "11ab89bc016c",
       "added": "2026-12-02",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "padua-base",
@@ -2132,7 +2173,7 @@
       ],
       "source": "5d14c3d76561",
       "added": "2026-12-08",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "prison-station-mitchell",
@@ -2195,7 +2236,7 @@
       ],
       "source": "62039c68d48a",
       "added": "2026-12-15",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "pueblo-station",
@@ -2258,7 +2299,7 @@
       ],
       "source": "b8865911f1bc",
       "added": "2026-12-15",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "rochester-base",
@@ -2288,13 +2329,9 @@
         },
         {
           "label": "Ships sold here",
-          "value": "Bloodhound, Hermit, Mule",
+          "value": "Hermit, Mule",
           "og": true,
           "links": [
-            {
-              "label": "Bloodhound",
-              "href": "#/wiki/ships/bloodhound"
-            },
             {
               "label": "Hermit",
               "href": "#/wiki/ships/hermit"
@@ -2340,7 +2377,7 @@
       ],
       "source": "cebd5e027859",
       "added": "2026-12-11",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "san-diego-border-station",
@@ -2403,7 +2440,7 @@
       ],
       "source": "7e76a5d6c594",
       "added": "2026-12-06",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "skagway-base",
@@ -2466,7 +2503,7 @@
       ],
       "source": "11ab89bc016c",
       "added": "2026-11-20",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "trenton-outpost",
@@ -2529,7 +2566,7 @@
       ],
       "source": "69e0ab69207a",
       "added": "2026-10-20",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "west-point-military-academy",
@@ -2592,7 +2629,7 @@
       ],
       "source": "088666ce2f95",
       "added": "2026-10-26",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "willard-research-station",
@@ -2666,7 +2703,7 @@
       ],
       "source": "035762adb0b4",
       "added": "2026-10-26",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     },
     {
       "id": "yanagi-depot",
@@ -2729,7 +2766,7 @@
       ],
       "source": "cebd5e027859",
       "added": "2026-12-11",
-      "updated": "2026-12-22"
+      "updated": "2026-12-25"
     }
   ]
 }

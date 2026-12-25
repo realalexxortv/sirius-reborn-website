@@ -92,20 +92,40 @@
     } catch (e) { return v + ' ' + cur; }
   }
 
+  function isGoalReached(g) {
+    return Boolean(g && (g.reached || g.raised >= g.target));
+  }
+
   function goalHtml(g) {
     var pct = Math.min(100, 100 * g.raised / g.target);
-    return '<div class="fund-goal">' +
-      '<div class="fund-head"><h3>' + esc(g.label) + '</h3>' +
+    var reached = isGoalReached(g);
+    return '<div class="fund-goal' + (reached ? ' is-reached' : '') + '">' +
+      '<div class="fund-head"><h3>' + esc(g.label) +
+        (reached ? '<span class="fund-badge">Reached</span>' : '') + '</h3>' +
         '<span class="fund-sum"><b>' + esc(money(g.raised, g.currency)) + '</b> of ' + esc(money(g.target, g.currency)) +
         (g.monthly ? ' this month' : '') + '</span></div>' +
       '<div class="fund-bar" role="progressbar" aria-label="' + esc(g.label) + '" aria-valuemin="0" aria-valuemax="100" aria-valuenow="' + Math.round(pct) + '">' +
         '<i style="width:' + pct + '%"></i></div></div>';
   }
 
+  function reachedGoalsHtml(list) {
+    if (!list.length) return '';
+    return '<details class="fund-reached">' +
+      '<summary>Reached goals <span class="fund-reached-count">(' + list.length + ')</span></summary>' +
+      '<ul>' + list.map(function (g) {
+        return '<li><span class="fund-check" aria-hidden="true">\u2713</span>' +
+          '<span class="fund-r-label">' + esc(g.label) + '</span>' +
+          '<span class="fund-r-meta">Reached \u00b7 ' + esc(money(g.target, g.currency)) + '</span></li>';
+      }).join('') + '</ul></details>';
+  }
+
   var SOURCES = { kofi: 'Ko-fi', patreon: 'Patreon', manual: '' };
   function fundingHtml(f) {
     var d = function (iso) { var p = SR.dateParts(iso); return p.month + ' ' + p.day; };
-    return '<section class="funding">' + f.goals.map(goalHtml).join('') +
+    var active = f.goals.filter(function (g) { return !g.archived; });
+    var reached = f.goals.filter(function (g) { return g.archived; });
+    return '<section class="funding">' + active.map(goalHtml).join('') +
+      reachedGoalsHtml(reached) +
       '<div class="fund-backers"><h3>The Crew</h3>' +
       '<p class="fund-invite">Join the crew and your name goes up here, next to everyone keeping Sirius online.' +
         (f.backers.length ? '' : ' Nobody here yet: be the first.') + '</p>' +
@@ -124,12 +144,17 @@
       esc(money(t.amount, t.currency)) + '</b> so far. Thank you!</p>';
   }
 
-  // Above the timeline: the first goal, one line, to the Donate page.
+  // Above the timeline: the current active goal (first unreached non-archived goal, else first non-archived), one line, to the Donate page.
   function fundingStripHtml(f) {
-    var g = f && f.goals[0];
+    if (!f || !f.goals || !f.goals.length) return '';
+    var g = f.goals.find(function (x) { return !x.archived && !isGoalReached(x); }) ||
+            f.goals.find(function (x) { return !x.archived; }) ||
+            f.goals[0];
     if (!g) return '';
     var pct = Math.min(100, 100 * g.raised / g.target);
-    return '<a class="fund-strip" href="#/donate"><span>' + esc(g.label) + '</span>' +
+    var reached = isGoalReached(g);
+    return '<a class="fund-strip' + (reached ? ' is-reached' : '') + '" href="#/donate"><span>' + esc(g.label) +
+      (reached ? '<span class="fund-badge">Reached</span>' : '') + '</span>' +
       '<span class="fund-bar"><i style="width:' + pct + '%"></i></span>' +
       '<b>' + esc(money(g.raised, g.currency)) + ' / ' + esc(money(g.target, g.currency)) + '</b></a>';
   }

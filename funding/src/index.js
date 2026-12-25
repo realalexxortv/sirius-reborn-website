@@ -1,6 +1,6 @@
 /* Sirius Reborn funding: takes Ko-fi and Patreon webhooks, serves the goals, the last backers and the top backers.
  *
- *   GET  /funding                 public: { goals: [{ label, target, raised, currency, monthly }], backers: [{ name, source, at }],
+ *   GET  /funding                 public: { goals: [{ label, target, raised, currency, monthly, reached, archived }], backers: [{ name, source, at }],
  *                                           top: [{ name, total, currency }], total: { amount, currency, people } }
  *   POST /kofi                    Ko-fi webhook (form field "data", checked against KOFI_TOKEN)
  *   POST /patreon                 Patreon webhook (X-Patreon-Signature, HMAC-MD5 with PATREON_SECRET)
@@ -47,9 +47,7 @@ export default {
 
 async function funding(env) {
   const goals = await getGoals(env);
-  const raised = await Promise.all(goals.map((g) => env.DB.prepare(
-    'SELECT COALESCE(SUM(amount_cents), 0) AS c FROM donations WHERE void = 0 AND currency = ? AND at >= ?'
-  ).bind(g.currency, goalStart(g)).first('c')));
+  const computed = await computeGoals(env, goals);
   // Each person once, at their latest payment.
   const { results: backers } = await env.DB.prepare(
     `WITH p AS (${PEOPLE}) SELECT name, source, MAX(at) AS at FROM p GROUP BY person ORDER BY at DESC LIMIT ?`
@@ -65,11 +63,99 @@ async function funding(env) {
     `SELECT COALESCE(SUM(amount_cents), 0) AS cents, COUNT(DISTINCT ${PERSON}) AS people FROM donations WHERE void = 0 AND currency = ?`
   ).bind(env.CURRENCY).first();
   return {
-    goals: goals.map((g, i) => ({ label: g.label, target: g.target, raised: raised[i] / 100, currency: g.currency, monthly: g.monthly })),
+    goals: computed,
     backers,
     top: top.map((t) => ({ name: t.name, total: t.cents / 100, currency: env.CURRENCY })),
     total: { amount: all.cents / 100, currency: env.CURRENCY, people: all.people },
   };
+}
+
+// Monthly goals count the current UTC month independently and stay on the main card.
+// One-time goals form an ordered waterfall per currency: donations from each goal's start date fill goals in order up
+// to their target, spilling overflow into the next eligible goal. Earlier completed goals (or any manually marked
+// reached) are archived into the site's toggleable Reached list; the last active goal keeps any overflow visible until
+// a newer goal is added or it is marked reached.
+async function computeGoals(env, goals) {
+  const out = new Array(goals.length);
+  const monthStart = currentMonthStart();
+  const byCurrency = new Map();
+
+  await Promise.all(goals.map(async (g, i) => {
+    const targetCents = Math.round(g.target * 100);
+    if (g.monthly) {
+      const cents = await env.DB.prepare(
+        'SELECT COALESCE(SUM(amount_cents), 0) AS c FROM donations WHERE void = 0 AND currency = ? AND at >= ?'
+      ).bind(g.currency, monthStart).first('c');
+      out[i] = {
+        label: g.label,
+        target: g.target,
+        raised: cents / 100,
+        currency: g.currency,
+        monthly: true,
+        reached: Boolean(g.reached || cents >= targetCents),
+        archived: false,
+      };
+      return;
+    }
+    if (g.reached) {
+      out[i] = {
+        label: g.label,
+        target: g.target,
+        raised: g.target,
+        currency: g.currency,
+        monthly: false,
+        reached: true,
+        archived: true,
+      };
+      return;
+    }
+    if (!byCurrency.has(g.currency)) byCurrency.set(g.currency, []);
+    byCurrency.get(g.currency).push({ g, i, targetCents, allocated: 0 });
+  }));
+
+  await Promise.all(Array.from(byCurrency.entries()).map(async ([currency, list]) => {
+    const earliest = list.reduce((min, item) => (item.g.since && (!min || item.g.since < min) ? item.g.since : min), null);
+    const { results } = earliest
+      ? await env.DB.prepare(
+        'SELECT amount_cents, at FROM donations WHERE void = 0 AND currency = ? AND at >= ? ORDER BY at ASC, id ASC'
+      ).bind(currency, earliest).all()
+      : { results: [] };
+
+    const lastIdx = list.length - 1;
+    for (const d of results) {
+      let rem = d.amount_cents;
+      for (let k = 0; k < list.length && rem > 0; k++) {
+        const item = list[k];
+        if (item.g.since && d.at < item.g.since) continue;
+        if (k === lastIdx) {
+          item.allocated += rem;
+          rem = 0;
+        } else {
+          const need = Math.max(0, item.targetCents - item.allocated);
+          if (need <= 0) continue;
+          const take = Math.min(rem, need);
+          item.allocated += take;
+          rem -= take;
+        }
+      }
+    }
+
+    for (let k = 0; k < list.length; k++) {
+      const item = list[k];
+      const reached = item.allocated >= item.targetCents;
+      out[item.i] = {
+        label: item.g.label,
+        target: item.g.target,
+        raised: item.allocated / 100,
+        currency: item.g.currency,
+        monthly: false,
+        reached,
+        archived: reached && k < lastIdx,
+      };
+    }
+  }));
+
+  return out;
 }
 
 // The listed payments, each with its person: one name across Ko-fi, Patreon and by hand (case aside); each Anonymous
@@ -77,9 +163,7 @@ async function funding(env) {
 const PERSON = `CASE WHEN name = 'Anonymous' THEN backer ELSE lower(name) END`;
 const PEOPLE = `SELECT *, ${PERSON} AS person FROM donations WHERE void = 0 AND hidden = 0`;
 
-// A monthly goal counts the current calendar month (UTC), the others everything since their date.
-function goalStart(g) {
-  if (!g.monthly) return g.since;
+function currentMonthStart() {
   const now = new Date();
   return new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), 1)).toISOString();
 }
@@ -161,12 +245,14 @@ async function putGoals(env, body) {
     const target = Number(g.target);
     const currency = String(g.currency || '').toUpperCase();
     const monthly = !!g.monthly;
-    const since = monthly ? null : new Date(g.since || NaN);
+    const reached = !!g.reached;
+    const rawSince = monthly ? null : (g.since ? new Date(g.since) : null);
     if (!label) throw new BadRequest('a goal needs a label');
     if (!(target > 0)) throw new BadRequest(`"${label}": the target must be above 0`);
     if (!/^[A-Z]{3}$/.test(currency)) throw new BadRequest(`"${label}": currency is a 3-letter code like EUR`);
-    if (since && isNaN(since)) throw new BadRequest(`"${label}": needs a start date or monthly`);
-    return { label, target, currency, monthly, since: since && since.toISOString() };
+    if (!monthly && !reached && (!rawSince || isNaN(rawSince))) throw new BadRequest(`"${label}": needs a start date or monthly`);
+    if (rawSince && isNaN(rawSince)) throw new BadRequest(`"${label}": invalid start date`);
+    return { label, target, currency, monthly, reached, since: rawSince && rawSince.toISOString() };
   });
   await env.DB.prepare("INSERT INTO config (key, value) VALUES ('goals', ?) ON CONFLICT (key) DO UPDATE SET value = excluded.value")
     .bind(JSON.stringify(goals)).run();

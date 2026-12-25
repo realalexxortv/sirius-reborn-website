@@ -13,9 +13,12 @@ The endpoints are listed at the top of `src/index.js`.
   since the last webhook. The name is the **first name** of the Patreon account, because account names are often real
   names.
 - **By hand:** whatever the CMS's Funding tab adds.
-- A goal counts the payments in **its currency** from its start date, or from the 1st of the current month for a monthly
-  goal. Keep Ko-fi, Patreon and the goals in one currency (USD). Payments in another currency are stored but not
-  counted.
+- One-time goals fill in order per currency: each counts payments in **its currency** from its start date up to its
+  target, spilling overflow into the next eligible goal. Earlier completed goals (or any ticked **Reached** in the CMS)
+  collapse into a toggleable *Reached goals* list on the site; the last active goal keeps any overflow visible until a
+  newer goal is added or it is marked reached. A monthly goal counts the current calendar month (UTC) independently and
+  stays visible on the main card with a *Reached* badge once hit. Keep Ko-fi, Patreon and the goals in one currency
+  (USD). Payments in another currency are stored but not counted.
 - A person is a name: the same name (case aside) on Ko-fi, Patreon and by hand is one person. Each *Anonymous* payment is
   someone of their own.
 - The backer list shows each person once, at their latest payment, newest first. The top list shows the 10 who paid the

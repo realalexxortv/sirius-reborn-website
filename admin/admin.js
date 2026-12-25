@@ -700,19 +700,31 @@
     }
 
     function goalRow(g) {
-      var since = g.since ? g.since.slice(0, 10) : today();
+      var since = g.since ? g.since.slice(0, 10) : (g.reached ? '' : today());
       var row = document.createElement('div');
-      row.className = 'fund-row goal-row';
+      row.className = 'fund-row goal-row' + (g.reached ? ' is-reached' : '');
       row.innerHTML =
         '<label>Text <input name="label" maxlength="120" required value="' + esc(g.label || '') + '" placeholder="Servers this month"></label>' +
         '<label>Target <input name="target" type="number" min="1" step="1" required value="' + esc(g.target || '') + '"></label>' +
         '<label>Currency <input name="currency" maxlength="3" required value="' + esc(g.currency || 'USD') + '"></label>' +
         '<label class="check"><input name="monthly" type="checkbox"' + (g.monthly ? ' checked' : '') + '> Monthly</label>' +
+        '<label class="check"><input name="reached" type="checkbox"' + (g.reached ? ' checked' : '') + '> Reached</label>' +
         '<label>Counts since <input name="since" type="date" value="' + esc(since) + '"' + (g.monthly ? ' disabled' : '') + '></label>' +
-        '<button class="btn small danger" type="button">Remove</button>';
+        '<span class="goal-btns">' +
+          '<button class="btn small" type="button" data-move="-1" title="Move up">\u2191</button>' +
+          '<button class="btn small" type="button" data-move="1" title="Move down">\u2193</button>' +
+          '<button class="btn small danger" type="button" data-remove>Remove</button>' +
+        '</span>';
       var q = function (n) { return row.querySelector('[name=' + n + ']'); };
       q('monthly').addEventListener('change', function () { q('since').disabled = this.checked; });
-      row.querySelector('button').addEventListener('click', function () { row.remove(); });
+      q('reached').addEventListener('change', function () { row.classList.toggle('is-reached', this.checked); });
+      row.querySelector('[data-move="-1"]').addEventListener('click', function () {
+        if (row.previousElementSibling) row.parentNode.insertBefore(row, row.previousElementSibling);
+      });
+      row.querySelector('[data-move="1"]').addEventListener('click', function () {
+        if (row.nextElementSibling) row.parentNode.insertBefore(row.nextElementSibling, row);
+      });
+      row.querySelector('[data-remove]').addEventListener('click', function () { row.remove(); });
       return row;
     }
 
@@ -765,7 +777,7 @@
       var goals = Array.from(document.querySelectorAll('.goal-row')).map(function (row) {
         var q = function (n) { return row.querySelector('[name=' + n + ']'); };
         return { label: q('label').value, target: Number(q('target').value), currency: q('currency').value,
-                 monthly: q('monthly').checked, since: q('since').value };
+                 monthly: q('monthly').checked, reached: q('reached').checked, since: q('since').value || null };
       });
       busy(btn, true);
       call('/admin/goals', 'PUT', { goals: goals }).then(function () {

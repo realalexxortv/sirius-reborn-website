@@ -34,7 +34,8 @@ kofi '{"verification_token":"kofi-test","message_id":"m1","type":"Donation","amo
 kofi '{"verification_token":"kofi-test","message_id":"m2","type":"Donation","amount":"3.50","currency":"EUR","from_name":"Secret Person","is_public":false}' >/dev/null
 check "ko-fi shop order ignored" ignored "$(kofi '{"verification_token":"kofi-test","message_id":"m3","type":"Shop Order","amount":"30.00","currency":"EUR","from_name":"Buyer","is_public":true}')"
 
-M='{"data":{"id":"mem1","type":"member","attributes":{"full_name":"Jane Doe","campaign_lifetime_support_cents":500,"last_charge_date":"2026-11-01T10:00:00Z","last_charge_status":"Paid"}}}'
+MONTH_START=$(date -u +%Y-%m-01T10:00:00Z)
+M="{\"data\":{\"id\":\"mem1\",\"type\":\"member\",\"attributes\":{\"full_name\":\"Jane Doe\",\"campaign_lifetime_support_cents\":500,\"last_charge_date\":\"$MONTH_START\",\"last_charge_status\":\"Paid\"}}}"
 check "patreon bad signature" unauthorized "$(curl -s $BASE/patreon -H 'X-Patreon-Signature: 00' --data-binary "$M")"
 check "patreon first charge" '"ok":true' "$(patreon "$M")"
 patreon "$M" >/dev/null                                   # same webhook again: no new payment
@@ -69,5 +70,37 @@ echo "$F"
 check "top: Jane's 10 + 4, under her latest name" '"top":[{"name":"jane","total":14,"currency":"EUR"},{"name":"StreamFan","total":2,"currency":"EUR"},{"name":"Anonymous","total":1,"currency":"EUR"}]' "$F"
 # 5 hidden (counts) + 10 + 4 + 2 + 1 = 22 EUR from StarPilot, Jane, StreamFan and one Anonymous; the void and the USD not
 check "total given and by whom" '"total":{"amount":22,"currency":"EUR","people":4}' "$F"
+
+# Waterfall queue, manual reached override, overflow on last goal, and monthly reached badge
+check "waterfall goals saved" "Bretonia" "$(admin -X PUT $BASE/admin/goals -d '{"goals":[
+  {"label":"Old Archived","target":50,"currency":"EUR","reached":true},
+  {"label":"Cockpit","target":10,"currency":"EUR","since":"2026-01-01"},
+  {"label":"Servers","target":20,"currency":"EUR","monthly":true},
+  {"label":"Bretonia","target":15,"currency":"EUR","since":"2026-01-01"}]}')"
+F=$(curl -s $BASE/funding)
+echo "$F"
+# Manual reached: capped at target, archived, consumes 0 from pool.
+# Pool is 22 EUR: Cockpit takes 10 (reached + archived), overflow 12 spills into Bretonia (12/15, not reached, not archived).
+# Monthly Servers sees 22 EUR >= 20 (reached, stays visible: archived=false).
+check "manual reached archived" '"label":"Old Archived","target":50,"raised":50,"currency":"EUR","monthly":false,"reached":true,"archived":true' "$F"
+check "waterfall first goal filled & archived" '"label":"Cockpit","target":10,"raised":10,"currency":"EUR","monthly":false,"reached":true,"archived":true' "$F"
+check "monthly goal reached stays unarchived" '"label":"Servers","target":20,"raised":22,"currency":"EUR","monthly":true,"reached":true,"archived":false' "$F"
+check "waterfall overflow into current goal" '"label":"Bretonia","target":15,"raised":12,"currency":"EUR","monthly":false,"reached":false,"archived":false' "$F"
+
+# When the last one-time goal goes over target, it stays visible (archived=false) showing the overflow until a new goal is added
+kofi '{"verification_token":"kofi-test","message_id":"m6","type":"Donation","amount":"8.00","currency":"EUR","from_name":"OverPilot","is_public":true}' >/dev/null
+F=$(curl -s $BASE/funding)
+check "last goal overflows visibly" '"label":"Bretonia","target":15,"raised":20,"currency":"EUR","monthly":false,"reached":true,"archived":false' "$F"
+
+# Adding a newer goal caps Bretonia at 15 (archived=true) and spills the 5 EUR overflow into Rheinland
+check "new goal added" "Rheinland" "$(admin -X PUT $BASE/admin/goals -d '{"goals":[
+  {"label":"Old Archived","target":50,"currency":"EUR","reached":true},
+  {"label":"Cockpit","target":10,"currency":"EUR","since":"2026-01-01"},
+  {"label":"Servers","target":20,"currency":"EUR","monthly":true},
+  {"label":"Bretonia","target":15,"currency":"EUR","since":"2026-01-01"},
+  {"label":"Rheinland","target":50,"currency":"EUR","since":"2026-01-01"}]}')"
+F=$(curl -s $BASE/funding)
+check "previous goal archived at target" '"label":"Bretonia","target":15,"raised":15,"currency":"EUR","monthly":false,"reached":true,"archived":true' "$F"
+check "overflow rolled into new goal" '"label":"Rheinland","target":50,"raised":5,"currency":"EUR","monthly":false,"reached":false,"archived":false' "$F"
 
 exit $fail

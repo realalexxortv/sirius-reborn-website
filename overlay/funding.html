@@ -1,8 +1,8 @@
 <!doctype html>
 <!--
   Stream overlay: a funding goal's bar, for an OBS browser source (transparent background).
-    https://siriusreborn.com/overlay/funding.html            the first goal
-    ?goal=2                                                  the second goal
+    https://siriusreborn.com/overlay/funding.html            the current active (unreached) goal
+    ?goal=2                                                  the second active goal (1-based)
     ?ticker=0                                                without the crew names scrolling below
   Reads the funding worker (content/settings.json funding.api) every 15 s. A new payment fills the bar
   and shows "+$5 · name" for a few seconds.
@@ -87,7 +87,8 @@
 (function () {
   'use strict';
   var q = new URLSearchParams(location.search);
-  var goalIndex = Math.max(1, parseInt(q.get('goal') || '1', 10)) - 1;
+  var goalParam = q.get('goal');
+  var goalIndex = goalParam ? Math.max(1, parseInt(goalParam, 10)) - 1 : -1;
   var showTicker = q.get('ticker') !== '0';
   var POLL_MS = 15000;
   var $ = function (id) { return document.getElementById(id); };
@@ -98,8 +99,15 @@
     catch (e) { return v + ' ' + cur; }
   }
 
+  function pickGoal(goals) {
+    if (!goals || !goals.length) return null;
+    var active = goals.filter(function (x) { return !x.archived; });
+    if (goalIndex >= 0) return active[goalIndex] || goals[goalIndex] || null;
+    return active.find(function (x) { return !x.reached && x.raised < x.target; }) || active[0] || goals[0];
+  }
+
   function render(f) {
-    var g = f.goals[goalIndex];
+    var g = pickGoal(f.goals);
     $('card').hidden = !g;
     if (g) {
       var pct = Math.min(100, 100 * g.raised / g.target);
@@ -107,8 +115,8 @@
       $('sum').innerHTML = '<b>' + money(g.raised, g.currency) + '</b> / ' + money(g.target, g.currency) + (g.monthly ? ' this month' : '');
       $('pct').textContent = Math.round(100 * g.raised / g.target) + '%';
       $('fill').style.width = pct + '%';
-      // a new payment: the total rose since the last poll (not on the first load)
-      if (last && last.goal && g.raised > last.goal.raised) {
+      // a new payment: the total rose on the same goal since the last poll (not on the first load or goal switch)
+      if (last && last.goal && last.goal.label === g.label && g.raised > last.goal.raised) {
         var who = f.backers[0] ? f.backers[0].name : '';
         $('pop').textContent = '+' + money(+(g.raised - last.goal.raised).toFixed(2), g.currency) + (who ? ' · ' + who : '');
         $('pop').classList.add('show');

@@ -303,7 +303,10 @@ button.link { background: none; border: 0; padding: 0; font: inherit; color: var
 
 /* Funding tab */
 .fund-row { display: grid; grid-template-columns: 1fr 110px 90px auto; gap: 0 12px; align-items: end; }
-.goal-row { grid-template-columns: 1fr 100px 80px auto 160px auto; padding-bottom: 4px; border-bottom: 1px solid var(--line); margin-bottom: 12px; }
+.goal-row { grid-template-columns: 1fr 90px 76px auto auto 148px auto; padding-bottom: 4px; border-bottom: 1px solid var(--line); margin-bottom: 12px; }
+.goal-row.is-reached { opacity: .68; }
+.goal-btns { display: flex; gap: 6px; margin-bottom: 18px; }
+.goal-btns .btn { margin-bottom: 0; }
 .fund-row .check, .fund-row .btn { margin-bottom: 18px; }
 .goal-row input:disabled { opacity: .35; }
 .fund-actions { margin-bottom: 14px; }

@@ -53,5 +53,7 @@ A change to `src/index.js` goes live with `npx wrangler deploy`. Merging to `mai
 `npm test` runs the worker locally on a throwaway database and checks the webhooks, the totals, the backer list and the
 admin endpoints (`test/smoke.sh`).
 
-The free plans are far above what this uses: 100,000 worker requests a day and 5 million D1 reads a day. The site's
-calls to `/funding` are cached for 30 seconds.
+The free plans are far above what this uses: 100,000 worker requests a day and 5 million D1 reads a day. The `GET /funding`
+payload is stored as a precomputed snapshot row (`funding_snapshot`) in `config` (rebuilt only on webhooks, admin edits,
+or UTC month rollover), held in worker memory for 15 seconds, and served with `Cache-Control: public, max-age=30` so each
+uncached read costs 1 D1 row instead of scanning `donations`.

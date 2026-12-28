@@ -80,10 +80,14 @@
 
   // --------------------------------------------------------------- funding
   // The funding worker (funding/, settings funding.api): the goals and the last backers. No API or no answer: nothing shown.
+  // Uses default fetch caching so the worker's Cache-Control (30 s) avoids re-fetching on navigation.
   function loadFunding() {
     var api = get(state.settings, 'funding.api');
     if (!api) return Promise.resolve(null);
-    return getJSON(api.replace(/\/+$/, '') + '/funding').catch(function (e) { console.error(e); return null; });
+    return fetch(api.replace(/\/+$/, '') + '/funding').then(function (r) {
+      if (!r.ok) throw new Error('funding: HTTP ' + r.status);
+      return r.json();
+    }).catch(function (e) { console.error(e); return null; });
   }
 
   function money(v, cur) {

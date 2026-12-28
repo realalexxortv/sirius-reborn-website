@@ -30,9 +30,9 @@ This website links to external third-party websites and platforms (including Dis
 
 Information in accordance with § 5 DDG (German Digital Services Act) and § 18 Abs. 2 MStV:
 
-- **Responsible person:** *[Insert full legal name]*
-- **Address:** *[Insert street & number, postal code, city, Germany]*
-- **Email:** *[Insert contact email, e.g. contact@siriusreborn.com]*
+- **Responsible person:** Alexander Grupp
+- **Address:** Buchrainweg 3, 73054 Eislingen/Fils, Germany
+- **Email:** alexxortv@proton.me
 - **Project website:** https://siriusreborn.com
 
 *Note: Please do not send unsolicited advertising or spam to the contact details above.*

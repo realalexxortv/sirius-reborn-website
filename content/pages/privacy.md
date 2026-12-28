@@ -11,8 +11,8 @@ This Privacy Policy explains how personal data is processed when you visit **sir
 
 Responsible for data processing under Art. 4(7) GDPR:
 
-- **Operator:** See our [Legal Notice & Imprint](#/legal)
-- **Contact:** Please reach out via the contact email listed on the [Legal Notice & Imprint](#/legal) page or on our community Discord for any privacy inquiries or deletion requests.
+- **Operator:** Alexander Grupp, Buchrainweg 3, 73054 Eislingen/Fils, Germany (see [Legal Notice & Imprint](#/legal))
+- **Contact:** [alexxortv@proton.me](mailto:alexxortv@proton.me) — reach out anytime for privacy inquiries, data access, or deletion requests.
 
 ## 2. Website (`siriusreborn.com`)
 

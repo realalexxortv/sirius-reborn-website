@@ -14,8 +14,12 @@ import { createHmac, timingSafeEqual } from 'node:crypto';
 const BACKERS = 10;
 const TOP = 10;
 const NAME_MAX = 32;
+const SNAPSHOT_KEY = 'funding_snapshot';
+const MEM_TTL_MS = 15_000;
 // Ko-fi types that are support; shop orders and commissions are sales.
 const KOFI_TYPES = new Set(['Donation', 'Subscription']);
+
+let memCache = null; // { month, currency, body, exp }
 
 export default {
   async fetch(req, env) {
@@ -23,7 +27,9 @@ export default {
     const path = url.pathname.replace(/\/+$/, '') || '/';
     if (req.method === 'OPTIONS') return new Response(null, { status: 204, headers: CORS });
     try {
-      if (path === '/funding' && req.method === 'GET') return json(await funding(env), 200, { 'Cache-Control': 'public, max-age=30' });
+      if (path === '/funding' && req.method === 'GET') {
+        return rawJson(await getFundingBody(env), 200, { 'Cache-Control': 'public, max-age=30' });
+      }
       if (path === '/kofi' && req.method === 'POST') return await kofi(req, env);
       if (path === '/patreon' && req.method === 'POST') return await patreon(req, env);
       if (path.startsWith('/admin')) {
@@ -45,28 +51,85 @@ export default {
 
 // ------------------------------------------------------------------ public
 
-async function funding(env) {
-  const goals = await getGoals(env);
-  const computed = await computeGoals(env, goals);
-  // Each person once, at their latest payment.
-  const { results: backers } = await env.DB.prepare(
-    `WITH p AS (${PEOPLE}) SELECT name, source, MAX(at) AS at FROM p GROUP BY person ORDER BY at DESC LIMIT ?`
-  ).bind(BACKERS).all();
-  // Who paid the most in the campaign's currency, under the name of their latest payment; a tie: who paid first.
-  const { results: top } = await env.DB.prepare(
-    `WITH p AS (${PEOPLE})
-     SELECT (SELECT q.name FROM p q WHERE q.person = p.person ORDER BY q.at DESC LIMIT 1) AS name, SUM(amount_cents) AS cents
-     FROM p WHERE currency = ? GROUP BY person ORDER BY cents DESC, MIN(at) LIMIT ?`
-  ).bind(env.CURRENCY, TOP).all();
-  // Everything given so far in the campaign's currency and by how many people, hidden names too (their money counts)
-  const all = await env.DB.prepare(
-    `SELECT COALESCE(SUM(amount_cents), 0) AS cents, COUNT(DISTINCT ${PERSON}) AS people FROM donations WHERE void = 0 AND currency = ?`
-  ).bind(env.CURRENCY).first();
+async function getFundingBody(env) {
+  const month = currentMonthStart();
+  const now = Date.now();
+  if (memCache && memCache.exp > now && memCache.month === month && memCache.currency === env.CURRENCY) {
+    return memCache.body;
+  }
+  const raw = await env.DB.prepare('SELECT value FROM config WHERE key = ?').bind(SNAPSHOT_KEY).first('value');
+  if (raw) {
+    try {
+      const snap = JSON.parse(raw);
+      if (snap && snap.month === month && snap.currency === env.CURRENCY && typeof snap.body === 'string') {
+        memCache = { month, currency: env.CURRENCY, body: snap.body, exp: now + MEM_TTL_MS };
+        return snap.body;
+      }
+    } catch { /* rebuild on malformed snapshot */ }
+  }
+  return await refreshSnapshot(env, month);
+}
+
+async function refreshSnapshot(env, month = currentMonthStart()) {
+  const body = JSON.stringify(await computeFunding(env, month));
+  const snap = JSON.stringify({ month, currency: env.CURRENCY, body });
+  await env.DB.prepare('INSERT INTO config (key, value) VALUES (?, ?) ON CONFLICT (key) DO UPDATE SET value = excluded.value')
+    .bind(SNAPSHOT_KEY, snap).run();
+  memCache = { month, currency: env.CURRENCY, body, exp: Date.now() + MEM_TTL_MS };
+  return body;
+}
+
+async function computeFunding(env, monthStart) {
+  const [goalsRes, donationsRes] = await env.DB.batch([
+    env.DB.prepare("SELECT value FROM config WHERE key = 'goals'"),
+    env.DB.prepare('SELECT source, backer, name, amount_cents, currency, at, hidden FROM donations WHERE void = 0 ORDER BY at ASC, id ASC'),
+  ]);
+  const goalsRaw = goalsRes.results[0] && goalsRes.results[0].value;
+  const goals = goalsRaw ? JSON.parse(goalsRaw) : [];
+  const rows = donationsRes.results;
+
+  const computed = computeGoals(goals, rows, monthStart);
+
+  // One pass over non-void donations (ordered oldest-first):
+  // - total counts every payment in CURRENCY (hidden names too)
+  // - backers & top exclude hidden names; each person is merged by name across sources (Anonymous stays per payment)
+  const latestByPerson = new Map();
+  const topByPerson = new Map();
+  let totalCents = 0;
+  const totalPeople = new Set();
+
+  for (const d of rows) {
+    const person = personKey(d);
+    if (d.currency === env.CURRENCY) {
+      totalCents += d.amount_cents;
+      totalPeople.add(person);
+    }
+    if (d.hidden) continue;
+    latestByPerson.set(person, { name: d.name, source: d.source, at: d.at });
+    if (d.currency === env.CURRENCY) {
+      let entry = topByPerson.get(person);
+      if (!entry) {
+        entry = { person, cents: 0, firstAt: d.at };
+        topByPerson.set(person, entry);
+      }
+      entry.cents += d.amount_cents;
+    }
+  }
+
+  const backers = Array.from(latestByPerson.values())
+    .sort((a, b) => (a.at < b.at ? 1 : a.at > b.at ? -1 : 0))
+    .slice(0, BACKERS);
+
+  const top = Array.from(topByPerson.values())
+    .sort((a, b) => (b.cents - a.cents) || (a.firstAt < b.firstAt ? -1 : a.firstAt > b.firstAt ? 1 : 0))
+    .slice(0, TOP)
+    .map((e) => ({ name: latestByPerson.get(e.person).name, total: e.cents / 100, currency: env.CURRENCY }));
+
   return {
     goals: computed,
     backers,
-    top: top.map((t) => ({ name: t.name, total: t.cents / 100, currency: env.CURRENCY })),
-    total: { amount: all.cents / 100, currency: env.CURRENCY, people: all.people },
+    top,
+    total: { amount: totalCents / 100, currency: env.CURRENCY, people: totalPeople.size },
   };
 }
 
@@ -75,17 +138,18 @@ async function funding(env) {
 // to their target, spilling overflow into the next eligible goal. Earlier completed goals (or any manually marked
 // reached) are archived into the site's toggleable Reached list; the last active goal keeps any overflow visible until
 // a newer goal is added or it is marked reached.
-async function computeGoals(env, goals) {
+function computeGoals(goals, rows, monthStart) {
   const out = new Array(goals.length);
-  const monthStart = currentMonthStart();
   const byCurrency = new Map();
 
-  await Promise.all(goals.map(async (g, i) => {
+  for (let i = 0; i < goals.length; i++) {
+    const g = goals[i];
     const targetCents = Math.round(g.target * 100);
     if (g.monthly) {
-      const cents = await env.DB.prepare(
-        'SELECT COALESCE(SUM(amount_cents), 0) AS c FROM donations WHERE void = 0 AND currency = ? AND at >= ?'
-      ).bind(g.currency, monthStart).first('c');
+      let cents = 0;
+      for (const d of rows) {
+        if (d.currency === g.currency && d.at >= monthStart) cents += d.amount_cents;
+      }
       out[i] = {
         label: g.label,
         target: g.target,
@@ -95,7 +159,7 @@ async function computeGoals(env, goals) {
         reached: Boolean(g.reached || cents >= targetCents),
         archived: false,
       };
-      return;
+      continue;
     }
     if (g.reached) {
       out[i] = {
@@ -107,35 +171,32 @@ async function computeGoals(env, goals) {
         reached: true,
         archived: true,
       };
-      return;
+      continue;
     }
     if (!byCurrency.has(g.currency)) byCurrency.set(g.currency, []);
     byCurrency.get(g.currency).push({ g, i, targetCents, allocated: 0 });
-  }));
+  }
 
-  await Promise.all(Array.from(byCurrency.entries()).map(async ([currency, list]) => {
+  for (const [currency, list] of byCurrency.entries()) {
     const earliest = list.reduce((min, item) => (item.g.since && (!min || item.g.since < min) ? item.g.since : min), null);
-    const { results } = earliest
-      ? await env.DB.prepare(
-        'SELECT amount_cents, at FROM donations WHERE void = 0 AND currency = ? AND at >= ? ORDER BY at ASC, id ASC'
-      ).bind(currency, earliest).all()
-      : { results: [] };
-
     const lastIdx = list.length - 1;
-    for (const d of results) {
-      let rem = d.amount_cents;
-      for (let k = 0; k < list.length && rem > 0; k++) {
-        const item = list[k];
-        if (item.g.since && d.at < item.g.since) continue;
-        if (k === lastIdx) {
-          item.allocated += rem;
-          rem = 0;
-        } else {
-          const need = Math.max(0, item.targetCents - item.allocated);
-          if (need <= 0) continue;
-          const take = Math.min(rem, need);
-          item.allocated += take;
-          rem -= take;
+    if (earliest) {
+      for (const d of rows) {
+        if (d.currency !== currency || d.at < earliest) continue;
+        let rem = d.amount_cents;
+        for (let k = 0; k < list.length && rem > 0; k++) {
+          const item = list[k];
+          if (item.g.since && d.at < item.g.since) continue;
+          if (k === lastIdx) {
+            item.allocated += rem;
+            rem = 0;
+          } else {
+            const need = Math.max(0, item.targetCents - item.allocated);
+            if (need <= 0) continue;
+            const take = Math.min(rem, need);
+            item.allocated += take;
+            rem -= take;
+          }
         }
       }
     }
@@ -153,15 +214,15 @@ async function computeGoals(env, goals) {
         archived: reached && k < lastIdx,
       };
     }
-  }));
+  }
 
   return out;
 }
 
-// The listed payments, each with its person: one name across Ko-fi, Patreon and by hand (case aside); each Anonymous
-// payment someone of their own.
-const PERSON = `CASE WHEN name = 'Anonymous' THEN backer ELSE lower(name) END`;
-const PEOPLE = `SELECT *, ${PERSON} AS person FROM donations WHERE void = 0 AND hidden = 0`;
+// One name across Ko-fi, Patreon and by hand (case aside); each Anonymous payment is someone of their own.
+function personKey(d) {
+  return d.name === 'Anonymous' ? d.backer : d.name.toLowerCase();
+}
 
 function currentMonthStart() {
   const now = new Date();
@@ -179,7 +240,7 @@ async function kofi(req, env) {
   if (!(cents > 0)) throw new BadRequest('bad amount');
   // Ko-fi's "make this private" box: counted, shown as Anonymous.
   const name = d.is_public === false ? '' : cleanName(d.from_name);
-  await insert(env, {
+  const r = await insert(env, {
     id: 'kofi:' + d.message_id,
     source: 'kofi',
     backer: name ? 'kofi:' + name.toLowerCase() : 'kofi:' + d.message_id,
@@ -188,6 +249,7 @@ async function kofi(req, env) {
     currency: String(d.currency || '').toUpperCase(),
     at: isoOrNow(d.timestamp),
   });
+  if (r.meta.changes) await refreshSnapshot(env);
   return json({ ok: true });
 }
 
@@ -221,6 +283,7 @@ async function patreon(req, env) {
     }));
   }
   await env.DB.batch(stmts);
+  if (rise > 0) await refreshSnapshot(env);
   return json({ ok: true });
 }
 
@@ -256,6 +319,7 @@ async function putGoals(env, body) {
   });
   await env.DB.prepare("INSERT INTO config (key, value) VALUES ('goals', ?) ON CONFLICT (key) DO UPDATE SET value = excluded.value")
     .bind(JSON.stringify(goals)).run();
+  await refreshSnapshot(env);
   return { goals };
 }
 
@@ -267,6 +331,7 @@ async function addManual(env, body) {
   if (!/^[A-Z]{3}$/.test(currency)) throw new BadRequest('currency is a 3-letter code like EUR');
   const id = 'manual:' + crypto.randomUUID();
   await insert(env, { id, source: 'manual', backer: 'manual:' + name.toLowerCase(), name, cents, currency, at: isoOrNow(body.at) });
+  await refreshSnapshot(env);
   return { ok: true, id };
 }
 
@@ -274,6 +339,7 @@ async function flag(env, id, body) {
   const r = await env.DB.prepare('UPDATE donations SET hidden = COALESCE(?, hidden), void = COALESCE(?, void) WHERE id = ?')
     .bind(bit(body.hidden), bit(body.void), id).run();
   if (!r.meta.changes) throw new BadRequest('no such payment');
+  await refreshSnapshot(env);
   return { ok: true };
 }
 
@@ -319,6 +385,10 @@ const CORS = {
   'Access-Control-Max-Age': '86400',
 };
 
+function rawJson(body, status = 200, headers = {}) {
+  return new Response(body, { status, headers: { 'Content-Type': 'application/json', ...CORS, ...headers } });
+}
+
 function json(data, status = 200, headers = {}) {
-  return new Response(JSON.stringify(data), { status, headers: { 'Content-Type': 'application/json', ...CORS, ...headers } });
+  return rawJson(JSON.stringify(data), status, headers);
 }

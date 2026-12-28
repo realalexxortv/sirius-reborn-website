@@ -103,4 +103,15 @@ F=$(curl -s $BASE/funding)
 check "previous goal archived at target" '"label":"Bretonia","target":15,"raised":15,"currency":"EUR","monthly":false,"reached":true,"archived":true' "$F"
 check "overflow rolled into new goal" '"label":"Rheinland","target":50,"raised":5,"currency":"EUR","monthly":false,"reached":false,"archived":false' "$F"
 
+# Precomputed snapshot is stored in config and served on cold start; a stale month triggers a rebuild
+SNAP=$(npx wrangler d1 execute sirius-funding --local --persist-to "$STATE" --command "SELECT value FROM config WHERE key = 'funding_snapshot'" --json)
+check "snapshot persisted in config" 'Rheinland' "$SNAP"
+kill $DEV 2>/dev/null; wait $DEV 2>/dev/null || true
+npx wrangler d1 execute sirius-funding --local --persist-to "$STATE" --command "UPDATE config SET value = '{\"month\":\"2020-01-01T00:00:00.000Z\",\"currency\":\"EUR\",\"body\":\"{\\\"stale\\\":true}\"}' WHERE key = 'funding_snapshot'" >/dev/null
+npx wrangler dev --port $PORT --persist-to "$STATE" $VARS >"$STATE/dev2.log" 2>&1 & DEV=$!
+for _ in $(seq 60); do curl -sf $BASE/funding >/dev/null && break; sleep 0.5; done
+F2=$(curl -s $BASE/funding)
+check "stale month snapshot rebuilt on cold read" '"label":"Rheinland","target":50,"raised":5' "$F2"
+[[ "$F2" == "$F" ]] && echo "ok   rebuilt snapshot matches pre-restart response" || { echo "FAIL rebuilt snapshot mismatch"; fail=1; }
+
 exit $fail

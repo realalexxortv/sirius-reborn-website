@@ -60,7 +60,7 @@
       ],
       "source": "3a553b359a63",
       "added": "2026-12-16",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "california-minor",
@@ -137,9 +137,9 @@
         "images/wiki/planets/california-minor-surface.webp",
         "images/wiki/planets/california-minor-orbit.webp"
       ],
-      "source": "fe7bb832ccfc",
+      "source": "75906ca5b627",
       "added": "2026-12-16",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "durango",
@@ -201,7 +201,7 @@
       ],
       "source": "865ac2a88363",
       "added": "2026-12-16",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "maine",
@@ -263,7 +263,7 @@
       ],
       "source": "d944a17eee2a",
       "added": "2026-12-16",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "planet-atka",
@@ -325,7 +325,7 @@
       ],
       "source": "3798bdd93fee",
       "added": "2026-12-16",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "planet-brazos",
@@ -377,7 +377,7 @@
       ],
       "source": "3a553b359a63",
       "added": "2026-12-16",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "planet-cerebus",
@@ -439,7 +439,7 @@
       ],
       "source": "ba69eaa35f2a",
       "added": "2026-12-16",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "planet-chisos",
@@ -501,7 +501,7 @@
       ],
       "source": "3a553b359a63",
       "added": "2026-12-16",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "planet-curacao",
@@ -580,7 +580,7 @@
       ],
       "source": "4b71d5ea1227",
       "added": "2026-12-16",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "planet-denver",
@@ -666,7 +666,7 @@
       ],
       "source": "865ac2a88363",
       "added": "2026-12-16",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "planet-gunnison",
@@ -728,7 +728,7 @@
       ],
       "source": "865ac2a88363",
       "added": "2026-12-16",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "planet-hades",
@@ -790,7 +790,7 @@
       ],
       "source": "ba69eaa35f2a",
       "added": "2026-12-16",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "planet-hiran",
@@ -842,7 +842,7 @@
       ],
       "source": "ba69eaa35f2a",
       "added": "2026-12-16",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "planet-houston",
@@ -877,7 +877,7 @@
         },
         {
           "label": "Ships sold here",
-          "value": "Patriot, Piranha, Rhino, Startracker",
+          "value": "Patriot, Piranha, Rhino, Startracker, Stingray",
           "og": true,
           "links": [
             {
@@ -895,6 +895,10 @@
             {
               "label": "Startracker",
               "href": "#/wiki/ships/startracker"
+            },
+            {
+              "label": "Stingray",
+              "href": "#/wiki/ships/stingray"
             }
           ]
         },
@@ -932,7 +936,7 @@
       ],
       "source": "3a553b359a63",
       "added": "2026-12-16",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "planet-kurile",
@@ -1009,9 +1013,9 @@
         "images/wiki/planets/planet-kurile-surface.webp",
         "images/wiki/planets/planet-kurile-orbit.webp"
       ],
-      "source": "11c516284201",
+      "source": "3a5769b8ed19",
       "added": "2026-12-16",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "planet-los-angeles",
@@ -1097,7 +1101,7 @@
       ],
       "source": "e0f417db8b5f",
       "added": "2026-12-16",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "planet-manhattan",
@@ -1186,9 +1190,9 @@
         "images/wiki/planets/planet-manhattan-surface.webp",
         "images/wiki/planets/planet-manhattan-orbit.webp"
       ],
-      "source": "9f604a977a8e",
+      "source": "2726d8bf8dc1",
       "added": "2026-12-16",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "planet-mojave",
@@ -1250,7 +1254,7 @@
       ],
       "source": "34d04994f340",
       "added": "2026-12-16",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "planet-pittsburgh",
@@ -1327,9 +1331,9 @@
         "images/wiki/planets/planet-pittsburgh-surface.webp",
         "images/wiki/planets/planet-pittsburgh-orbit.webp"
       ],
-      "source": "284aaad4181f",
+      "source": "467a878cddc4",
       "added": "2026-12-16",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     }
   ]
 }

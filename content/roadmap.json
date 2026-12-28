@@ -1,8 +1,8 @@
 {
   "phase": "Liberty Release",
   "percent": 96,
-  "release": "Liberty 0.5.11",
-  "date": "2026-12-25",
+  "release": "Liberty 0.6.0",
+  "date": "2026-12-28",
   "areas": [
     {
       "name": "Combat",
@@ -622,15 +622,15 @@
               "done": false
             },
             {
-              "title": "Workshop: recipes and crafting from damaged parts (buildable guns)",
-              "done": false
-            },
-            {
               "title": "Mining ships and equipment",
               "done": false
             },
             {
               "title": "Mining: shared deposits, richness by danger, pirates drawn to miners",
+              "done": true
+            },
+            {
+              "title": "Workshop: recipes and crafting from damaged parts (buildable guns)",
               "done": true
             }
           ]
@@ -638,10 +638,6 @@
         {
           "name": "Game and tech",
           "items": [
-            {
-              "title": "Add Framegen",
-              "done": false
-            },
             {
               "title": "Controller support",
               "done": false
@@ -653,6 +649,10 @@
             {
               "title": "NPCs walking around on stations",
               "done": false
+            },
+            {
+              "title": "Add Framegen",
+              "done": true
             },
             {
               "title": "Subtitles",

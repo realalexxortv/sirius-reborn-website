@@ -14,10 +14,10 @@
       "description": "",
       "descriptionOg": false,
       "images": [
-        "images/gallery/li05-juneau.webp"
+        "images/wiki/guides/weapons-families-mounts.webp"
       ],
       "added": "2026-12-27",
-      "updated": "2026-12-27"
+      "updated": "2026-12-28"
     },
     {
       "id": "shields-types-sustain",
@@ -33,10 +33,10 @@
       "description": "",
       "descriptionOg": false,
       "images": [
-        "images/gallery/li04-mississippi-houston.webp"
+        "images/wiki/guides/shields-types-sustain.webp"
       ],
       "added": "2026-12-27",
-      "updated": "2026-12-27"
+      "updated": "2026-12-28"
     },
     {
       "id": "ordnance-missiles-mines",
@@ -52,10 +52,10 @@
       "description": "",
       "descriptionOg": false,
       "images": [
-        "images/gallery/ca-mojave.webp"
+        "images/wiki/guides/ordnance-missiles-mines.webp"
       ],
       "added": "2026-12-27",
-      "updated": "2026-12-27"
+      "updated": "2026-12-28"
     },
     {
       "id": "armory-weapon-engineering",
@@ -90,10 +90,10 @@
       "description": "",
       "descriptionOg": false,
       "images": [
-        "images/gallery/bw06-freeport7-wreck.webp"
+        "images/wiki/guides/legendary-gun-workshop.webp"
       ],
       "added": "2026-12-22",
-      "updated": "2026-12-22"
+      "updated": "2026-12-28"
     },
     {
       "id": "thrusters-flight-mastery",
@@ -109,10 +109,10 @@
       "description": "",
       "descriptionOg": false,
       "images": [
-        "images/gallery/li03-ouray.webp"
+        "images/wiki/guides/thrusters-flight-mastery.webp"
       ],
       "added": "2026-12-27",
-      "updated": "2026-12-27"
+      "updated": "2026-12-28"
     },
     {
       "id": "ship-customization-mounts",
@@ -120,18 +120,18 @@
       "icon": "UI/ships",
       "name": "Ship Roles & Customization",
       "subtitle": "Class Roles · Docking Tiers · Paint, Engines, Decals & Lettering",
-      "summary": "How Light Fighters, Heavy Fighters, Freighters, and planned Bombers and Support ships differ in combat, where each hull size docks, and how to personalize your ship.",
-      "body": "## Ship Class Roles & Tuning\n\nYour combat role comes from the hull you fly, and every ship class has distinct built-in strengths:\n\n- **Light Fighters:** Built for speed, chasing, and evasion — **1.5× strafe** (**2×** while afterburning), **2.85 s** cruise charge (down from 5 s), **1.1×** impulse speed, **1.3×** [afterburner](#/wiki/guides/thrusters-flight-mastery), a larger and faster-charging thrust capacitor, and **0.85×** hull.\n- **Heavy Fighters:** Front-line brawlers carrying [Large weapon mounts](#/wiki/guides/weapons-families-mounts) and [torpedo](#/wiki/guides/ordnance-missiles-mines) slots — **1.25× hull** and **1.3×** [shield](#/wiki/guides/shields-types-sustain) capacity and regeneration.\n- **Freighters:** Tough haulers and turret platforms — **1.25× hull**, **1.3×** [shield](#/wiki/guides/shields-types-sustain), **2×** [mine dropper](#/wiki/guides/ordnance-missiles-mines) ammo, and a **6 s** cruise charge.\n- **Bombers *(planned)*:** Built for heavy [torpedo](#/wiki/guides/ordnance-missiles-mines) runs against capital ships, stations, and boss weak points. Full stats and tuning are still being defined.\n- **Support Ships *(planned)*:** Fleet utility hulls focused on shield transfer, repair drones, target painting, and lock jamming. Full stats and tuning are still being defined.\n\nFor the full breakdown of Small, Medium, and Large hardpoints, see [Weapons, Families & Mount Sizes](#/wiki/guides/weapons-families-mounts). Any shield fits any ship (see [Shields & Combat Sustain](#/wiki/guides/shields-types-sustain)).\n\n## Docking Size Tiers\n\n- **Snubs** (fighters and compact freighters up to the Rhino and Humpback) fly into interior station berths and land on planetary pads.\n- **Vessels** (Mammoth, Bison, Atlas, trains, and lifters) moor to exterior station clamps or open shipyard pads, and land on planetary pads.\n- **Capitals** hold orbit above stations and planets and travel between systems using their own jump drives.\n\n## The Ship Editor\n\nOpen [Hangar (F9)](#/wiki/guides/hangar-cargo-death) and click **SHIP EDITOR** beneath the 3D ship preview to personalize any rebuilt hull. Changes preview live and take effect when you click **APPLY** while docked (visible to other players in multiplayer):\n\n- **Paint:** Customize up to **5 hull channels** (Primary, Secondary, Accent, Trim, and Lights) with our colour palette and four finishes: **Gloss**, **Satin**, **Matte**, and **Metallic**.\n- **Engines:** Pick an engine trail style and set separate **flight** and **cruise** trail colours. Owning any ship permanently unlocks its default engine style for your fleet (see [Progression, Reputation, Medals & Unlocks](#/wiki/guides/progression-reputation-medals)).\n- **Decals & Lettering:** Place faction crests, hazard markings, art stickers (Nose Art, Pin-Ups, Anime, Memes), or custom hull lettering (up to **16 characters**) anywhere on the 3D hull. Click to place or move, then scale, rotate in 15° steps, and tint markings or lettering.\n- **Name, Livery & Wear:** Give your ship a custom name (up to **24 characters**, shown when others target you), switch between **Factory** and **Unflagged** liveries, and toggle **Worn** scratches vs. a **Clean** factory hull.\n\nBrowse all rebuilt hulls on the [Ships](#/wiki/ships) page.\n",
+      "summary": "How Light Fighters, Heavy Fighters, Freighters, and planned Gunboats and Support ships differ in combat, where each hull size docks, and how to personalize your ship.",
+      "body": "## Ship Class Roles & Tuning\n\nYour combat role comes from the hull you fly, and every ship class has distinct built-in strengths:\n\n- **Light Fighters:** Built for speed, chasing, and evasion — **1.5× strafe** (**2×** while afterburning), **2.85 s** cruise charge (down from 5 s), **1.1×** impulse speed, **1.3×** [afterburner](#/wiki/guides/thrusters-flight-mastery), a larger and faster-charging thrust capacitor, and **0.85×** hull.\n- **Heavy Fighters:** Front-line brawlers carrying [Large weapon mounts](#/wiki/guides/weapons-families-mounts) and a [torpedo](#/wiki/guides/ordnance-missiles-mines) slot — **1.25× hull** and **1.3×** [shield](#/wiki/guides/shields-types-sustain) capacity and regeneration.\n- **Freighters:** Tough haulers and turret platforms — **1.25× hull**, **1.3×** [shield](#/wiki/guides/shields-types-sustain), **2×** [mine dropper](#/wiki/guides/ordnance-missiles-mines) ammo, and a **6 s** cruise charge.\n- **Gunboats *(planned)*:** Turret-and-[torpedo](#/wiki/guides/ordnance-missiles-mines) platforms (no forward guns) spanning fighter-sized Snubs up to Vessel-sized house gunboats — AI-assisted turrets with balance penalties and multiple torpedo mounts built to break capital ships, stations, and boss weak points. Full stats and tuning are still being defined.\n- **Support Ships *(planned)*:** Fleet utility hulls focused on shield transfer, repair drones, target painting, and lock jamming. Full stats and tuning are still being defined.\n\nFor the full breakdown of Small, Medium, and Large hardpoints, see [Weapons, Families & Mount Sizes](#/wiki/guides/weapons-families-mounts). Any shield fits any ship (see [Shields & Combat Sustain](#/wiki/guides/shields-types-sustain)).\n\n## Docking Size Tiers\n\n- **Snubs** (fighters, compact freighters up to the Rhino and Humpback, and smaller fighter-sized gunboats) fly into interior station berths and land on planetary pads.\n- **Vessels** (Mammoth, Bison, Atlas, trains, lifters, and large house gunboats) moor to exterior station clamps or open shipyard pads, and land on planetary pads.\n- **Capitals** hold orbit above stations and planets and travel between systems using their own jump drives.\n\n## The Ship Editor\n\nOpen [Hangar (F9)](#/wiki/guides/hangar-cargo-death) and click **SHIP EDITOR** beneath the 3D ship preview to personalize any rebuilt hull. Changes preview live and take effect when you click **APPLY** while docked (visible to other players in multiplayer):\n\n- **Paint:** Customize up to **5 hull channels** (Primary, Secondary, Accent, Trim, and Lights) with our colour palette and four finishes: **Gloss**, **Satin**, **Matte**, and **Metallic**.\n- **Engines:** Pick an engine trail style and set separate **flight** and **cruise** trail colours. Owning any ship permanently unlocks its default engine style for your fleet (see [Progression, Reputation, Medals & Unlocks](#/wiki/guides/progression-reputation-medals)).\n- **Decals & Lettering:** Place faction crests, hazard markings, art stickers (Nose Art, Pin-Ups, Anime, Memes), or custom hull lettering (up to **16 characters**) anywhere on the 3D hull. Click to place or move, then scale, rotate in 15° steps, and tint markings or lettering.\n- **Name, Livery & Wear:** Give your ship a custom name (up to **24 characters**, shown when others target you), switch between **Factory** and **Unflagged** liveries, and toggle **Worn** scratches vs. a **Clean** factory hull.\n\nBrowse all rebuilt hulls on the [Ships](#/wiki/ships) page.\n",
       "hidden": false,
       "stats": [],
       "tables": [],
       "description": "",
       "descriptionOg": false,
       "images": [
-        "images/gallery/li01-eagle-manhattan.webp"
+        "images/wiki/guides/ship-customization-mounts.webp"
       ],
       "added": "2026-12-22",
-      "updated": "2026-12-27"
+      "updated": "2026-12-28"
     },
     {
       "id": "hangar-cargo-death",
@@ -147,7 +147,7 @@
       "description": "",
       "descriptionOg": false,
       "images": [
-        "images/gallery/ny-newark-manhattan.webp"
+        "images/wiki/guides/hangar-cargo-death.webp"
       ],
       "added": "2026-12-27",
       "updated": "2026-12-28"
@@ -166,10 +166,10 @@
       "description": "",
       "descriptionOg": false,
       "images": [
-        "images/gallery/li01-missouri.webp"
+        "images/wiki/guides/loot-rarity-condition.webp"
       ],
       "added": "2026-12-22",
-      "updated": "2026-12-27"
+      "updated": "2026-12-28"
     },
     {
       "id": "jobs-outranked-leads",
@@ -185,10 +185,10 @@
       "description": "",
       "descriptionOg": false,
       "images": [
-        "images/gallery/ny-lanes-up-to-newark.webp"
+        "images/wiki/guides/jobs-outranked-leads.webp"
       ],
       "added": "2026-12-22",
-      "updated": "2026-12-22"
+      "updated": "2026-12-28"
     },
     {
       "id": "trading-flight-plans",
@@ -204,7 +204,7 @@
       "description": "",
       "descriptionOg": false,
       "images": [
-        "images/gallery/li01-manhattan-dusk.webp"
+        "images/wiki/guides/trading-flight-plans.webp"
       ],
       "added": "2026-12-25",
       "updated": "2026-12-28"
@@ -223,10 +223,10 @@
       "description": "",
       "descriptionOg": false,
       "images": [
-        "images/gallery/tx-black-hole-above.webp"
+        "images/wiki/guides/danger-levels.webp"
       ],
       "added": "2026-12-22",
-      "updated": "2026-12-22"
+      "updated": "2026-12-28"
     },
     {
       "id": "progression-reputation-medals",
@@ -242,10 +242,10 @@
       "description": "",
       "descriptionOg": false,
       "images": [
-        "images/gallery/li01-planet-manhattan-sunward.webp"
+        "images/wiki/guides/progression-reputation-medals.webp"
       ],
       "added": "2026-12-27",
-      "updated": "2026-12-27"
+      "updated": "2026-12-28"
     },
     {
       "id": "exploration-navigation-hazards",
@@ -261,10 +261,10 @@
       "description": "",
       "descriptionOg": false,
       "images": [
-        "images/gallery/tx-houston-hole.webp"
+        "images/wiki/guides/exploration-navigation-hazards.webp"
       ],
       "added": "2026-12-27",
-      "updated": "2026-12-27"
+      "updated": "2026-12-28"
     },
     {
       "id": "multiplayer-social",
@@ -280,10 +280,10 @@
       "description": "",
       "descriptionOg": false,
       "images": [
-        "images/gallery/iw01-freeport2.webp"
+        "images/wiki/guides/multiplayer-social.webp"
       ],
       "added": "2026-12-27",
-      "updated": "2026-12-27"
+      "updated": "2026-12-28"
     }
   ]
 }

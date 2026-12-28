@@ -1199,6 +1199,14 @@ a.navmap-pill:hover { color: #e8f3ff; }
 }
 .copyright { text-align: right; }
 .legal-star { flex: none; width: auto; height: 38px; }
+.legal-links {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px;
+  padding: 2px 0 10px;
+  font-size: 11px; font-weight: 500; letter-spacing: .12em; text-transform: uppercase;
+  color: #7c8b9e;
+}
+.legal-links a { color: #a7b1c0; text-decoration: none; transition: color .15s ease; }
+.legal-links a:hover, .legal-links a:focus-visible { color: var(--accent, #6fd6ff); text-decoration: underline; }
 
 /* =================================================================
  * Compact (phones / narrow windows)
@@ -1294,7 +1302,8 @@ a.navmap-pill:hover { color: #e8f3ff; }
 .compact .memory p { margin: 0; font-size: 15px; line-height: 1.35; }
 .compact .memory p span { font-size: 18px; }
 .compact .memory cite { display: block; margin-top: 6px; font-family: var(--sans); font-style: normal; font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--ink-3); }
-.compact .legal { flex-direction: column; height: auto; gap: 8px; padding: 0 16px 26px; }
+.compact .legal { flex-direction: column; height: auto; gap: 8px; padding: 0 16px 12px; }
+.compact .legal-links { padding: 0 16px 24px; font-size: 10.5px; gap: 8px; }
 .compact .copyright, .compact .trademark {
   display: block; flex: none; margin: 0; white-space: normal; text-align: center;
   font-size: 10.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3);

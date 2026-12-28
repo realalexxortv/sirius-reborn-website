@@ -13,7 +13,7 @@
   var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July',
     'August', 'September', 'October', 'November', 'December'];
 
-  var PAGES = ['donate', 'gallery', 'about', 'download'];
+  var PAGES = ['donate', 'gallery', 'about', 'download', 'privacy', 'legal'];
 
   var WIKI_KINDS = [
     { key: 'ships', title: 'Ships', one: 'Ship' },

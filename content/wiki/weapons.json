@@ -73,7 +73,7 @@
       ],
       "source": "39c363e0c054",
       "added": "2026-12-11",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "angelito",
@@ -167,7 +167,7 @@
       ],
       "source": "e6c4416d4e9a",
       "added": "2026-12-11",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "aphelion",
@@ -242,7 +242,82 @@
       ],
       "source": "fa71e69995fb",
       "added": "2026-12-13",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
+    },
+    {
+      "id": "archangel",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "ARCHANGEL",
+      "subtitle": "Railgun",
+      "line": "special_gun15",
+      "epic": false,
+      "legendary": true,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Railgun (gun)",
+          "og": false
+        },
+        {
+          "label": "Refire rate",
+          "value": "1 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "1,050 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "1,000 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Large",
+          "og": false
+        },
+        {
+          "label": "Trait",
+          "value": "Judgement: A kill calls a spark down; the wreck explodes, hurting enemies within 200 m",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "ARCHANGEL",
+              "6,000",
+              "1,500",
+              "6,000",
+              "320",
+              "115,660 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "Weapon Codename: ARCHANGEL\nINFORMATION CLASSIFIED\nThere is no information available on this weapon other than its project name.",
+      "descriptionOg": true,
+      "images": [
+        "images/wiki/weapons/archangel-model.webp"
+      ],
+      "source": "32bcd28788e8",
+      "added": "2026-12-28",
+      "updated": "2026-12-28"
     },
     {
       "id": "azrael",
@@ -336,7 +411,7 @@
       ],
       "source": "b6a8edbfaa82",
       "added": "2026-11-06",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "barrager",
@@ -414,7 +489,7 @@
       ],
       "source": "543cd5ba8670",
       "added": "2026-11-06",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "bloodstone",
@@ -489,7 +564,184 @@
       ],
       "source": "c611107845c7",
       "added": "2026-12-21",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
+    },
+    {
+      "id": "blue-blaze",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "BLUE BLAZE",
+      "subtitle": "Assault",
+      "line": "special_gun08",
+      "epic": false,
+      "legendary": true,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Assault (gun)",
+          "og": false
+        },
+        {
+          "label": "Refire rate",
+          "value": "3 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "700 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "700 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Medium",
+          "og": false
+        },
+        {
+          "label": "Trait",
+          "value": "Shieldbreaker: 1.5x damage on shields; a shield it breaks stays down 50 % longer",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "BLUE BLAZE",
+              "750",
+              "750",
+              "2,250",
+              "70",
+              "115,660 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "Weapon Codename: BLUE BLAZE\nINFORMATION CLASSIFIED\nThere is no information available on this weapon other than its project name.",
+      "descriptionOg": true,
+      "images": [
+        "images/wiki/weapons/blue-blaze-model.webp"
+      ],
+      "source": "e01d2ea2d9d5",
+      "added": "2026-12-28",
+      "updated": "2026-12-28"
+    },
+    {
+      "id": "brave",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Brave",
+      "subtitle": "Heavy",
+      "line": "gd_bh_gun02",
+      "epic": false,
+      "legendary": false,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Heavy (gun)",
+          "og": false
+        },
+        {
+          "label": "Refire rate",
+          "value": "4 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "650 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "650 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Medium",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Brave Mk I",
+              "122",
+              "30.6",
+              "490",
+              "23",
+              "860 cr"
+            ],
+            [
+              "Brave Mk II",
+              "190",
+              "47.4",
+              "758",
+              "35.6",
+              "3,710 cr"
+            ],
+            [
+              "Brave Mk III",
+              "316",
+              "79.1",
+              "1,265",
+              "59.3",
+              "14,300 cr"
+            ],
+            [
+              "Brave Mk IV",
+              "418",
+              "105",
+              "1,673",
+              "78.4",
+              "24,790 cr"
+            ],
+            [
+              "Brave Mk V",
+              "978",
+              "244",
+              "3,912",
+              "183",
+              "120,480 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "The PB71 Brave is the Bounty Hunters Guild's particle blaster, for the marks who will not stop running. Heavy bolts, long reach, a hungry power draw.\n\nA Heavy gun: a hull gun. Slow, big bolts that tear a bare hull in full but do only 50 % against a shield that is up, so break the shield first. Full damage only out to 50 % of its range, falling to 50 % at the end of it: get close. Each shot takes 50 % more energy than a lighter gun's. Made for heavy fighters.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/brave-model.webp"
+      ],
+      "source": "b118fc19877f",
+      "added": "2026-12-28",
+      "updated": "2026-12-28"
     },
     {
       "id": "carillon",
@@ -596,7 +848,82 @@
       ],
       "source": "0995aec4b613",
       "added": "2026-11-12",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
+    },
+    {
+      "id": "cerberus",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "CERBERUS",
+      "subtitle": "Heavy",
+      "line": "special_gun14",
+      "epic": false,
+      "legendary": true,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Heavy (gun)",
+          "og": false
+        },
+        {
+          "label": "Refire rate",
+          "value": "2 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "650 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "600 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Large",
+          "og": false
+        },
+        {
+          "label": "Trait",
+          "value": "Three heads: Three bolts in a narrow spread",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "CERBERUS",
+              "3,062",
+              "766",
+              "6,125",
+              "200",
+              "115,660 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "Weapon Codename: CERBERUS\nINFORMATION CLASSIFIED\nThere is no information available on this weapon other than its project name.",
+      "descriptionOg": true,
+      "images": [
+        "images/wiki/weapons/cerberus-model.webp"
+      ],
+      "source": "1127e4cd821f",
+      "added": "2026-12-28",
+      "updated": "2026-12-28"
     },
     {
       "id": "cinder",
@@ -671,7 +998,82 @@
       ],
       "source": "31445063b9c8",
       "added": "2026-12-13",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
+    },
+    {
+      "id": "dark-blossom",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "DARK BLOSSOM",
+      "subtitle": "Heavy",
+      "line": "special_gun09",
+      "epic": false,
+      "legendary": true,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Heavy (gun)",
+          "og": false
+        },
+        {
+          "label": "Refire rate",
+          "value": "2 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "650 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "600 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Medium",
+          "og": false
+        },
+        {
+          "label": "Trait",
+          "value": "Bloom: Bursts into 5 petals on impact, hitting everything within 80 m",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "DARK BLOSSOM",
+              "2,188",
+              "547",
+              "4,375",
+              "120",
+              "115,660 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "Weapon Codename: DARK BLOSSOM\nINFORMATION CLASSIFIED\nThere is no information available on this weapon other than its project name.",
+      "descriptionOg": true,
+      "images": [
+        "images/wiki/weapons/dark-blossom-model.webp"
+      ],
+      "source": "f52022a48d8f",
+      "added": "2026-12-28",
+      "updated": "2026-12-28"
     },
     {
       "id": "death-s-hand",
@@ -749,7 +1151,7 @@
       ],
       "source": "1248062e05dd",
       "added": "2026-10-20",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "deepcore",
@@ -824,7 +1226,82 @@
       ],
       "source": "76afaa81aad1",
       "added": "2026-12-13",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
+    },
+    {
+      "id": "diamondback",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "DIAMONDBACK",
+      "subtitle": "Heavy",
+      "line": "special_gun04",
+      "epic": false,
+      "legendary": true,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Heavy (gun)",
+          "og": false
+        },
+        {
+          "label": "Refire rate",
+          "value": "2 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "750 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "650 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Large",
+          "og": false
+        },
+        {
+          "label": "Trait",
+          "value": "Strike: The bolts curve gently onto your target",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "DIAMONDBACK",
+              "3,125",
+              "781",
+              "6,250",
+              "190",
+              "115,660 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "Weapon Codename: DIAMONDBACK\nINFORMATION CLASSIFIED\nThere is no information available on this weapon other than its project name.",
+      "descriptionOg": true,
+      "images": [
+        "images/wiki/weapons/diamondback-model.webp"
+      ],
+      "source": "e66bef5c24e8",
+      "added": "2026-12-28",
+      "updated": "2026-12-28"
     },
     {
       "id": "disinfector",
@@ -899,7 +1376,7 @@
       ],
       "source": "a13d09f18987",
       "added": "2026-12-11",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "donner",
@@ -998,7 +1475,7 @@
       ],
       "source": "261b5afb9ade",
       "added": "2026-11-12",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "dragoon",
@@ -1092,7 +1569,7 @@
       ],
       "source": "3ec27b5f30bf",
       "added": "2026-12-11",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "drake",
@@ -1170,7 +1647,7 @@
       ],
       "source": "ddaa0f39944c",
       "added": "2026-12-11",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "emp-mine-dropper",
@@ -1272,7 +1749,7 @@
       ],
       "source": "e3ed7f9c3305",
       "added": "2026-11-12",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "exorcist",
@@ -1347,7 +1824,157 @@
       ],
       "source": "1248062e05dd",
       "added": "2026-11-06",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
+    },
+    {
+      "id": "golden-blade",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "GOLDEN BLADE",
+      "subtitle": "Assault",
+      "line": "special_gun07",
+      "epic": false,
+      "legendary": true,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Assault (gun)",
+          "og": false
+        },
+        {
+          "label": "Refire rate",
+          "value": "4 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "700 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "750 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Small",
+          "og": false
+        },
+        {
+          "label": "Trait",
+          "value": "Shield pierce: 15 % of shield damage pierces straight through to the hull",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "GOLDEN BLADE",
+              "359",
+              "359",
+              "1,438",
+              "26.2",
+              "115,660 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "Weapon Codename: GOLDEN BLADE\nINFORMATION CLASSIFIED\nThere is no information available on this weapon other than its project name.",
+      "descriptionOg": true,
+      "images": [
+        "images/wiki/weapons/golden-blade-model.webp"
+      ],
+      "source": "814235e22672",
+      "added": "2026-12-28",
+      "updated": "2026-12-28"
+    },
+    {
+      "id": "guardian",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "GUARDIAN",
+      "subtitle": "Assault",
+      "line": "special_gun13",
+      "epic": false,
+      "legendary": true,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Assault (gun)",
+          "og": false
+        },
+        {
+          "label": "Refire rate",
+          "value": "3 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "700 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "700 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Medium",
+          "og": false
+        },
+        {
+          "label": "Trait",
+          "value": "Aegis: Your shield refills 20 % faster while it fires; a kill gives back 10 % shield",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "GUARDIAN",
+              "667",
+              "667",
+              "2,000",
+              "60",
+              "115,660 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "Weapon Codename: GUARDIAN\nINFORMATION CLASSIFIED\nThere is no information available on this weapon other than its project name.",
+      "descriptionOg": true,
+      "images": [
+        "images/wiki/weapons/guardian-model.webp"
+      ],
+      "source": "aab8fb95d5fa",
+      "added": "2026-12-28",
+      "updated": "2026-12-28"
     },
     {
       "id": "gunslinger",
@@ -1449,7 +2076,7 @@
       ],
       "source": "c00dc22a45f0",
       "added": "2026-12-11",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "hanabi",
@@ -1556,7 +2183,7 @@
       ],
       "source": "76c272d3ee12",
       "added": "2026-11-12",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "helios",
@@ -1650,7 +2277,7 @@
       ],
       "source": "fa71e69995fb",
       "added": "2026-12-11",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "hellflurry",
@@ -1728,7 +2355,7 @@
       ],
       "source": "b1e44166f742",
       "added": "2026-12-11",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "hellstorm",
@@ -1803,7 +2430,82 @@
       ],
       "source": "b1e44166f742",
       "added": "2026-12-11",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
+    },
+    {
+      "id": "hornviper",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Hornviper",
+      "subtitle": "Assault · Rheinland",
+      "line": "rh_gun01",
+      "epic": true,
+      "legendary": false,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Assault (gun)",
+          "og": false
+        },
+        {
+          "label": "Refire rate",
+          "value": "5.9 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "700 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "700 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Medium",
+          "og": false
+        },
+        {
+          "label": "Trait",
+          "value": "Overcharge: +25 % on a ship whose shield is down",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Hornviper",
+              "272",
+              "272",
+              "1,598",
+              "81.5",
+              "120,480 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "Rheinland built the Stealthblade for long patrols and the Hornviper for the end of a fight. It strikes like its namesake: once a ship's shield is gone, every bolt bites deeper into the bare hull. The Military never gave it a name; its pilots did.\n\nAn Assault gun: a shield gun. It hits a shield in full and a bare hull at 50 %, so it strips shields fast and leaves the hull to a heavier gun. Quick, accurate bolts, cheap on energy: the gun everyone starts with. Full damage out to 75 % of its range, falling to 50 % at the end of it. Made for light fighters and for learning to aim.\n\nA faction's signature gun, the best of its line. No dealer sells it; only these ships' wrecks drop it: Rheinland Military  ·  Rheinland Police",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/hornviper-model.webp"
+      ],
+      "source": "a7b8c3ab2716",
+      "added": "2026-12-28",
+      "updated": "2026-12-28"
     },
     {
       "id": "inquisitor",
@@ -1878,7 +2580,82 @@
       ],
       "source": "f6ceb7af1a9d",
       "added": "2026-12-13",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
+    },
+    {
+      "id": "iron-hammer",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "IRON HAMMER",
+      "subtitle": "Heavy",
+      "line": "special_gun05",
+      "epic": false,
+      "legendary": true,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Heavy (gun)",
+          "og": false
+        },
+        {
+          "label": "Refire rate",
+          "value": "3 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "600 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "650 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Small",
+          "og": false
+        },
+        {
+          "label": "Trait",
+          "value": "Stagger: A hit shoves the target and stops its turrets for 1 s",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "IRON HAMMER",
+              "958",
+              "240",
+              "2,875",
+              "38.4",
+              "115,660 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "Weapon Codename: IRON HAMMER\nINFORMATION CLASSIFIED\nThere is no information available on this weapon other than its project name.",
+      "descriptionOg": true,
+      "images": [
+        "images/wiki/weapons/iron-hammer-model.webp"
+      ],
+      "source": "d6fa164b7a6d",
+      "added": "2026-12-28",
+      "updated": "2026-12-28"
     },
     {
       "id": "jade",
@@ -1953,7 +2730,7 @@
       ],
       "source": "2fa005c7a7e8",
       "added": "2026-12-21",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "justice",
@@ -2063,7 +2840,7 @@
       ],
       "source": "e406c500f9d0",
       "added": "2026-10-20",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "kurokiba",
@@ -2138,7 +2915,7 @@
       ],
       "source": "ddaa0f39944c",
       "added": "2026-12-13",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "last-stand",
@@ -2213,7 +2990,7 @@
       ],
       "source": "49171a342c1b",
       "added": "2026-12-11",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "lavablade",
@@ -2315,7 +3092,7 @@
       ],
       "source": "31445063b9c8",
       "added": "2026-11-06",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "luger",
@@ -2393,7 +3170,7 @@
       ],
       "source": "ceb12641e5d1",
       "added": "2026-12-11",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "maltese-cross",
@@ -2468,7 +3245,7 @@
       ],
       "source": "e881c2d19c96",
       "added": "2026-12-13",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "matterthief",
@@ -2562,7 +3339,157 @@
       ],
       "source": "76afaa81aad1",
       "added": "2026-12-11",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
+    },
+    {
+      "id": "nomad-energy-blaster",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Nomad Energy Blaster",
+      "subtitle": "Assault",
+      "line": "special_nomad_gun01",
+      "epic": false,
+      "legendary": true,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Assault (gun)",
+          "og": false
+        },
+        {
+          "label": "Refire rate",
+          "value": "4 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "700 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "750 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Medium",
+          "og": false
+        },
+        {
+          "label": "Trait",
+          "value": "Phase bleed: 25 % of shield damage bleeds straight through to the hull",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Nomad Energy Blaster",
+              "734",
+              "734",
+              "2,938",
+              "35",
+              "14,460 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "Unidentified Nomad Energy Blaster\nThis appears to be an attempt to configure Nomad weapon technology to be compatible with ships from the colonies.",
+      "descriptionOg": true,
+      "images": [
+        "images/wiki/weapons/nomad-energy-blaster-model.webp"
+      ],
+      "source": "4c4c752fc0ff",
+      "added": "2026-12-28",
+      "updated": "2026-12-28"
+    },
+    {
+      "id": "nomad-energy-cannon",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Nomad Energy Cannon",
+      "subtitle": "Heavy",
+      "line": "special_nomad_gun02",
+      "epic": false,
+      "legendary": true,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Heavy (gun)",
+          "og": false
+        },
+        {
+          "label": "Refire rate",
+          "value": "2.5 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "700 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "650 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Large",
+          "og": false
+        },
+        {
+          "label": "Trait",
+          "value": "Singularity pulse: Every 3rd hit emits a 100 m Nomad shockwave and drains 10 % target energy",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Nomad Energy Cannon",
+              "2,550",
+              "638",
+              "6,375",
+              "76.1",
+              "14,460 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "Unidentified Nomad Energy Cannon\nThis appears to be an attempt to configure Nomad weapon technology to be compatible with ships from the colonies.",
+      "descriptionOg": true,
+      "images": [
+        "images/wiki/weapons/nomad-energy-cannon-model.webp"
+      ],
+      "source": "2d11b83b6cbc",
+      "added": "2026-12-28",
+      "updated": "2026-12-28"
     },
     {
       "id": "onyx",
@@ -2637,7 +3564,7 @@
       ],
       "source": "0454a4d0cd7c",
       "added": "2026-12-21",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "parabellum",
@@ -2712,7 +3639,7 @@
       ],
       "source": "ceb12641e5d1",
       "added": "2026-12-11",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "peacemaker",
@@ -2787,7 +3714,82 @@
       ],
       "source": "c00dc22a45f0",
       "added": "2026-12-13",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
+    },
+    {
+      "id": "prometheus",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "PROMETHEUS",
+      "subtitle": "Assault",
+      "line": "special_gun12",
+      "epic": false,
+      "legendary": true,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Assault (gun)",
+          "og": false
+        },
+        {
+          "label": "Refire rate",
+          "value": "5 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "650 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "750 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Small",
+          "og": false
+        },
+        {
+          "label": "Trait",
+          "value": "Stolen fire: 2 % of the damage dealt comes back as energy (up to 50 % of shot cost)",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "PROMETHEUS",
+              "275",
+              "275",
+              "1,375",
+              "18",
+              "115,660 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "Weapon Codename: PROMETHEUS\nINFORMATION CLASSIFIED\nThere is no information available on this weapon other than its project name.",
+      "descriptionOg": true,
+      "images": [
+        "images/wiki/weapons/prometheus-model.webp"
+      ],
+      "source": "e97e506df3da",
+      "added": "2026-12-28",
+      "updated": "2026-12-28"
     },
     {
       "id": "protector",
@@ -2865,7 +3867,7 @@
       ],
       "source": "49171a342c1b",
       "added": "2026-12-11",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "proximity-mine-dropper",
@@ -2967,7 +3969,7 @@
       ],
       "source": "e3ed7f9c3305",
       "added": "2026-11-12",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "pyros",
@@ -3061,7 +4063,7 @@
       ],
       "source": "e881c2d19c96",
       "added": "2026-12-11",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "reaper",
@@ -3139,7 +4141,7 @@
       ],
       "source": "f6ceb7af1a9d",
       "added": "2026-11-06",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "salamanca",
@@ -3214,7 +4216,7 @@
       ],
       "source": "e6c4416d4e9a",
       "added": "2026-12-11",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "scorpion",
@@ -3300,7 +4302,7 @@
       ],
       "source": "0f784faaf522",
       "added": "2026-11-06",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "scrambler",
@@ -3386,7 +4388,7 @@
       ],
       "source": "a13d09f18987",
       "added": "2026-12-11",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "scrapstorm",
@@ -3461,7 +4463,82 @@
       ],
       "source": "543cd5ba8670",
       "added": "2026-11-06",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
+    },
+    {
+      "id": "silver-fire",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "SILVER FIRE",
+      "subtitle": "Assault",
+      "line": "special_gun06",
+      "epic": false,
+      "legendary": true,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Assault (gun)",
+          "og": false
+        },
+        {
+          "label": "Refire rate",
+          "value": "5 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "650 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "750 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Small",
+          "og": false
+        },
+        {
+          "label": "Trait",
+          "value": "Frenzy: Each hit in a row on one target +5 %, up to +50 %; gone after 2 s without one",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "SILVER FIRE",
+              "300",
+              "300",
+              "1,500",
+              "24",
+              "115,660 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "Weapon Codename: SILVER FIRE\nINFORMATION CLASSIFIED\nThere is no information available on this weapon other than its project name.",
+      "descriptionOg": true,
+      "images": [
+        "images/wiki/weapons/silver-fire-model.webp"
+      ],
+      "source": "2c95d55f4aa2",
+      "added": "2026-12-28",
+      "updated": "2026-12-28"
     },
     {
       "id": "singularity-mine-dropper",
@@ -3563,7 +4640,7 @@
       ],
       "source": "e3ed7f9c3305",
       "added": "2026-11-12",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "solarflare",
@@ -3638,7 +4715,7 @@
       ],
       "source": "038f5e8034d7",
       "added": "2026-12-13",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "starbeam",
@@ -3748,7 +4825,93 @@
       ],
       "source": "316b69bff371",
       "added": "2026-11-06",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
+    },
+    {
+      "id": "stealthblade",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Stealthblade",
+      "subtitle": "Assault · Rheinland",
+      "line": "rh_gun01",
+      "epic": false,
+      "legendary": false,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Assault (gun)",
+          "og": false
+        },
+        {
+          "label": "Refire rate",
+          "value": "5.9 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "700 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "700 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Medium",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Stealthblade Mk I",
+              "87.9",
+              "87.9",
+              "517",
+              "26.4",
+              "14,300 cr"
+            ],
+            [
+              "Stealthblade Mk II",
+              "116",
+              "116",
+              "683",
+              "34.8",
+              "24,790 cr"
+            ],
+            [
+              "Stealthblade Mk III",
+              "177",
+              "177",
+              "1,039",
+              "53",
+              "54,810 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "The R3-n Stealthblade is Rheinland's standard coil gun, quiet on the power plant and long in its reach. A Rheinland patrol hits you from farther away than you expect.\n\nAn Assault gun: a shield gun. It hits a shield in full and a bare hull at 50 %, so it strips shields fast and leaves the hull to a heavier gun. Quick, accurate bolts, cheap on energy: the gun everyone starts with. Full damage out to 75 % of its range, falling to 50 % at the end of it. Made for light fighters and for learning to aim.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/stealthblade-model.webp"
+      ],
+      "source": "a7b8c3ab2716",
+      "added": "2026-12-28",
+      "updated": "2026-12-28"
     },
     {
       "id": "stunpulse",
@@ -3842,7 +5005,7 @@
       ],
       "source": "ce53d65865e6",
       "added": "2026-11-06",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "sunblast",
@@ -3928,7 +5091,7 @@
       ],
       "source": "038f5e8034d7",
       "added": "2026-12-11",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "suncannon",
@@ -4006,7 +5169,7 @@
       ],
       "source": "39c363e0c054",
       "added": "2026-12-11",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "talon",
@@ -4113,7 +5276,7 @@
       ],
       "source": "db76105c716e",
       "added": "2026-11-12",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "tarantula",
@@ -4188,7 +5351,82 @@
       ],
       "source": "0f784faaf522",
       "added": "2026-11-06",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
+    },
+    {
+      "id": "thor-s-hammer",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "THOR'S HAMMER",
+      "subtitle": "Assault",
+      "line": "special_gun11",
+      "epic": false,
+      "legendary": true,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Assault (gun)",
+          "og": false
+        },
+        {
+          "label": "Refire rate",
+          "value": "2.5 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "700 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "700 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Medium",
+          "og": false
+        },
+        {
+          "label": "Trait",
+          "value": "Chain lightning: A hit arcs to up to 3 more enemies within 300 m for 50 % damage",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "THOR'S HAMMER",
+              "825",
+              "825",
+              "2,062",
+              "88",
+              "115,660 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "Weapon Codename: THOR'S HAMMER\nINFORMATION CLASSIFIED\nThere is no information available on this weapon other than its project name.",
+      "descriptionOg": true,
+      "images": [
+        "images/wiki/weapons/thor-s-hammer-model.webp"
+      ],
+      "source": "365e76728927",
+      "added": "2026-12-28",
+      "updated": "2026-12-28"
     },
     {
       "id": "vassago",
@@ -4263,7 +5501,7 @@
       ],
       "source": "b6a8edbfaa82",
       "added": "2026-11-06",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "vengeance",
@@ -4338,7 +5576,82 @@
       ],
       "source": "e406c500f9d0",
       "added": "2026-10-20",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
+    },
+    {
+      "id": "wild-fire",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "WILD FIRE",
+      "subtitle": "Heavy",
+      "line": "special_gun10",
+      "epic": false,
+      "legendary": true,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Heavy (gun)",
+          "og": false
+        },
+        {
+          "label": "Refire rate",
+          "value": "2.5 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "650 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "650 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Medium",
+          "og": false
+        },
+        {
+          "label": "Trait",
+          "value": "Spreading fire: A hit sets the target burning; the fire jumps to enemies within 100 m",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "WILD FIRE",
+              "1,900",
+              "475",
+              "4,750",
+              "96",
+              "115,660 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "Weapon Codename: WILD FIRE\nINFORMATION CLASSIFIED\nThere is no information available on this weapon other than its project name.",
+      "descriptionOg": true,
+      "images": [
+        "images/wiki/weapons/wild-fire-model.webp"
+      ],
+      "source": "81858ed83557",
+      "added": "2026-12-28",
+      "updated": "2026-12-28"
     },
     {
       "id": "wyrm",
@@ -4413,7 +5726,7 @@
       ],
       "source": "3ec27b5f30bf",
       "added": "2026-12-11",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     }
   ]
 }

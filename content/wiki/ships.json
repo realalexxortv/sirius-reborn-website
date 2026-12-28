@@ -108,7 +108,7 @@
       ],
       "source": "30621be605f8",
       "added": "2026-12-06",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "atlas",
@@ -184,7 +184,7 @@
       ],
       "source": "af614bf70b58",
       "added": "2026-11-20",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "banshee",
@@ -295,7 +295,7 @@
       ],
       "source": "1ad9400767f8",
       "added": "2026-11-13",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "barracuda",
@@ -413,7 +413,7 @@
       ],
       "source": "8f5debd65751",
       "added": "2026-11-06",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "bison",
@@ -518,7 +518,7 @@
       ],
       "source": "af614bf70b58",
       "added": "2026-11-20",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "blitzkrieg",
@@ -589,7 +589,7 @@
       ],
       "source": "c2eeaff55d11",
       "added": "2026-11-25",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "bloodhound",
@@ -699,7 +699,7 @@
       ],
       "source": "ae11c9f12295",
       "added": "2026-11-06",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "centurion",
@@ -802,7 +802,7 @@
       ],
       "source": "085864b9bf54",
       "added": "2026-12-02",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "clydesdale",
@@ -918,7 +918,7 @@
       ],
       "source": "a9d5122bc012",
       "added": "2026-12-02",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "conduit",
@@ -1034,7 +1034,7 @@
       ],
       "source": "55db3cc7d1be",
       "added": "2026-12-08",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "constellation",
@@ -1105,7 +1105,7 @@
       ],
       "source": "824201419901",
       "added": "2026-12-11",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "constitution",
@@ -1176,7 +1176,7 @@
       ],
       "source": "14f48e4daf7d",
       "added": "2026-12-11",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "dagger",
@@ -1286,7 +1286,7 @@
       ],
       "source": "ba3915bd7aa6",
       "added": "2026-11-06",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "defender",
@@ -1414,7 +1414,7 @@
       ],
       "source": "7048a6dcf82d",
       "added": "2026-10-20",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "dragon",
@@ -1525,7 +1525,7 @@
       ],
       "source": "c415c873a19a",
       "added": "2026-12-11",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "dromedary",
@@ -1641,7 +1641,7 @@
       ],
       "source": "e8666ef60e30",
       "added": "2026-11-06",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "drone",
@@ -1760,7 +1760,7 @@
       ],
       "source": "ce6fea54791c",
       "added": "2026-11-13",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "eagle",
@@ -1868,7 +1868,7 @@
       ],
       "source": "697f5a2a150f",
       "added": "2026-11-25",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "enforcer",
@@ -1984,7 +1984,7 @@
       ],
       "source": "946f0d705e4f",
       "added": "2026-12-20",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "falcon",
@@ -2111,7 +2111,7 @@
       ],
       "source": "bcb4a99f174a",
       "added": "2026-11-25",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "hammerhead",
@@ -2217,9 +2217,9 @@
         "images/wiki/ships/hammerhead-top.webp",
         "images/wiki/ships/hammerhead-rear.webp"
       ],
-      "source": "9ee8bb099cd3",
+      "source": "0e91db653c3c",
       "added": "2026-12-06",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "hawk",
@@ -2337,7 +2337,7 @@
       ],
       "source": "c40a49a29f2f",
       "added": "2026-11-13",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "hercules",
@@ -2408,7 +2408,7 @@
       ],
       "source": "74182878c165",
       "added": "2026-12-08",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "hermit",
@@ -2523,7 +2523,7 @@
       ],
       "source": "8365ea12227c",
       "added": "2026-11-20",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "luxury-liner",
@@ -2584,7 +2584,7 @@
       ],
       "source": "14cdc0373b54",
       "added": "2026-12-08",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "mammoth",
@@ -2704,7 +2704,7 @@
       ],
       "source": "e69d097e8427",
       "added": "2026-11-20",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "mule",
@@ -2820,7 +2820,7 @@
       ],
       "source": "6c459e979fad",
       "added": "2026-11-06",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "night-raven",
@@ -2932,7 +2932,7 @@
       ],
       "source": "0485a574c544",
       "added": "2026-12-22",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "nomad-fighter",
@@ -3003,7 +3003,7 @@
       ],
       "source": "beac78178e52",
       "added": "2026-11-13",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "patriot",
@@ -3132,7 +3132,7 @@
       ],
       "source": "44fce8f75a1c",
       "added": "2026-10-31",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "percheron",
@@ -3235,7 +3235,7 @@
       ],
       "source": "64325c17811d",
       "added": "2026-11-25",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "piranha",
@@ -3363,7 +3363,7 @@
       ],
       "source": "647512a65e9f",
       "added": "2026-11-06",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "prison-liner",
@@ -3434,7 +3434,7 @@
       ],
       "source": "4039980e84c9",
       "added": "2026-12-19",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "prison-ship",
@@ -3520,7 +3520,7 @@
       ],
       "source": "4039980e84c9",
       "added": "2026-11-20",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "rhino",
@@ -3654,7 +3654,7 @@
       ],
       "source": "11b38f332b13",
       "added": "2026-10-20",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "sabre",
@@ -3767,7 +3767,7 @@
       ],
       "source": "2c4dc5087450",
       "added": "2026-12-06",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "shire",
@@ -3843,7 +3843,7 @@
       ],
       "source": "64325c17811d",
       "added": "2026-11-25",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "starflier",
@@ -3948,7 +3948,7 @@
       ],
       "source": "58c0d22121f0",
       "added": "2026-10-20",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "startracker",
@@ -4071,7 +4071,7 @@
       ],
       "source": "ba7579c829b2",
       "added": "2026-10-31",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "stiletto",
@@ -4174,7 +4174,118 @@
       ],
       "source": "3bd65e3f489b",
       "added": "2026-11-25",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
+    },
+    {
+      "id": "stingray",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Stingray",
+      "subtitle": "Heavy Fighter · Bounty Hunters Guild",
+      "house": "Independents",
+      "buyableIn": [
+        "Liberty space"
+      ],
+      "buyableInOg": false,
+      "soldAt": [
+        {
+          "base": "Pueblo Station",
+          "system": "Colorado",
+          "stationId": "pueblo-station",
+          "systemId": "colorado"
+        },
+        {
+          "base": "Planet Houston",
+          "system": "Texas",
+          "planetId": "planet-houston",
+          "systemId": "texas"
+        }
+      ],
+      "stats": [
+        {
+          "label": "Class",
+          "value": "Heavy Fighter",
+          "og": false
+        },
+        {
+          "label": "Hull strength",
+          "value": "2,188",
+          "og": false
+        },
+        {
+          "label": "Shield capacity",
+          "value": "895",
+          "og": false
+        },
+        {
+          "label": "Top speed",
+          "value": "80 m/s",
+          "og": false
+        },
+        {
+          "label": "Cruise speed",
+          "value": "300 m/s",
+          "og": false
+        },
+        {
+          "label": "Power capacity",
+          "value": "1,800",
+          "og": false
+        },
+        {
+          "label": "Power regeneration",
+          "value": "183 /s",
+          "og": false
+        },
+        {
+          "label": "Thrust capacity",
+          "value": "1,000",
+          "og": false
+        },
+        {
+          "label": "Cargo hold",
+          "value": "35 units",
+          "og": false
+        },
+        {
+          "label": "Nanobots",
+          "value": "16",
+          "og": false
+        },
+        {
+          "label": "Shield batteries",
+          "value": "16",
+          "og": false
+        },
+        {
+          "label": "Mass",
+          "value": "125",
+          "og": false
+        },
+        {
+          "label": "Hull price",
+          "value": "16,000 credits",
+          "og": false
+        },
+        {
+          "label": "Gun mounts",
+          "value": "2 large, 2 medium",
+          "og": false
+        }
+      ],
+      "tables": [],
+      "description": "Stingray\nA sleek, low-profile heavy strike fighter built for the Bounty Hunters Guild as a faster-handling alternative to the Liberty Defender. Dropping the rear turret in favor of a twin-nacelle main drive backed by a quad center afterburner and a higher-output Guild reactor, the Stingray carries four forward weapon mounts and heavy ordnance hardpoints to run down fleeing bounties across Liberty and Colorado.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/ships/stingray-hero.webp",
+        "images/wiki/ships/stingray-side.webp",
+        "images/wiki/ships/stingray-top.webp",
+        "images/wiki/ships/stingray-rear.webp"
+      ],
+      "source": "86b0fc2fc84c",
+      "added": "2026-12-28",
+      "updated": "2026-12-28"
     },
     {
       "id": "thunderbolt",
@@ -4245,7 +4356,7 @@
       ],
       "source": "c06739d8c743",
       "added": "2026-12-22",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "twilight-of-the-gods",
@@ -4316,7 +4427,7 @@
       ],
       "source": "ca6c7312e643",
       "added": "2026-12-22",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "valkyrie",
@@ -4424,7 +4535,7 @@
       ],
       "source": "8ea59fe74a88",
       "added": "2026-11-06",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "vulcan",
@@ -4495,7 +4606,7 @@
       ],
       "source": "831c1a50ddc2",
       "added": "2026-12-21",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "wolfhound",
@@ -4610,7 +4721,7 @@
       ],
       "source": "4e28ef8e6222",
       "added": "2026-11-06",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     {
       "id": "wraith",
@@ -4721,7 +4832,7 @@
       ],
       "source": "2eb68a9281c9",
       "added": "2026-12-15",
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     }
   ]
 }

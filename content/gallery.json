@@ -1,126 +1,214 @@
 [
   {
-    "image": "images/gallery/bw05-naha.webp",
-    "source": "090260f2062b587f281c8d1ebf6683bf22b91fa8 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+    "image": "images/gallery/bw05-formation-patrol.webp",
+    "source": "9262921c7ce191d62e4832a8bb2500f28120b433 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
   },
   {
-    "image": "images/gallery/bw06-freeport7-wreck.webp",
-    "source": "9baf491d8988a910e5251098d8ecc219affd4fde e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+    "image": "images/gallery/bw06-action-dogfight.webp",
+    "source": "8830797943258579b8c7a5a71f5079a9574516a8 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+  },
+  {
+    "image": "images/gallery/bw06-hero-pursuit.webp",
+    "source": "615807cd68a697c9b3f8ffaf14de52105e922890 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+  },
+  {
+    "image": "images/gallery/bw06-planet-kurile-sunlit.webp",
+    "source": "ce122c37ae40c49e2aa0a67256d7c5fa0e9a9f0a e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+  },
+  {
+    "image": "images/gallery/bw07-gas-miner-ogashawa.webp",
+    "source": "141c87650b2751e5f086246431a095bb8b3b4d78 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+  },
+  {
+    "image": "images/gallery/bw07-hero-pursuit.webp",
+    "source": "804616f21b98fc393d65ec63f241631ebec4aea4 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+  },
+  {
+    "image": "images/gallery/bw07-luxury-liner-hawaii.webp",
+    "source": "1be5a8252e4d5a8fcf466239cf351eff03ebae22 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+  },
+  {
+    "image": "images/gallery/bw07-planet-hiran-sunward.webp",
+    "source": "d8035c1482b4d7db45a295b017217b26e4fe9257 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+  },
+  {
+    "image": "images/gallery/iw01-action-dogfight.webp",
+    "source": "7117213e54d55e0d7add5352ad383622c51efb88 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+  },
+  {
+    "image": "images/gallery/iw01-formation-patrol.webp",
+    "source": "2aed723520cee2cc7fe8199ff7a5fe5a4d3ebad9 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+  },
+  {
+    "image": "images/gallery/iw01-hero-pursuit.webp",
+    "source": "85e3c85e432c2ab0760fbacf5a9cd78aa77f6674 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+  },
+  {
+    "image": "images/gallery/iw02-formation-patrol.webp",
+    "source": "7fe059f9db94bdf3002c3b2035e22bbf54d49470 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+  },
+  {
+    "image": "images/gallery/iw02-hero-pursuit.webp",
+    "source": "db663a18bab2d59d980b6d3839a09ea617f1274f e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+  },
+  {
+    "image": "images/gallery/iw02-planet-atka-sunward.webp",
+    "source": "9c358a5d53ac72d819a8340cf081a786c972e06e e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+  },
+  {
+    "image": "images/gallery/iw03-action-dogfight.webp",
+    "source": "23873f51453cfd13f58ee46b6175effd5b0e95d6 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+  },
+  {
+    "image": "images/gallery/iw03-asteroid-miner.webp",
+    "source": "34858d93413607149701d57675721efd67100466 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+  },
+  {
+    "image": "images/gallery/iw03-formation-patrol.webp",
+    "source": "3b80a89e7344c34fb518900d5fd3dead9790aac8 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+  },
+  {
+    "image": "images/gallery/iw04-formation-patrol.webp",
+    "source": "10b4ad103acb2e8a0aa1a39ad57989c04c4a5edb e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+  },
+  {
+    "image": "images/gallery/iw04-hero-pursuit.webp",
+    "source": "e16e3982e9b9972239de95831e3fc755853599b4 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+  },
+  {
+    "image": "images/gallery/iw04-planet-curacao-sunlit.webp",
+    "source": "d52747187f394e1dbec7f8dcbacfd64a8b59fa61 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+  },
+  {
+    "image": "images/gallery/iw04-planet-curacao-sunward.webp",
+    "source": "b06f1411ed0109b3c3136c5c85e476f8d8647074 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+  },
+  {
+    "image": "images/gallery/iw05-action-dogfight.webp",
+    "source": "58e73e4aef3b009ac515234b5643c8e1e9da579a e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+  },
+  {
+    "image": "images/gallery/iw06-action-dogfight.webp",
+    "source": "fcb1ce62a6bd684120035bcb127555231b85a10a e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+  },
+  {
+    "image": "images/gallery/iw06-formation-patrol.webp",
+    "source": "df98fa5fa6a9f41648ddb51e0adade6b5efa9834 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+  },
+  {
+    "image": "images/gallery/iw06-hero-pursuit.webp",
+    "source": "b4b62a511e65ce8149cbe4a143c534437d6a7c73 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+  },
+  {
+    "image": "images/gallery/li01-defenders-missouri.webp",
+    "source": "2d01f10d9b0d323711e64c6c773111544ec10b1c e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+  },
+  {
+    "image": "images/gallery/li01-newark-manhattan.webp",
+    "source": "41c8d246d9fd5c91272dabe4d9daa95caced85db e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+  },
+  {
+    "image": "images/gallery/li01-planet-pittsburgh-sunward.webp",
+    "source": "7a64aafae6b5c1683d8e7703e866040d79570723 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+  },
+  {
+    "image": "images/gallery/li02-action-dogfight.webp",
+    "source": "63a343f66b7a2eb99c723cc0f3b1d7798fce83da e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+  },
+  {
+    "image": "images/gallery/li02-alcatraz-depot.webp",
+    "source": "b21e7c2ce92c50ce53f259235377b1d9ce275b02 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+  },
+  {
+    "image": "images/gallery/li02-california-minor-sunward.webp",
+    "source": "b11a588381022a126ab7a92e459e9b1bc61028ba e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+  },
+  {
+    "image": "images/gallery/li02-hero-pursuit.webp",
+    "source": "52d6acf7f9af8faf3e0ecac7cb432977c1965934 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+  },
+  {
+    "image": "images/gallery/li02-los-angeles-dusk.webp",
+    "source": "f2d7f80be3da3d934b6a1cf527dee3edfce06b11 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+  },
+  {
+    "image": "images/gallery/li02-yukon-los-angeles.webp",
+    "source": "2e15286eefad5f6095654d8dc1b8e9af26e8cd58 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+  },
+  {
+    "image": "images/gallery/li03-action-dogfight.webp",
+    "source": "657213e5c20f2cc97cafa088e73683b1fe44b279 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+  },
+  {
+    "image": "images/gallery/li03-durango-sunward.webp",
+    "source": "de689c32c07a25cbf25de1b67a589392edfde44e e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+  },
+  {
+    "image": "images/gallery/li03-hero-pursuit.webp",
+    "source": "f68cde10401388a1430125ed8835fd0ea2ca5274 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+  },
+  {
+    "image": "images/gallery/li03-planet-gunnison-sunward.webp",
+    "source": "dc6c281432de65026e63e32b24e65faf6ee4fb06 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+  },
+  {
+    "image": "images/gallery/li03-pueblo.webp",
+    "source": "4b60b6283d1d8162dab431ad0b0c437c1861d396 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+  },
+  {
+    "image": "images/gallery/li04-black-hole.webp",
+    "source": "71052892e309369d14964d59c43dcf57de0b7cb9 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+  },
+  {
+    "image": "images/gallery/li04-formation-patrol.webp",
+    "source": "496aaa08adcd06af84daa379bbc3c9c2924bf191 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+  },
+  {
+    "image": "images/gallery/li04-hero-pursuit.webp",
+    "source": "85bb6e7c3a5b081e601d64f7c307ad030818aa86 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+  },
+  {
+    "image": "images/gallery/li04-planet-brazos-sunward.webp",
+    "source": "f88042b17e09bdf8b25ed66019cde29661f7add8 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+  },
+  {
+    "image": "images/gallery/li04-planet-chisos-sunward.webp",
+    "source": "b42f8d5a1effe5fa5b4d213ec1820ecaa6cd25ba e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+  },
+  {
+    "image": "images/gallery/li04-planet-houston-sunward.webp",
+    "source": "234fe22c9be5c0f7e7b53fcc15158e73f7353f0d e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+  },
+  {
+    "image": "images/gallery/li05-action-dogfight.webp",
+    "source": "62c9f36f589c9cdc94dbfbc27b96df39bd3c3d9d e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+  },
+  {
+    "image": "images/gallery/li05-hero-pursuit.webp",
+    "source": "93f958f63030d600fb12644e7100e4dbbc9ed471 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+  },
+  {
+    "image": "images/gallery/screenshot-20261206-184923.webp",
+    "source": "9974bcc92237a5a4eeed376d4845a65365689be3 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
   },
   {
     "image": "images/gallery/iw01-freeport2.webp",
-    "source": "177faea6785bde77dd182e38fdb3bf595654afd2 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+    "source": "c5898b55919f2de9f5ea0962184ea9eefcac1faf e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
   },
   {
     "image": "images/gallery/li01-eagle-manhattan.webp",
-    "source": "467bada5e47a8b997b87eadd12853e8b525ba51b e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+    "source": "d603fe2f2b77ed66734226a5167bfb050152a7e1 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
   },
   {
     "image": "images/gallery/li01-manhattan-dusk.webp",
-    "source": "6f2455958ae28f0a338fc4576b8daf548d9d93ff e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
-  },
-  {
-    "image": "images/gallery/li01-missouri.webp",
-    "source": "e861473b17112ec99a54596874bdf615723145b3 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
-  },
-  {
-    "image": "images/gallery/li03-ouray.webp",
-    "source": "5d18d3e89d708e845fea19a711fdaa09ca63abb8 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
-  },
-  {
-    "image": "images/gallery/li04-mississippi-houston.webp",
-    "source": "15acec7aec43e5630fb6a5ec40e63b260c99693d e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+    "source": "941cdfd4b20c130c1d57d0d8721a94b36494c8b3 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
   },
   {
     "image": "images/gallery/li05-juneau.webp",
-    "source": "32c626e7dc8c28bc38e71d21b242a06e9e8bfac1 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
-  },
-  {
-    "image": "images/gallery/magellan.webp",
-    "source": "0c0b84df4beebc78afd653eb9d96338a65de2157 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
-  },
-  {
-    "image": "images/gallery/siriusreborn-2026-12-01-21-38-52.webp",
-    "source": "3e50c90cfc8e64841fd8e3d671b54c6b5d1b8491 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
-  },
-  {
-    "image": "images/gallery/siriusreborn-2026-12-02-14-34-10.webp",
-    "source": "a9bac473bb525ea4c0b6f3ef7c5ec61eabd2df3d e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
-  },
-  {
-    "image": "images/gallery/siriusreborn-2026-12-02-14-36-56.webp",
-    "source": "e2e6d6d14c7677c69bb3f0a1f0dc23007dfecad6 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
-  },
-  {
-    "image": "images/gallery/siriusreborn-2026-12-02-14-37-37.webp",
-    "source": "02ee704a25dcc6a576972e9760b39b16acfb2c54 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
-  },
-  {
-    "image": "images/gallery/ca-los-angeles-dusk.webp",
-    "source": "0ce61badc2547091ca94495ee8685a3ee5bb104b e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
-  },
-  {
-    "image": "images/gallery/li01-planet-manhattan-sunward.webp",
-    "source": "121e58b6df19fe325c8a6895ac72505a6fc57c16 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+    "source": "5aa09eab8c604bda787166ef578d629d75405f91 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
   },
   {
     "image": "images/gallery/li02-planet-los-angeles-sunward.webp",
-    "source": "0f821a7ae82f2f4c15c4d8dc491a30887f8ec00d e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
-  },
-  {
-    "image": "images/gallery/new1.webp",
-    "source": "acac854dc60d2b07082a54d6d9cf4d420a595aae e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
-  },
-  {
-    "image": "images/gallery/new2.webp",
-    "source": "d4fb466dc76aa157993e21be7561d1511437bfbc e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
-  },
-  {
-    "image": "images/gallery/tx-black-hole-above.webp",
-    "source": "9f307bcb4f42aebbf64bf592a9ce0aec5243500d e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
-  },
-  {
-    "image": "images/gallery/tx-houston-hole.webp",
-    "source": "24676354a4c586bc426a0228a46f84b1bf79c12d e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
-  },
-  {
-    "image": "images/gallery/tx-mississippi-houston.webp",
-    "source": "4e0855008522f895df6601070bb9e76a596bd259 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
-  },
-  {
-    "image": "images/gallery/ca-mojave.webp",
-    "source": "d21cbf2d858ffed34b43afa2179bde1b6dbdefd5 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
-  },
-  {
-    "image": "images/gallery/ny-lanes-up-to-newark.webp",
-    "source": "538332caed1d00a71422d495c2dfe049b723c57c e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
-  },
-  {
-    "image": "images/gallery/ny-newark-manhattan.webp",
-    "source": "5cfa933e76f3980eb6af988cab091568c9ead755 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
-  },
-  {
-    "image": "images/gallery/ny-pittsburgh-maine.webp",
-    "source": "187914bc7bfab67d106c356beb636ebc847c754d e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
-  },
-  {
-    "image": "images/gallery/ny-rocks-pittsburgh.webp",
-    "source": "b5a95236add58401c952060fd67fd52cb8ee643b e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
-  },
-  {
-    "image": "images/gallery/s17-atka.webp",
-    "source": "1ad160493e0dbc788564072f009bd4a027b0eda8 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
-  },
-  {
-    "image": "images/gallery/s17-atka-far.webp",
-    "source": "3d7c94616a88e34c777ae2ac3f8c458a969f5252 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
-  },
-  {
-    "image": "images/gallery/screenshot-20261107-213711.webp",
-    "source": "340053a03cade9ad6846a1d13ac66b26970d5649 e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
-  },
-  {
-    "image": "images/gallery/screenshot-20261107-220047.webp",
-    "source": "9b5d39888711b1373e327b2dc2861b33da2b207e e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
+    "source": "9b78cbd0c330a8a4e23722cb18490ac7b872089f e1ade8817e3c7cd7fdf43660d3161cb8f24bfaec"
   }
 ]

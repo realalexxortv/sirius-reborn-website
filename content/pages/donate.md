@@ -65,8 +65,9 @@ Yes, these really ARE expensive...
 - All the other faction designs (hard to guess, maybe about $500)
 - Multiple Different Station Design Packages ($300)
 - NPCs, clothes, and Animations (hot dresses are expensive man...) ($500 or more, for all factions...)
-And then the same again for the other factions..
-
+- Cockpit designs for each ship
+- Monthly multiplayer server payments
+- And whatever else comes up ... :D
 
 So if you want to help, here are a bunch of ways. Any amount is enough.
 

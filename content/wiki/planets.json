@@ -261,9 +261,9 @@
       "images": [
         "images/wiki/planets/maine-orbit.webp"
       ],
-      "source": "d944a17eee2a",
+      "source": "830dfaa2d592",
       "added": "2026-12-16",
-      "updated": "2026-12-28"
+      "updated": "2026-12-29"
     },
     {
       "id": "planet-atka",
@@ -578,9 +578,9 @@
         "images/wiki/planets/planet-curacao-surface.webp",
         "images/wiki/planets/planet-curacao-orbit.webp"
       ],
-      "source": "4b71d5ea1227",
+      "source": "23c806b9f064",
       "added": "2026-12-16",
-      "updated": "2026-12-28"
+      "updated": "2026-12-29"
     },
     {
       "id": "planet-denver",
@@ -1013,9 +1013,9 @@
         "images/wiki/planets/planet-kurile-surface.webp",
         "images/wiki/planets/planet-kurile-orbit.webp"
       ],
-      "source": "3a5769b8ed19",
+      "source": "1a6d174b2700",
       "added": "2026-12-16",
-      "updated": "2026-12-28"
+      "updated": "2026-12-29"
     },
     {
       "id": "planet-los-angeles",
@@ -1190,9 +1190,9 @@
         "images/wiki/planets/planet-manhattan-surface.webp",
         "images/wiki/planets/planet-manhattan-orbit.webp"
       ],
-      "source": "2726d8bf8dc1",
+      "source": "cc591c4b994e",
       "added": "2026-12-16",
-      "updated": "2026-12-28"
+      "updated": "2026-12-29"
     },
     {
       "id": "planet-mojave",

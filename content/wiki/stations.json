@@ -270,12 +270,16 @@
         },
         {
           "label": "Ships sold here",
-          "value": "Bison, Mammoth",
+          "value": "Bison, Bulldog, Mammoth",
           "og": true,
           "links": [
             {
               "label": "Bison",
               "href": "#/wiki/ships/bison"
+            },
+            {
+              "label": "Bulldog",
+              "href": "#/wiki/ships/bulldog"
             },
             {
               "label": "Mammoth",
@@ -318,7 +322,7 @@
       ],
       "source": "b8865911f1bc",
       "added": "2026-10-26",
-      "updated": "2026-12-28"
+      "updated": "2026-12-29"
     },
     {
       "id": "barrow-base",
@@ -906,9 +910,9 @@
         "images/wiki/stations/detroit-munitions-wide.webp",
         "images/wiki/stations/detroit-munitions-wide_opposite.webp"
       ],
-      "source": "1ffebafcd1bf",
+      "source": "35f6607a44b7",
       "added": "2026-12-02",
-      "updated": "2026-12-28"
+      "updated": "2026-12-29"
     },
     {
       "id": "fort-bush",
@@ -1001,9 +1005,17 @@
         },
         {
           "label": "Ships sold here",
-          "value": "Hawk",
+          "value": "Bulldog, Dromedary, Hawk",
           "og": true,
           "links": [
+            {
+              "label": "Bulldog",
+              "href": "#/wiki/ships/bulldog"
+            },
+            {
+              "label": "Dromedary",
+              "href": "#/wiki/ships/dromedary"
+            },
             {
               "label": "Hawk",
               "href": "#/wiki/ships/hawk"
@@ -1045,7 +1057,7 @@
       ],
       "source": "5a0c9050914e",
       "added": "2026-11-25",
-      "updated": "2026-12-28"
+      "updated": "2026-12-29"
     },
     {
       "id": "freeport-4",
@@ -1072,6 +1084,21 @@
           "label": "Faction",
           "value": "Independent Miners Guild",
           "og": true
+        },
+        {
+          "label": "Ships sold here",
+          "value": "Bulldog, Hawk",
+          "og": true,
+          "links": [
+            {
+              "label": "Bulldog",
+              "href": "#/wiki/ships/bulldog"
+            },
+            {
+              "label": "Hawk",
+              "href": "#/wiki/ships/hawk"
+            }
+          ]
         },
         {
           "label": "Class",
@@ -1108,7 +1135,7 @@
       ],
       "source": "f5531d011fda",
       "added": "2026-11-25",
-      "updated": "2026-12-28"
+      "updated": "2026-12-29"
     },
     {
       "id": "gas-miner",
@@ -1175,6 +1202,17 @@
           "og": true
         },
         {
+          "label": "Ships sold here",
+          "value": "Bulldog",
+          "og": true,
+          "links": [
+            {
+              "label": "Bulldog",
+              "href": "#/wiki/ships/bulldog"
+            }
+          ]
+        },
+        {
           "label": "Class",
           "value": "Nostromo",
           "og": true
@@ -1199,7 +1237,7 @@
       ],
       "source": "ac5527fd2282",
       "added": "2026-11-20",
-      "updated": "2026-12-28"
+      "updated": "2026-12-29"
     },
     {
       "id": "gas-miner-ogashawa",
@@ -1613,7 +1651,7 @@
         },
         {
           "label": "Ships sold here",
-          "value": "Conduit, Dromedary",
+          "value": "Conduit, Dromedary, Stiletto",
           "og": true,
           "links": [
             {
@@ -1623,6 +1661,10 @@
             {
               "label": "Dromedary",
               "href": "#/wiki/ships/dromedary"
+            },
+            {
+              "label": "Stiletto",
+              "href": "#/wiki/ships/stiletto"
             }
           ]
         },
@@ -1661,7 +1703,7 @@
       ],
       "source": "5d14c3d76561",
       "added": "2026-12-02",
-      "updated": "2026-12-28"
+      "updated": "2026-12-29"
     },
     {
       "id": "montezuma-base",

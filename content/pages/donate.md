@@ -62,9 +62,9 @@ It's a mod, but if we want to add things or make it look and play better, we nee
 Yes, these really ARE expensive...
 
 - Different Surface Packages for the Planets (About $300)
-- Different Styles for the Other factions via packs ($200)
+- All the other faction designs (hard to guess, maybe about $500)
 - Multiple Different Station Design Packages ($300)
-- NPCs, clothes, and Animations (hot dresses are expensive man...) ($500)
+- NPCs, clothes, and Animations (hot dresses are expensive man...) ($500 or more, for all factions...)
 And then the same again for the other factions..
 
 

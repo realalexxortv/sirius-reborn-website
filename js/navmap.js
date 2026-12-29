@@ -25,8 +25,13 @@
 
   // Shared image cache across mounts
   var imgCache = {};
+  function go(url) {
+    if (window.SRNavigate) window.SRNavigate(url);
+    else location.href = url;
+  }
   function loadImage(src, onLoad) {
     if (!src) return null;
+    src = SR.resolveUrl(src, '/');
     var entry = imgCache[src];
     if (entry) {
       if (entry.ready) return entry.img;
@@ -378,7 +383,7 @@
     var tip = container.querySelector('.navmap-tip');
     var sel = container.querySelector('.navmap-select');
     sel.addEventListener('change', function () {
-      if (sel.value) location.hash = '#/map/' + encodeURIComponent(sel.value);
+      if (sel.value) go('/map/' + encodeURIComponent(sel.value) + '/');
     });
 
     var showHoles = showJumpHoles;
@@ -444,7 +449,7 @@
       onClick: function (sx, sy) {
         var hit = pickSystem(sx, sy);
         if (hit && hit.rebuilt) {
-          location.hash = '#/map/' + encodeURIComponent(hit.id);
+          go('/map/' + encodeURIComponent(hit.id) + '/');
         }
       }
     });
@@ -657,7 +662,7 @@
       container.innerHTML =
         '<div class="navmap-missing">' +
           '<p>This system has not been rebuilt yet.</p>' +
-          '<a class="more back" href="#/map">Universe Map</a>' +
+          '<a class="more back" href="/map/">Universe Map</a>' +
         '</div>';
       return function () {};
     }
@@ -681,9 +686,9 @@
       '<div class="navmap-shell">' +
         '<div class="navmap-bar">' +
           '<div class="navmap-bar-left">' +
-            '<a class="navmap-back" href="#/map">&larr; Universe Map</a>' +
-            '<a class="navmap-wiki-link" href="#/wiki/systems/' + encodeURIComponent(sys.id) + '">Wiki Page &rarr;</a>' +
-            (sys.danger ? '<a class="navmap-pill" href="#/wiki/guides/danger-levels">Danger <b>' + esc(String(sys.danger)) + '</b>' + (sys.dangerWord ? ' (' + esc(sys.dangerWord) + ')' : '') + '</a>' : '') +
+            '<a class="navmap-back" href="/map/">&larr; Universe Map</a>' +
+            '<a class="navmap-wiki-link" href="/wiki/systems/' + encodeURIComponent(sys.id) + '/">Wiki Page &rarr;</a>' +
+            (sys.danger ? '<a class="navmap-pill" href="/wiki/guides/danger-levels/">Danger <b>' + esc(String(sys.danger)) + '</b>' + (sys.dangerWord ? ' (' + esc(sys.dangerWord) + ')' : '') + '</a>' : '') +
           '</div>' +
           '<div class="navmap-bar-right">' +
             '<label class="navmap-chk"><input type="checkbox" data-layer="grid" checked>Grid</label>' +
@@ -736,7 +741,7 @@
     function renderInfo(obj) {
       if (!obj) {
         infoEl.innerHTML =
-          (sys.image ? '<a class="navmap-thumb" href="#/wiki/systems/' + encodeURIComponent(sys.id) + '"><img src="' + esc(sys.image) + '" alt="' + esc(sys.name) + '"></a>' : '') +
+          (sys.image ? '<a class="navmap-thumb" href="/wiki/systems/' + encodeURIComponent(sys.id) + '/"><img src="' + esc(SR.resolveUrl(sys.image, '/')) + '" alt="' + esc(sys.name) + '"></a>' : '') +
           '<h3>' + esc(sys.name) + '</h3>' +
           '<p class="navmap-sub">' + esc(sys.house) + '</p>' +
           '<dl class="navmap-stats">' +
@@ -748,27 +753,28 @@
             (counts.wreck ? '<div><dt>Wrecks</dt><dd>' + counts.wreck + '</dd></div>' : '') +
           '</dl>' +
           '<p class="navmap-hint">Click any planet, station, sun, or jump gate on the map to inspect it.</p>' +
-          '<a class="navmap-cta" href="#/wiki/systems/' + encodeURIComponent(sys.id) + '">Open System Wiki &rarr;</a>';
+          '<a class="navmap-cta" href="/wiki/systems/' + encodeURIComponent(sys.id) + '/">Open System Wiki &rarr;</a>';
         return;
       }
       var sec = sectorLabel(obj.x, obj.y, span);
       var wikiHref = obj.wikiId
-        ? '#/wiki/' + (obj.type === 'planet' ? 'planets' : 'stations') + '/' + encodeURIComponent(obj.wikiId)
+        ? '/wiki/' + (obj.type === 'planet' ? 'planets' : 'stations') + '/' + encodeURIComponent(obj.wikiId) + '/'
         : '';
       var media = '';
       if (obj.image) {
+        var objImg = SR.resolveUrl(obj.image, '/');
         media = wikiHref
-          ? '<a class="navmap-thumb" href="' + wikiHref + '"><img src="' + esc(obj.image) + '" alt="' + esc(obj.name) + '"></a>'
-          : '<div class="navmap-thumb"><img src="' + esc(obj.image) + '" alt="' + esc(obj.name) + '"></div>';
+          ? '<a class="navmap-thumb" href="' + wikiHref + '"><img src="' + esc(objImg) + '" alt="' + esc(obj.name) + '"></a>'
+          : '<div class="navmap-thumb"><img src="' + esc(objImg) + '" alt="' + esc(obj.name) + '"></div>';
       } else if (obj.type === 'station' && obj.icon) {
-        media = '<div class="navmap-icon-preview"><img src="images/map/icons/' + esc(obj.icon) + '.webp" alt=""></div>';
+        media = '<div class="navmap-icon-preview"><img src="/images/map/icons/' + esc(obj.icon) + '.webp" alt=""></div>';
       }
       var action = '';
       if ((obj.type === 'gate' || obj.type === 'hole') && obj.destName) {
         if (obj.dest && obj.dest.toLowerCase() === sys.nick.toLowerCase()) {
           action = '<p class="navmap-dim-note">Shortcut within ' + esc(sys.name) + '</p>';
         } else if (obj.destId) {
-          action = '<a class="navmap-cta" href="#/map/' + encodeURIComponent(obj.destId) + '">Jump to ' + esc(obj.destName) + ' &rarr;</a>';
+          action = '<a class="navmap-cta" href="/map/' + encodeURIComponent(obj.destId) + '/">Jump to ' + esc(obj.destName) + ' &rarr;</a>';
         } else {
           action = '<p class="navmap-dim-note">Leads to ' + esc(obj.destName) + ' (not yet rebuilt)</p>';
         }
@@ -782,7 +788,7 @@
           var rCls = 'rarity-' + String(it.rarity || 'common').toLowerCase();
           var qty = it.count > 1 ? '<span class="navmap-loot-qty">' + it.count + '&times;</span> ' : '';
           var label = it.wikiId
-            ? '<a href="#/wiki/weapons/' + encodeURIComponent(it.wikiId) + '">' + esc(it.name) + '</a>'
+            ? '<a href="/wiki/weapons/' + encodeURIComponent(it.wikiId) + '/">' + esc(it.name) + '</a>'
             : esc(it.name);
           return '<li class="' + esc(rCls) + '">' + qty + label + '</li>';
         }).join('') + '</ul></div>';
@@ -842,7 +848,7 @@
       onClick: function (sx, sy) {
         var hit = pickObject(sx, sy);
         if (hit && hit === selected && (hit.type === 'gate' || hit.type === 'hole') && hit.destId && hit.destId !== sys.id) {
-          location.hash = '#/map/' + encodeURIComponent(hit.destId);
+          go('/map/' + encodeURIComponent(hit.destId) + '/');
           return;
         }
         selected = hit;

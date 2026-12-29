@@ -1,4 +1,4 @@
-/* Sirius Reborn site: hash router + renderers for the news panel. */
+/* Sirius Reborn site: History API router (with #/ legacy support) + renderers for the news panel. */
 (function () {
   'use strict';
 
@@ -7,6 +7,9 @@
   var titleEl = document.getElementById('panel-title');
   var subEl = document.getElementById('panel-sub');
   var root = document.documentElement;
+  var STATIC_EXT = /\.(?:webp|png|jpe?g|gif|svg|ico|pdf|json|xml|txt|zip|exe|iso|mp4|webm|css|js)$/i;
+
+  function asset(p) { return SR.resolveUrl(p, '/'); }
 
   var state = { settings: null, posts: null, navmap: null };
   var mapCleanup = null;
@@ -41,7 +44,7 @@
   }
 
   function loadSettings() {
-    return getJSON('content/settings.json').then(function (s) {
+    return getJSON('/content/settings.json').then(function (s) {
       state.settings = s;
       applySettings(s);
     });
@@ -49,7 +52,7 @@
 
   function loadPosts() {
     if (state.posts) return Promise.resolve(state.posts);
-    return getJSON('content/news.json').then(function (d) {
+    return getJSON('/content/news.json').then(function (d) {
       state.posts = SR.sortPosts((d.posts || []).filter(function (p) { return !p.draft; }));
       return state.posts;
     });
@@ -71,8 +74,15 @@
     });
     document.querySelectorAll('[data-link]').forEach(function (a) {
       var url = get(s, 'links.' + a.getAttribute('data-link'));
-      // "#/wiki" and other links into this site open in place
-      if (url && url[0] === '#') a.removeAttribute('target'); else a.target = '_blank';
+      // "/wiki/" or legacy "#/wiki" open in place
+      var internal = url && (url[0] === '/' || url.indexOf('#/') === 0);
+      if (internal) {
+        a.removeAttribute('target');
+        a.removeAttribute('rel');
+        url = SR.cleanPath(url);
+      } else {
+        a.target = '_blank';
+      }
       if (url) { a.href = url; a.removeAttribute('aria-disabled'); a.title = ''; }
       else { a.removeAttribute('href'); a.setAttribute('aria-disabled', 'true'); a.title = 'Coming soon'; }
     });
@@ -157,7 +167,7 @@
     if (!g) return '';
     var pct = Math.min(100, 100 * g.raised / g.target);
     var reached = isGoalReached(g);
-    return '<a class="fund-strip' + (reached ? ' is-reached' : '') + '" href="#/donate"><span>' + esc(g.label) +
+    return '<a class="fund-strip' + (reached ? ' is-reached' : '') + '" href="/donate/"><span>' + esc(g.label) +
       (reached ? '<span class="fund-badge">Reached</span>' : '') + '</span>' +
       '<span class="fund-bar"><i style="width:' + pct + '%"></i></span>' +
       '<b>' + esc(money(g.raised, g.currency)) + ' / ' + esc(money(g.target, g.currency)) + '</b></a>';
@@ -174,15 +184,15 @@
 
   function entryHtml(p) {
     var d = SR.dateParts(p.date);
-    var href = '#/news/' + encodeURIComponent(p.slug);
+    var href = '/news/' + encodeURIComponent(p.slug) + '/';
     var img = p.image
-      ? '<img class="pic" src="' + esc(p.image) + '" alt="" loading="lazy">'
+      ? '<img class="pic" src="' + esc(asset(p.image)) + '" alt="" loading="lazy">'
       : '<span class="pic"></span>';
     return '<article class="entry">' +
-      '<img class="dot" src="assets/ui/timeline-dot.png" alt="">' +
+      '<img class="dot" src="/assets/ui/timeline-dot.png" alt="">' +
       '<time class="date" datetime="' + esc(p.date) + '">' + esc(d.month) + ' ' + esc(d.day) + ', ' + esc(d.year) + '</time>' +
       '<a class="thumb" href="' + href + '" tabindex="-1" aria-hidden="true">' + img +
-        '<img class="ring" src="assets/ui/thumb-ring.png" alt=""></a>' +
+        '<img class="ring" src="/assets/ui/thumb-ring.png" alt=""></a>' +
       '<div class="text">' +
         '<h2><a href="' + href + '">' + esc(p.title) + '</a></h2>' +
         '<p class="excerpt">' + esc(p.excerpt) + '</p>' +
@@ -210,7 +220,7 @@
     return '<aside class="discuss">' +
       '<p>Thoughts on this update? Join the conversation with the community.</p>' +
       '<a class="discuss-btn" href="' + esc(url) + '" target="_blank" rel="noopener">' +
-        '<img src="assets/ui/hub-discord.png" alt="" width="40" height="40">Discuss on Discord</a>' +
+        '<img src="/assets/ui/hub-discord.png" alt="" width="40" height="40">Discuss on Discord</a>' +
     '</aside>';
   }
 
@@ -220,12 +230,12 @@
       if (!p) return renderNotFound();
       setHead('Development News', p.tag || 'The Journey to Rebirth', p.title);
       view.innerHTML = '<article class="post">' +
-        '<a class="more back" href="#/">Back to timeline</a>' +
+        '<a class="more back" href="/">Back to timeline</a>' +
         '<div class="post-meta"><time datetime="' + esc(p.date) + '">' + esc(SR.formatDate(p.date)) + '</time>' +
           (p.tag ? '<span class="tag">' + esc(p.tag) + '</span>' : '') + '</div>' +
         '<h2 class="post-title">' + esc(p.title) + '</h2>' +
-        (p.image && p.showImage !== false ? '<figure class="post-hero" hidden><img src="' + esc(p.image) + '" alt=""></figure>' : '') +
-        '<div class="md">' + SR.renderMarkdown(p.body || p.excerpt || '') + '</div>' +
+        (p.image && p.showImage !== false ? '<figure class="post-hero" hidden><img src="' + esc(asset(p.image)) + '" alt=""></figure>' : '') +
+        '<div class="md">' + SR.renderMarkdown(p.body || p.excerpt || '', '/') + '</div>' +
         discussHtml() +
       '</article>';
       // Timeline thumbnails are often small; only show a hero image when it's big enough.
@@ -236,13 +246,13 @@
 
   var pageCache = {};
   function renderPage(name) {
-    var load = pageCache[name] || (pageCache[name] = fetch('content/pages/' + name + '.md', { cache: 'no-cache' })
+    var load = pageCache[name] || (pageCache[name] = fetch('/content/pages/' + name + '.md', { cache: 'no-cache' })
       .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.text(); }));
     return Promise.all([load, name === 'donate' ? loadFunding() : null]).then(function (r) {
       var fm = SR.parseFrontMatter(r[0]);
       setHead(fm.meta.title || name, fm.meta.subtitle || '', fm.meta.title || name);
       view.innerHTML = '<div class="page page-' + name + '">' + (r[1] ? fundingHtml(r[1]) : '') +
-        '<div class="md">' + SR.renderMarkdown(fm.body) + '</div></div>';
+        '<div class="md">' + SR.renderMarkdown(fm.body, '/') + '</div></div>';
       if (name === 'gallery') return renderGalleryShots(view.querySelector('.page'));
     });
   }
@@ -250,10 +260,11 @@
   // The gallery: the game's loading screens with the title card (content/gallery.json, newest first), written by the
   // game repo's wiki update, so each update adds the new ones.
   function renderGalleryShots(page) {
-    return fetch('content/gallery.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : []; }).then(function (list) {
+    return fetch('/content/gallery.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : []; }).then(function (list) {
       page.insertAdjacentHTML('beforeend', '<div class="gallery-grid">' + list.map(function (e) {
-        return '<figure class="gallery-shot"><a href="' + esc(e.image) + '" target="_blank" rel="noopener">' +
-          '<img src="' + esc(e.image) + '" alt="Sirius Reborn" loading="lazy"></a></figure>';
+        var imgUrl = asset(e.image);
+        return '<figure class="gallery-shot"><a href="' + esc(imgUrl) + '" target="_blank" rel="noopener">' +
+          '<img src="' + esc(imgUrl) + '" alt="Sirius Reborn" loading="lazy"></a></figure>';
       }).join('') + '</div>');
     });
   }
@@ -268,7 +279,7 @@
     }).join('') + '</ul>';
   }
   function renderRoadmap() {
-    return getJSON('content/roadmap.json').then(function (r) {
+    return getJSON('/content/roadmap.json').then(function (r) {
       setHead('Roadmap', r.phase + ' \u00b7 ' + r.percent + '% Complete', 'Roadmap');
       var stops = (r.areas || []).map(function (a) {
         var done = a.items.filter(function (i) { return i.done; }).length;
@@ -291,7 +302,7 @@
       }).join('');
       view.innerHTML = '<div class="rm">' +
         '<div class="rm-intro"><p>What is left before ' + esc(r.phase) + ', area by area: the bigger items only, bug fixes are in the ' +
-          '<a href="#/">patch notes</a>. It is updated with every release.</p>' +
+          '<a href="/">patch notes</a>. It is updated with every release.</p>' +
           '<p class="rm-legend"><span><i class="o"></i>Planned</span><span><i class="d"></i>Done</span></p></div>' +
         (stops ? '<div class="rm-route">' + stops + '</div>' : '<p class="empty">The roadmap is being written. Stay tuned.</p>') +
         (later ? '<div class="rm-future"><h2>Future Roadmap</h2><p>What comes after ' + esc(r.phase) + ' and further out. ' +
@@ -305,7 +316,7 @@
   // data and get SR.ogIcon(); summary and body are our own text from the CMS.
   var wikiCache = {};
   function loadWiki(kind) {
-    return wikiCache[kind] || (wikiCache[kind] = getJSON('content/wiki/' + kind + '.json').then(function (d) {
+    return wikiCache[kind] || (wikiCache[kind] = getJSON('/content/wiki/' + kind + '.json').then(function (d) {
       return (d.entries || []).filter(function (e) { return !e.hidden; });
     }, function () { return []; }));
   }
@@ -330,8 +341,8 @@
     var cls = 'wiki-card' + (legendary ? ' wiki-card-legendary' : epic ? ' wiki-card-epic' : '');
     var tag = legendary ? '<span class="wiki-legendary-tag">Legendary</span>'
       : epic ? '<span class="wiki-epic-tag">Signature Epic</span>' : '';
-    return '<a class="' + cls + '" href="#/wiki/' + kind + '/' + encodeURIComponent(e.id) + '">' +
-      (img ? '<img src="' + esc(img) + '" alt="" loading="lazy">' : '<span class="wiki-noimg"></span>') +
+    return '<a class="' + cls + '" href="/wiki/' + kind + '/' + encodeURIComponent(e.id) + '/">' +
+      (img ? '<img src="' + esc(asset(img)) + '" alt="" loading="lazy">' : '<span class="wiki-noimg"></span>') +
       tag +
       '<b>' + esc(e.name) + '</b>' + (e.subtitle ? '<small>' + esc(e.subtitle) + '</small>' : '') + '</a>';
   }
@@ -339,17 +350,17 @@
   function wikiSubNavHtml(activeKey) {
     return '<nav class="wiki-tabs" aria-label="Wiki categories">' +
       SR.WIKI_KINDS.map(function (k) {
-        return '<a href="#/wiki/' + k.key + '"' + (k.key === activeKey ? ' aria-current="page"' : '') + '>' + esc(k.title) + '</a>';
+        return '<a href="/wiki/' + k.key + '/"' + (k.key === activeKey ? ' aria-current="page"' : '') + '>' + esc(k.title) + '</a>';
       }).join('') + '</nav>';
   }
 
   function wikiWeaponSubtabsHtml(active) {
     return '<nav class="wiki-subtabs" aria-label="Weapons views">' +
-      '<a href="#/wiki/weapons"' + (active === 'list' ? ' aria-current="page"' : '') + '>All Weapons</a>' +
-      '<a class="wiki-subtab-epic" href="#/wiki/weapons/affixes"' + (active === 'affixes' ? ' aria-current="page"' : '') + '>Affixes</a>' +
-      '<a class="wiki-subtab-cores" href="#/wiki/weapons/cores"' + (active === 'cores' ? ' aria-current="page"' : '') + '>Cores</a>' +
-      '<a class="wiki-subtab-stabilizers" href="#/wiki/weapons/stabilizers"' + (active === 'stabilizers' ? ' aria-current="page"' : '') + '>Stabilizers</a>' +
-      '<a class="wiki-subtab-protocols" href="#/wiki/weapons/protocols"' + (active === 'protocols' ? ' aria-current="page"' : '') + '>Protocols</a>' +
+      '<a href="/wiki/weapons/"' + (active === 'list' ? ' aria-current="page"' : '') + '>All Weapons</a>' +
+      '<a class="wiki-subtab-epic" href="/wiki/weapons/affixes/"' + (active === 'affixes' ? ' aria-current="page"' : '') + '>Affixes</a>' +
+      '<a class="wiki-subtab-cores" href="/wiki/weapons/cores/"' + (active === 'cores' ? ' aria-current="page"' : '') + '>Cores</a>' +
+      '<a class="wiki-subtab-stabilizers" href="/wiki/weapons/stabilizers/"' + (active === 'stabilizers' ? ' aria-current="page"' : '') + '>Stabilizers</a>' +
+      '<a class="wiki-subtab-protocols" href="/wiki/weapons/protocols/"' + (active === 'protocols' ? ' aria-current="page"' : '') + '>Protocols</a>' +
     '</nav>';
   }
 
@@ -415,8 +426,8 @@
           var pick = list.filter(function (e) { return e.id === meta.cover && e.images && e.images[0]; })[0] ||
             list.filter(function (e) { return e.images && e.images[0]; })[0];
           var img = pick && pick.images && pick.images[0];
-          return '<a class="wiki-hub-card" href="#/wiki/' + k.key + '">' +
-            (img ? '<img src="' + esc(img) + '" alt="" loading="lazy">' : '<span class="wiki-noimg"></span>') +
+          return '<a class="wiki-hub-card" href="/wiki/' + k.key + '/">' +
+            (img ? '<img src="' + esc(asset(img)) + '" alt="" loading="lazy">' : '<span class="wiki-noimg"></span>') +
             '<div class="wiki-hub-body">' +
               '<div class="wiki-hub-head"><h2>' + esc(k.title) + '</h2><span>' + list.length + '</span></div>' +
               (meta.blurb ? '<p>' + esc(meta.blurb) + '</p>' : '') +
@@ -472,8 +483,8 @@
         body = '<p class="wiki-intro">In-depth pilot guides covering how Sirius Reborn&rsquo;s gameplay systems work.</p>' +
           '<div class="wiki-guides-list">' + list.map(function (e) {
             var img = e.images && e.images[0];
-            return '<a class="wiki-guide-card" href="#/wiki/guides/' + encodeURIComponent(e.id) + '">' +
-              (img ? '<img class="wiki-guide-thumb" src="' + esc(img) + '" alt="" loading="lazy">' : '') +
+            return '<a class="wiki-guide-card" href="/wiki/guides/' + encodeURIComponent(e.id) + '/">' +
+              (img ? '<img class="wiki-guide-thumb" src="' + esc(asset(img)) + '" alt="" loading="lazy">' : '') +
               '<div class="wiki-guide-body">' +
                 '<h3>' + esc(e.name) + '</h3>' +
                 (e.subtitle ? '<div class="wiki-guide-sub">' + esc(e.subtitle) + '</div>' : '') +
@@ -522,7 +533,7 @@
         var allLeg = a.weapons.length > 0 && a.weapons.every(function (w) { return w.legendary; });
         var chips = a.weapons.map(function (w) {
           var base = w.line ? baseByLine[w.line] : null;
-          return '<a class="wiki-affix-chip' + (w.legendary ? ' wiki-affix-chip-legendary' : '') + '" href="#/wiki/weapons/' + encodeURIComponent(w.id) + '">' +
+          return '<a class="wiki-affix-chip' + (w.legendary ? ' wiki-affix-chip-legendary' : '') + '" href="/wiki/weapons/' + encodeURIComponent(w.id) + '/">' +
             '<b>' + esc(w.name) + '</b>' + (base ? ' <span>(' + esc(base.name) + ')</span>' : '') + '</a>';
         }).join('');
         return '<section class="wiki-affix-card' + (allLeg ? ' wiki-affix-card-legendary' : '') + '">' +
@@ -541,7 +552,7 @@
 
   var armoryCache = null;
   function loadArmory() {
-    return armoryCache || (armoryCache = getJSON('content/wiki/armory.json').catch(function () {
+    return armoryCache || (armoryCache = getJSON('/content/wiki/armory.json').catch(function () {
       return { cores: [], stabilizers: [], protocols: [] };
     }));
   }
@@ -558,7 +569,7 @@
 
   function armorySourceHtml(text) {
     return esc(text).replace(/Danger\s+\d+\+/g, function (m) {
-      return '<a class="wiki-inline-link" href="#/wiki/guides/danger-levels">' + m + '</a>';
+      return '<a class="wiki-inline-link" href="/wiki/guides/danger-levels/">' + m + '</a>';
     });
   }
 
@@ -596,7 +607,7 @@
             }).join('');
             var leadText = String(c.description || '').split(/\n\n+/)[0] || '';
             return '<article class="wiki-armory-card ' + s.cls + '">' +
-              (c.icon ? '<img class="wiki-armory-icon" src="' + esc(c.icon) + '" alt="" loading="lazy">' : '') +
+              (c.icon ? '<img class="wiki-armory-icon" src="' + esc(asset(c.icon)) + '" alt="" loading="lazy">' : '') +
               '<div class="wiki-armory-main">' +
                 '<div class="wiki-armory-head">' +
                   '<div class="wiki-armory-title">' +
@@ -623,7 +634,7 @@
         var cards2 = list2.map(function (it) {
           var rCls = armoryRarityClass(it.rarity);
           return '<article class="wiki-armory-card ' + rCls + '">' +
-            (it.icon ? '<img class="wiki-armory-icon" src="' + esc(it.icon) + '" alt="" loading="lazy">' : '') +
+            (it.icon ? '<img class="wiki-armory-icon" src="' + esc(asset(it.icon)) + '" alt="" loading="lazy">' : '') +
             '<div class="wiki-armory-main">' +
               '<div class="wiki-armory-head">' +
                 '<h3>' + esc(it.name) + '</h3>' +
@@ -649,9 +660,9 @@
   function ogValue(row) {
     var val = Array.isArray(row.links) && row.links.length
       ? row.links.map(function (it) {
-          return it.href
-            ? '<a class="wiki-inline-link" href="' + esc(it.href) + '">' + esc(it.label) + '</a>'
-            : esc(it.label);
+          if (!it.href) return esc(it.label);
+          var href = it.href.indexOf('#/') === 0 ? SR.cleanPath(it.href) : it.href;
+          return '<a class="wiki-inline-link" href="' + esc(href) + '">' + esc(it.label) + '</a>';
         }).join(', ')
       : esc(row.value);
     return val + (row.og ? ' ' + SR.ogIcon() : '');
@@ -694,13 +705,13 @@
       } else if (siblings.length) {
         if (e.epic) {
           var base = siblings[0];
-          lineLinkHtml = '<p class="wiki-line-link">Signature Epic of the <a href="#/wiki/weapons/' +
-            encodeURIComponent(base.id) + '">' + esc(base.name) + '</a> line</p>';
+          lineLinkHtml = '<p class="wiki-line-link">Signature Epic of the <a href="/wiki/weapons/' +
+            encodeURIComponent(base.id) + '/">' + esc(base.name) + '</a> line</p>';
         } else {
           var epicSib = siblings.filter(function (x) { return x.epic; })[0];
           if (epicSib) {
             var epicTrait = (epicSib.stats || []).filter(function (r) { return r.label === 'Trait'; })[0];
-            lineLinkHtml = '<a class="wiki-epic-callout" href="#/wiki/weapons/' + encodeURIComponent(epicSib.id) + '">' +
+            lineLinkHtml = '<a class="wiki-epic-callout" href="/wiki/weapons/' + encodeURIComponent(epicSib.id) + '/">' +
               '<span class="wiki-epic-tag">Signature Epic</span>' +
               '<b>' + esc(epicSib.name) + '</b>' +
               (epicTrait ? '<small>' + esc(epicTrait.value) + '</small>' : '') +
@@ -711,12 +722,12 @@
       var buyableHtml = '';
       if (buyable.length || soldAt.length) {
         var saleChips = soldAt.map(function (s) {
-          var targetHref = s.stationId ? '#/wiki/stations/' + encodeURIComponent(s.stationId)
-            : s.planetId ? '#/wiki/planets/' + encodeURIComponent(s.planetId)
+          var targetHref = s.stationId ? '/wiki/stations/' + encodeURIComponent(s.stationId) + '/'
+            : s.planetId ? '/wiki/planets/' + encodeURIComponent(s.planetId) + '/'
             : '';
           var sysPart = s.system
             ? (s.systemId && !targetHref
-                ? ' <small>(<a class="wiki-sale-sys" href="#/wiki/systems/' + encodeURIComponent(s.systemId) + '">' + esc(s.system) + '</a>)</small>'
+                ? ' <small>(<a class="wiki-sale-sys" href="/wiki/systems/' + encodeURIComponent(s.systemId) + '/">' + esc(s.system) + '</a>)</small>'
                 : ' <small>(' + esc(s.system) + ')</small>')
             : '';
           if (targetHref) {
@@ -737,16 +748,17 @@
       var entryCls = 'wiki-entry' + (k.key === 'weapons' && e.legendary ? ' wiki-entry-legendary' : k.key === 'weapons' && e.epic ? ' wiki-entry-epic' : k.key === 'guides' ? ' wiki-entry-guide' : '');
       view.innerHTML = '<article class="' + entryCls + '">' +
         (k.key === 'guides' ? wikiSubNavHtml('guides') : '') +
-        '<a class="more back" href="#/wiki/' + k.key + '">' + esc(k.title) + '</a>' +
-        (mapSysId ? ' <a class="more" style="margin-left:14px" href="#/map/' + encodeURIComponent(mapSysId) + '">View on Nav Map</a>' : '') +
-        (imgs.length ? '<figure class="wiki-hero"><a href="' + esc(imgs[0]) + '" target="_blank" rel="noopener">' +
-          '<img src="' + esc(imgs[0]) + '" alt="' + esc(e.name) + '"></a></figure>' : '') +
+        '<a class="more back" href="/wiki/' + k.key + '/">' + esc(k.title) + '</a>' +
+        (mapSysId ? ' <a class="more" style="margin-left:14px" href="/map/' + encodeURIComponent(mapSysId) + '/">View on Nav Map</a>' : '') +
+        (imgs.length ? '<figure class="wiki-hero"><a href="' + esc(asset(imgs[0])) + '" target="_blank" rel="noopener">' +
+          '<img src="' + esc(asset(imgs[0])) + '" alt="' + esc(e.name) + '"></a></figure>' : '') +
         (imgs.length > 1 ? '<div class="wiki-thumbs">' + imgs.map(function (src, i) {
-          return '<button type="button" data-src="' + esc(src) + '"' + (i ? '' : ' aria-current="true"') + '>' +
-            '<img src="' + esc(src) + '" alt=""></button>';
+          var u = asset(src);
+          return '<button type="button" data-src="' + esc(u) + '"' + (i ? '' : ' aria-current="true"') + '>' +
+            '<img src="' + esc(u) + '" alt=""></button>';
         }).join('') + '</div>' : '') +
         (e.summary ? '<p class="wiki-summary">' + esc(e.summary) + '</p>' : '') +
-        (e.body ? '<div class="md">' + SR.renderMarkdown(e.body) + '</div>' : '') +
+        (e.body ? '<div class="md">' + SR.renderMarkdown(e.body, '/') + '</div>' : '') +
         ((e.epic || e.legendary) ? lineLinkHtml : '') +
         buyableHtml +
         (stats.length ? '<table class="wiki-stats"><tbody>' + stats.map(function (r) {
@@ -775,7 +787,7 @@
   // ---------------------------------------------------------------- nav map
   function loadNavMap() {
     if (state.navmap) return Promise.resolve(state.navmap);
-    return getJSON('content/wiki/navmap.json').then(function (d) {
+    return getJSON('/content/wiki/navmap.json').then(function (d) {
       state.navmap = d;
       return d;
     });
@@ -796,15 +808,34 @@
 
   function renderNotFound() {
     setHead('Lost in Space', 'Signal not found', 'Not found');
-    view.innerHTML = '<p class="empty">Nothing at these coordinates. <a class="more" href="#/">Back to the timeline</a></p>';
+    view.innerHTML = '<p class="empty">Nothing at these coordinates. <a class="more" href="/">Back to the timeline</a></p>';
   }
 
   // --------------------------------------------------------------- router
+  function navigate(raw, replace) {
+    var target = SR.cleanPath(raw);
+    if (location.pathname !== target || location.hash) {
+      history[replace ? 'replaceState' : 'pushState'](null, '', target);
+    }
+    route();
+  }
+  window.SRNavigate = navigate;
+
   function route() {
     if (mapCleanup) { mapCleanup(); mapCleanup = null; }
-    var path = decodeURIComponent((location.hash || '#/').slice(1)).replace(/\/+$/, '') || '/';
-    var parts = path.split('/').filter(Boolean);
-    if (parts[0] === 'support') parts[0] = 'donate';   // the page's old name, for old links
+    // Legacy "#/..." URLs redirect seamlessly in place to clean paths
+    if (location.hash && location.hash.indexOf('#/') === 0) {
+      var upgraded = SR.cleanPath(location.hash);
+      if (location.pathname !== upgraded || location.hash) {
+        history.replaceState(null, '', upgraded);
+      }
+    }
+    var rawPath = decodeURIComponent(location.pathname || '/').replace(/\/+$/, '') || '/';
+    var parts = rawPath.split('/').filter(Boolean);
+    if (parts[0] === 'support') {
+      parts[0] = 'donate';
+      history.replaceState(null, '', '/donate/');
+    }
     var navKey = 'home', job;
 
     if (!parts.length) job = renderTimeline();
@@ -833,7 +864,26 @@
     scrollTo(0, 0);
   }
 
-  addEventListener('hashchange', route);
+  document.addEventListener('click', function (e) {
+    if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a || a.target === '_blank' || a.hasAttribute('download')) return;
+    var href = a.getAttribute('href') || '';
+    if (href.indexOf('#/') === 0) {
+      e.preventDefault();
+      navigate(href);
+      return;
+    }
+    if (href[0] !== '/' || href.indexOf('//') === 0) return;
+    if (/^\/(?:admin|overlay)(?:\/|$)/i.test(href) || STATIC_EXT.test(href.split('?')[0])) return;
+    e.preventDefault();
+    navigate(href);
+  });
+
+  addEventListener('popstate', route);
+  addEventListener('hashchange', function () {
+    if (location.hash && location.hash.indexOf('#/') === 0) route();
+  });
   fit();
   if (document.fonts) document.fonts.ready.then(sizeSubtitle);
   loadSettings().catch(function (e) { console.error(e); }).then(route);

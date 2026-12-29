@@ -597,7 +597,7 @@
     var preview = document.getElementById('preview');
     var name = id;
     f.querySelectorAll('input, textarea, button').forEach(function (el) { el.disabled = true; });
-    document.getElementById('wiki-view').href = siteUrl() + '#/wiki/' + kind + '/' + encodeURIComponent(id);
+    document.getElementById('wiki-view').href = siteUrl() + 'wiki/' + kind + '/' + encodeURIComponent(id) + '/';
     getJson(wikiPath(kind)).then(function (d) {
       var e = (d.entries || []).filter(function (x) { return x.id === id; })[0];
       if (!e) { toast('That entry no longer exists.', 'error'); location.hash = '#/wiki'; return; }

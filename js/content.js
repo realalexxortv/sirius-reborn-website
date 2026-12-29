@@ -108,8 +108,20 @@
     });
   }
 
-  // Markdown -> sanitised HTML. `base` is prefixed to relative URLs (the CMS
-  // previews from /admin/, so it passes "../").
+  // Normalize an internal route (clean path or legacy "#/..." hash) to "/" or "/foo/bar/".
+  function cleanPath(raw) {
+    var s = String(raw || '').trim();
+    if (s.indexOf('#/') === 0) s = s.slice(1);
+    s = s.split('?')[0].split('#')[0];
+    if (!s || s === '/') return '/';
+    s = s.replace(/^\/+|\/+$/g, '');
+    if (!s) return '/';
+    if (s === 'support') s = 'donate';
+    return '/' + s + '/';
+  }
+
+  // Markdown -> sanitised HTML. `base` is prefixed to relative URLs (the main site
+  // passes "/"; the CMS previews from /admin/, so it passes "../").
   function renderMarkdown(md, base) {
     setupPurify();
     var html = global.marked ? marked.parse(md || '', { gfm: true, breaks: false }) : escapeHtml(md);
@@ -118,6 +130,11 @@
       : html;
     if (base) {
       html = html.replace(/(<(?:img|a|video|source)\b[^>]*?\s(?:src|href)=")(?![a-z]+:|\/|#)([^"]+)"/gi, '$1' + base + '$2"');
+    }
+    if (base === '/') {
+      html = html.replace(/(<a\b[^>]*?\shref=")(#\/[^"]*)"/gi, function (_, pre, hash) {
+        return pre + cleanPath(hash) + '"';
+      });
     }
     return html;
   }
@@ -147,6 +164,7 @@
     stringifyFrontMatter: stringifyFrontMatter,
     renderMarkdown: renderMarkdown,
     resolveUrl: resolveUrl,
+    cleanPath: cleanPath,
     sortPosts: sortPosts
   };
 })(window);

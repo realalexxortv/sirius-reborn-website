@@ -2,7 +2,7 @@
 
 The website for **Sirius Reborn**, the 2003 classic fully remade in Unreal Engine.
 
-It's a static site (plain HTML/CSS/JS, no build step) that runs on GitHub Pages and comes with a small browser-based CMS for the news timeline and pages.
+It's a static site (plain HTML/CSS/JS) hosted on GitHub Pages via `.github/workflows/pages.yml` (`tools/build_site.py` generates per-route SEO/Open Graph HTML pages and `sitemap.xml` on every push) and comes with a small browser-based CMS for the news timeline and pages.
 
 - **Site:** `index.html`
 - **CMS:** `admin/` (open `/admin/` on the live site)
@@ -11,7 +11,7 @@ It's a static site (plain HTML/CSS/JS, no build step) that runs on GitHub Pages 
 
 | Path | What it is |
 |---|---|
-| `index.html`, `css/site.css`, `js/site.js` | The site. A hash router renders the news timeline, single posts and the four pages inside the main panel. |
+| `index.html`, `css/site.css`, `js/site.js` | The site. A clean-URL History API router (with backwards compatibility for legacy `#/...` links) renders the news timeline, single posts, wiki, nav map and pages inside the main panel. |
 | `js/content.js` | Markdown rendering, date formatting and front matter helpers, shared by the site and the CMS. |
 | `content/news.json` | All news posts: title, date, tag, timeline image, excerpt and the full Markdown body. |
 | `content/pages/*.md` | Join the Crew (`donate.md`), Gallery, About, How it's done and Download pages (Markdown with a `title` / `subtitle` header). |
@@ -24,7 +24,8 @@ It's a static site (plain HTML/CSS/JS, no build step) that runs on GitHub Pages 
 | `assets/ui/` | Every button, frame and panel, cropped straight from the mockup, plus the character cutouts and the nebula. |
 | `tools/extract_assets.py` | Crops the buttons, frames and panels from `tools/mockup.png`, and turns the mockup's Forums hub badge and caption into YouTube (caption set in Barlow, `tools/fonts/`). |
 | `tools/make_nav_buttons.py` | Makes the Join the Crew, How? and Roadmap buttons, which the mockup does not have: takes a cut button, paints its icon and label out, recolours it for How?, and draws a new icon and a Cinzel label (`tools/fonts/`). |
-| `tools/make_share_image.py` | Makes `assets/share.jpg`, the link preview image (Discord, X and others read it through the `og:` and `twitter:` tags in `index.html`): an in-game shot with the title over it. |
+| `tools/make_share_image.py` | Makes `assets/share.jpg`, the default link preview image (Discord, X and others read it through the `og:` and `twitter:` tags in `index.html`): an in-game shot with the title over it. |
+| `tools/build_site.py` | Builds `_site/` for GitHub Pages with per-post, per-page, per-map, and per-wiki-entry Open Graph/SEO HTML pages (using each post/page's first image), `sitemap.xml`, `robots.txt`, and `404.html`. |
 | `tools/build_layers.py` | Cuts the characters (Trent from `tools/trent.png`, Juni from `tools/juni.jpg`) and the title (from the mockup) out of their backgrounds with rembg, grades the characters to match the nebula, and builds the nebula backdrop. |
 | `admin/` | The CMS. |
 

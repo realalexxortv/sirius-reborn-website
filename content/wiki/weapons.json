@@ -722,14 +722,6 @@
               "1,673",
               "78.4",
               "24,790 cr"
-            ],
-            [
-              "Brave Mk V",
-              "978",
-              "244",
-              "3,912",
-              "183",
-              "120,480 cr"
             ]
           ]
         }
@@ -741,7 +733,82 @@
       ],
       "source": "b118fc19877f",
       "added": "2026-12-28",
-      "updated": "2026-12-28"
+      "updated": "2026-12-29"
+    },
+    {
+      "id": "buckshot",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Buckshot",
+      "subtitle": "Heavy",
+      "line": "gd_bh_gun02",
+      "epic": true,
+      "legendary": false,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Heavy (gun)",
+          "og": false
+        },
+        {
+          "label": "Refire rate",
+          "value": "4 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "750 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "750 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Medium",
+          "og": false
+        },
+        {
+          "label": "Trait",
+          "value": "Headhunter: +20 % on pirates and outlaws",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Buckshot",
+              "978",
+              "244",
+              "3,912",
+              "183",
+              "120,480 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "When a bounty stops running and turns to fight, the Guild answers with the Buckshot: a Brave over-bored by senior hunters to tear straight through outlaw hulls.\n\nA Heavy gun: a hull gun. Slow, big bolts that tear a bare hull in full but do only 50 % against a shield that is up, so break the shield first. Full damage only out to 50 % of its range, falling to 50 % at the end of it: get close. Each shot takes 50 % more energy than a lighter gun's. Made for heavy fighters.\n\nA faction's signature gun, the best of its line. No dealer sells it; only these ships' wrecks drop it: Bounty Hunters Guild",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/buckshot-model.webp"
+      ],
+      "source": "b118fc19877f",
+      "added": "2026-12-29",
+      "updated": "2026-12-29"
     },
     {
       "id": "carillon",
@@ -3604,7 +3671,7 @@
         },
         {
           "label": "Trait",
-          "value": "Breaker: +30 % on transports, gunboats, cruisers and capitals",
+          "value": "Execution: +30 % on targets below 40 % hull",
           "og": false
         }
       ],
@@ -3632,14 +3699,14 @@
           ]
         }
       ],
-      "description": "Si vis pacem, para bellum. The Bundschuh pilots who carry it like to quote the old saying, and the Luger's top mark lives up to it: a long, heavy shot made for the hulls of the ships that run Rheinland's trade.\n\nA Railgun: a hull gun for far away. Its shots tear a bare hull in full and do 50 % against a shield that is up. They fly 50 % farther than other guns' and hit in full all the way. Keep your distance and let someone else break the shield. Made for heavy fighters.\n\nA faction's signature gun, the best of its line. No dealer sells it; only these ships' wrecks drop it: Bundschuh",
+      "description": "Si vis pacem, para bellum. The Bundschuh pilots who carry it wait until a target is bleeding before squeezing the trigger: a Luger tuned to finish any ship already hurt.\n\nA Railgun: a hull gun for far away. Its shots tear a bare hull in full and do 50 % against a shield that is up. They fly 50 % farther than other guns' and hit in full all the way. Keep your distance and let someone else break the shield. Made for heavy fighters.\n\nA faction's signature gun, the best of its line. No dealer sells it; only these ships' wrecks drop it: Bundschuh",
       "descriptionOg": false,
       "images": [
         "images/wiki/weapons/parabellum-model.webp"
       ],
       "source": "ceb12641e5d1",
       "added": "2026-12-11",
-      "updated": "2026-12-28"
+      "updated": "2026-12-29"
     },
     {
       "id": "peacemaker",
@@ -5316,7 +5383,7 @@
         },
         {
           "label": "Trait",
-          "value": "Opportunist: +25 % on a target that is not attacking you",
+          "value": "Scattershot: Two bolts in a tight spread, each 60 % of a shot",
           "og": false
         }
       ],
@@ -5344,14 +5411,14 @@
           ]
         }
       ],
-      "description": "The Xenos want every trader out of Liberty, and the Tarantula is how they say it. It waits like its namesake and bites hardest on a ship that never thought to fight. Bounty Hunters who bring one in get paid twice: once for the pilot, once for the gun.\n\nA Heavy gun: a hull gun. Slow, big bolts that tear a bare hull in full but do only 50 % against a shield that is up, so break the shield first. Full damage only out to 50 % of its range, falling to 50 % at the end of it: get close. Each shot takes 50 % more energy than a lighter gun's. Made for heavy fighters.\n\nA faction's signature gun, the best of its line. No dealer sells it; only these ships' wrecks drop it: Xenos",
+      "description": "The Xenos want every trader out of Liberty, and the Tarantula is how they say it. Built from a Scorpion split into twin barrels, it throws two tight particle bolts at once for short, ugly fights. Bounty Hunters who bring one in get paid twice: once for the pilot, once for the gun.\n\nA Heavy gun: a hull gun. Slow, big bolts that tear a bare hull in full but do only 50 % against a shield that is up, so break the shield first. Full damage only out to 50 % of its range, falling to 50 % at the end of it: get close. Each shot takes 50 % more energy than a lighter gun's. Made for heavy fighters.\n\nA faction's signature gun, the best of its line. No dealer sells it; only these ships' wrecks drop it: Xenos",
       "descriptionOg": false,
       "images": [
         "images/wiki/weapons/tarantula-model.webp"
       ],
       "source": "0f784faaf522",
       "added": "2026-11-06",
-      "updated": "2026-12-28"
+      "updated": "2026-12-29"
     },
     {
       "id": "thor-s-hammer",

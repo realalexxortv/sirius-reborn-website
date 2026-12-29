@@ -306,10 +306,11 @@
       "subtitle": "Heavy Fighter · Bounty Hunters Guild",
       "house": "Independents",
       "buyableIn": [
+        "Bretonia space",
         "Kusari space",
         "the Independent Worlds"
       ],
-      "buyableInOg": true,
+      "buyableInOg": false,
       "soldAt": [
         {
           "base": "Planet Curacao",
@@ -326,8 +327,16 @@
           "system": "Kyushu"
         },
         {
+          "base": "Sheffield Station",
+          "system": "Manchester"
+        },
+        {
           "base": "Planet New Tokyo",
           "system": "New Tokyo"
+        },
+        {
+          "base": "Deshima Station",
+          "system": "Shikoku"
         }
       ],
       "stats": [
@@ -413,7 +422,7 @@
       ],
       "source": "8f5debd65751",
       "added": "2026-11-06",
-      "updated": "2026-12-28"
+      "updated": "2026-12-29"
     },
     {
       "id": "bison",
@@ -700,6 +709,136 @@
       "source": "ae11c9f12295",
       "added": "2026-11-06",
       "updated": "2026-12-28"
+    },
+    {
+      "id": "bulldog",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Bulldog",
+      "subtitle": "Freighter · Civilian",
+      "house": "Independents",
+      "buyableIn": [
+        "Liberty space",
+        "the Border Worlds",
+        "the Independent Worlds"
+      ],
+      "buyableInOg": false,
+      "soldAt": [
+        {
+          "base": "Freeport 2",
+          "system": "Bering",
+          "stationId": "freeport-2",
+          "systemId": "bering"
+        },
+        {
+          "base": "Freeport 4",
+          "system": "Magellan",
+          "stationId": "freeport-4",
+          "systemId": "magellan"
+        },
+        {
+          "base": "Baltimore Shipyard",
+          "system": "New York",
+          "stationId": "baltimore-shipyard",
+          "systemId": "new-york"
+        },
+        {
+          "base": "Gas Miner Naha",
+          "system": "Sigma-13",
+          "stationId": "gas-miner-naha",
+          "systemId": "sigma-13"
+        }
+      ],
+      "stats": [
+        {
+          "label": "Class",
+          "value": "Freighter",
+          "og": false
+        },
+        {
+          "label": "Hull strength",
+          "value": "6,500",
+          "og": false
+        },
+        {
+          "label": "Shield capacity",
+          "value": "2,687",
+          "og": false
+        },
+        {
+          "label": "Top speed",
+          "value": "80 m/s",
+          "og": false
+        },
+        {
+          "label": "Cruise speed",
+          "value": "300 m/s",
+          "og": false
+        },
+        {
+          "label": "Power capacity",
+          "value": "4,700",
+          "og": false
+        },
+        {
+          "label": "Power regeneration",
+          "value": "465 /s",
+          "og": false
+        },
+        {
+          "label": "Thrust capacity",
+          "value": "1,000",
+          "og": false
+        },
+        {
+          "label": "Cargo hold",
+          "value": "350 units",
+          "og": false
+        },
+        {
+          "label": "Nanobots",
+          "value": "32",
+          "og": false
+        },
+        {
+          "label": "Shield batteries",
+          "value": "32",
+          "og": false
+        },
+        {
+          "label": "Mass",
+          "value": "700",
+          "og": false
+        },
+        {
+          "label": "Hull price",
+          "value": "250,000 credits",
+          "og": false
+        },
+        {
+          "label": "Gun mounts",
+          "value": "2 medium",
+          "og": false
+        },
+        {
+          "label": "Turret mounts",
+          "value": "3 medium, 2 small",
+          "og": false
+        }
+      ],
+      "tables": [],
+      "description": "Bulldog\nAn armored 65-meter medium transport originally developed for Ageira Technologies and Interspace Commerce to run high-priority freight through contested lanes and dense asteroid fields where full-size bulk barges cannot maneuver. Four outboard ion pods, an enclosed cargo hold, two forward weapon mounts, and five defensive turrets make it a formidable blockade runner — enough so that the Gas Miners Guild adopted it for volatile Sigma cloud runs, and Zoner shipwrights on the Freeports reverse-engineered stolen Liberty hulls for independent captains.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/ships/bulldog-hero.webp",
+        "images/wiki/ships/bulldog-side.webp",
+        "images/wiki/ships/bulldog-top.webp",
+        "images/wiki/ships/bulldog-rear.webp"
+      ],
+      "source": "1d31db1978ea",
+      "added": "2026-12-29",
+      "updated": "2026-12-29"
     },
     {
       "id": "centurion",
@@ -1427,8 +1566,12 @@
       "buyableIn": [
         "Kusari space"
       ],
-      "buyableInOg": true,
+      "buyableInOg": false,
       "soldAt": [
+        {
+          "base": "Kyoto Base",
+          "system": "Chugoku"
+        },
         {
           "base": "Battleship Matsumoto",
           "system": "Hokkaido"
@@ -1525,7 +1668,7 @@
       ],
       "source": "c415c873a19a",
       "added": "2026-12-11",
-      "updated": "2026-12-28"
+      "updated": "2026-12-29"
     },
     {
       "id": "dromedary",
@@ -1536,10 +1679,17 @@
       "subtitle": "Freighter · Zoners",
       "house": "Border Worlds",
       "buyableIn": [
+        "the Border Worlds",
         "the Independent Worlds"
       ],
       "buyableInOg": false,
       "soldAt": [
+        {
+          "base": "Freeport 2",
+          "system": "Bering",
+          "stationId": "freeport-2",
+          "systemId": "bering"
+        },
         {
           "base": "Leiden Base",
           "system": "Galileo",
@@ -1551,6 +1701,10 @@
           "system": "Magellan",
           "stationId": "mactan-base",
           "systemId": "magellan"
+        },
+        {
+          "base": "Freeport 6",
+          "system": "Tau-29"
         }
       ],
       "stats": [
@@ -1641,7 +1795,7 @@
       ],
       "source": "e8666ef60e30",
       "added": "2026-11-06",
-      "updated": "2026-12-28"
+      "updated": "2026-12-29"
     },
     {
       "id": "drone",
@@ -2122,13 +2276,23 @@
       "subtitle": "Heavy Fighter · Bounty Hunters Guild",
       "house": "Independents",
       "buyableIn": [
+        "Bretonia space",
+        "Kusari space",
         "the Border Worlds"
       ],
-      "buyableInOg": true,
+      "buyableInOg": false,
       "soldAt": [
+        {
+          "base": "Sheffield Station",
+          "system": "Manchester"
+        },
         {
           "base": "Freistadt Base",
           "system": "Omega-7"
+        },
+        {
+          "base": "Deshima Station",
+          "system": "Shikoku"
         }
       ],
       "stats": [
@@ -2219,7 +2383,7 @@
       ],
       "source": "0e91db653c3c",
       "added": "2026-12-06",
-      "updated": "2026-12-28"
+      "updated": "2026-12-29"
     },
     {
       "id": "hawk",
@@ -2252,6 +2416,12 @@
         {
           "base": "Planet Kyushu",
           "system": "Kyushu"
+        },
+        {
+          "base": "Freeport 4",
+          "system": "Magellan",
+          "stationId": "freeport-4",
+          "systemId": "magellan"
         }
       ],
       "stats": [
@@ -2337,7 +2507,7 @@
       ],
       "source": "c40a49a29f2f",
       "added": "2026-11-13",
-      "updated": "2026-12-28"
+      "updated": "2026-12-29"
     },
     {
       "id": "hercules",
@@ -3639,7 +3809,7 @@
         },
         {
           "label": "Turret mounts",
-          "value": "2 medium, 3 small",
+          "value": "3 medium, 2 small",
           "og": false
         }
       ],
@@ -3654,7 +3824,7 @@
       ],
       "source": "11b38f332b13",
       "added": "2026-10-20",
-      "updated": "2026-12-28"
+      "updated": "2026-12-29"
     },
     {
       "id": "sabre",
@@ -4082,13 +4252,25 @@
       "subtitle": "Heavy Fighter · Border Worlds",
       "house": "Border Worlds",
       "buyableIn": [
-        "Rheinland space"
+        "Rheinland space",
+        "the Border Worlds",
+        "the Independent Worlds"
       ],
-      "buyableInOg": true,
+      "buyableInOg": false,
       "soldAt": [
         {
           "base": "Bruchsal Base",
           "system": "Frankfurt"
+        },
+        {
+          "base": "Mactan Base",
+          "system": "Magellan",
+          "stationId": "mactan-base",
+          "systemId": "magellan"
+        },
+        {
+          "base": "Cali Base",
+          "system": "Tau-23"
         }
       ],
       "stats": [
@@ -4174,7 +4356,7 @@
       ],
       "source": "3bd65e3f489b",
       "added": "2026-11-25",
-      "updated": "2026-12-28"
+      "updated": "2026-12-29"
     },
     {
       "id": "stingray",

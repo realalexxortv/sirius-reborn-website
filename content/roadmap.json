@@ -1,8 +1,8 @@
 {
   "phase": "Liberty Release",
-  "percent": 96,
-  "release": "Liberty 0.6.0",
-  "date": "2026-12-28",
+  "percent": 97,
+  "release": "Liberty 0.6.1",
+  "date": "2026-12-29",
   "areas": [
     {
       "name": "Combat",
@@ -702,7 +702,7 @@
               "done": false
             },
             {
-              "title": "Bombers: the mid-size class",
+              "title": "Gunboats: turret and torpedo ships",
               "done": false
             }
           ]

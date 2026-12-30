@@ -53,9 +53,10 @@ It's a mod, but if we want to add things or make it look and play better, we nee
 - Better Asteroids and Town Maps $80
 - More Faces and Clothes... all these NPCs man! $50
 - Gothic style kitbash Sets for Bretonia ($50)
+- MOAR Skyscraper backdrops etc. $100
 
 
-**So far: $2,517**
+**So far: $2,617**
 
 # What we Still Need
 

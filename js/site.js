@@ -328,7 +328,7 @@
     systems:  { blurb: 'Rebuilt Sirius star systems', cover: 'new-york' },
     planets:  { blurb: 'Landable worlds and uninhabited planets by space', cover: 'planet-manhattan' },
     stations: { blurb: 'Dockable stations, outposts and shipyards by house', cover: 'baltimore-shipyard' },
-    weapons:  { blurb: 'Gun lines, signature Epics, Legendaries, missiles and mines', cover: 'justice' },
+    weapons:  { blurb: 'Gun lines, turrets, signature Epics, Legendaries, missiles, torpedoes and mines', cover: 'justice' },
     guides:   { blurb: 'How Danger levels, the Armory, Legendary Workshop, loot, contracts and ship customization work', cover: 'armory-weapon-engineering' }
   };
 
@@ -373,6 +373,7 @@
     var groups = Object.keys(byLine).map(function (key) {
       var arr = byLine[key].slice().sort(function (a, b) {
         if (!!a.epic !== !!b.epic) return a.epic ? 1 : -1;
+        if (!!a.turret !== !!b.turret) return a.turret ? 1 : -1;
         return (a.name || '').localeCompare(b.name || '');
       });
       return { lead: arr[0].name || '', entries: arr };
@@ -513,7 +514,7 @@
     setHead('Weapon Affixes', 'Sirius Wiki · Weapons', 'Weapon Affixes | Wiki');
     return loadWiki('weapons').then(function (list) {
       var baseByLine = {};
-      list.forEach(function (e) { if (e.line && !e.epic && !e.legendary) baseByLine[e.line] = e; });
+      list.forEach(function (e) { if (e.line && !e.epic && !e.legendary && !e.turret) baseByLine[e.line] = e; });
       var byAffix = {};
       list.forEach(function (e) {
         var tr = (e.stats || []).filter(function (r) { return r.label === 'Trait'; })[0];
@@ -704,7 +705,7 @@
         lineLinkHtml = '<p class="wiki-line-link wiki-line-link-legendary">Legendary weapon &middot; built in the Gun Workshop from salvaged parts</p>';
       } else if (siblings.length) {
         if (e.epic) {
-          var base = siblings[0];
+          var base = siblings.filter(function (x) { return !x.epic && !x.turret; })[0] || siblings[0];
           lineLinkHtml = '<p class="wiki-line-link">Signature Epic of the <a href="/wiki/weapons/' +
             encodeURIComponent(base.id) + '/">' + esc(base.name) + '</a> line</p>';
         } else {

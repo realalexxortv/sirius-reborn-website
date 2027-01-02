@@ -73,7 +73,7 @@
       ],
       "source": "39c363e0c054",
       "added": "2026-12-11",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "angelito",
@@ -167,7 +167,93 @@
       ],
       "source": "e6c4416d4e9a",
       "added": "2026-12-11",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
+    },
+    {
+      "id": "angelito-turret",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Angelito Turret",
+      "subtitle": "Heavy Turret",
+      "line": "fc_c_gun01",
+      "epic": false,
+      "legendary": false,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Heavy (turret)",
+          "og": false
+        },
+        {
+          "label": "Refire rate",
+          "value": "4 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "700 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "700 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Large",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Angelito Turret Mk I",
+              "303",
+              "75.8",
+              "1,212",
+              "36.4",
+              "7,460 cr"
+            ],
+            [
+              "Angelito Turret Mk II",
+              "523",
+              "131",
+              "2,091",
+              "62.7",
+              "24,790 cr"
+            ],
+            [
+              "Angelito Turret Mk III",
+              "1,222",
+              "306",
+              "4,890",
+              "147",
+              "120,480 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "The Angelito is a Corsair neutron blaster: short in reach, generous in damage, and built on Crete to the Corsairs' own taste, which runs to the loud and the hot.\n\nA Heavy gun: a hull gun. Slow, big bolts that tear a bare hull in full but do only 50 % against a shield that is up, so break the shield first. Full damage only out to 50 % of its range, falling to 50 % at the end of it: get close. Each shot takes 50 % more energy than a lighter gun's. Made for heavy fighters.\n\nA turret: it fits a turret mount and turns on its own to follow your aim.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/angelito-turret-model.webp"
+      ],
+      "source": "e6c4416d4e9a",
+      "added": "2027-01-02",
+      "updated": "2027-01-02"
     },
     {
       "id": "aphelion",
@@ -242,7 +328,7 @@
       ],
       "source": "fa71e69995fb",
       "added": "2026-12-13",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "archangel",
@@ -317,7 +403,7 @@
       ],
       "source": "32bcd28788e8",
       "added": "2026-12-28",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "azrael",
@@ -411,7 +497,101 @@
       ],
       "source": "b6a8edbfaa82",
       "added": "2026-11-06",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
+    },
+    {
+      "id": "azrael-turret",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Azrael Turret",
+      "subtitle": "Assault Turret",
+      "line": "fc_lr_gun01",
+      "epic": false,
+      "legendary": false,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Assault (turret)",
+          "og": false
+        },
+        {
+          "label": "Refire rate",
+          "value": "8.3 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "700 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "700 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Small",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Azrael Turret Mk I",
+              "24.5",
+              "24.5",
+              "204",
+              "6.1",
+              "500 cr"
+            ],
+            [
+              "Azrael Turret Mk II",
+              "37.4",
+              "37.4",
+              "311",
+              "9.3",
+              "1,830 cr"
+            ],
+            [
+              "Azrael Turret Mk III",
+              "60.6",
+              "60.6",
+              "505",
+              "15.1",
+              "7,460 cr"
+            ],
+            [
+              "Azrael Turret Mk IV",
+              "104",
+              "104",
+              "871",
+              "26.1",
+              "24,790 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "The Azrael, named for the angel of death, is the Liberty Rogues' laser: a Justice pushed past its limits, hitting harder and drinking more power. Rogue pilots never worry about the bill.\n\nAn Assault gun: a shield gun. It hits a shield in full and a bare hull at 50 %, so it strips shields fast and leaves the hull to a heavier gun. Quick, accurate bolts, cheap on energy: the gun everyone starts with. Full damage out to 75 % of its range, falling to 50 % at the end of it. Made for light fighters and for learning to aim.\n\nA turret: it fits a turret mount and turns on its own to follow your aim.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/azrael-turret-model.webp"
+      ],
+      "source": "b6a8edbfaa82",
+      "added": "2027-01-02",
+      "updated": "2027-01-02"
     },
     {
       "id": "barrager",
@@ -489,7 +669,93 @@
       ],
       "source": "543cd5ba8670",
       "added": "2026-11-06",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
+    },
+    {
+      "id": "barrager-turret",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Barrager Turret",
+      "subtitle": "Assault Turret",
+      "line": "fc_j_gun01",
+      "epic": false,
+      "legendary": false,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Assault (turret)",
+          "og": false
+        },
+        {
+          "label": "Refire rate",
+          "value": "8.3 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "700 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "700 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Small",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Barrager Turret Mk I",
+              "38.2",
+              "38.2",
+              "319",
+              "9.2",
+              "860 cr"
+            ],
+            [
+              "Barrager Turret Mk II",
+              "59.2",
+              "59.2",
+              "494",
+              "14.2",
+              "3,710 cr"
+            ],
+            [
+              "Barrager Turret Mk III",
+              "98.9",
+              "98.9",
+              "824",
+              "23.7",
+              "14,300 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "The Barrager is what the Junkers make of photon cannons pulled from wrecks: a fast, rattling gun that floods a target with bolts. No two are quite the same.\n\nAn Assault gun: a shield gun. It hits a shield in full and a bare hull at 50 %, so it strips shields fast and leaves the hull to a heavier gun. Quick, accurate bolts, cheap on energy: the gun everyone starts with. Full damage out to 75 % of its range, falling to 50 % at the end of it. Made for light fighters and for learning to aim.\n\nA turret: it fits a turret mount and turns on its own to follow your aim.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/barrager-turret-model.webp"
+      ],
+      "source": "543cd5ba8670",
+      "added": "2027-01-02",
+      "updated": "2027-01-02"
     },
     {
       "id": "bloodstone",
@@ -564,7 +830,7 @@
       ],
       "source": "c611107845c7",
       "added": "2026-12-21",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "blue-blaze",
@@ -639,7 +905,7 @@
       ],
       "source": "e01d2ea2d9d5",
       "added": "2026-12-28",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "brave",
@@ -733,7 +999,93 @@
       ],
       "source": "b118fc19877f",
       "added": "2026-12-28",
-      "updated": "2026-12-29"
+      "updated": "2027-01-02"
+    },
+    {
+      "id": "brave-turret",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Brave Turret",
+      "subtitle": "Heavy Turret",
+      "line": "gd_bh_gun02",
+      "epic": false,
+      "legendary": false,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Heavy (turret)",
+          "og": false
+        },
+        {
+          "label": "Refire rate",
+          "value": "4 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "750 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "750 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Medium",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Brave Turret Mk I",
+              "190",
+              "47.4",
+              "758",
+              "35.6",
+              "3,710 cr"
+            ],
+            [
+              "Brave Turret Mk II",
+              "418",
+              "105",
+              "1,673",
+              "78.4",
+              "24,790 cr"
+            ],
+            [
+              "Brave Turret Mk III",
+              "978",
+              "244",
+              "3,912",
+              "183",
+              "120,480 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "The PB71 Brave is the Bounty Hunters Guild's particle blaster, for the marks who will not stop running. Heavy bolts, long reach, a hungry power draw.\n\nA Heavy gun: a hull gun. Slow, big bolts that tear a bare hull in full but do only 50 % against a shield that is up, so break the shield first. Full damage only out to 50 % of its range, falling to 50 % at the end of it: get close. Each shot takes 50 % more energy than a lighter gun's. Made for heavy fighters.\n\nA turret: it fits a turret mount and turns on its own to follow your aim.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/brave-turret-model.webp"
+      ],
+      "source": "b118fc19877f",
+      "added": "2027-01-02",
+      "updated": "2027-01-02"
     },
     {
       "id": "buckshot",
@@ -808,7 +1160,7 @@
       ],
       "source": "b118fc19877f",
       "added": "2026-12-29",
-      "updated": "2026-12-29"
+      "updated": "2027-01-02"
     },
     {
       "id": "carillon",
@@ -915,7 +1267,7 @@
       ],
       "source": "0995aec4b613",
       "added": "2026-11-12",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "cerberus",
@@ -990,7 +1342,7 @@
       ],
       "source": "1127e4cd821f",
       "added": "2026-12-28",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "cinder",
@@ -1065,7 +1417,7 @@
       ],
       "source": "31445063b9c8",
       "added": "2026-12-13",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "dark-blossom",
@@ -1140,7 +1492,7 @@
       ],
       "source": "f52022a48d8f",
       "added": "2026-12-28",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "death-s-hand",
@@ -1218,7 +1570,85 @@
       ],
       "source": "1248062e05dd",
       "added": "2026-10-20",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
+    },
+    {
+      "id": "death-s-hand-turret",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Death's Hand Turret",
+      "subtitle": "Assault Turret",
+      "line": "fc_or_gun01",
+      "epic": false,
+      "legendary": false,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Assault (turret)",
+          "og": false
+        },
+        {
+          "label": "Refire rate",
+          "value": "8.3 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "700 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "700 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Small",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Death's Hand Turret Mk I",
+              "50.5",
+              "50.5",
+              "421",
+              "12.6",
+              "70 cr"
+            ],
+            [
+              "Death's Hand Turret Mk II",
+              "87.1",
+              "87.1",
+              "726",
+              "21.8",
+              "250 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "The G2 Death's Hand is the Order's laser, built for a war almost nobody in Sirius knows is being fought. Fast and precise, it is the gun the Order trusts against the Nomads.\n\nAn Assault gun: a shield gun. It hits a shield in full and a bare hull at 50 %, so it strips shields fast and leaves the hull to a heavier gun. Quick, accurate bolts, cheap on energy: the gun everyone starts with. Full damage out to 75 % of its range, falling to 50 % at the end of it. Made for light fighters and for learning to aim.\n\nA turret: it fits a turret mount and turns on its own to follow your aim.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/death-s-hand-turret-model.webp"
+      ],
+      "source": "1248062e05dd",
+      "added": "2027-01-02",
+      "updated": "2027-01-02"
     },
     {
       "id": "deepcore",
@@ -1293,7 +1723,7 @@
       ],
       "source": "76afaa81aad1",
       "added": "2026-12-13",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "diamondback",
@@ -1368,7 +1798,7 @@
       ],
       "source": "e66bef5c24e8",
       "added": "2026-12-28",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "disinfector",
@@ -1443,7 +1873,7 @@
       ],
       "source": "a13d09f18987",
       "added": "2026-12-11",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "donner",
@@ -1542,7 +1972,7 @@
       ],
       "source": "261b5afb9ade",
       "added": "2026-11-12",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "dragoon",
@@ -1636,7 +2066,93 @@
       ],
       "source": "3ec27b5f30bf",
       "added": "2026-12-11",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
+    },
+    {
+      "id": "dragoon-turret",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Dragoon Turret",
+      "subtitle": "Railgun Turret",
+      "line": "fc_ou_gun01",
+      "epic": false,
+      "legendary": false,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Railgun (turret)",
+          "og": false
+        },
+        {
+          "label": "Refire rate",
+          "value": "4 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "1,200 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "702 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Large",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Dragoon Turret Mk I",
+              "237",
+              "59.2",
+              "948",
+              "23.7",
+              "3,710 cr"
+            ],
+            [
+              "Dragoon Turret Mk II",
+              "395",
+              "98.8",
+              "1,581",
+              "39.5",
+              "14,300 cr"
+            ],
+            [
+              "Dragoon Turret Mk III",
+              "795",
+              "199",
+              "3,180",
+              "79.5",
+              "54,810 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "The Dragoon is the Outcasts' rail gun, made on Malta for long shots across Cardamine country. It charges, it fires, and a ship far away loses a piece of its hull.\n\nA Railgun: a hull gun for far away. Its shots tear a bare hull in full and do 50 % against a shield that is up. They fly 50 % farther than other guns' and hit in full all the way. Keep your distance and let someone else break the shield. Made for heavy fighters.\n\nA turret: it fits a turret mount and turns on its own to follow your aim.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/dragoon-turret-model.webp"
+      ],
+      "source": "3ec27b5f30bf",
+      "added": "2027-01-02",
+      "updated": "2027-01-02"
     },
     {
       "id": "drake",
@@ -1714,7 +2230,85 @@
       ],
       "source": "ddaa0f39944c",
       "added": "2026-12-11",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
+    },
+    {
+      "id": "drake-turret",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Drake Turret",
+      "subtitle": "Heavy Turret",
+      "line": "fc_h_gun01",
+      "epic": false,
+      "legendary": false,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Heavy (turret)",
+          "og": false
+        },
+        {
+          "label": "Refire rate",
+          "value": "4 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "650 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "650 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Large",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Drake Turret Mk I",
+              "395",
+              "98.8",
+              "1,581",
+              "49.4",
+              "14,300 cr"
+            ],
+            [
+              "Drake Turret Mk II",
+              "795",
+              "199",
+              "3,180",
+              "99.4",
+              "54,810 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "The Drake is a plasma cannon the Hogosha carry for the jobs they call protection. It fires faster than most plasma guns and gives up range for it.\n\nA Heavy gun: a hull gun. Slow, big bolts that tear a bare hull in full but do only 50 % against a shield that is up, so break the shield first. Full damage only out to 50 % of its range, falling to 50 % at the end of it: get close. Each shot takes 50 % more energy than a lighter gun's. Made for heavy fighters.\n\nA turret: it fits a turret mount and turns on its own to follow your aim.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/drake-turret-model.webp"
+      ],
+      "source": "ddaa0f39944c",
+      "added": "2027-01-02",
+      "updated": "2027-01-02"
     },
     {
       "id": "emp-mine-dropper",
@@ -1816,7 +2410,7 @@
       ],
       "source": "e3ed7f9c3305",
       "added": "2026-11-12",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "exorcist",
@@ -1891,7 +2485,7 @@
       ],
       "source": "1248062e05dd",
       "added": "2026-11-06",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "golden-blade",
@@ -1966,7 +2560,7 @@
       ],
       "source": "814235e22672",
       "added": "2026-12-28",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "guardian",
@@ -2041,7 +2635,7 @@
       ],
       "source": "aab8fb95d5fa",
       "added": "2026-12-28",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "gunslinger",
@@ -2143,7 +2737,101 @@
       ],
       "source": "c00dc22a45f0",
       "added": "2026-12-11",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
+    },
+    {
+      "id": "gunslinger-turret",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Gunslinger Turret",
+      "subtitle": "Assault Turret",
+      "line": "gd_bh_gun01",
+      "epic": false,
+      "legendary": false,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Assault (turret)",
+          "og": false
+        },
+        {
+          "label": "Refire rate",
+          "value": "8.3 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "750 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "750 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Small",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Gunslinger Turret Mk I",
+              "25.5",
+              "25.5",
+              "212",
+              "7.7",
+              "860 cr"
+            ],
+            [
+              "Gunslinger Turret Mk II",
+              "39.5",
+              "39.5",
+              "329",
+              "11.9",
+              "3,710 cr"
+            ],
+            [
+              "Gunslinger Turret Mk III",
+              "65.9",
+              "65.9",
+              "549",
+              "19.8",
+              "14,300 cr"
+            ],
+            [
+              "Gunslinger Turret Mk IV",
+              "132",
+              "132",
+              "1,104",
+              "39.8",
+              "54,810 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "The LB21 Gunslinger is the Bounty Hunters Guild's laser. Its reach is long and its bolts are light: made for running down a mark and keeping it in the sights.\n\nAn Assault gun: a shield gun. It hits a shield in full and a bare hull at 50 %, so it strips shields fast and leaves the hull to a heavier gun. Quick, accurate bolts, cheap on energy: the gun everyone starts with. Full damage out to 75 % of its range, falling to 50 % at the end of it. Made for light fighters and for learning to aim.\n\nA turret: it fits a turret mount and turns on its own to follow your aim.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/gunslinger-turret-model.webp"
+      ],
+      "source": "c00dc22a45f0",
+      "added": "2027-01-02",
+      "updated": "2027-01-02"
     },
     {
       "id": "hanabi",
@@ -2250,7 +2938,7 @@
       ],
       "source": "76c272d3ee12",
       "added": "2026-11-12",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "helios",
@@ -2344,7 +3032,93 @@
       ],
       "source": "fa71e69995fb",
       "added": "2026-12-11",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
+    },
+    {
+      "id": "helios-turret",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Helios Turret",
+      "subtitle": "Assault Turret",
+      "line": "gd_z_gun01",
+      "epic": false,
+      "legendary": false,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Assault (turret)",
+          "og": false
+        },
+        {
+          "label": "Refire rate",
+          "value": "5.9 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "750 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "750 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Small",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Helios Turret Mk I",
+              "65.9",
+              "65.9",
+              "388",
+              "15.8",
+              "3,710 cr"
+            ],
+            [
+              "Helios Turret Mk II",
+              "110",
+              "110",
+              "646",
+              "26.4",
+              "14,300 cr"
+            ],
+            [
+              "Helios Turret Mk III",
+              "221",
+              "221",
+              "1,299",
+              "53",
+              "54,810 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "The ZT37 Helios is the Zoners' photon blaster. The Zoners want no fights, and when one comes they want it over at arm's length: the Helios reaches a little farther than most.\n\nAn Assault gun: a shield gun. It hits a shield in full and a bare hull at 50 %, so it strips shields fast and leaves the hull to a heavier gun. Quick, accurate bolts, cheap on energy: the gun everyone starts with. Full damage out to 75 % of its range, falling to 50 % at the end of it. Made for light fighters and for learning to aim.\n\nA turret: it fits a turret mount and turns on its own to follow your aim.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/helios-turret-model.webp"
+      ],
+      "source": "fa71e69995fb",
+      "added": "2027-01-02",
+      "updated": "2027-01-02"
     },
     {
       "id": "hellflurry",
@@ -2422,7 +3196,85 @@
       ],
       "source": "b1e44166f742",
       "added": "2026-12-11",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
+    },
+    {
+      "id": "hellflurry-turret",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Hellflurry Turret",
+      "subtitle": "Assault Turret",
+      "line": "fc_lh_gun01",
+      "epic": false,
+      "legendary": false,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Assault (turret)",
+          "og": false
+        },
+        {
+          "label": "Refire rate",
+          "value": "4 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "800 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "702 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Medium",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Hellflurry Turret Mk I",
+              "98.8",
+              "98.8",
+              "395",
+              "23.7",
+              "3,710 cr"
+            ],
+            [
+              "Hellflurry Turret Mk II",
+              "165",
+              "165",
+              "659",
+              "39.5",
+              "14,300 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "The A24 Hellflurry is a Lane Hacker coil gun built for the edges of trade lanes, where a ship comes out of the tunnel slow and blind. It fires fast and reaches far.\n\nAn Assault gun: a shield gun. It hits a shield in full and a bare hull at 50 %, so it strips shields fast and leaves the hull to a heavier gun. Quick, accurate bolts, cheap on energy: the gun everyone starts with. Full damage out to 75 % of its range, falling to 50 % at the end of it. Made for light fighters and for learning to aim.\n\nA turret: it fits a turret mount and turns on its own to follow your aim.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/hellflurry-turret-model.webp"
+      ],
+      "source": "b1e44166f742",
+      "added": "2027-01-02",
+      "updated": "2027-01-02"
     },
     {
       "id": "hellstorm",
@@ -2497,7 +3349,7 @@
       ],
       "source": "b1e44166f742",
       "added": "2026-12-11",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "hornviper",
@@ -2572,7 +3424,7 @@
       ],
       "source": "a7b8c3ab2716",
       "added": "2026-12-28",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "inquisitor",
@@ -2647,7 +3499,7 @@
       ],
       "source": "f6ceb7af1a9d",
       "added": "2026-12-13",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "iron-hammer",
@@ -2722,7 +3574,7 @@
       ],
       "source": "d6fa164b7a6d",
       "added": "2026-12-28",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "jade",
@@ -2797,7 +3649,7 @@
       ],
       "source": "2fa005c7a7e8",
       "added": "2026-12-21",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "justice",
@@ -2907,7 +3759,93 @@
       ],
       "source": "e406c500f9d0",
       "added": "2026-10-20",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
+    },
+    {
+      "id": "justice-turret",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Justice Turret",
+      "subtitle": "Assault Turret · Liberty",
+      "line": "li_gun01",
+      "epic": false,
+      "legendary": false,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Assault (turret)",
+          "og": false
+        },
+        {
+          "label": "Refire rate",
+          "value": "8.3 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "700 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "700 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Small",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Justice Turret Mk I",
+              "20.4",
+              "20.4",
+              "170",
+              "5.1",
+              "500 cr"
+            ],
+            [
+              "Justice Turret Mk II",
+              "31.1",
+              "31.1",
+              "259",
+              "7.8",
+              "1,830 cr"
+            ],
+            [
+              "Justice Turret Mk III",
+              "50.5",
+              "50.5",
+              "421",
+              "12.6",
+              "7,460 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "The R6-A Justice is Liberty's answer to every question a young pilot asks: cheap, accurate and forgiving. Police, Navy and freelancers all start behind one, and many never fly without one.\n\nAn Assault gun: a shield gun. It hits a shield in full and a bare hull at 50 %, so it strips shields fast and leaves the hull to a heavier gun. Quick, accurate bolts, cheap on energy: the gun everyone starts with. Full damage out to 75 % of its range, falling to 50 % at the end of it. Made for light fighters and for learning to aim.\n\nA turret: it fits a turret mount and turns on its own to follow your aim.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/justice-turret-model.webp"
+      ],
+      "source": "e406c500f9d0",
+      "added": "2027-01-02",
+      "updated": "2027-01-02"
     },
     {
       "id": "kurokiba",
@@ -2982,7 +3920,7 @@
       ],
       "source": "ddaa0f39944c",
       "added": "2026-12-13",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "last-stand",
@@ -3057,7 +3995,7 @@
       ],
       "source": "49171a342c1b",
       "added": "2026-12-11",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "lavablade",
@@ -3159,7 +4097,93 @@
       ],
       "source": "31445063b9c8",
       "added": "2026-11-06",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
+    },
+    {
+      "id": "lavablade-turret",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Lavablade Turret",
+      "subtitle": "Heavy Turret · Liberty",
+      "line": "li_gun02",
+      "epic": false,
+      "legendary": false,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Heavy (turret)",
+          "og": false
+        },
+        {
+          "label": "Refire rate",
+          "value": "2 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "700 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "500 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Large",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Lavablade Turret Mk I",
+              "244",
+              "61.1",
+              "489",
+              "30.6",
+              "500 cr"
+            ],
+            [
+              "Lavablade Turret Mk II",
+              "374",
+              "93.4",
+              "747",
+              "46.7",
+              "1,830 cr"
+            ],
+            [
+              "Lavablade Turret Mk III",
+              "606",
+              "152",
+              "1,212",
+              "75.8",
+              "7,460 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "The N5-A Lavablade throws slow bolts of plasma that leave a hull glowing where they hit. Liberty's heavy fighters carry it into the fights where shields are already down.\n\nA Heavy gun: a hull gun. Slow, big bolts that tear a bare hull in full but do only 50 % against a shield that is up, so break the shield first. Full damage only out to 50 % of its range, falling to 50 % at the end of it: get close. Each shot takes 50 % more energy than a lighter gun's. Made for heavy fighters.\n\nA turret: it fits a turret mount and turns on its own to follow your aim.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/lavablade-turret-model.webp"
+      ],
+      "source": "31445063b9c8",
+      "added": "2027-01-02",
+      "updated": "2027-01-02"
     },
     {
       "id": "luger",
@@ -3237,7 +4261,85 @@
       ],
       "source": "ceb12641e5d1",
       "added": "2026-12-11",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
+    },
+    {
+      "id": "luger-turret",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Luger Turret",
+      "subtitle": "Railgun Turret",
+      "line": "fc_b_gun01",
+      "epic": false,
+      "legendary": false,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Railgun (turret)",
+          "og": false
+        },
+        {
+          "label": "Refire rate",
+          "value": "3 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "1,200 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "702 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Large",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Luger Turret Mk I",
+              "527",
+              "132",
+              "1,597",
+              "52.7",
+              "14,300 cr"
+            ],
+            [
+              "Luger Turret Mk II",
+              "1,060",
+              "265",
+              "3,212",
+              "106",
+              "54,810 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "The Luger is the Bundschuh's rail gun: a long coil that charges and fires one heavy shot from farther away than any patrol likes. Its pilots are patient people.\n\nA Railgun: a hull gun for far away. Its shots tear a bare hull in full and do 50 % against a shield that is up. They fly 50 % farther than other guns' and hit in full all the way. Keep your distance and let someone else break the shield. Made for heavy fighters.\n\nA turret: it fits a turret mount and turns on its own to follow your aim.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/luger-turret-model.webp"
+      ],
+      "source": "ceb12641e5d1",
+      "added": "2027-01-02",
+      "updated": "2027-01-02"
     },
     {
       "id": "maltese-cross",
@@ -3312,7 +4414,7 @@
       ],
       "source": "e881c2d19c96",
       "added": "2026-12-13",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "matterthief",
@@ -3406,7 +4508,93 @@
       ],
       "source": "76afaa81aad1",
       "added": "2026-12-11",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
+    },
+    {
+      "id": "matterthief-turret",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Matterthief Turret",
+      "subtitle": "Assault Turret",
+      "line": "gd_im_gun01",
+      "epic": false,
+      "legendary": false,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Assault (turret)",
+          "og": false
+        },
+        {
+          "label": "Refire rate",
+          "value": "4 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "800 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "702 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Medium",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Matterthief Turret Mk I",
+              "62.2",
+              "62.2",
+              "249",
+              "14.9",
+              "1,830 cr"
+            ],
+            [
+              "Matterthief Turret Mk II",
+              "132",
+              "132",
+              "527",
+              "31.6",
+              "14,300 cr"
+            ],
+            [
+              "Matterthief Turret Mk III",
+              "265",
+              "265",
+              "1,060",
+              "63.6",
+              "54,810 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "The B7a Matterthief is the Independent Miners Guild's coil gun: efficient, long in its reach, and named by miners who were tired of having their ore stolen.\n\nAn Assault gun: a shield gun. It hits a shield in full and a bare hull at 50 %, so it strips shields fast and leaves the hull to a heavier gun. Quick, accurate bolts, cheap on energy: the gun everyone starts with. Full damage out to 75 % of its range, falling to 50 % at the end of it. Made for light fighters and for learning to aim.\n\nA turret: it fits a turret mount and turns on its own to follow your aim.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/matterthief-turret-model.webp"
+      ],
+      "source": "76afaa81aad1",
+      "added": "2027-01-02",
+      "updated": "2027-01-02"
     },
     {
       "id": "nomad-energy-blaster",
@@ -3481,7 +4669,7 @@
       ],
       "source": "4c4c752fc0ff",
       "added": "2026-12-28",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "nomad-energy-cannon",
@@ -3556,7 +4744,7 @@
       ],
       "source": "2d11b83b6cbc",
       "added": "2026-12-28",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "onyx",
@@ -3631,7 +4819,7 @@
       ],
       "source": "0454a4d0cd7c",
       "added": "2026-12-21",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "parabellum",
@@ -3706,7 +4894,7 @@
       ],
       "source": "ceb12641e5d1",
       "added": "2026-12-11",
-      "updated": "2026-12-29"
+      "updated": "2027-01-02"
     },
     {
       "id": "peacemaker",
@@ -3781,7 +4969,7 @@
       ],
       "source": "c00dc22a45f0",
       "added": "2026-12-13",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "prometheus",
@@ -3856,7 +5044,7 @@
       ],
       "source": "e97e506df3da",
       "added": "2026-12-28",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "protector",
@@ -3934,7 +5122,7 @@
       ],
       "source": "49171a342c1b",
       "added": "2026-12-11",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "proximity-mine-dropper",
@@ -4036,7 +5224,7 @@
       ],
       "source": "e3ed7f9c3305",
       "added": "2026-11-12",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "pyros",
@@ -4130,7 +5318,93 @@
       ],
       "source": "e881c2d19c96",
       "added": "2026-12-11",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
+    },
+    {
+      "id": "pyros-turret",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Pyros Turret",
+      "subtitle": "Heavy Turret",
+      "line": "fc_ou_gun02",
+      "epic": false,
+      "legendary": false,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Heavy (turret)",
+          "og": false
+        },
+        {
+          "label": "Refire rate",
+          "value": "4 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "700 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "700 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Medium",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Pyros Turret Mk I",
+              "284",
+              "71.1",
+              "1,138",
+              "35.6",
+              "3,710 cr"
+            ],
+            [
+              "Pyros Turret Mk II",
+              "474",
+              "119",
+              "1,897",
+              "59.3",
+              "14,300 cr"
+            ],
+            [
+              "Pyros Turret Mk III",
+              "954",
+              "238",
+              "3,816",
+              "119",
+              "54,810 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "The Pyros is the Outcasts' particle gun, a close-range answer to anyone who gets past the Dragoons. It hits hard and burns power to do it.\n\nA Heavy gun: a hull gun. Slow, big bolts that tear a bare hull in full but do only 50 % against a shield that is up, so break the shield first. Full damage only out to 50 % of its range, falling to 50 % at the end of it: get close. Each shot takes 50 % more energy than a lighter gun's. Made for heavy fighters.\n\nA turret: it fits a turret mount and turns on its own to follow your aim.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/pyros-turret-model.webp"
+      ],
+      "source": "e881c2d19c96",
+      "added": "2027-01-02",
+      "updated": "2027-01-02"
     },
     {
       "id": "reaper",
@@ -4208,7 +5482,85 @@
       ],
       "source": "f6ceb7af1a9d",
       "added": "2026-11-06",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
+    },
+    {
+      "id": "reaper-turret",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Reaper Turret",
+      "subtitle": "Heavy Turret",
+      "line": "fc_or_gun02",
+      "epic": false,
+      "legendary": false,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Heavy (turret)",
+          "og": false
+        },
+        {
+          "label": "Refire rate",
+          "value": "4 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "650 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "650 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Large",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Reaper Turret Mk I",
+              "252",
+              "63.1",
+              "1,010",
+              "30.3",
+              "70 cr"
+            ],
+            [
+              "Reaper Turret Mk II",
+              "436",
+              "109",
+              "1,743",
+              "52.3",
+              "250 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "The H3 Reaper is the Order's neutron cannon: short-ranged, efficient, made to finish what the Death's Hand starts.\n\nA Heavy gun: a hull gun. Slow, big bolts that tear a bare hull in full but do only 50 % against a shield that is up, so break the shield first. Full damage only out to 50 % of its range, falling to 50 % at the end of it: get close. Each shot takes 50 % more energy than a lighter gun's. Made for heavy fighters.\n\nA turret: it fits a turret mount and turns on its own to follow your aim.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/reaper-turret-model.webp"
+      ],
+      "source": "f6ceb7af1a9d",
+      "added": "2027-01-02",
+      "updated": "2027-01-02"
     },
     {
       "id": "salamanca",
@@ -4283,7 +5635,7 @@
       ],
       "source": "e6c4416d4e9a",
       "added": "2026-12-11",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "scorpion",
@@ -4369,7 +5721,7 @@
       ],
       "source": "0f784faaf522",
       "added": "2026-11-06",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "scrambler",
@@ -4455,7 +5807,93 @@
       ],
       "source": "a13d09f18987",
       "added": "2026-12-11",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
+    },
+    {
+      "id": "scrambler-turret",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Scrambler Turret",
+      "subtitle": "Heavy Turret · Kusari",
+      "line": "ku_gun01",
+      "epic": false,
+      "legendary": false,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Heavy (turret)",
+          "og": false
+        },
+        {
+          "label": "Refire rate",
+          "value": "4 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "650 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "650 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Large",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Scrambler Turret Mk I",
+              "252",
+              "63.1",
+              "1,010",
+              "30.3",
+              "7,460 cr"
+            ],
+            [
+              "Scrambler Turret Mk II",
+              "330",
+              "82.4",
+              "1,318",
+              "39.5",
+              "14,300 cr"
+            ],
+            [
+              "Scrambler Turret Mk III",
+              "436",
+              "109",
+              "1,743",
+              "52.3",
+              "24,790 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "The Va-12 Scrambler is a Kusari neutron blaster made for close work: it scrambles a hull at short range and wastes little power doing it. Kusari pilots are taught to close in before they fire.\n\nA Heavy gun: a hull gun. Slow, big bolts that tear a bare hull in full but do only 50 % against a shield that is up, so break the shield first. Full damage only out to 50 % of its range, falling to 50 % at the end of it: get close. Each shot takes 50 % more energy than a lighter gun's. Made for heavy fighters.\n\nA turret: it fits a turret mount and turns on its own to follow your aim.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/scrambler-turret-model.webp"
+      ],
+      "source": "a13d09f18987",
+      "added": "2027-01-02",
+      "updated": "2027-01-02"
     },
     {
       "id": "scrapstorm",
@@ -4530,7 +5968,7 @@
       ],
       "source": "543cd5ba8670",
       "added": "2026-11-06",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "silver-fire",
@@ -4605,7 +6043,7 @@
       ],
       "source": "2c95d55f4aa2",
       "added": "2026-12-28",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "singularity-mine-dropper",
@@ -4707,7 +6145,85 @@
       ],
       "source": "e3ed7f9c3305",
       "added": "2026-11-12",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
+    },
+    {
+      "id": "siren",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Siren",
+      "subtitle": "Cruise Disruptor",
+      "line": "cruise_disruptor01",
+      "epic": false,
+      "legendary": false,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Disruptor (cruise disruptor)",
+          "og": false
+        },
+        {
+          "label": "Refire rate",
+          "value": "1 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "2,917 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "233 m/s",
+          "og": true
+        },
+        {
+          "label": "Blast radius",
+          "value": "50 m",
+          "og": true
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Siren Mk I \"Lure\"",
+              "-",
+              "-",
+              "-",
+              "-",
+              "1,830 cr"
+            ],
+            [
+              "Siren Mk II \"Lorelei\"",
+              "-",
+              "-",
+              "-",
+              "-",
+              "54,810 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "Sirens sang sailors onto the rocks; these sing a ship out of cruise. Pirates and police alike carry them, for the same reason: a ship that cannot run has to talk.\n\nA cruise disruptor. It turns after the target you have selected at up to 499 degrees a second, out to 2500 m, and its pulse does no damage: every ship within 50 m drops out of cruise and cannot start it again for a few seconds. A flare can draw it away.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/siren-model.webp"
+      ],
+      "source": "40c918911c8f",
+      "added": "2027-01-02",
+      "updated": "2027-01-02"
     },
     {
       "id": "solarflare",
@@ -4782,7 +6298,7 @@
       ],
       "source": "038f5e8034d7",
       "added": "2026-12-13",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "starbeam",
@@ -4892,7 +6408,93 @@
       ],
       "source": "316b69bff371",
       "added": "2026-11-06",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
+    },
+    {
+      "id": "starbeam-turret",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Starbeam Turret",
+      "subtitle": "Assault Turret",
+      "line": "co_gun01",
+      "epic": false,
+      "legendary": false,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Assault (turret)",
+          "og": false
+        },
+        {
+          "label": "Refire rate",
+          "value": "8.3 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "700 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "700 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Small",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Starbeam Turret Mk I",
+              "18.4",
+              "18.4",
+              "153",
+              "4.6",
+              "450 cr"
+            ],
+            [
+              "Starbeam Turret Mk II",
+              "28",
+              "28",
+              "233",
+              "7",
+              "1,650 cr"
+            ],
+            [
+              "Starbeam Turret Mk III",
+              "78.4",
+              "78.4",
+              "653",
+              "19.6",
+              "22,310 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "The CL-a Starbeam is the gun on every civilian ship in Sirius: cheap to buy, easy to fit, simple to fly. It will not win a war, but it has saved a great many freighters.\n\nAn Assault gun: a shield gun. It hits a shield in full and a bare hull at 50 %, so it strips shields fast and leaves the hull to a heavier gun. Quick, accurate bolts, cheap on energy: the gun everyone starts with. Full damage out to 75 % of its range, falling to 50 % at the end of it. Made for light fighters and for learning to aim.\n\nA turret: it fits a turret mount and turns on its own to follow your aim.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/starbeam-turret-model.webp"
+      ],
+      "source": "316b69bff371",
+      "added": "2027-01-02",
+      "updated": "2027-01-02"
     },
     {
       "id": "stealthblade",
@@ -4978,7 +6580,93 @@
       ],
       "source": "a7b8c3ab2716",
       "added": "2026-12-28",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
+    },
+    {
+      "id": "stealthblade-turret",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Stealthblade Turret",
+      "subtitle": "Assault Turret · Rheinland",
+      "line": "rh_gun01",
+      "epic": false,
+      "legendary": false,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Assault (turret)",
+          "og": false
+        },
+        {
+          "label": "Refire rate",
+          "value": "5.9 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "800 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "800 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Medium",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Stealthblade Turret Mk I",
+              "87.9",
+              "87.9",
+              "517",
+              "26.4",
+              "14,300 cr"
+            ],
+            [
+              "Stealthblade Turret Mk II",
+              "116",
+              "116",
+              "683",
+              "34.8",
+              "24,790 cr"
+            ],
+            [
+              "Stealthblade Turret Mk III",
+              "177",
+              "177",
+              "1,039",
+              "53",
+              "54,810 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "The R3-n Stealthblade is Rheinland's standard coil gun, quiet on the power plant and long in its reach. A Rheinland patrol hits you from farther away than you expect.\n\nAn Assault gun: a shield gun. It hits a shield in full and a bare hull at 50 %, so it strips shields fast and leaves the hull to a heavier gun. Quick, accurate bolts, cheap on energy: the gun everyone starts with. Full damage out to 75 % of its range, falling to 50 % at the end of it. Made for light fighters and for learning to aim.\n\nA turret: it fits a turret mount and turns on its own to follow your aim.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/stealthblade-turret-model.webp"
+      ],
+      "source": "a7b8c3ab2716",
+      "added": "2027-01-02",
+      "updated": "2027-01-02"
     },
     {
       "id": "stunpulse",
@@ -5072,7 +6760,93 @@
       ],
       "source": "ce53d65865e6",
       "added": "2026-11-06",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
+    },
+    {
+      "id": "stunpulse-turret",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Stunpulse Turret",
+      "subtitle": "EMP Turret",
+      "line": "co_gun02",
+      "epic": false,
+      "legendary": false,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "EMP (turret)",
+          "og": false
+        },
+        {
+          "label": "Refire rate",
+          "value": "4 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "700 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "700 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Medium",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Stunpulse Turret Mk I",
+              "1.1",
+              "38.8",
+              "4.6",
+              "13.8",
+              "770 cr"
+            ],
+            [
+              "Stunpulse Turret Mk II",
+              "3",
+              "100",
+              "11.9",
+              "35.6",
+              "12,870 cr"
+            ],
+            [
+              "Stunpulse Turret Mk III",
+              "6",
+              "202",
+              "23.9",
+              "71.6",
+              "49,320 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "The CP-a Stunpulse was built to stop a ship, not destroy it. Police use it to hold smugglers for inspection, and pirates use it to hold traders for their cargo.\n\nAn EMP gun: little damage, but every hit drains the target's power. Drained dry, a ship is jammed for 1.5 seconds, renewed by every hit: no afterburner and no cruise, so it cannot run. Each shot takes 50 % more energy than a lighter gun's. Fly it next to a gun that does the killing.\n\nA turret: it fits a turret mount and turns on its own to follow your aim.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/stunpulse-turret-model.webp"
+      ],
+      "source": "ce53d65865e6",
+      "added": "2027-01-02",
+      "updated": "2027-01-02"
     },
     {
       "id": "sunblast",
@@ -5158,7 +6932,93 @@
       ],
       "source": "038f5e8034d7",
       "added": "2026-12-11",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
+    },
+    {
+      "id": "sunblast-turret",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Sunblast Turret",
+      "subtitle": "Assault Turret",
+      "line": "gd_gm_gun01",
+      "epic": false,
+      "legendary": false,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Assault (turret)",
+          "og": false
+        },
+        {
+          "label": "Refire rate",
+          "value": "8.3 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "700 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "700 m/s",
+          "og": true
+        },
+        {
+          "label": "Mount size",
+          "value": "Small",
+          "og": false
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": true,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Sunblast Turret Mk I",
+              "98.9",
+              "98.9",
+              "824",
+              "19.8",
+              "14,300 cr"
+            ],
+            [
+              "Sunblast Turret Mk II",
+              "199",
+              "199",
+              "1,656",
+              "39.8",
+              "54,810 cr"
+            ],
+            [
+              "Sunblast Turret Mk III",
+              "306",
+              "306",
+              "2,547",
+              "61.1",
+              "120,480 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "The Sunblast is the Gas Miners Guild's photon cannon, made to keep pirates off the gas fields. It hits harder than most guns of its kind and reaches a little less far.\n\nAn Assault gun: a shield gun. It hits a shield in full and a bare hull at 50 %, so it strips shields fast and leaves the hull to a heavier gun. Quick, accurate bolts, cheap on energy: the gun everyone starts with. Full damage out to 75 % of its range, falling to 50 % at the end of it. Made for light fighters and for learning to aim.\n\nA turret: it fits a turret mount and turns on its own to follow your aim.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/sunblast-turret-model.webp"
+      ],
+      "source": "038f5e8034d7",
+      "added": "2027-01-02",
+      "updated": "2027-01-02"
     },
     {
       "id": "suncannon",
@@ -5236,7 +7096,7 @@
       ],
       "source": "39c363e0c054",
       "added": "2026-12-11",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "talon",
@@ -5343,7 +7203,7 @@
       ],
       "source": "db76105c716e",
       "added": "2026-11-12",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "tarantula",
@@ -5418,7 +7278,7 @@
       ],
       "source": "0f784faaf522",
       "added": "2026-11-06",
-      "updated": "2026-12-29"
+      "updated": "2027-01-02"
     },
     {
       "id": "thor-s-hammer",
@@ -5493,7 +7353,109 @@
       ],
       "source": "365e76728927",
       "added": "2026-12-28",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
+    },
+    {
+      "id": "trident",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Trident",
+      "subtitle": "Torpedo",
+      "line": "torpedo01",
+      "epic": false,
+      "legendary": false,
+      "stats": [
+        {
+          "label": "Type",
+          "value": "Torpedo (torpedo launcher)",
+          "og": false
+        },
+        {
+          "label": "Refire rate",
+          "value": "0.5 shots/s",
+          "og": true
+        },
+        {
+          "label": "Range",
+          "value": "1,751 m",
+          "og": true
+        },
+        {
+          "label": "Muzzle velocity",
+          "value": "16.7 m/s",
+          "og": true
+        },
+        {
+          "label": "Blast radius",
+          "value": "25 m",
+          "og": true
+        }
+      ],
+      "tables": [
+        {
+          "title": "Marks",
+          "og": false,
+          "columns": [
+            "Mark",
+            "Hull damage",
+            "Shield damage",
+            "Hull DPS",
+            "Energy / shot",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Trident Mk I \"Harpoon\"",
+              "6,060",
+              "3,030",
+              "3,030",
+              "-",
+              "7,460 cr"
+            ],
+            [
+              "Trident Mk II \"Narwhal\"",
+              "11,880",
+              "5,940",
+              "5,940",
+              "-",
+              "20,000 cr"
+            ],
+            [
+              "Trident Mk III \"Orca\"",
+              "17,700",
+              "8,850",
+              "8,850",
+              "-",
+              "45,000 cr"
+            ],
+            [
+              "Trident Mk IV \"Kraken\"",
+              "23,520",
+              "11,760",
+              "11,760",
+              "-",
+              "90,000 cr"
+            ],
+            [
+              "Trident Mk V \"Leviathan\"",
+              "29,340",
+              "14,670",
+              "14,670",
+              "-",
+              "145,000 cr"
+            ]
+          ]
+        }
+      ],
+      "description": "The Trident line was drawn up for the war against stations and capital ships, where a fighter's guns only scratch the paint. Each mark is named for something bigger in the sea, and the Leviathan is as heavy as a heavy fighter can carry.\n\nA torpedo. It is slow and turns slowly, up to 33 degrees a second out to 1500 m, and it hits harder than anything else a fighter carries: twice as hard on a station, a capital ship or anything else that stands still. It will not lock on a light fighter, which outflies it anyway. Flares cannot draw it away: dodge it, shoot it down, or take it on a Deflector shield.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/weapons/trident-model.webp"
+      ],
+      "source": "a71154a5276a",
+      "added": "2027-01-02",
+      "updated": "2027-01-02"
     },
     {
       "id": "vassago",
@@ -5568,7 +7530,7 @@
       ],
       "source": "b6a8edbfaa82",
       "added": "2026-11-06",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "vengeance",
@@ -5643,7 +7605,7 @@
       ],
       "source": "e406c500f9d0",
       "added": "2026-10-20",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "wild-fire",
@@ -5718,7 +7680,7 @@
       ],
       "source": "81858ed83557",
       "added": "2026-12-28",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "wyrm",
@@ -5793,7 +7755,7 @@
       ],
       "source": "3ec27b5f30bf",
       "added": "2026-12-11",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     }
   ]
 }

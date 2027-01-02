@@ -614,6 +614,12 @@
       "buyableInOg": false,
       "soldAt": [
         {
+          "base": "Carson Base",
+          "system": "Nevada",
+          "stationId": "carson-base",
+          "systemId": "nevada"
+        },
+        {
           "base": "Buffalo Base",
           "system": "New York",
           "stationId": "buffalo-base",
@@ -708,7 +714,7 @@
       ],
       "source": "ae11c9f12295",
       "added": "2026-11-06",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "bulldog",
@@ -730,6 +736,12 @@
           "system": "Bering",
           "stationId": "freeport-2",
           "systemId": "bering"
+        },
+        {
+          "base": "Freeport 3",
+          "system": "Copernicus",
+          "stationId": "freeport-3",
+          "systemId": "copernicus"
         },
         {
           "base": "Freeport 4",
@@ -838,7 +850,7 @@
       ],
       "source": "1d31db1978ea",
       "added": "2026-12-29",
-      "updated": "2026-12-29"
+      "updated": "2027-01-02"
     },
     {
       "id": "centurion",
@@ -1073,6 +1085,12 @@
       "buyableInOg": false,
       "soldAt": [
         {
+          "base": "Krakow Base",
+          "system": "Copernicus",
+          "stationId": "krakow-base",
+          "systemId": "copernicus"
+        },
+        {
           "base": "Leiden Base",
           "system": "Galileo",
           "stationId": "leiden-base",
@@ -1173,7 +1191,7 @@
       ],
       "source": "55db3cc7d1be",
       "added": "2026-12-08",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "constellation",
@@ -1691,6 +1709,12 @@
           "systemId": "bering"
         },
         {
+          "base": "Krakow Base",
+          "system": "Copernicus",
+          "stationId": "krakow-base",
+          "systemId": "copernicus"
+        },
+        {
           "base": "Leiden Base",
           "system": "Galileo",
           "stationId": "leiden-base",
@@ -1795,7 +1819,7 @@
       ],
       "source": "e8666ef60e30",
       "added": "2026-11-06",
-      "updated": "2026-12-29"
+      "updated": "2027-01-02"
     },
     {
       "id": "drone",
@@ -2136,9 +2160,9 @@
         "images/wiki/ships/enforcer-top.webp",
         "images/wiki/ships/enforcer-rear.webp"
       ],
-      "source": "946f0d705e4f",
+      "source": "5c04d01fca92",
       "added": "2026-12-20",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "falcon",
@@ -2150,10 +2174,17 @@
       "house": "Independents",
       "buyableIn": [
         "Rheinland space",
-        "the Border Worlds"
+        "the Border Worlds",
+        "the Independent Worlds"
       ],
-      "buyableInOg": true,
+      "buyableInOg": false,
       "soldAt": [
+        {
+          "base": "Freeport 3",
+          "system": "Copernicus",
+          "stationId": "freeport-3",
+          "systemId": "copernicus"
+        },
         {
           "base": "Planet Hamburg",
           "system": "Hamburg"
@@ -2265,7 +2296,7 @@
       ],
       "source": "bcb4a99f174a",
       "added": "2026-11-25",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "hammerhead",
@@ -2410,6 +2441,12 @@
           "system": "Chugoku"
         },
         {
+          "base": "Freeport 3",
+          "system": "Copernicus",
+          "stationId": "freeport-3",
+          "systemId": "copernicus"
+        },
+        {
           "base": "Planet Honshu",
           "system": "Honshu"
         },
@@ -2507,7 +2544,7 @@
       ],
       "source": "c40a49a29f2f",
       "added": "2026-11-13",
-      "updated": "2026-12-29"
+      "updated": "2027-01-02"
     },
     {
       "id": "hercules",
@@ -2752,9 +2789,9 @@
         "images/wiki/ships/luxury-liner-top.webp",
         "images/wiki/ships/luxury-liner-rear.webp"
       ],
-      "source": "14cdc0373b54",
+      "source": "148ddf2ae399",
       "added": "2026-12-08",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "mammoth",
@@ -2896,6 +2933,12 @@
           "systemId": "california"
         },
         {
+          "base": "Carson Base",
+          "system": "Nevada",
+          "stationId": "carson-base",
+          "systemId": "nevada"
+        },
+        {
           "base": "Rochester Base",
           "system": "New York",
           "stationId": "rochester-base",
@@ -2990,7 +3033,7 @@
       ],
       "source": "6c459e979fad",
       "added": "2026-11-06",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "night-raven",
@@ -3195,12 +3238,6 @@
           "systemId": "california"
         },
         {
-          "base": "Planet Los Angeles",
-          "system": "California",
-          "planetId": "planet-los-angeles",
-          "systemId": "california"
-        },
-        {
           "base": "Planet Denver",
           "system": "Colorado",
           "planetId": "planet-denver",
@@ -3302,7 +3339,7 @@
       ],
       "source": "44fce8f75a1c",
       "added": "2026-10-31",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "percheron",
@@ -3703,7 +3740,7 @@
       "buyableIn": [
         "Liberty space"
       ],
-      "buyableInOg": true,
+      "buyableInOg": false,
       "soldAt": [
         {
           "base": "Planet Los Angeles",
@@ -3824,7 +3861,7 @@
       ],
       "source": "11b38f332b13",
       "added": "2026-10-20",
-      "updated": "2026-12-29"
+      "updated": "2027-01-02"
     },
     {
       "id": "sabre",
@@ -3935,9 +3972,9 @@
         "images/wiki/ships/sabre-top.webp",
         "images/wiki/ships/sabre-rear.webp"
       ],
-      "source": "2c4dc5087450",
+      "source": "68f48e2ba34b",
       "added": "2026-12-06",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "shire",
@@ -4131,7 +4168,7 @@
       "buyableIn": [
         "Liberty space"
       ],
-      "buyableInOg": true,
+      "buyableInOg": false,
       "soldAt": [
         {
           "base": "Planet Los Angeles",
@@ -4241,7 +4278,7 @@
       ],
       "source": "ba7579c829b2",
       "added": "2026-10-31",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "stiletto",
@@ -4372,6 +4409,12 @@
       "buyableInOg": false,
       "soldAt": [
         {
+          "base": "Planet Los Angeles",
+          "system": "California",
+          "planetId": "planet-los-angeles",
+          "systemId": "california"
+        },
+        {
           "base": "Pueblo Station",
           "system": "Colorado",
           "stationId": "pueblo-station",
@@ -4467,7 +4510,7 @@
       ],
       "source": "86b0fc2fc84c",
       "added": "2026-12-28",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "thunderbolt",

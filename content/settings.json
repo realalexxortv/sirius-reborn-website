@@ -1,9 +1,9 @@
 {
   "tagline": "The 2003 Classic, Fully Remade in Unreal Engine",
-  "build": "Liberty 0.6.1",
+  "build": "Liberty 0.6.2",
   "engine": "Unreal Engine 5.9",
   "status": {
-    "percent": 97
+    "percent": 47
   },
   "links": {
     "discord": "https://discord.com/invite/7H4ndQNEJW",

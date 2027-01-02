@@ -391,12 +391,11 @@ def main() -> None:
 
     # 5. Roadmap (/roadmap/)
     roadmap = json.loads((ROOT / "content" / "roadmap.json").read_text(encoding="utf-8"))
-    rm_phase = roadmap.get("phase", "Development")
     rm_pct = roadmap.get("percent", 0)
-    rm_desc = f"Sirius Reborn development roadmap: {rm_phase} is {rm_pct}% complete. Track planned and completed features."
+    rm_desc = f"Sirius Reborn development roadmap: {rm_pct}% complete. Track planned and completed features."
     rm_seo = build_seo_block(
         doc_title=f"Roadmap | {SITE_TITLE}",
-        og_title=f"Roadmap ({rm_phase} · {rm_pct}%) — {SITE_NAME}",
+        og_title=f"Roadmap ({rm_pct}% Complete) — {SITE_NAME}",
         description=rm_desc,
         canonical_url=f"{SITE_URL}/roadmap/",
         image_url=default_img_url,

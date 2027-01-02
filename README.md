@@ -17,7 +17,7 @@ It's a static site (plain HTML/CSS/JS) hosted on GitHub Pages via `.github/workf
 | `content/pages/*.md` | Join the Crew (`donate.md`), Gallery, About, How it's done and Download pages (Markdown with a `title` / `subtitle` header). |
 | `content/wiki/*.json` | The wiki: ships, systems, stations and weapons (see [The wiki](#the-wiki)). |
 | `content/gallery.json`, `images/gallery/` | The Gallery page: the game's loading screens with the title card, newest first. The game repo's wiki update adds new ones; don't edit them here. |
-| `content/roadmap.json` | The Roadmap page (`#/roadmap`, also the footer's status ring): the phase under way, its areas and their items, open or done. The game repo's release update writes it from the issues labelled `public`; don't edit it here. |
+| `content/roadmap.json` | The Roadmap page (`/roadmap/`, also the footer's status ring): all public milestoned items folded into unified areas, open or done. The game repo's release update writes it from the issues labelled `public`; don't edit it here. |
 | `content/settings.json` | Tagline, build badge, project status ring, Community Hub links, footer text, the funding worker's URL. |
 | `overlay/funding.html` | The stream overlay: a funding goal's bar and the crew names, for an OBS browser source (options at the top of the file). |
 | `funding/` | The funding worker: Ko-fi and Patreon webhooks in, the goals and the last 10 backers out (see [funding/README.md](funding/README.md)). |
@@ -50,7 +50,7 @@ You can then:
 - **Pages**: edit Join the Crew, Gallery, About and Download. The Gallery shows only the game's loading screens (`content/gallery.json`), which each wiki update brings up to date.
 - **Wiki**: add our own summary and text to a wiki entry, or hide it (see below).
 - **Funding**: the funding goals (text, target, monthly or since a date), payments added by hand, and hiding or voiding a payment. It needs the funding worker's admin token (funding/README.md).
-- **Settings**: tagline, build badge, project status percentage and text, Community Hub links (an empty link disables its button; `#/wiki` opens the site's wiki) and footer text.
+- **Settings**: tagline, build badge, project status percentage, Community Hub links (an empty link disables its button; `/wiki/` opens the site's wiki) and footer text.
 
 Uploaded images go to `images/uploads/`.
 

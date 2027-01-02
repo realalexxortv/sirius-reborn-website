@@ -3,9 +3,7 @@
   "build": "Liberty 0.6.1",
   "engine": "Unreal Engine 5.9",
   "status": {
-    "percent": 97,
-    "phase": "Liberty Release",
-    "target": "Target Release: Early 2027"
+    "percent": 97
   },
   "links": {
     "discord": "https://discord.com/invite/7H4ndQNEJW",

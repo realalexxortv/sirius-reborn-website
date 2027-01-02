@@ -8,9 +8,9 @@ NASA/ESA/CSA/STScI's Webb "Cosmic Cliffs" image (public domain), rotated a
 quarter turn so its blue side sits behind Trent and the orange side behind
 Juni, as in the mockup.
 
-    pip install numpy pillow opencv-python-headless "rembg[cpu]"
+    pip install numpy pillow scipy "rembg[cpu]"
     python3 tools/build_layers.py                # everything
-    python3 tools/build_layers.py characters     # or any of: characters nebula
+    python3 tools/build_layers.py characters     # or any of: characters trent juni nebula
 
 The first run downloads the models (~180 MB and ~900 MB) and the nebula.
 """
@@ -19,10 +19,10 @@ import sys
 import urllib.request
 from pathlib import Path
 
-import cv2
 import numpy as np
 from PIL import Image
 from rembg import new_session, remove
+from scipy import ndimage
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "tools" / "mockup.png"
@@ -37,11 +37,11 @@ mockup = Image.open(SRC).convert("RGB")
 def largest_component(alpha, keep_above=0.5):
     """Zero out everything but the biggest blob (drops stray specks)."""
     m = (alpha > keep_above * 255).astype(np.uint8)
-    n, lab, st, _ = cv2.connectedComponentsWithStats(m)
+    lab, n = ndimage.label(m)
     if n <= 1:
         return alpha
-    i = 1 + np.argmax(st[1:, cv2.CC_STAT_AREA])
-    keep = cv2.dilate((lab == i).astype(np.uint8), np.ones((9, 9), np.uint8))
+    sizes = ndimage.sum(m, lab, range(1, n + 1))
+    keep = ndimage.binary_dilation(lab == (1 + int(np.argmax(sizes))), structure=np.ones((9, 9), dtype=bool))
     return (alpha * keep).astype(np.uint8)
 
 
@@ -84,9 +84,9 @@ def grade(rgb, alpha, gamma, gain, shadow_tint, rim_color, rim_side, rim_strengt
     a = alpha.astype(np.float32) / 255
     w = alpha.shape[1]
     r = max(3, round(w * 0.008))
-    inner = cv2.GaussianBlur(a, (0, 0), r)
+    inner = ndimage.gaussian_filter(a, sigma=r)
     edge = np.clip(a - inner, 0, 1) * a
-    edge = cv2.GaussianBlur(edge, (0, 0), r / 2)
+    edge = ndimage.gaussian_filter(edge, sigma=r / 2)
     side = np.clip(0.5 + rim_side * (np.arange(w) / w - 0.5) * 2.4, 0, 1)[None, :]
     x += (edge * side * rim_strength)[..., None] * np.float32(rim_color)
     return (np.clip(x, 0, 1) * 255).astype(np.uint8)
@@ -110,8 +110,8 @@ def fit_height(im, h):
 
 only = set(sys.argv[1:]) or {"characters", "nebula"}
 
-if "characters" in only:
-    print("Cutting characters from tools/trent.png and tools/juni.jpg")
+if "characters" in only or "trent" in only:
+    print("Cutting Trent from tools/trent.png")
 
     # Trent, left (blue side): down to the hips/hands, then fade, framed like Juni.
     trent = character(ROOT / "tools" / "trent.png", (0, 0, 1024, 1240), "birefnet-portrait",
@@ -120,9 +120,12 @@ if "characters" in only:
                       rim_color=(0.45, 0.7, 1.0), rim_side=-1, rim_strength=1.2)
     save(fit_height(trent, 1204), "char-man.webp", quality=90, method=6)
 
+if "characters" in only or "juni" in only:
+    print("Cutting Juni from tools/juni.jpg")
+
     # Juni, right (orange side): down to the hips/upper thighs, then fade, warmed with an orange rim.
-    juni = character(ROOT / "tools" / "juni.jpg", (0, 0, 1024, 1280), "birefnet-portrait",
-                     lambda a: fade_bottom(a, 1000, 1260),
+    juni = character(ROOT / "tools" / "juni.jpg", (0, 0, 1152, 1350), "birefnet-portrait",
+                     lambda a: fade_bottom(a, 1050, 1330),
                      gamma=0.96, gain=1.04, shadow_tint=(0.02, 0.008, -0.005),
                      rim_color=(1.0, 0.55, 0.2), rim_side=1, rim_strength=0.9)
     save(fit_height(juni, 1204), "char-lady.webp", quality=90, method=6)

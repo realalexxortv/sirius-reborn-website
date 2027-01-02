@@ -58,9 +58,9 @@
       "images": [
         "images/wiki/planets/abilene-orbit.webp"
       ],
-      "source": "3a553b359a63",
+      "source": "62bebc04655c",
       "added": "2026-12-16",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "california-minor",
@@ -137,9 +137,9 @@
         "images/wiki/planets/california-minor-surface.webp",
         "images/wiki/planets/california-minor-orbit.webp"
       ],
-      "source": "75906ca5b627",
+      "source": "e269afd59269",
       "added": "2026-12-16",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "durango",
@@ -199,9 +199,9 @@
       "images": [
         "images/wiki/planets/durango-orbit.webp"
       ],
-      "source": "865ac2a88363",
+      "source": "a6870363b0f8",
       "added": "2026-12-16",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "maine",
@@ -261,9 +261,9 @@
       "images": [
         "images/wiki/planets/maine-orbit.webp"
       ],
-      "source": "830dfaa2d592",
+      "source": "a1c696b86b45",
       "added": "2026-12-16",
-      "updated": "2026-12-29"
+      "updated": "2027-01-02"
     },
     {
       "id": "planet-atka",
@@ -323,9 +323,46 @@
       "images": [
         "images/wiki/planets/planet-atka-orbit.webp"
       ],
-      "source": "3798bdd93fee",
+      "source": "6117a702cd3e",
       "added": "2026-12-16",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
+    },
+    {
+      "id": "planet-boreas",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Planet Boreas",
+      "subtitle": "Copernicus",
+      "house": "Independent Worlds",
+      "systemId": "copernicus",
+      "stats": [
+        {
+          "label": "System",
+          "value": "Copernicus",
+          "og": false,
+          "links": [
+            {
+              "label": "Copernicus",
+              "href": "#/wiki/systems/copernicus"
+            }
+          ]
+        },
+        {
+          "label": "Landable",
+          "value": "No",
+          "og": false
+        }
+      ],
+      "tables": [],
+      "description": "Planet Boreas\nA frozen, uninhabitable ice world anchored at the southern shoulder of the Boreas Ice Barrier. Captured in the tidal tug-of-war between Copernicus A and Copernicus B, its fractured crust and shattered glacial ring feed the sweeping ice wall that divides the two suns. No landing facilities exist on its windswept surface.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/planets/planet-boreas-orbit.webp"
+      ],
+      "source": "777dffa86af6",
+      "added": "2027-01-02",
+      "updated": "2027-01-02"
     },
     {
       "id": "planet-brazos",
@@ -375,9 +412,9 @@
       "images": [
         "images/wiki/planets/planet-brazos-orbit.webp"
       ],
-      "source": "3a553b359a63",
+      "source": "62bebc04655c",
       "added": "2026-12-16",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "planet-cerebus",
@@ -437,9 +474,9 @@
       "images": [
         "images/wiki/planets/planet-cerebus-orbit.webp"
       ],
-      "source": "ba69eaa35f2a",
+      "source": "81e00452c55f",
       "added": "2026-12-16",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "planet-chisos",
@@ -499,9 +536,9 @@
       "images": [
         "images/wiki/planets/planet-chisos-orbit.webp"
       ],
-      "source": "3a553b359a63",
+      "source": "62bebc04655c",
       "added": "2026-12-16",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "planet-curacao",
@@ -578,9 +615,9 @@
         "images/wiki/planets/planet-curacao-surface.webp",
         "images/wiki/planets/planet-curacao-orbit.webp"
       ],
-      "source": "23c806b9f064",
+      "source": "45ab790811b1",
       "added": "2026-12-16",
-      "updated": "2026-12-29"
+      "updated": "2027-01-02"
     },
     {
       "id": "planet-denver",
@@ -664,9 +701,9 @@
       "images": [
         "images/wiki/planets/planet-denver-orbit.webp"
       ],
-      "source": "865ac2a88363",
+      "source": "a6870363b0f8",
       "added": "2026-12-16",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "planet-gunnison",
@@ -726,9 +763,9 @@
       "images": [
         "images/wiki/planets/planet-gunnison-orbit.webp"
       ],
-      "source": "865ac2a88363",
+      "source": "a6870363b0f8",
       "added": "2026-12-16",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "planet-hades",
@@ -788,9 +825,9 @@
       "images": [
         "images/wiki/planets/planet-hades-orbit.webp"
       ],
-      "source": "ba69eaa35f2a",
+      "source": "81e00452c55f",
       "added": "2026-12-16",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "planet-hiran",
@@ -840,9 +877,9 @@
       "images": [
         "images/wiki/planets/planet-hiran-orbit.webp"
       ],
-      "source": "ba69eaa35f2a",
+      "source": "81e00452c55f",
       "added": "2026-12-16",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "planet-houston",
@@ -932,11 +969,12 @@
       "description": "Houston is an arid world whose population consists mostly of what Manhattanites would term the economically undesirable, many of them former inmates of the orbiting prison ships. The cheap labor force has attracted a number of industries, however, including a major Deep Space Engineering manufacturing plant and several factories specializing in Consumer Goods and Construction Machinery. The presence of phosphates in Houston’s alkaline deserts has also produced a booming market in Fertilizers. But Houston’s biggest industry is fueled by its substantial criminal problem, with both the Bounty Hunters Guild and Liberty Police, Inc. (LPI) maintaining their respective local headquarters on the planet.",
       "descriptionOg": true,
       "images": [
+        "images/wiki/planets/planet-houston-surface.webp",
         "images/wiki/planets/planet-houston-orbit.webp"
       ],
-      "source": "3a553b359a63",
+      "source": "5f414957cdbf",
       "added": "2026-12-16",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "planet-kurile",
@@ -1018,6 +1056,86 @@
       "updated": "2026-12-29"
     },
     {
+      "id": "planet-las-vegas",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Planet Las Vegas",
+      "subtitle": "Nevada",
+      "house": "Liberty",
+      "systemId": "nevada",
+      "stats": [
+        {
+          "label": "System",
+          "value": "Nevada",
+          "og": false,
+          "links": [
+            {
+              "label": "Nevada",
+              "href": "#/wiki/systems/nevada"
+            }
+          ]
+        },
+        {
+          "label": "Landable",
+          "value": "No",
+          "og": false
+        }
+      ],
+      "tables": [],
+      "description": "Planet Las Vegas\nA massive, sun-baked desert world towering high above Nevada's central red giant. Bankrolled by Orbital Spa and Cruise and Interspace Commerce, Las Vegas draws Liberty's wealthiest executives and celebrities from California and Manhattan to its orbital resorts.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/planets/planet-las-vegas-orbit.webp"
+      ],
+      "source": "0fc028cd2dce",
+      "added": "2027-01-02",
+      "updated": "2027-01-02"
+    },
+    {
+      "id": "planet-lazarus",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Planet Lazarus",
+      "subtitle": "Area 51 · Landable",
+      "house": "Independent Worlds",
+      "systemId": "area-51",
+      "stats": [
+        {
+          "label": "System",
+          "value": "Area 51",
+          "og": false,
+          "links": [
+            {
+              "label": "Area 51",
+              "href": "#/wiki/systems/area-51"
+            }
+          ]
+        },
+        {
+          "label": "Landable",
+          "value": "Yes",
+          "og": false
+        },
+        {
+          "label": "Faction",
+          "value": "Liberty Security Force",
+          "og": false
+        }
+      ],
+      "tables": [],
+      "description": "Planet Lazarus\nAn eerie alien world resting inside a wide clearing at the heart of Area 51's black nebula. Liberty Security Force survey teams discovered ancient alien structures across its green-tinted surface and converted the planet into a closed black-site facility operated by autonomous droids.\nThere is no orbital docking ring and no civilian shipping",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/planets/planet-lazarus-surface.webp",
+        "images/wiki/planets/planet-lazarus-orbit.webp"
+      ],
+      "source": "7e7ac7f89217",
+      "added": "2027-01-02",
+      "updated": "2027-01-02"
+    },
+    {
       "id": "planet-los-angeles",
       "summary": "",
       "body": "",
@@ -1050,13 +1168,9 @@
         },
         {
           "label": "Ships sold here",
-          "value": "Patriot, Rhino, Startracker",
+          "value": "Rhino, Startracker, Stingray",
           "og": true,
           "links": [
-            {
-              "label": "Patriot",
-              "href": "#/wiki/ships/patriot"
-            },
             {
               "label": "Rhino",
               "href": "#/wiki/ships/rhino"
@@ -1064,6 +1178,10 @@
             {
               "label": "Startracker",
               "href": "#/wiki/ships/startracker"
+            },
+            {
+              "label": "Stingray",
+              "href": "#/wiki/ships/stingray"
             }
           ]
         },
@@ -1097,11 +1215,12 @@
       "description": "Mostly covered in deep salt water oceans, Los Angeles was popular among upper-class Manhattanites before terraforming efforts failed during the Great California Drought of 543 AS. The planet’s popularity has resurged with the economic windfall generated by Synth Foods. Synth Foods has perfected an engineered plant matter that can flourish in harsh environments and then processed into Synth Paste. The booming technology market recently induced Ageira Technologies to locate an optical chip plant here.",
       "descriptionOg": true,
       "images": [
+        "images/wiki/planets/planet-los-angeles-surface.webp",
         "images/wiki/planets/planet-los-angeles-orbit.webp"
       ],
-      "source": "e0f417db8b5f",
+      "source": "de711e149a6b",
       "added": "2026-12-16",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "planet-manhattan",
@@ -1190,9 +1309,9 @@
         "images/wiki/planets/planet-manhattan-surface.webp",
         "images/wiki/planets/planet-manhattan-orbit.webp"
       ],
-      "source": "cc591c4b994e",
+      "source": "f1777e7c4bd5",
       "added": "2026-12-16",
-      "updated": "2026-12-29"
+      "updated": "2027-01-02"
     },
     {
       "id": "planet-mojave",
@@ -1252,9 +1371,9 @@
       "images": [
         "images/wiki/planets/planet-mojave-orbit.webp"
       ],
-      "source": "34d04994f340",
+      "source": "bf3293e1ea49",
       "added": "2026-12-16",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "planet-pittsburgh",
@@ -1331,9 +1450,9 @@
         "images/wiki/planets/planet-pittsburgh-surface.webp",
         "images/wiki/planets/planet-pittsburgh-orbit.webp"
       ],
-      "source": "467a878cddc4",
+      "source": "b86c7e4a00b4",
       "added": "2026-12-16",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     }
   ]
 }

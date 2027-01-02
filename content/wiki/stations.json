@@ -74,9 +74,9 @@
         "images/wiki/stations/alcatraz-depot-wide.webp",
         "images/wiki/stations/alcatraz-depot-wide_opposite.webp"
       ],
-      "source": "ed4ec3fe0d44",
+      "source": "82277857735b",
       "added": "2026-12-02",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "ames-research-station",
@@ -784,9 +784,62 @@
         "images/wiki/stations/buffalo-base-wide.webp",
         "images/wiki/stations/buffalo-base-wide_opposite.webp"
       ],
-      "source": "ed4ec3fe0d44",
+      "source": "82277857735b",
       "added": "2026-10-26",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
+    },
+    {
+      "id": "carson-base",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Carson Base",
+      "subtitle": "Nevada",
+      "house": "Liberty",
+      "systemId": "nevada",
+      "stats": [
+        {
+          "label": "System",
+          "value": "Nevada",
+          "og": false,
+          "links": [
+            {
+              "label": "Nevada",
+              "href": "#/wiki/systems/nevada"
+            }
+          ]
+        },
+        {
+          "label": "Faction",
+          "value": "Liberty Rogues",
+          "og": false
+        },
+        {
+          "label": "Ships sold here",
+          "value": "Bloodhound, Mule",
+          "og": false,
+          "links": [
+            {
+              "label": "Bloodhound",
+              "href": "#/wiki/ships/bloodhound"
+            },
+            {
+              "label": "Mule",
+              "href": "#/wiki/ships/mule"
+            }
+          ]
+        }
+      ],
+      "tables": [],
+      "description": "Carson Base\nA hollowed copper-rock hideout buried off the steep western trade lane inside Nevada's Red Rock Copper Field. Run by the Liberty Rogues with Outcast smugglers passing through from California, Carson serves as a staging post for raids on Las Vegas luxury liners and Hoover corporate convoys.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/stations/carson-base-wide.webp",
+        "images/wiki/stations/carson-base-wide_opposite.webp"
+      ],
+      "source": "82277857735b",
+      "added": "2027-01-02",
+      "updated": "2027-01-02"
     },
     {
       "id": "dawson-base",
@@ -1060,6 +1113,63 @@
       "updated": "2026-12-29"
     },
     {
+      "id": "freeport-3",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Freeport 3",
+      "subtitle": "Copernicus",
+      "house": "Independent Worlds",
+      "systemId": "copernicus",
+      "stats": [
+        {
+          "label": "System",
+          "value": "Copernicus",
+          "og": false,
+          "links": [
+            {
+              "label": "Copernicus",
+              "href": "#/wiki/systems/copernicus"
+            }
+          ]
+        },
+        {
+          "label": "Faction",
+          "value": "Zoners",
+          "og": false
+        },
+        {
+          "label": "Ships sold here",
+          "value": "Bulldog, Falcon, Hawk",
+          "og": false,
+          "links": [
+            {
+              "label": "Bulldog",
+              "href": "#/wiki/ships/bulldog"
+            },
+            {
+              "label": "Falcon",
+              "href": "#/wiki/ships/falcon"
+            },
+            {
+              "label": "Hawk",
+              "href": "#/wiki/ships/hawk"
+            }
+          ]
+        }
+      ],
+      "tables": [],
+      "description": "Freeport 3\nOperated by the Zoners in the clear neutral basin just west of the Boreas Ice Barrier, Freeport 3 serves as the main crossroads between Liberty, Kusari, and the Sigma systems. Independent freighters, Gas Miners Guild tankers, and Junker salvage barges dock side by side here to trade H-fuel, alloys, and frontier supplies outside House jurisdiction.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/stations/freeport-3-wide.webp",
+        "images/wiki/stations/freeport-3-wide_opposite.webp"
+      ],
+      "source": "8faa368c8f40",
+      "added": "2027-01-02",
+      "updated": "2027-01-02"
+    },
+    {
       "id": "freeport-4",
       "summary": "",
       "body": "",
@@ -1174,6 +1284,44 @@
       "source": "6a13dfe525c4",
       "added": "2026-11-25",
       "updated": "2026-12-28"
+    },
+    {
+      "id": "gas-miner-ishigaki",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Gas Miner Ishigaki",
+      "subtitle": "Copernicus",
+      "house": "Independent Worlds",
+      "systemId": "copernicus",
+      "stats": [
+        {
+          "label": "System",
+          "value": "Copernicus",
+          "og": false,
+          "links": [
+            {
+              "label": "Copernicus",
+              "href": "#/wiki/systems/copernicus"
+            }
+          ]
+        },
+        {
+          "label": "Faction",
+          "value": "Gas Miners Guild",
+          "og": false
+        }
+      ],
+      "tables": [],
+      "description": "Gas Miner Ishigaki\nA high-altitude Gas Miners Guild outpost perched deep inside the luminous Crow Fringe nebula. Connected to Freeport 3 by a steep trade lane cutting through the Boreas Ice Barrier, Ishigaki coordinates a cluster of automated gas-skimming rigs harvesting volatile H-fuel from the nebula's outer tendrils while keeping watch for Red Hessian raiders slipping in from Sigma-13.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/stations/gas-miner-ishigaki-wide.webp",
+        "images/wiki/stations/gas-miner-ishigaki-wide_opposite.webp"
+      ],
+      "source": "034d7d74fb1c",
+      "added": "2027-01-02",
+      "updated": "2027-01-02"
     },
     {
       "id": "gas-miner-naha",
@@ -1365,6 +1513,135 @@
       "source": "295322cbcff0",
       "added": "2026-12-15",
       "updated": "2026-12-28"
+    },
+    {
+      "id": "hoover-base",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Hoover Base",
+      "subtitle": "Nevada",
+      "house": "Liberty",
+      "systemId": "nevada",
+      "stats": [
+        {
+          "label": "System",
+          "value": "Nevada",
+          "og": false,
+          "links": [
+            {
+              "label": "Nevada",
+              "href": "#/wiki/systems/nevada"
+            }
+          ]
+        },
+        {
+          "label": "Faction",
+          "value": "Liberty Police, Inc.",
+          "og": false
+        }
+      ],
+      "tables": [],
+      "description": "Hoover Base\nA heavily fortified Liberty Police, Inc. bastion guarding Nevada's eastern approach from Texas. Built on the same fortress template as Fort Bush, Hoover oversees corporate trade bound for Las Vegas alongside LPI border patrol wings operating over The Black Floor.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/stations/hoover-base-wide.webp",
+        "images/wiki/stations/hoover-base-wide_opposite.webp"
+      ],
+      "source": "2aaaa0296119",
+      "added": "2027-01-02",
+      "updated": "2027-01-02"
+    },
+    {
+      "id": "krakow-base",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Krakow Base",
+      "subtitle": "Copernicus",
+      "house": "Independent Worlds",
+      "systemId": "copernicus",
+      "stats": [
+        {
+          "label": "System",
+          "value": "Copernicus",
+          "og": false,
+          "links": [
+            {
+              "label": "Copernicus",
+              "href": "#/wiki/systems/copernicus"
+            }
+          ]
+        },
+        {
+          "label": "Faction",
+          "value": "Lane Hackers",
+          "og": false
+        },
+        {
+          "label": "Ships sold here",
+          "value": "Conduit, Dromedary",
+          "og": false,
+          "links": [
+            {
+              "label": "Conduit",
+              "href": "#/wiki/ships/conduit"
+            },
+            {
+              "label": "Dromedary",
+              "href": "#/wiki/ships/dromedary"
+            }
+          ]
+        }
+      ],
+      "tables": [],
+      "description": "Krakow Base\nA hollowed dark-rock stronghold buried deep beneath the western storm wall facing Galileo. Operated by the Lane Hackers alongside Leiden Base, Krakow monitors traffic emerging from Galileo's Kusari gate and coordinates raids along the Freeport 3 corridor. Its crews are widely credited with sabotaging the unfinished Sigma-13 jump gate.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/stations/krakow-base-wide.webp",
+        "images/wiki/stations/krakow-base-wide_opposite.webp"
+      ],
+      "source": "ad67f4714ba2",
+      "added": "2027-01-02",
+      "updated": "2027-01-02"
+    },
+    {
+      "id": "las-vegas-casino",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Las Vegas Casino",
+      "subtitle": "Nevada",
+      "house": "Liberty",
+      "systemId": "nevada",
+      "stats": [
+        {
+          "label": "System",
+          "value": "Nevada",
+          "og": false,
+          "links": [
+            {
+              "label": "Nevada",
+              "href": "#/wiki/systems/nevada"
+            }
+          ]
+        },
+        {
+          "label": "Faction",
+          "value": "Orbital Spa and Cruise Lines",
+          "og": false
+        }
+      ],
+      "tables": [],
+      "description": "Las Vegas Casino\nOperated by Orbital Spa and Cruise high above Nevada's red giant beside Planet Las Vegas, the Casino hub hosts luxury liners, high-stakes gaming halls, and VIP trade from across Liberty.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/stations/las-vegas-casino-wide.webp",
+        "images/wiki/stations/las-vegas-casino-wide_opposite.webp"
+      ],
+      "source": "dff678c109ec",
+      "added": "2027-01-02",
+      "updated": "2027-01-02"
     },
     {
       "id": "leiden-base",
@@ -1775,9 +2052,9 @@
         "images/wiki/stations/montezuma-base-wide.webp",
         "images/wiki/stations/montezuma-base-wide_opposite.webp"
       ],
-      "source": "ed4ec3fe0d44",
+      "source": "82277857735b",
       "added": "2026-12-06",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "newark-station",
@@ -2355,6 +2632,44 @@
       "updated": "2026-12-28"
     },
     {
+      "id": "reno-base",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Reno Base",
+      "subtitle": "Nevada",
+      "house": "Liberty",
+      "systemId": "nevada",
+      "stats": [
+        {
+          "label": "System",
+          "value": "Nevada",
+          "og": false,
+          "links": [
+            {
+              "label": "Nevada",
+              "href": "#/wiki/systems/nevada"
+            }
+          ]
+        },
+        {
+          "label": "Faction",
+          "value": "Liberty Navy",
+          "og": false
+        }
+      ],
+      "tables": [],
+      "description": "Reno Base\nA Liberty Navy forward stronghold anchoring Nevada's western approach from California. Modeled on West Point Military Academy, Reno coordinates Navy patrols across the Red Rock Copper Field and supplies the capital fleet stationed along the southern border.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/stations/reno-base-wide.webp",
+        "images/wiki/stations/reno-base-wide_opposite.webp"
+      ],
+      "source": "088666ce2f95",
+      "added": "2027-01-02",
+      "updated": "2027-01-02"
+    },
+    {
       "id": "rochester-base",
       "summary": "",
       "body": "",
@@ -2557,6 +2872,44 @@
       "source": "11ab89bc016c",
       "added": "2026-11-20",
       "updated": "2026-12-28"
+    },
+    {
+      "id": "torun-depot",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Torun Depot",
+      "subtitle": "Copernicus",
+      "house": "Independent Worlds",
+      "systemId": "copernicus",
+      "stats": [
+        {
+          "label": "System",
+          "value": "Copernicus",
+          "og": false,
+          "links": [
+            {
+              "label": "Copernicus",
+              "href": "#/wiki/systems/copernicus"
+            }
+          ]
+        },
+        {
+          "label": "Faction",
+          "value": "Junkers",
+          "og": false
+        }
+      ],
+      "tables": [],
+      "description": "Torun Depot\nA patched-together Junker salvage yard tucked low inside Copernicus's southern asteroid belt beneath Planet Boreas. Junkers haul scrap metal, derelict hull plating, and artifacts out of Sigma-13's Yanagi Depot through the eastern jump hole, stripping and sorting cargo at Torun before running it north to Freeport 3.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/stations/torun-depot-wide.webp",
+        "images/wiki/stations/torun-depot-wide_opposite.webp"
+      ],
+      "source": "cebd5e027859",
+      "added": "2027-01-02",
+      "updated": "2027-01-02"
     },
     {
       "id": "trenton-outpost",

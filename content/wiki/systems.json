@@ -45,22 +45,13 @@
           "og": true
         },
         {
-          "label": "Jump holes",
-          "value": "1",
-          "og": true
-        },
-        {
           "label": "Connects to",
-          "value": "New York, Sigma-13",
+          "value": "New York",
           "og": true,
           "links": [
             {
               "label": "New York",
               "href": "#/wiki/systems/new-york"
-            },
-            {
-              "label": "Sigma-13",
-              "href": "#/wiki/systems/sigma-13"
             }
           ]
         }
@@ -72,9 +63,83 @@
         "images/wiki/systems/alaska-sunward.webp",
         "images/wiki/systems/alaska-planet.webp"
       ],
-      "source": "a6c3a6d029e5",
+      "source": "d8b8f6546d90",
       "added": "2026-11-20",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
+    },
+    {
+      "id": "area-51",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Area 51",
+      "subtitle": "Independent Worlds",
+      "stats": [
+        {
+          "label": "Region",
+          "value": "Independent Worlds",
+          "og": false
+        },
+        {
+          "label": "Danger",
+          "value": "19 (Deadly)",
+          "og": false,
+          "links": [
+            {
+              "label": "19 (Deadly)",
+              "href": "#/wiki/guides/danger-levels"
+            }
+          ]
+        },
+        {
+          "label": "Planets",
+          "value": "Planet Lazarus",
+          "og": false,
+          "links": [
+            {
+              "label": "Planet Lazarus",
+              "href": "#/wiki/planets/planet-lazarus"
+            }
+          ]
+        },
+        {
+          "label": "Bases",
+          "value": "Planet Lazarus",
+          "og": false,
+          "links": [
+            {
+              "label": "Planet Lazarus",
+              "href": "#/wiki/planets/planet-lazarus"
+            }
+          ]
+        },
+        {
+          "label": "Jump holes",
+          "value": "2",
+          "og": false
+        },
+        {
+          "label": "Connects to",
+          "value": "Nevada",
+          "og": false,
+          "links": [
+            {
+              "label": "Nevada",
+              "href": "#/wiki/systems/nevada"
+            }
+          ]
+        }
+      ],
+      "tables": [],
+      "description": "Area 51 System\nAn uncharted black-nebula system tucked beneath Nevada's Black Floor. Secured under strict Liberty Security Force containment, Manhattan officially denies the system exists and refuses to chart it on public star maps.\nSwallowed by a dark, storm-lit void dotted with silver proximity mines, Area 51 surrounds a single alien world at its center. Autonomous droids maintain a classified LSF research facility on Planet Lazarus while lingering Nomad patrols still drift through the surrounding dark for reasons no one has been able to explain.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/systems/area-51-sunward.webp",
+        "images/wiki/systems/area-51-planet.webp"
+      ],
+      "source": "c94632751159",
+      "added": "2027-01-02",
+      "updated": "2027-01-02"
     },
     {
       "id": "bering",
@@ -156,9 +221,9 @@
         "images/wiki/systems/bering-sunward.webp",
         "images/wiki/systems/bering-planet.webp"
       ],
-      "source": "bd86eb0ef8d1",
+      "source": "09eb1fb8f1ca",
       "added": "2026-11-25",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "california",
@@ -236,22 +301,22 @@
         },
         {
           "label": "Trade lanes",
-          "value": "6",
+          "value": "7",
           "og": true
         },
         {
           "label": "Jump gates",
-          "value": "3",
+          "value": "4",
           "og": true
         },
         {
           "label": "Jump holes",
-          "value": "2",
+          "value": "3",
           "og": true
         },
         {
           "label": "Connects to",
-          "value": "New York, Cortez, Magellan, Texas",
+          "value": "New York, Cortez, Magellan, Texas, Nevada",
           "og": true,
           "links": [
             {
@@ -269,6 +334,10 @@
             {
               "label": "Texas",
               "href": "#/wiki/systems/texas"
+            },
+            {
+              "label": "Nevada",
+              "href": "#/wiki/systems/nevada"
             }
           ]
         }
@@ -280,9 +349,9 @@
         "images/wiki/systems/california-sunward.webp",
         "images/wiki/systems/california-planet.webp"
       ],
-      "source": "34d04994f340",
+      "source": "bf3293e1ea49",
       "added": "2026-10-26",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "colorado",
@@ -392,9 +461,109 @@
         "images/wiki/systems/colorado-sunward.webp",
         "images/wiki/systems/colorado-planet.webp"
       ],
-      "source": "865ac2a88363",
+      "source": "a6870363b0f8",
       "added": "2026-12-02",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
+    },
+    {
+      "id": "copernicus",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Copernicus",
+      "subtitle": "Independent Worlds",
+      "stats": [
+        {
+          "label": "Region",
+          "value": "Independent Worlds",
+          "og": false
+        },
+        {
+          "label": "Danger",
+          "value": "12 (Severe)",
+          "og": false,
+          "links": [
+            {
+              "label": "12 (Severe)",
+              "href": "#/wiki/guides/danger-levels"
+            }
+          ]
+        },
+        {
+          "label": "Planets",
+          "value": "Planet Boreas",
+          "og": false,
+          "links": [
+            {
+              "label": "Planet Boreas",
+              "href": "#/wiki/planets/planet-boreas"
+            }
+          ]
+        },
+        {
+          "label": "Bases",
+          "value": "Freeport 3, Gas Miner Ishigaki, Krakow Base, Torun Depot",
+          "og": false,
+          "links": [
+            {
+              "label": "Freeport 3",
+              "href": "#/wiki/stations/freeport-3"
+            },
+            {
+              "label": "Gas Miner Ishigaki",
+              "href": "#/wiki/stations/gas-miner-ishigaki"
+            },
+            {
+              "label": "Krakow Base",
+              "href": "#/wiki/stations/krakow-base"
+            },
+            {
+              "label": "Torun Depot",
+              "href": "#/wiki/stations/torun-depot"
+            }
+          ]
+        },
+        {
+          "label": "Trade lanes",
+          "value": "2",
+          "og": false
+        },
+        {
+          "label": "Jump gates",
+          "value": "1",
+          "og": false
+        },
+        {
+          "label": "Jump holes",
+          "value": "1",
+          "og": false
+        },
+        {
+          "label": "Connects to",
+          "value": "Galileo, Sigma-13",
+          "og": false,
+          "links": [
+            {
+              "label": "Galileo",
+              "href": "#/wiki/systems/galileo"
+            },
+            {
+              "label": "Sigma-13",
+              "href": "#/wiki/systems/sigma-13"
+            }
+          ]
+        }
+      ],
+      "tables": [],
+      "description": "Copernicus System\nAn Independent Worlds frontier system bridging Galileo and Sigma-13. Two dwarf stars sit on opposite sides of the Boreas Ice Barrier, a vast glacial shard ridge sheared from Planet Boreas by tidal forces. The eastern half is swallowed by the towering blue wall of the Crow Fringe nebula, where the Gas Miners Guild harvests H-fuel out of Gas Miner Ishigaki, while the western approach toward Galileo is flanked by dark-matter storm columns.\nFollowing Rheinland's return to Imperial rule, Kusari and independent merchants opened a Kusari jump gate out of Galileo to route Sigma H-fuel and border trade through Freeport 3. An Ageira jump gate toward Sigma-13 was sabotaged mid-construction by Lane Hackers operating out of Krakow Base, leaving only an uncharted jump hole deep inside the blue cloud.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/systems/copernicus-sunward.webp",
+        "images/wiki/systems/copernicus-planet.webp"
+      ],
+      "source": "777dffa86af6",
+      "added": "2027-01-02",
+      "updated": "2027-01-02"
     },
     {
       "id": "cortez",
@@ -487,9 +656,9 @@
         "images/wiki/systems/cortez-sunward.webp",
         "images/wiki/systems/cortez-planet.webp"
       ],
-      "source": "39224a028f9c",
+      "source": "cf29ea699d13",
       "added": "2026-12-06",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "galileo",
@@ -532,12 +701,12 @@
         },
         {
           "label": "Trade lanes",
-          "value": "3",
+          "value": "4",
           "og": true
         },
         {
           "label": "Jump gates",
-          "value": "2",
+          "value": "3",
           "og": true
         },
         {
@@ -547,7 +716,7 @@
         },
         {
           "label": "Connects to",
-          "value": "Shikoku, Colorado, Kepler",
+          "value": "Shikoku, Colorado, Kepler, Copernicus",
           "og": true,
           "links": [
             {
@@ -560,6 +729,10 @@
             {
               "label": "Kepler",
               "href": "#/wiki/systems/kepler"
+            },
+            {
+              "label": "Copernicus",
+              "href": "#/wiki/systems/copernicus"
             }
           ]
         }
@@ -571,9 +744,9 @@
         "images/wiki/systems/galileo-sunward.webp",
         "images/wiki/systems/galileo-planet.webp"
       ],
-      "source": "58ff4ac95032",
+      "source": "cd2b306c743a",
       "added": "2026-12-08",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "hudson",
@@ -666,9 +839,9 @@
         "images/wiki/systems/hudson-sunward.webp",
         "images/wiki/systems/hudson-planet.webp"
       ],
-      "source": "3798bdd93fee",
+      "source": "6117a702cd3e",
       "added": "2026-12-02",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "kepler",
@@ -750,9 +923,9 @@
         "images/wiki/systems/kepler-sunward.webp",
         "images/wiki/systems/kepler-planet.webp"
       ],
-      "source": "fab4fced2f26",
+      "source": "2cc00b6943e4",
       "added": "2026-12-06",
-      "updated": "2026-12-29"
+      "updated": "2027-01-02"
     },
     {
       "id": "magellan",
@@ -841,9 +1014,113 @@
         "images/wiki/systems/magellan-sunward.webp",
         "images/wiki/systems/magellan-planet.webp"
       ],
-      "source": "a27b408b526c",
+      "source": "6beb14493572",
       "added": "2026-11-25",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
+    },
+    {
+      "id": "nevada",
+      "summary": "",
+      "body": "",
+      "hidden": false,
+      "name": "Nevada",
+      "subtitle": "Liberty",
+      "stats": [
+        {
+          "label": "Region",
+          "value": "Liberty",
+          "og": false
+        },
+        {
+          "label": "Danger",
+          "value": "6 (Moderate)",
+          "og": false,
+          "links": [
+            {
+              "label": "6 (Moderate)",
+              "href": "#/wiki/guides/danger-levels"
+            }
+          ]
+        },
+        {
+          "label": "Planets",
+          "value": "Planet Las Vegas",
+          "og": false,
+          "links": [
+            {
+              "label": "Planet Las Vegas",
+              "href": "#/wiki/planets/planet-las-vegas"
+            }
+          ]
+        },
+        {
+          "label": "Bases",
+          "value": "Las Vegas Casino, Reno Base, Hoover Base, Carson Base",
+          "og": false,
+          "links": [
+            {
+              "label": "Las Vegas Casino",
+              "href": "#/wiki/stations/las-vegas-casino"
+            },
+            {
+              "label": "Reno Base",
+              "href": "#/wiki/stations/reno-base"
+            },
+            {
+              "label": "Hoover Base",
+              "href": "#/wiki/stations/hoover-base"
+            },
+            {
+              "label": "Carson Base",
+              "href": "#/wiki/stations/carson-base"
+            }
+          ]
+        },
+        {
+          "label": "Trade lanes",
+          "value": "6",
+          "og": false
+        },
+        {
+          "label": "Jump gates",
+          "value": "2",
+          "og": false
+        },
+        {
+          "label": "Jump holes",
+          "value": "3",
+          "og": false
+        },
+        {
+          "label": "Connects to",
+          "value": "California, Texas, Area 51",
+          "og": false,
+          "links": [
+            {
+              "label": "California",
+              "href": "#/wiki/systems/california"
+            },
+            {
+              "label": "Texas",
+              "href": "#/wiki/systems/texas"
+            },
+            {
+              "label": "Area 51",
+              "href": "#/wiki/systems/area-51"
+            }
+          ]
+        }
+      ],
+      "tables": [],
+      "description": "Nevada System\nSituated between California and Texas, Nevada is Liberty's gilded playground built around a colossal red giant star. Towering high above the ecliptic sits dusty Planet Las Vegas and its Orbital Spa and Cruise casino hub, linked to Reno and Hoover Stations by sweeping upper trade lanes.\nFar below the glamorous upper lanes lies The Black Floor, an impenetrable pitch-black cloud seeded with Liberty minefields to contain sparse Nomad incursions slipping through an uncharted southern jump hole. A heavily fortified police checkpoint backed by Liberty Navy capital ships holds the lower rim.",
+      "descriptionOg": false,
+      "images": [
+        "images/wiki/systems/nevada-sunward.webp",
+        "images/wiki/systems/nevada-planet.webp"
+      ],
+      "source": "0fc028cd2dce",
+      "added": "2027-01-02",
+      "updated": "2027-01-02"
     },
     {
       "id": "new-york",
@@ -993,9 +1270,9 @@
         "images/wiki/systems/new-york-sunward.webp",
         "images/wiki/systems/new-york-planet.webp"
       ],
-      "source": "830dfaa2d592",
+      "source": "a1c696b86b45",
       "added": "2026-10-20",
-      "updated": "2026-12-29"
+      "updated": "2027-01-02"
     },
     {
       "id": "sigma-13",
@@ -1061,7 +1338,7 @@
         },
         {
           "label": "Connects to",
-          "value": "Frankfurt, Honshu, Sigma-17, Sigma-19, Chugoku, New Berlin, Alaska",
+          "value": "Frankfurt, Honshu, Sigma-17, Sigma-19, Chugoku, New Berlin, Copernicus",
           "og": true,
           "links": [
             {
@@ -1085,8 +1362,8 @@
               "label": "New Berlin"
             },
             {
-              "label": "Alaska",
-              "href": "#/wiki/systems/alaska"
+              "label": "Copernicus",
+              "href": "#/wiki/systems/copernicus"
             }
           ]
         }
@@ -1100,7 +1377,7 @@
       ],
       "source": "939178b18fe9",
       "added": "2026-11-20",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "sigma-17",
@@ -1188,9 +1465,9 @@
         "images/wiki/systems/sigma-17-sunward.webp",
         "images/wiki/systems/sigma-17-planet.webp"
       ],
-      "source": "9fb588a163a1",
+      "source": "ac9d918808e2",
       "added": "2026-11-08",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "sigma-19",
@@ -1294,9 +1571,9 @@
         "images/wiki/systems/sigma-19-sunward.webp",
         "images/wiki/systems/sigma-19-planet.webp"
       ],
-      "source": "ba69eaa35f2a",
+      "source": "81e00452c55f",
       "added": "2026-12-08",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     },
     {
       "id": "texas",
@@ -1374,22 +1651,22 @@
         },
         {
           "label": "Trade lanes",
-          "value": "3",
+          "value": "4",
           "og": true
         },
         {
           "label": "Jump gates",
-          "value": "3",
+          "value": "4",
           "og": true
         },
         {
           "label": "Jump holes",
-          "value": "3",
+          "value": "4",
           "og": true
         },
         {
           "label": "Connects to",
-          "value": "New York, Bering, Hudson, California",
+          "value": "New York, Bering, Hudson, California, Nevada",
           "og": true,
           "links": [
             {
@@ -1407,6 +1684,10 @@
             {
               "label": "California",
               "href": "#/wiki/systems/california"
+            },
+            {
+              "label": "Nevada",
+              "href": "#/wiki/systems/nevada"
             }
           ]
         }
@@ -1418,9 +1699,9 @@
         "images/wiki/systems/texas-sunward.webp",
         "images/wiki/systems/texas-planet.webp"
       ],
-      "source": "3a553b359a63",
+      "source": "62bebc04655c",
       "added": "2026-11-12",
-      "updated": "2026-12-28"
+      "updated": "2027-01-02"
     }
   ]
 }

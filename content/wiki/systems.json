@@ -1114,7 +1114,10 @@
       "tables": [],
       "description": "Nevada System\nSituated between California and Texas, Nevada is Liberty's gilded playground built around a colossal red giant star. Towering high above the ecliptic sits dusty Planet Las Vegas and its Orbital Spa and Cruise casino hub, linked to Reno and Hoover Stations by sweeping upper trade lanes.\nFar below the glamorous upper lanes lies The Black Floor, an impenetrable pitch-black cloud seeded with Liberty minefields to contain sparse Nomad incursions slipping through an uncharted southern jump hole. A heavily fortified police checkpoint backed by Liberty Navy capital ships holds the lower rim.",
       "descriptionOg": false,
-      "images": [],
+      "images": [
+        "images/wiki/systems/nevada-sunward.webp",
+        "images/wiki/systems/nevada-planet.webp"
+      ],
       "source": "0fc028cd2dce",
       "added": "2027-01-02",
       "updated": "2027-01-02"

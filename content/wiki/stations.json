@@ -833,7 +833,10 @@
       "tables": [],
       "description": "Carson Base\nA hollowed copper-rock hideout buried off the steep western trade lane inside Nevada's Red Rock Copper Field. Run by the Liberty Rogues with Outcast smugglers passing through from California, Carson serves as a staging post for raids on Las Vegas luxury liners and Hoover corporate convoys.",
       "descriptionOg": false,
-      "images": [],
+      "images": [
+        "images/wiki/stations/carson-base-wide.webp",
+        "images/wiki/stations/carson-base-wide_opposite.webp"
+      ],
       "source": "82277857735b",
       "added": "2027-01-02",
       "updated": "2027-01-02"
@@ -1541,7 +1544,10 @@
       "tables": [],
       "description": "Hoover Base\nA heavily fortified Liberty Police, Inc. bastion guarding Nevada's eastern approach from Texas. Built on the same fortress template as Fort Bush, Hoover oversees corporate trade bound for Las Vegas alongside LPI border patrol wings operating over The Black Floor.",
       "descriptionOg": false,
-      "images": [],
+      "images": [
+        "images/wiki/stations/hoover-base-wide.webp",
+        "images/wiki/stations/hoover-base-wide_opposite.webp"
+      ],
       "source": "2aaaa0296119",
       "added": "2027-01-02",
       "updated": "2027-01-02"
@@ -1629,7 +1635,10 @@
       "tables": [],
       "description": "Las Vegas Casino\nOperated by Orbital Spa and Cruise high above Nevada's red giant beside Planet Las Vegas, the Casino hub hosts luxury liners, high-stakes gaming halls, and VIP trade from across Liberty.",
       "descriptionOg": false,
-      "images": [],
+      "images": [
+        "images/wiki/stations/las-vegas-casino-wide.webp",
+        "images/wiki/stations/las-vegas-casino-wide_opposite.webp"
+      ],
       "source": "dff678c109ec",
       "added": "2027-01-02",
       "updated": "2027-01-02"
@@ -2652,7 +2661,10 @@
       "tables": [],
       "description": "Reno Base\nA Liberty Navy forward stronghold anchoring Nevada's western approach from California. Modeled on West Point Military Academy, Reno coordinates Navy patrols across the Red Rock Copper Field and supplies the capital fleet stationed along the southern border.",
       "descriptionOg": false,
-      "images": [],
+      "images": [
+        "images/wiki/stations/reno-base-wide.webp",
+        "images/wiki/stations/reno-base-wide_opposite.webp"
+      ],
       "source": "088666ce2f95",
       "added": "2027-01-02",
       "updated": "2027-01-02"

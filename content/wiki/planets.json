@@ -1084,7 +1084,9 @@
       "tables": [],
       "description": "Planet Las Vegas\nA massive, sun-baked desert world towering high above Nevada's central red giant. Bankrolled by Orbital Spa and Cruise and Interspace Commerce, Las Vegas draws Liberty's wealthiest executives and celebrities from California and Manhattan to its orbital resorts.",
       "descriptionOg": false,
-      "images": [],
+      "images": [
+        "images/wiki/planets/planet-las-vegas-orbit.webp"
+      ],
       "source": "0fc028cd2dce",
       "added": "2027-01-02",
       "updated": "2027-01-02"
